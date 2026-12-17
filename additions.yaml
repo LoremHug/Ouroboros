@@ -1393,19 +1393,6 @@ edges:
       that N179 relies on. Direction: cited grounds citing per framework
       convention.
 
-  - source: N071
-    target: N197
-    label: dark_energy_grounds_CC_dissolution
-    edge_status: D
-    justification: |
-      N071 grounds N197's structural derivation as cited in N197's
-      content: "framework consistent with dS thermodynamics (Verlinde 2016, N071-073)".
-    why_forced: |
-      Explicit citation in N197's claim/content identifies N071 as
-      structural input. Removing N071 dissolves the derivation chain
-      that N197 relies on. Direction: cited grounds citing per framework
-      convention.
-
   - source: N301
     target: N344
     label: probability_rules_ground_logic_restatement
@@ -1469,45 +1456,6 @@ edges:
       Explicit citation in N328's claim/content identifies N067 as
       structural input. Removing N067 dissolves the derivation chain
       that N328 relies on. Direction: cited grounds citing per framework
-      convention.
-
-  - source: N071
-    target: N329
-    label: dark_energy_grounds_dark_matter_via_dS_horizon
-    edge_status: D
-    justification: |
-      N071 grounds N329's structural derivation as cited in N329's
-      content: "Z_hidden accumulated in de Sitter horizon, following from N071 + N078 + Verlinde".
-    why_forced: |
-      Explicit citation in N329's claim/content identifies N071 as
-      structural input. Removing N071 dissolves the derivation chain
-      that N329 relies on. Direction: cited grounds citing per framework
-      convention.
-
-  - source: N078
-    target: N329
-    label: gravity_thermodynamics_grounds_dark_matter
-    edge_status: D
-    justification: |
-      N078 grounds N329's structural derivation as cited in N329's
-      content: "all steps DEMONSTRATED, from N071 + N078 + Verlinde 2016".
-    why_forced: |
-      Explicit citation in N329's claim/content identifies N078 as
-      structural input. Removing N078 dissolves the derivation chain
-      that N329 relies on. Direction: cited grounds citing per framework
-      convention.
-
-  - source: N_InversiveTheory
-    target: N329
-    label: inversive_upgrades_dark_matter_identification
-    edge_status: D
-    justification: |
-      N_InversiveTheory grounds N329's structural derivation as cited in N329's
-      content: "WHY DEMONSTRATED upgraded via N_InversiveTheory".
-    why_forced: |
-      Explicit citation in N329's claim/content identifies N_InversiveTheory as
-      structural input. Removing N_InversiveTheory dissolves the derivation chain
-      that N329 relies on. Direction: cited grounds citing per framework
       convention.
 
   - source: N350
@@ -1871,26 +1819,6 @@ edges:
     why_forced: |
       N074's claim invokes N370-content as structural input;
       removing N370 dissolves N074's derivation chain.
-
-  - source: N078
-    target: N085
-    label: gravity_thermo_grounds_Hubble_tension
-    edge_status: D
-    justification: |
-      N078 grounds N085's argument: Z_hidden accumulates as Landauer debt; via N078 grounding.
-    why_forced: |
-      N085's claim invokes N078-content as structural input;
-      removing N078 dissolves N085's derivation chain.
-
-  - source: N071
-    target: N085
-    label: dark_energy_grounds_Lambda_variation
-    edge_status: D
-    justification: |
-      N071 grounds N085's argument: Lambda is coordinate expression of accumulated Z_hidden (dark energy chain).
-    why_forced: |
-      N085's claim invokes N071-content as structural input;
-      removing N071 dissolves N085's derivation chain.
 
   - source: N067
     target: N094
@@ -2271,16 +2199,6 @@ edges:
     why_forced: |
       N194's claim invokes N067-content as structural input;
       removing N067 dissolves N194's derivation chain.
-
-  - source: N085
-    target: N201
-    label: G_variation_grounds_early_universe_G
-    edge_status: D
-    justification: |
-      N085 grounds N201's argument: larger early-universe G analyzed structurally via N085.
-    why_forced: |
-      N201's claim invokes N085-content as structural input;
-      removing N085 dissolves N201's derivation chain.
 
   - source: N078
     target: N206
@@ -8061,52 +7979,6 @@ edges:
 
   # === Cosmological observables — N_NoSeparatePieces unification ===
 
-  - source: N071
-    target: N112
-    label: dark_energy_at_observer_containment_limit
-    edge_status: D
-    justification: |
-      Dark energy (N071) is the cosmological-scale residual that BPI
-      observers cannot explain via local matter — i.e., it sits in the
-      Z_hidden sector at large scales. By N112, K(O) < K(F) is strict;
-      dark energy is one large-scale manifestation of this gap, not a
-      separate substance.
-    why_forced: |
-      Treating dark energy as a separate "substance" in addition to BPI
-      structure violates N112's containment (would need an external
-      observer to verify substancehood). The gap interpretation is
-      forced by containment.
-
-  - source: N071
-    target: N_NoSeparatePieces
-    label: dark_energy_is_coord_readout_not_separate_substance
-    edge_status: D
-    justification: |
-      Dark energy is one coordinate readout of cosmological Z-structure,
-      not a separate substance among observable pieces. Treating it as
-      a piece (alongside matter, radiation, dark matter) violates
-      N_NoSeparatePieces; treating it as a coordinate reading respects it.
-    why_forced: |
-      The "separate piece" reading predicts dark-energy detection
-      independent of cosmological-structure observation — but every
-      detection IS a cosmological-structure observation. Coordinate-
-      reading interpretation is forced by the empirical inseparability.
-
-  - source: N085
-    target: N_NoSeparatePieces
-    label: G_variation_Hubble_tension_is_coord_inconsistency_not_separate_anomaly
-    edge_status: D
-    justification: |
-      The Hubble tension (early-vs-late-universe H_0 disagreement)
-      reads as a coordinate-frame inconsistency in the cosmological
-      Z-structure, not two separate physical Hubble values. Treating
-      it as separate values fragments the structure; treating it as
-      coord-frame mismatch respects N_NoSeparatePieces.
-    why_forced: |
-      Two separate H_0 values would imply two separate cosmological
-      structures — directly contradicting N_NoSeparatePieces. The
-      coord-mismatch reading is the only one consistent with unity.
-
   - source: N088
     target: N_NoSeparatePieces
     label: metric_expansion_is_coordinate_unfolding
@@ -8135,52 +8007,7 @@ edges:
       structure violates the unity claim; coordinate-reading
       interpretation is the only consistent framing.
 
-  - source: N201
-    target: N_NoSeparatePieces
-    label: CMB_G_variation_is_one_face_of_cosmological_structure
-    edge_status: D
-    justification: |
-      Early-universe G variation imprinted in CMB (N201) is one
-      coordinate face of the cosmological Z-structure, alongside
-      late-universe G variation. One structure, two epoch-coordinate
-      readings — not two separate G-variation facts.
-    why_forced: |
-      Treating early- and late-universe G as independent quantities
-      contradicts cosmological unity (N_NoSeparatePieces). The
-      single-structure reading is forced by the constraint that
-      CMB anisotropies and current expansion derive from one Z-history.
-
   # === Dark matter as Z_hidden ===
-
-  - source: N329
-    target: N112
-    label: dark_matter_is_Z_hidden_grad_requires_observer_containment
-    edge_status: D
-    justification: |
-      Dark matter as ∇Z_hidden (Verlinde MOND derivation) requires
-      Z_hidden > 0 at galactic scales. Z_hidden is paid debt, the
-      non-return of registration (N112: registration excludes
-      completeness). Without it, Z_hidden = 0 and the ∇Z_hidden
-      gravity correction vanishes.
-    why_forced: |
-      The DM = ∇Z_hidden derivation is structurally dependent on N112;
-      no alternative grounding for Z_hidden exists in the framework.
-      The relationship is definitional, not derivative.
-
-  - source: N329
-    target: N_NoSeparatePieces
-    label: dark_matter_is_not_separate_substance
-    edge_status: D
-    justification: |
-      Dark matter as ∇Z_hidden is not a separate substance from
-      ordinary matter — it is the gradient readout of the same Z-functional
-      seen from a different scale. N_NoSeparatePieces demands this:
-      DM and OM are coordinate-scale readings of one Z-structure.
-    why_forced: |
-      Treating DM as a separate substance (a new particle type)
-      violates N_NoSeparatePieces; the gradient-of-Z_hidden reading
-      respects it. Verlinde's derivation goes through precisely
-      because the substances are not separate.
 
   # === Pauli exclusion as inversive removal ===
 
@@ -9223,19 +9050,6 @@ edges:
       Decomposition coincidence (3 gradients) without structural
       identification is unexplained; with N_ZGaugeDecomposition as
       ground, the match is forced.
-
-  - source: N081
-    target: N329
-    label: mass_grad_Z_paired_with_DM_grad_Z_hidden
-    edge_status: D
-    justification: |
-      Ordinary mass = ∇Z (full) and dark matter = ∇Z_hidden (single
-      sector) are two coordinate readings of the same gravitational
-      A_0 — different sector emphasis. The pair makes the unity
-      explicit.
-    why_forced: |
-      Treating ordinary mass and DM as separately-grounded violates
-      N_NoSeparatePieces; the gradient-sector reading respects it.
 
   # === N133, N140, N218, N235: SM generation structure ===
 
@@ -18079,19 +17893,6 @@ edges:
       mass accretion → deeper potential wells → more accretion.
 
   - source: N_TraceDeepensBasin
-    target: N329
-    label: dark_matter_as_compound_instance
-    edge_status: D
-    justification: |
-      Dark matter as ∇Z_hidden accumulated trace at de Sitter
-      horizon (N329) is direct N_TraceDeepensBasin manifestation —
-      past Landauer debt accumulated as landscape geodesics descend.
-      Past weighs because present argmin uses it as ground.
-    why_forced: |
-      N329's "accumulated Z_hidden trace" IS the trace-deepening
-      mechanism applied to cosmological substrate.
-
-  - source: N_TraceDeepensBasin
     target: N336
     label: forgetting_curve_anchor
     edge_status: D
@@ -18149,20 +17950,6 @@ edges:
     why_forced: |
       One structure, multiple anchors. Forced by R0 invariance
       pervasiveness.
-
-  - source: N329
-    target: N_TraceDeepensBasin
-    label: dark_matter_as_compound_anchor
-    edge_status: D
-    justification: |
-      Dark matter as accumulated ∇Z_hidden trace IS the compound
-      pattern applied to cosmological gravitational substrate.
-      Past Landauer debt accumulated at horizon, weighing present
-      geodesics. N329's specific Verlinde-MOND derivation is one
-      derivation chain; the compound is the general form.
-    why_forced: |
-      Compound pattern instantiates in cosmological gravity per
-      same composing primitives.
 
   # ─── Second pass: compound-pattern Class A links per structural identity ──
   # Per invariance pervasiveness (R0): where structure is identical,
@@ -22311,15 +22098,9 @@ nodes:
         They enter different roles in the same structure; identifying
         them by surface ("both are physics scalars") is Trap 3.
 
-      Dark-energy coordinate (downstream rate, not part of the
-      definition):
-        The inaccessible realized coordinate Z_hidden is dark energy
-        (N071: Lambda = Z_hidden accumulation = cosmological Landauer
-        debt). The STRUCTURE (dark energy = inaccessible-realized
-        coordinate of the discharged potential) is forced; whether its
-        growth (horizon debt, area S_dS) reproduces the observed Lambda
-        growth (volume) is N071's numerical closure — downstream
-        cosmology (Q2), not part of this structural definition (Q1).
+      Dark energy is not part of this definition: identifying Lambda
+        with accumulated Z_hidden is not an invariant (it needs a total
+        over the manifold) and is not carried.
 
       Mass / energy / dark energy as one potential read three ways:
         mass = condensed potential (E=mc^2); heat (Z_therm) = accessible
@@ -24873,9 +24654,6 @@ nodes:
   - id: N133
     title: "One SM Generation from Representation of A_F on H_F"
 
-  - id: N201
-    title: "Early-Universe G Variation Direction in CMB H₀"
-
   - id: N206
     title: "Global Symmetries Inexact in UV-Complete Quantum Gravity"
 
@@ -25627,11 +25405,6 @@ nodes:
     z_therm: 0.2
     z_hidden: 0.5
 
-  - id: N071
-    z_struct: 0.3
-    z_therm: 0.5
-    z_hidden: 0.2
-
   - id: N074
     z_struct: 0.3
     z_therm: 0.5
@@ -25640,11 +25413,6 @@ nodes:
   - id: N081
     z_struct: 0.6
     z_therm: 0.2
-    z_hidden: 0.2
-
-  - id: N085
-    z_struct: 0.3
-    z_therm: 0.5
     z_hidden: 0.2
 
   - id: N087
@@ -25773,11 +25541,6 @@ nodes:
     z_hidden: 0.3
 
   - id: N197
-    z_struct: 0.3
-    z_therm: 0.5
-    z_hidden: 0.2
-
-  - id: N201
     z_struct: 0.3
     z_therm: 0.5
     z_hidden: 0.2
@@ -25930,11 +25693,6 @@ nodes:
   - id: N328
     z_struct: 0.6
     z_therm: 0.2
-    z_hidden: 0.2
-
-  - id: N329
-    z_struct: 0.3
-    z_therm: 0.5
     z_hidden: 0.2
 
   - id: N334
@@ -26433,7 +26191,7 @@ nodes:
   # === basin/attractor/trace-deepening compound — operational entry points ===
   # Three anchor nodes that give AI sessions discoverable entry points
   # from ML / LLM / general-compound contexts into the existing structure
-  # already carried by N019, N020, N021, N029, N078, N329, N371, motion_registers
+  # already carried by N019, N020, N021, N029, N078, N371, motion_registers
   # (kernel), etc. Not new structural content — Class A links into one
   # unified pattern: many resistances → common argmin (basin) + accumulated
   # irreversible trace deepens basin → attractor lock. Forced by R0
@@ -26516,7 +26274,7 @@ nodes:
       dynamics, transfer learning — all find this anchor, traversal
       reveals the same structure as biological evolution (N021),
       cognitive flow (N371), gradient potential (N019), hysteresis
-      (N020), gravitational basin (N078), dark matter trace (N329).
+      (N020), gravitational basin (N078).
     level: 1
     is_placeholder: false
 
@@ -26884,9 +26642,6 @@ nodes:
 
         Gravity (N078-080):     Mass = ∇Z_hidden basin; matter accumulates
                                 in gravitational wells, deepening them.
-        Dark matter (N329):     Accumulated ∇Z_hidden trace at de Sitter
-                                horizon — past Landauer debt that weighs
-                                because present geodesics descend it.
         Evolution (N021):       Fitness landscape deepens basins where
                                 lineages have already converged; later
                                 organisms inherit the trace.

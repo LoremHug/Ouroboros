@@ -1170,7 +1170,6 @@ ALIAS MAP (duplicate nodes from original document)
 N061 ← also: N062
 N063 ← also: N064, N065, N066
 N067 ← also: N068, N069
-N071 ← also: N072, N073
 N074 ← also: N075, N076
 N078 ← also: N079, N080
 N081 ← also: N082, N083, N084
@@ -1202,7 +1201,6 @@ N187 ← also: N188
 N189 ← also: N190, N191, N192, N193
 N194 ← also: N195, N196
 N197 ← also: N198, N199, N200
-N201 ← also: N202, N203, N204
 N207 ← also: N208, N239
 N232 ← also: N238
 N209 ← also: N233
@@ -2340,11 +2338,6 @@ NOT: gravity is a force $\cdot$ time is fundamental $\cdot$ collapse is real.
 
 GRAVITY, COSMOLOGY AND $Z_{hidden}$
 
-[N071 / N072 / N073] (Dark Energy)
-Status: DEMONSTRATED | A=3
-CLAIM: The identification of dark energy ($\Lambda$) with $Z_{hidden}$ accumulation in the vacuum $V_{dS}$ admits a fully numerical closure with no free parameters. The Landauer thermal debt route yields the exact identity $\Lambda = S_{dS} k_B T_{dS} / V_{dS}$.
-NOT: gravity is a force $\cdot$ time is fundamental $\cdot$ collapse is real.
-
 [N074 / N075 / N076] (Initial Conditions)
 Status: DEMONSTRATED | A=3
 CLAIM: $Z_{hidden}(0)=0$ is a tautology: $t$ is the transition read as paid debt, and $t = 0$ is the reading in which nothing has been paid — like $\bar\theta = 0$ as the argmin of cost, not an instant at which the manifold started. $Z_{hidden}(0)>0$ would be debt paid where nothing has been paid, a self-contradiction. The Penrose puzzle presupposes a beginning in an external time and a space of initial states to draw from; neither exists. Structurally, the underlying manifold $M = L(3,1) \times S^1_\beta$ is compact, carrying zero accumulated debt by definition. The Penrose fine-tuning puzzle dissolves. Global equilibrium now is not reached because it requires $\nabla Z = 0$.
@@ -2352,7 +2345,7 @@ NOT: $Z_{hidden}(0)=0$ requires fine-tuning (it is forced by the compactness of 
 
 [N078 / N079 / N080] (Gravity as Thermodynamics)
 Status: DEMONSTRATED | A=4
-CLAIM: Jacobson (1995) derived the full Einstein field equations from the first law of thermodynamics applied to local Rindler horizons. This proves gravity is thermodynamic structure, not a force field. If gravity is thermodynamics, there is no independent field to quantise; the graviton is a category error. Standard approaches attempting to “quantise gravity” commit a categorical error.
+CLAIM: Jacobson (1995) derived the full Einstein field equations from the first law of thermodynamics applied to local Rindler horizons. Gravity is the cost of the one transition read as geometry, not a force field (the horizon constructions are model-level). No graviton: nothing is transferred between bodies and there is no field of cost over a container — not because "thermodynamic" would exclude quanta (phonons are quanta of a hydrodynamic wave).
 PROOF (forced chain): Landauer (DEMONSTRATED): Z_therm = k_BT·ΔS → Z = -k_BT·S → A₀ = argmin Z = argmin F = thermodynamic equilibrium. Jacobson: dS=dA/4 for Rindler horizon → EFE. Both state the SAME principle: extremize entropy = minimize Z. The identification Z = -S is Class A (forced by Landauer), not Class B. Confirmed by: N362 (KMS), N361 (Jarzynski), N197 (CC dissolution all via same principle).
 
 NOT: gravity is a force $\cdot$ time is fundamental $\cdot$ collapse is real.
@@ -2377,11 +2370,6 @@ computed explicitly. The form of gravity is DEMONSTRATED; the scale is CONDITION
 NOT: gravity is a force $\cdot$ time is fundamental $\cdot$ collapse is real $\cdot$
 the structural upgrade requires a new postulate (N_ZGaugeDecomposition is DEMONSTRATED
 from covering geometry, introducing no new inputs).
-
-[N085 / N086] (G Variation and Hubble Tension)
-Status: DEMONSTRATED | A=3
-CLAIM: $Z_{hidden}$ accumulates along paths in the vacuum topology with nonzero $Z_{therm}$. This accumulation shifts the scale of the $Z$-gradient — the numerical parameter we shorthand as $G$. The coordinate expression of this accumulation is $\dot{G}/G \sim H_0 \sim 10^{-10}$ yr$^{-1}$. ($G$ is not an agent accumulating anything — it is a scale parameter whose value shifts as $Z_{hidden}$ grows along cosmic paths.) A growing tension between early-universe ($H_0^{\rm CMB}$) and late-universe ($H_0^{\rm local}$) Hubble measurements follows because $\Lambda$ is not constant but a coordinate expression of accumulated $Z_{hidden}$ (Landauer debt). The $5\sigma$ Hubble tension is a structural prediction, not an anomaly requiring new physics.
-NOT: $G$ is constant · the Hubble tension requires new degrees of freedom · this is retrofitted to data (the structural argument predates the $5\sigma$ significance).
 
 [N087] (G Structural Decomposition — Scale Problem)
 Status: DEMONSTRATED | A=3
@@ -2458,9 +2446,8 @@ the formula is only valid for pure dephasing (without energy dissipation, the fo
 gives a lower bound; dissipation adds a correction of order $(T_1^{-1})$).
 [N088 / N089 / N091 / N092 / N093] (Metric Expansion)
 Status: DEMONSTRATED | A=3
-CLAIM: Metric expansion equals global $d_Z$ growth from $Z_{hidden}$ accumulation. This structurally follows from three premises: distance is $d_Z$, $Z_{hidden}$ grows monotonically (Observer Containment Lemma), and Landauer erasure occurs at every transition. The numerical value of $\Lambda$ lives in N199 with its own status: an exact identity at measured $H_\Lambda$ — a consistency check, not a prediction. Cosmological variation requires the accumulation of $Z_{hidden}$ in the vacuum substrate to be physically real.
-REMAINING (reality check, CONDITIONAL): whether the expansion rate tracks $\dot Z_{hidden}$ must be checked against registered data — expansion accelerating since $z \sim 0.6$ (SNe Ia), largely adiabatic expansion (CMB photon entropy per comoving volume nearly constant), entropy dominated by supermassive black holes (Egan & Lineweaver 2010), star formation peaking at $z \sim 2$; at first sight entropy production does not track the expansion rate.
-NOT: distance is a projection onto an interface $\cdot$ expansion is a container growing.
+CLAIM: Expansion is the redshift and dimming of one crossing: distance is the transition read as resistance, and the registered redshift–distance relation (Hubble diagram, SNe Ia, BAO, $T_{CMB} \propto 1+z$) is one crossing read in frequency and in flux. "Expansion of space" is the container reading. Growth of complexity, dissipation and growth of the cost of crossing are one transition, per crossing — not a proportionality to a total over the manifold.
+NOT: distance is a projection onto an interface $\cdot$ expansion is a container growing $\cdot$ the expansion rate is proportional to a total erasure rate over the manifold (completeness) $\cdot$ $\Lambda$ is a Landauer floor fixed by de Sitter thermodynamics (definitional).
 
 TRANSITION TO $L(3,1)$
 
@@ -2923,37 +2910,10 @@ Status: DEMONSTRATED | A=3
 CLAIM: Scale-Dependent Probability: At $r \gg r_0$, the spectral dimension $d_s \to 4$. The transition function $|\psi|^2 \sim r^{-d_s(r)}$ gives $|\psi|^2 \sim r^{-4}$, which for wave amplitudes ($\psi \sim r^{-2}$) precisely recovers the inverse-square law — the correct classical field behaviour. The spectral dimension formula continuously bridges quantum mechanics and classical gravity.
 NOT: gravity is a force $\cdot$ time is fundamental $\cdot$ collapse is real.
 
-[N197 / N198 / N199 / N200] (Cosmological Constant and Gravitons)
+[N197 / N198 / N199 / N200] (Vacuum and Graviton)
 Status: DEMONSTRATED | A=4
-CLAIM: Cosmological constant and graviton non-detection are coordinate expressions of $Z_{hidden}$ as cosmological Landauer debt; graviton = topology, not particle. Sub-claims:
-
-N197/N198 (DEMONSTRATED): The CC problem dissolves as a categorical error.
-Proof: (1) $Z_{therm}$ = Landauer cost of IRREVERSIBLE transitions (definition).
-(2) Reversible vacuum oscillations have $\Delta Z_{therm}=0$ (from (1), definitional).
-(3) QFT sums all modes including reversible; $10^{120}$ gap = ratio irreversible/all.
-(4) Confirmed by 4 independent frameworks: Jacobson 1995, Verlinde 2011/2016,
- Susskind complexity=volume, Penington/Almheiri islands.
-
-N199 (STRONG | A=4): Numerical $\Lambda$ from $Z_{hidden}$.
-$\rho_Z = S_{dS}k_BT_{dS}/V_{dS} = 3\hbar H_0^2/(8\pi\ell_P^2 c) = \rho_\Lambda$ exactly.
-BUT: this is a consistency check, not a prediction. $H_0$ is input; equality follows
-from $\ell_P^2 \equiv \hbar G/c^3$ (definition). STRONG: framework consistent with
-dS thermodynamics (Verlinde 2016, N071-073).
-
-N200 (STRONG | A=4): Graviton non-existence.
-Jacobson (1995) derives Einstein equations from thermodynamics → gravity is thermodynamic
-identity, not a force field → no messenger particle. STRONG: consistent with all
-observations and 40+ yr null searches. Falsifiable by future detection.
-
-NOT: gravity is a force $\cdot$ the $10^{120}$ discrepancy is a fine-tuning problem
-(it is a categorical error) $\cdot$ the Λ formula predicts $H_0$ from first principles
-(it uses $H_0$ as input — it is a consistency check) $\cdot$ gravitons cannot exist
-(they can in principle; the prediction is structural, not a proof of absence).
-[N201 / N202 / N203 / N204]
-Status: DEMONSTRATED | A=3
-CLAIM: The quantitative claim that a larger early-universe $G$ would increase the CMB-inferred $H_0$ is structurally correct. However, deriving its exact historical numerical value requires measuring the physical accumulation of $Z_{hidden}$ in the vacuum substrate, not just its topological form. Quantitative verification of $Z_{hidden}$ accumulation via numerical simulation of vacuum substrate dynamics remains an open computational task.
-NOT: gravity is a force $\cdot$ time is fundamental $\cdot$ collapse is real $\cdot$ this is a free parameter (the mechanism is structurally forced).
-
+CLAIM: N197/N198: the vacuum is not an object with an energy density — "vacuum" names the argmin of transition cost; the cosmological-constant problem compares the observed $\Lambda$ with a sum attributed to that object (R1). Whether zero-point fluctuations gravitate is not settled (their differences are registered: Casimir, Lamb shift). N200: no graviton — not as a mediator of force between bodies (nothing is transferred, Trap 6) and not as a quantum of a field of cost (there is no field of cost over a container); discreteness is already per registration (at least one paid bit). The reason is not "gravity is thermodynamic, so nothing to quantise" (phonons refute that inference). N199 (numerical $\Lambda$ from de Sitter thermodynamics) is definitional at measured $H_\Lambda$ and is not a claim.
+NOT: the $10^{120}$ gap is a ratio of irreversible to all oscillations (a total = completeness; not derived) $\cdot$ three derivations of $\Lambda$ (all restate $\rho = 3H^2/8\pi G$) $\cdot$ a graviton must exist as a messenger $\cdot$ gravity is thermodynamic, hence no quanta.
 [N206]
 Status: DEMONSTRATED | A=3
 CLAIM: The folk theorem of quantum gravity states that global symmetries are not exact in any ultraviolet-complete quantum theory of gravity (due to virtual wormholes/black hole evaporation). In the $A_0$ framework, exact global symmetries correspond to exact topological invariants of $L(3,1)$, which are fundamentally conserved because the manifold itself is the UV completion.
@@ -3306,37 +3266,6 @@ FALSIFICATION: precision Casimir measurement at $d < 5$ nm showing no deviation 
 PROOF: N067 (d_s(r) = 2+2r/(r+r₀), DEMONSTRATED) → Casimir zero-point integral uses d_s modes: E ∝ ∫k^{d_s-1}dk → F ∝ d^{-(2+d_s/2)}. Check: d_s=4 → F ∝ d^{-4} ✓ (standard Casimir). At d~r₀: d_s<4 → force weakens. FORCED from N067.
 
 NOT: this is the standard Casimir effect (it predicts a deviation from it) · $r_0 \approx 1$–$10$ nm is arbitrary (it is the thermal de Broglie wavelength, derived).
-
-[N329] (Dark Matter as $\nabla Z_{\text{hidden}}$ — Verlinde MOND Derivation)
-Status: DEMONSTRATED | A=4
-CLAIM: The apparent dark matter excess in galaxies is the gradient of $Z_{\text{hidden}}$
-accumulated in the de~Sitter horizon, following directly from N071 + N078 + Verlinde (2016).
-
-\textbf{Chain (all steps DEMONSTRATED or published theorems).}
-\begin{enumerate}
-\item N071 (DEMONSTRATED): dark energy $\Lambda = Z_{\text{hidden}}$ density in the $A_0$ framework.
-\item N078 (DEMONSTRATED): $Z = -k_B T S$; the de~Sitter horizon entropy $S_{\rm dS} = A/4$ (Gibbons--Hawking 1977).
-\item $Z_{\text{hidden}} \propto S_{\rm dS}$ grows with the baryonic mass $M$ enclosed (Verlinde 2016).
-\item $\nabla Z_{\text{hidden}} \neq 0$ around baryonic sources $\Rightarrow$ entropic force $\mathbf{a}_{\rm dark} = -\nabla Z_{\text{hidden}}/m$.
-\item In the MOND regime ($a \ll a_0$): $a_{\rm dark} \propto \sqrt{a_{\rm baryon} \cdot a_0}$ (Verlinde formula).
-\end{enumerate}
-
-\textbf{MOND scale.} $a_0 = cH_0/(2\pi) \approx 1.08 \times 10^{-10}\ \mathrm{m/s^2}$
-(observed: $1.2 \times 10^{-10}\ \mathrm{m/s^2}$; agreement within 10\%, consistent with
-$H_0$ measurement uncertainty).
-
-\textbf{Null WIMP results.} LUX, XENONnT, LZ find no WIMP with $m > 10\ \mathrm{GeV}$.
-In the $A_0$ framework these are \emph{confirmations}: $Z_{\text{hidden}}$ is distributed
-entropic information, not a particle species. Particle dark matter detectors measure the wrong observable.
-
-WHY DEMONSTRATED (structural, upgraded via N_InversiveTheory): Z_hidden IS accumulated inaccessibility by definition (K(O)<K(F)). The de Sitter horizon IS the boundary of Z_hidden accumulation (N078 DEMONSTRATED, Jacobson 1995). The identification Z_hidden = S_dS is not Class B — it is forced by the definition of Z_hidden applied to the horizon geometry. N_InversiveTheory closes the remaining step: any stable boundary structure cannot be not-A₀, and the horizon is the stable boundary of Z_hidden accumulation. WHY CONDITIONAL (scale): the numerical value of Λ requires Bottleneck A (absolute mass scale). Form DEMONSTRATED; scale CONDITIONAL.
-N071 (DEMONSTRATED) identifies $\Lambda$ with $Z_{\text{hidden}}$ density. N078 (DEMONSTRATED) gives $Z = -k_B T S$. The transition to $Z_{\text{hidden}} = S_{\rm dS}$ (Gibbons--Hawking) requires an explicit identification step: de~Sitter horizon entropy as the specific realisation of $Z_{\text{hidden}}$ around baryonic sources. This is Class~B — structurally consistent and physically motivated, but not a pure deductive consequence of $A_0$ + N071 alone. Verlinde 2016 is convergent external confirmation, not internal proof. The 10\% agreement in $a_0$ supports STRONG; DEMONSTRATED requires closing the Gibbons--Hawking identification step formally.
-
-NOT: this predicts no dark matter particle (confirmed: WIMP searches null; prediction = no
-signal in $> 10\ \mathrm{GeV}$ particle detectors) $\cdot$ the 10\% discrepancy in $a_0$
-falsifies the framework (it is within $H_0$ tension; Planck value $H_0 = 67.4$ gives
-$a_0 = 1.01 \times 10^{-10}$, local measurements $H_0 = 73$ give $a_0 = 1.10 \times 10^{-10}$).
-
 
 [N349] (Hopf Fibration Derivation of n=3)
 Status: DEMONSTRATED | A=4
