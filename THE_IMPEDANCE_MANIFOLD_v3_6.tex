@@ -3357,16 +3357,18 @@ two premises carry their own badges below.} \medskip
 \subsection*{Premises (all established within this framework)} \begin{enumerate} 
 \item $Z \equiv$ Information: $Z_{\text{struct}} = K(x)$, $Z_{\text{therm}} = k_BT\ln 2 \cdot \Delta S$ (Wheeler Identity, Part~III). 
 \item Time is accumulated Landauer thermal debt (Reduction~4): each irreversible state erasure adds $k_BT\ln 2$ to $Z_{\text{therm}}$; the arrow of time is the gradient of impossibility of reversing dissipated $Z_{\text{therm}}$. 
-\item Every transition of the manifold $F$ erases previous states. Erased states are inaccessible to any local observer $\mathcal{O} \subsetneq F$, and by the Observer Containment Lemma, they accumulate in $Z_{\text{hidden}}$. 
-\item Topological distance: $d_Z(A,B) = \min_\gamma \int_\gamma Z\,d\ell$. Spatial distance is the observer's projection of $d_Z$ onto the 3D interface.
-\end{enumerate} \subsection*{Structural Derivation} \textbf{Step 1: $Z_{\text{hidden}}$ grows monotonically with cosmic time.} As $F$ evolves and generates ever-more-complex configurations, the gap
-$K(F) - K(\mathcal{O})$ widens. Each processed and erased state that exceeds the
-observer's resolution $r(\mathcal{O})$ contributes to $Z_{\text{hidden}}$:
+\item Every transition is many-to-one (Landauer; kernel \texttt{motion\_registers}): it does not return. Nothing was stored and then lost --- the step merges. What is paid accumulates as $Z_{\text{hidden}}$, the non-return of registration (Observer Containment Lemma). 
+\item Topological distance: $d_Z(A,B) = \min_\gamma \int_\gamma Z\,d\ell$. Spatial distance is the transition read as resistance --- the cost of crossing --- not a projection of $d_Z$ onto an interface.
+\end{enumerate} \subsection*{Structural Derivation} \textbf{Step 1: $Z_{\text{hidden}}$ grows monotonically with cosmic time.} Cosmic time is the
+transition read as paid debt, so the paid debt grows with it by definition --- not a
+widening gap $K(F) - K(\mathcal{O})$ between a full manifold and an observer (there is no
+$K(F)$). Each irreversible transition contributes its cost:
 \[ Z_{\text{hidden, cosmic}}(t) \;=\; \int_0^{t} \dot{N}_{\text{erase}}(t')\cdot k_BT(t')\ln 2\; dt',
 \]
 where $\dot{N}_{\text{erase}}$ is the total rate of irreversible bit erasures across
-all physical processes in the manifold at cosmic time $t'$. \textbf{Step 2: Growing $Z_{\text{hidden}}$ increases $d_Z$ globally.} Since spatial distance is the observer's projection of $d_Z$, a uniform increase in
-the impedance density of the manifold manifests as the expansion of observable space.
+all physical processes in the manifold at cosmic time $t'$. \textbf{Step 2: Growing $Z_{\text{hidden}}$ increases $d_Z$ globally.} Distance is the transition
+read as resistance; as paid debt grows uniformly, the cost of crossing grows with it,
+and this growth is what is registered as the expansion of space.
 Expansion rate $\propto \dot{Z}_{\text{hidden, cosmic}}$. \textbf{Step 3: Autocatalytic feedback loop.} Expansion opens new regions of the manifold's phase space. More available
 configurations $\Rightarrow$ more possible state transitions $\Rightarrow$ higher
 $\dot{N}_{\text{erase}}$ $\Rightarrow$ faster growth of $Z_{\text{hidden}}$
@@ -3601,21 +3603,23 @@ by definition + $G(t) \propto 1/Z_{\text{hidden}}(t)$.
 \end{notebox}
 
 \begin{notebox}
-\textbf{Why the manifold has not reached equilibrium yet.}
-\badgeStrong{} The tautology $Z_{\text{hidden}}(0) = 0$ answers why the universe started
-ordered. A distinct question is: \emph{why has it not reached global
-equilibrium now?} The answer is structural. Global equilibrium requires $\nabla Z = 0$
-everywhere --- no remaining impedance gradient anywhere in the manifold.
-This is impossible as long as any embedded observer exists, because:
-\begin{enumerate}[noitemsep, topsep=2pt] 
-\item The Observer Containment Lemma ($K(\mathcal{O}) < K(\mathcal{F})$) guarantees $Z_{\text{hidden}} > 0$ for every observer $\mathcal{O}$. 
-\item A positive $Z_{\text{hidden}}$ is an impedance gradient: it is the non-return of registration (paid debt), not a gap between a local description and a full manifold state, which does not exist. 
-\item While any OC-node exists, $\nabla Z \neq 0$ locally.
+\textbf{Why there is no global equilibrium.}
+\badgeStrong{} The tautology $Z_{\text{hidden}}(0) = 0$ says that where nothing has been
+paid, nothing is paid --- not that the universe ``started'' ordered. A distinct question
+is often asked: \emph{why has global equilibrium not been reached?} The question
+presupposes that it is a state that could be reached. Global equilibrium,
+$\nabla Z = 0$ everywhere, would be completeness --- no gradient, no step, nothing to
+register --- and registration and completeness exclude each other (Observer
+Containment Lemma). It is not ``not yet reached''; it is not a state at all.
+\begin{enumerate}[noitemsep, topsep=2pt]
+\item $\nabla Z \neq 0$ is not maintained by observers that happen to exist: it is
+registration itself, the step that moves.
+\item A positive $Z_{\text{hidden}}$ is the non-return of registration (paid debt), not a
+gap between a local description and a full manifold state, which does not exist.
 \end{enumerate}
-Thermal death is the absorbing state reached only when all OC-nodes have
-executed their final transition --- but that final transition is itself the
-last Landauer erasure, which generates the maximum $Z_{\text{therm}}$ spike.
-The state of zero gradient is approached asymptotically, not reached in finite time. \textit{Penrose CCC} arrives at the same conclusion from the other direction:
+Thermal death is therefore not an absorbing state reached after a final transition:
+there is no final transition, since every transition registers and pays. It is the
+limit of paid debt, approached and never a state. \textit{Penrose CCC} arrives at the same conclusion from the other direction:
 massive particles ($= Z_{\text{struct}}$ nodes) prevent conformal symmetry.
 While mass exists, time exists; while time exists, $\nabla Z > 0$.
 The CCC ``aeon'' boundary is the point where all $Z_{\text{struct}}$ nodes
@@ -3686,16 +3690,17 @@ from the $Z$-impedance formalism; each is a convergent confirmation.
 \item Bekenstein dimensional bridge: \badgeStr{} (established physics applied to $Z$). 
 \item Identification of $G$ as transition-coupling coefficient (three-gradient $\mathcal{U}$, $\mathcal{T}$, $\mathcal{R}_{\text{vac}}$ decomposition; Scale-Contact Theorem, \S\ref{sec:scale-contact}). \badgeStr{} 
 \item Graviton non-existence: gravity IS thermodynamics of $Z$-gradients (Jacobson 1995, \textit{Thermodynamics of Spacetime}). \badgeDem{} --- Jacobson derived the full Einstein field equations from the first law of thermodynamics on Rindler horizons without postulating gravity. If gravity is thermodynamics, there is no independent field to quantise; the graviton is a categorical error. 
-\item Dark matter = non-uniform $Z_{\text{hidden}}$ density (Verlinde 2016; 40 yr null particle detection). \badgeDem{} --- $Z_{\text{hidden}}$ IS hidden entropy by definition ($K(O)<K(F)$ accumulated as inaccessible degrees of freedom); $Z=-k_BTS$ (Landauer principle, \badgeDem{}); therefore $\nabla Z_{\text{hidden}}$ = entropic force is definitional, not a Class~B identification step.
+\item Dark matter = non-uniform $Z_{\text{hidden}}$ density (Verlinde 2016; 40 yr null particle detection). \badgeDem{} --- $Z_{\text{hidden}}$ is paid debt, the non-return of registration (not inaccessible degrees of freedom of a full manifold); $Z=-k_BTS$ (Landauer principle, \badgeDem{}); therefore $\nabla Z_{\text{hidden}}$ = entropic force is definitional, not a Class~B identification step.
 \item $G$ varies cosmologically with $Z_{\text{hidden}}$ accumulation. \badgeCond{} 
 \item Quantitative $Z_{\text{hidden}}$ density profile for merging clusters. \badgeCond{} (pending numerical simulation)
-\end{itemize} \subsection*{Mass as $Z_{\text{struct}}$ Density} A massive object is a region of \textbf{high $Z_{\text{struct}}$ density}: an
-exceptionally high concentration of structural complexity ($K(x)$ large) compressed
-into a bounded region. The surrounding manifold carries a $Z$-gradient --- a basin
-whose depth increases toward the centre of mass. Under $A_0$, any test object in this gradient follows the path of minimum $Z$: it
-descends toward the basin minimum. This \textbf{is} gravity --- not a force transmitted
-by a messenger particle, but the topology of the $Z$-field itself. Objects do not
-``attract'' each other; each independently follows the local impedance gradient. \subsection*{Structural Isomorphism with General Relativity} \begin{center}
+\end{itemize} \subsection*{Mass and the Gradient of Cost} Mass is not a region of an object holding a high
+density of complexity: it is the $L \leftrightarrow R$ transition, and its cost
+($Z_{\text{struct}}$). Where that cost is high, the cost of neighbouring transitions
+varies --- a gradient of cost, deepening toward where the mass transition is. Under
+$A_0$ the transition proceeds along the argmin of cost, i.e.\ down that gradient. This
+\textbf{is} gravity --- not a force transmitted by a messenger particle, and not a test
+body placed in a field from outside: the transition taking the argmin of a cost that
+varies. Nothing ``attracts''; each transition is the argmin where it is. \subsection*{Structural Isomorphism with General Relativity} \begin{center}
 \renewcommand{\arraystretch}{1.4}
 \begin{tabular}{p{3.8cm} p{4.8cm} p{4.8cm}}
 \toprule
@@ -9679,32 +9684,36 @@ Lemma~6, Step~3); see \S\ref{sec:open-steps} for the status summary.
 The chapter corrects categorical errors present in earlier analogy-based
 treatments of the QM--GR--$A_0$ relationship.
 \end{tcolorbox} \medskip The central claim of this chapter is that quantum mechanics and general relativity are
-not separate theories that are \textit{isomorphic to} $A_0$. They are the same structure
-observed from a specific position: that of an embedded observer with $Z_{\text{hidden}} > 0$.
-The relationship is not a mathematical bridge between independent objects --- it is a
-change of description level within one object. %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
-\section{Two Levels of Description}
-\label{sec:two-levels} The $A_0$ framework operates at two structurally distinct levels: \begin{axiombox}
-\textbf{Manifold level (fundamental).}
-The $Z$-transition graph: a set of nodes (states), weighted edges ($Z_{ij}$, the
-impedance of each transition), and the $A_0$ operator that selects the minimum-$Z$
-path. No background space. No time as coordinate. No complex numbers. The manifold
-is real-valued, discrete, and deterministic: given a complete $Z$-configuration, the
-transition is uniquely determined.
+not separate theories that are \textit{isomorphic to} $A_0$. They are the one transition
+written at different scales (\S\ref{sec:one-transition}) --- not one structure observed
+from a position, and not two levels of one object. There is no bridge to build and no
+level beneath to project from. %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
+\section{One Transition, Different Scales}
+\label{sec:two-levels} There are not two levels --- a fundamental manifold and an observer's
+projection of it. There is one transition, written at different scales. \begin{axiombox}
+\textbf{The transition.}
+The $Z$-transition graph is a notation for it: nodes are labels, weighted edges
+($Z_{ij}$) are costs, and the step is the argmin ($\mathrm{IsStep} = \mathrm{IsArgminZ}
+= \mathrm{IsUniqueSolution}$). No background space, no time as coordinate. It is not
+real-valued underneath with complex numbers added on top: the step's phase $\omega$ is
+its own (the $\mathbb{Z}_3$ characters are complex, N103). It is not ``deterministic
+given a complete configuration'': a complete configuration would be completeness, and
+registration and completeness exclude each other (Observer Containment Lemma,
+\S\ref{sec:reduction3}). The step is unique because it is the argmin, not because a
+complete configuration fixes it.
 \end{axiombox} \medskip
 \begin{axiombox}
-\textbf{Observer level (derived).}
-Any observer $O$ embedded in the manifold has $Z_{\text{hidden}}(O) > 0$ by the Observer
-Containment Lemma (\S\ref{sec:reduction3}). The observer cannot access the full $Z$-topology.
-Their description of the manifold is therefore a projection onto the accessible
-subspace, necessarily incomplete. Quantum mechanics and general relativity are the
-self-consistent mathematical structures that arise from this projection.
+\textbf{Scales.}
+Quantum mechanics and general relativity are the same transition written at different
+scales. Below $r_0$ ($d_s \to 2$) it is written with labels --- amplitudes, with the Born
+probability as their label-free content. Above $r_0$ ($d_s \to 4$) the labels and the
+label-free content coincide --- metric, trajectories, curvature as the gradient of cost.
+Neither is a projection of a manifold held behind it.
 \end{axiombox} \begin{notebox}
-\textbf{Categorical clarification.} Earlier derivation attempts (via Wick
-rotation or Fisher Information Metric) imported concepts from the observer level
-(background time, complex amplitudes, parameter space) into the manifold level.
-These are categorical errors. The derivation below proceeds strictly: manifold-level
-objects are defined first; observer-level objects emerge from projection.
+\textbf{Categorical clarification.} Background time and a parameter space are outside
+positions and are excluded. Complex phase is not: it belongs to the step. The analysis
+below writes each formula as the one transition at a scale; nothing ``emerges from
+projection''.
 \end{notebox} %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
 \section{Formula-by-Formula Analysis}
 \label{sec:formula-analysis} \subsection*{Formula 1 --- Transition Probability} The expression
@@ -9744,18 +9753,18 @@ for the full argument.
 \end{notebox} \subsection*{Formula 3 --- Diffusion Metric and Spacetime} The diffusion metric
 \[ g_{\mu\nu}^{(Z)} = \lim_{t \to 0} \frac{1}{2t} \,\mathbb{E}_{A_0|\,\text{accessible}}\!\left[\Delta x^\mu \Delta x^\nu\right]
 \]
-is the diffusion tensor of the accessible $A_0$ transitions --- the mean-square
-displacement per unit diffusion time, averaged over the observer's accessible
-transitions. \textbf{This is spacetime.} The metric of spacetime is not an independent structure
-that must be aligned with $A_0$. It is what $A_0$ looks like, at the observer's
-resolution, when the graph Laplacian converges to $\Delta_{LB}$. Spatial distances,
-time intervals, and curvature are all properties of this projection --- they are
-BPI outputs, not fundamental objects. \subsection*{Formula 4 --- $Z_{\text{hidden}}$ as a Boundary Quantity} An observer at node $O$ with causal horizon $\mathcal{H}(O)$ has:
+is the diffusion tensor of the $A_0$ transitions at that scale --- the mean-square
+displacement per unit diffusion time. \textbf{This is spacetime.} The metric of spacetime
+is not an independent structure that must be aligned with $A_0$. It is the one
+transition written at large scale, where the graph Laplacian converges to
+$\Delta_{LB}$. Spatial distances, time intervals and curvature are readings of cost ---
+distance as resistance, time as paid debt, curvature as the gradient of cost --- not
+fundamental objects, and not properties of a projection. \subsection*{Formula 4 --- $Z_{\text{hidden}}$ as a Boundary Quantity} For a causal horizon $\mathcal{H}(O)$:
 \[ Z_{\text{hidden}}(O) \;=\; \sum_{(i,j)\,\in\,\partial\mathcal{H}(O)} Z_{ij}, \qquad \partial\mathcal{H}(O) = \bigl\{(i,j) : i \in \mathcal{H}(O),\; j \notin \mathcal{H}(O)\bigr\}.
 \]
-This is \textit{not} a volumetric quantity. It counts transitions that cross the
-boundary between accessible and inaccessible --- it is a boundary quantity by
-\textit{definition}. By the graph isoperimetric inequality, for Poisson-distributed nodes in $d$
+This is \textit{not} a volumetric quantity. It sums the cost paid by the transitions
+that cross the horizon --- not edges between an accessible and an inaccessible region,
+for there is no region held beyond. It is a boundary quantity by \textit{definition}. By the graph isoperimetric inequality, for Poisson-distributed nodes in $d$
 dimensions:
 \[ |\partial\mathcal{H}| \;\sim\; |\mathcal{H}|^{(d-1)/d} \;\;\Longrightarrow\;\; Z_{\text{hidden}}(O) \;\propto\; \mathrm{Area}\!\left(\partial\mathcal{H}(O)\right).
 \]
@@ -9813,24 +9822,20 @@ consequence} of the Landauer principle applied to the $Z_{\text{hidden}}$
 boundary structure.
 Jacobson's result is a theorem applied to a derived input --- not a borrowed
 postulate.
-\end{notebox} \subsection*{Formula 6 --- Born Rule} The observer cannot access $Z_{\text{hidden}}$ transitions. To compute the
-probability of a measurement outcome, the observer marginalises over all hidden
-$Z$-configurations compatible with accessible information:
-\[ P(\text{outcome}) = \sum_{\text{hidden states}} P(\text{full state}).
-\]
-The accessible state space has the structure of a Hilbert space (the mathematical
-structure that arises from any complete description of a system with a bounded
-accessible subspace and superposition of transition amplitudes). \textbf{Gleason's theorem (1957):} the unique self-consistent probability measure
+\end{notebox} \subsection*{Formula 6 --- Born Rule} There is no marginalisation over hidden full states:
+there is no full state. Below $r_0$ the step is written in a basis, with labels; its
+state space is a Hilbert space because the step's characters are complex (N103), and
+superposition is a property of writing in a basis. The probability of an outcome is the
+label-free content of an amplitude. \textbf{Gleason's theorem (1957):} the unique self-consistent probability measure
 on a Hilbert space of dimension $\geq 3$ is
 \[ P = |A|^2.
 \]
 \begin{notebox}
 \textbf{Implication.} The Born rule is \textit{not} an axiom of quantum mechanics.
-It is the only consistent probability assignment available to an observer whose
-accessible state space is a Hilbert space --- which is itself a necessary consequence
-of $Z_{\text{hidden}} > 0$. Critically: this derivation does \textit{not} require Process Completeness
-(Reduction~3, \S\ref{sec:reduction3}). The Born rule holds for any embedded observer
-regardless of whether the underlying manifold is deterministic. This removes the
+It is the only label-free probability on a Hilbert space of dimension $\geq 3$, and the
+Hilbert space is the step's own complex structure. Critically: this derivation does
+\textit{not} require Process Completeness (Reduction~3, \S\ref{sec:reduction3}), nor any
+claim about a deterministic level underneath --- there is no level underneath. This removes the
 most empirically contentious assumption from the most empirically successful result
 of the framework.
 \end{notebox} %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}

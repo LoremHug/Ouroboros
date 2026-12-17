@@ -8158,10 +8158,10 @@ edges:
     edge_status: D
     justification: |
       Dark matter as ∇Z_hidden (Verlinde MOND derivation) requires
-      Z_hidden > 0 at galactic scales. Z_hidden = K(F) - K(O) is
-      defined by N112. Without N112's strict inequality, Z_hidden = 0
-      and the ∇Z_hidden gravity correction vanishes — DM phenomenon
-      cannot exist without observer containment.
+      Z_hidden > 0 at galactic scales. Z_hidden is paid debt, the
+      non-return of registration (N112: registration excludes
+      completeness). Without it, Z_hidden = 0 and the ∇Z_hidden
+      gravity correction vanishes.
     why_forced: |
       The DM = ∇Z_hidden derivation is structurally dependent on N112;
       no alternative grounding for Z_hidden exists in the framework.
@@ -9806,10 +9806,10 @@ edges:
     label: randomness_is_Z_hidden_compression_artifact
     edge_status: D
     justification: |
-      Ontological randomness = Z_hidden = K(F) - K(O), per N112.
-      Probability is observer's compression artifact for the
-      structurally-deterministic but observationally-inaccessible
-      K(F) content. N014 is N112 read as "what randomness actually is".
+      Apparent randomness = the label-free content of the step
+      written in a basis; not a compression of a deterministic but
+      inaccessible K(F) content (there is no complete content).
+      N014 is N112 read as "what randomness actually is".
     why_forced: |
       Without N112's containment, randomness lacks structural source;
       with it, randomness IS Z_hidden definitionally.
@@ -24370,7 +24370,7 @@ nodes:
       - Observer-bearing substrate (Bayesian agents, biological BPIs,
         cognitive systems): all three Z-coordinates active —
         Z_struct (description cost), Z_therm (action cost), Z_hidden
-        (observer-relative gap K(F) - K(O)). A_0 here is FEP:
+        (the non-return of registration). A_0 here is FEP:
         variational free energy minimisation across all three axes
         simultaneously.
 

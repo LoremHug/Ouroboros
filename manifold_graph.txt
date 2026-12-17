@@ -507,7 +507,7 @@ Z is one functional with three irreducible aspects of any transition-cost,
 not three independent objects from three domains:
   Z_struct: cost of maintaining structure (Kolmogorov complexity)
   Z_therm:  cost of irreversible exchange (Landauer 1961, Berut et al. 2012)
-  Z_hidden: cost of inaccessible degrees of freedom (Chaitin/Godel)
+  Z_hidden: the non-return of registration — paid debt (Chaitin/Godel: registration excludes completeness)
 Additivity forced by Shore-Johnson (1980): unique consistent measure
 across independent subsystems.
 
@@ -849,7 +849,7 @@ for a local region of this topology, not an external object that owns $\Omega$.)
 \]
 where $Z_{\text{struct}}$ is the cost of maintaining structure (order),
 $Z_{\text{therm}}$ is the cost of exchange with the thermal environment (process),
-$Z_{\text{hidden}}$ is the cost of inaccessible degrees of freedom ($K(O) < K(F)$).
+$Z_{\text{hidden}}$ is the non-return of registration — paid debt; $K(O) < K(F)$ is shorthand for ``registration excludes completeness'', not two magnitudes.
 
 \textbf{Forced identification — from topology, not by choice.}
 A topological path $\gamma: [0,1] \to X$ contains transitions by definition.
@@ -2288,7 +2288,7 @@ Status: DEMONSTRATED | A=5
 CLAIM: Price equilibrium = $A_0$ of transaction $Z_{struct}$. Market friction = $Z_{struct}$
 of transaction topology. A bubble = local $Z_{struct}$ minimum that ignores $Z_{hidden}$
 accumulated in the broader system.
-WHY DEMONSTRATED (structural identification, upgraded via N_InversiveTheory): systemic risk = inaccessible degrees of freedom = Z_hidden by definition of K(O)<K(F). Any stable financial system with hidden state is a Z_hidden process — N_InversiveTheory: any stable structure cannot be not-A₀. The structural identification dissolves as Class B. WHY STRONG (specific measures): mapping specific financial metrics (VaR, correlation breakdown) to Z_hidden components requires explicit derivation showing they satisfy the same axioms.
+WHY DEMONSTRATED (structural identification, upgraded via N_InversiveTheory): systemic risk = what the system's registration does not cover = Z_hidden (no registration is complete). Any stable financial system with hidden state is a Z_hidden process — N_InversiveTheory: any stable structure cannot be not-A₀. The structural identification dissolves as Class B. WHY STRONG (specific measures): mapping specific financial metrics (VaR, correlation breakdown) to Z_hidden components requires explicit derivation showing they satisfy the same axioms.
 NOT: this reduces economics to physics (it shows both are coordinate expressions of
 $A_0$) · systemic risk is irreducible (it is $Z_{hidden}$ — accessible in principle
 once the boundary is redrawn to include the full transaction topology).
@@ -3171,8 +3171,9 @@ $K(S)$, then $S$ cannot prove that any string $x$ satisfies $K(x) > K(S)$.
 This is Chaitin incompleteness: $S$ cannot certify complexity exceeding its own.
 
 $K(O) < K(F)$ (N112, DEMONSTRATED) is the physical instance of this:
-the observer $O$ (formal system $S$) cannot measure states whose complexity exceeds $K(O)$,
-leaving $Z_{\text{hidden}} = K(F) - K(O) > 0$ irreducibly inaccessible.
+self-application (formal system $S$ applied to itself) has no complete self-description —
+the Lawvere diagonal — so $Z_{\text{hidden}} > 0$: not a remainder $K(F) - K(O)$ held
+beyond the observer, but the non-return of registration.
 
 Gödel (1931) is the arithmetic special case of Chaitin incompleteness:
 restrict $F$ to first-order arithmetic $\mathrm{PA}$, and the undecidable statement
