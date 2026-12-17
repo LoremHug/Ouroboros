@@ -9433,10 +9433,9 @@ edges:
     justification: |
       Strong CP problem dissolves because L(3,1)'s Z_3 topology
       makes θ periodic with period 2π/3 (the three values are one
-      point in three sector labels, not a list of vacua); the vacuum
-      is the zero of transition cost (trivial
-      character), so θ̄ = θ_QCD + arg det(Y_u Y_d) = 0 is forced as
-      zero transition cost. No parity step: L(3,1) is chiral. N370
+      point in three sector labels, not a list of vacua);
+      θ̄ = θ_QCD + arg det(Y_u Y_d) = 0 is forced as the argmin of
+      transition cost (Vafa–Witten; IsStep = IsArgminZ). No parity step: L(3,1) is chiral. N370
       supplies the topology; N178 supplies the resolution.
     why_forced: |
       Strong CP without topological restriction requires fine-tuning;
@@ -12934,7 +12933,7 @@ edges:
     edge_status: D
     justification: |
       θ̄ and the CKM phase are two readings of one Yukawa vertex:
-      θ̄ = θ + arg det(Y_u Y_d) is its zero of transition cost, J ∝
+      θ̄ = θ + arg det(Y_u Y_d) is its argmin of cost, J ∝
       det[Y_uY_u†, Y_dY_d†] its direction. Same Y's, one transition.
     why_forced: |
       CP-phenomena siblings forced.
@@ -13561,14 +13560,14 @@ edges:
     edge_status: D
     justification: |
       N275 (Z_3 inversion ω ↦ ω̄ is a relabeling, realised
-      orientation-preservingly on L(3,1)) and N178 (vacuum = zero of
-      transition cost, trivial character, θ̄ = 0): the inversion swaps the
-      labels 2π/3 ↔ 4π/3 and fixes only θ = 0, so the vacuum phase
-      is the only label-independent one.
+      orientation-preservingly on L(3,1)) and N178 (θ̄ = 0 as the
+      argmin of cost): the inversion swaps the labels 2π/3 ↔ 4π/3
+      and on the period has fixed points {0, π/3}; label
+      independence restricts θ̄ to these, the argmin picks 0.
     why_forced: |
-      θ_QCD = 0 is the phase fixed by both the step (N178) and the
-      relabeling (N275); removing either loses that it does not
-      depend on naming.
+      The argmin (N178) gives θ̄ = 0; the relabeling (N275) shows
+      this value does not depend on naming. Removing N275 loses the
+      label-independence restriction; removing N178 loses the value.
 
   - source: N275
     target: N294
@@ -26172,7 +26171,7 @@ nodes:
       (1) N370 (L(3,1)) + N294 (strong CP context) + N178 (Z_3 vacuum restriction) → N275: CP structure as Z_3 coordinate reflection.
       (2) N311 + N313b → N275: output of N313b derivation chain.
       (3) Member of M1 Z-triangle motif (per N_StructuralMotif_ZTriangle): N275 → {N294, N178, N370} demonstrates the structural-recurrence pattern in physics substrate.
-      (4) Inversive: removing N275 loses the label-independence of the vacuum phase (the inversion fixes only θ = 0). The inversion is a relabeling realised orientation-preservingly, not a mirror: L(3,1) is chiral.
+      (4) Inversive: removing N275 loses the label-independence restriction (the inversion's fixed points on the period are {0, π/3}; the argmin of cost picks 0). The inversion is a relabeling realised orientation-preservingly, not a mirror: L(3,1) is chiral.
 
   - id: N276
     why_status: |
