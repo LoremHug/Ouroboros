@@ -9433,7 +9433,7 @@ edges:
       Strong CP problem dissolves because L(3,1)'s Z_3 topology
       makes θ periodic with period 2π/3 (the three values are one
       point in three sector labels, not a list of vacua); the vacuum
-      is the zero from which transition cost is counted (trivial
+      is the zero of transition cost (trivial
       character), so θ̄ = θ_QCD + arg det(Y_u Y_d) = 0 is forced as
       zero transition cost. No parity step: L(3,1) is chiral. N370
       supplies the topology; N178 supplies the resolution.
@@ -10142,9 +10142,9 @@ edges:
     label: initial_Z_hidden_zero_via_observer_containment
     edge_status: D
     justification: |
-      Z_hidden(0) = 0 because Z_hidden is counted from the zero of the
-      count of registrations; the origin of a count carries no count
-      (not an instant at which the manifold began).
+      Z_hidden(0) = 0 because Z_hidden is accumulated paid debt and
+      t = 0 is the reading in which nothing has been paid (not an
+      instant at which the manifold began).
       N112's containment definition makes the tautology rigorous.
     why_forced: |
       Without N112's structural form, the tautology is verbal; with
@@ -12933,7 +12933,7 @@ edges:
     edge_status: D
     justification: |
       θ̄ and the CKM phase are two readings of one Yukawa vertex:
-      θ̄ = θ + arg det(Y_u Y_d) is its zero of the count, J ∝
+      θ̄ = θ + arg det(Y_u Y_d) is its zero of transition cost, J ∝
       det[Y_uY_u†, Y_dY_d†] its direction. Same Y's, one transition.
     why_forced: |
       CP-phenomena siblings forced.
@@ -13561,7 +13561,7 @@ edges:
     justification: |
       N275 (Z_3 inversion ω ↦ ω̄ is a relabeling, realised
       orientation-preservingly on L(3,1)) and N178 (vacuum = zero of
-      the count, trivial character, θ̄ = 0): the inversion swaps the
+      transition cost, trivial character, θ̄ = 0): the inversion swaps the
       labels 2π/3 ↔ 4π/3 and fixes only θ = 0, so the vacuum phase
       is the only label-independent one.
     why_forced: |
