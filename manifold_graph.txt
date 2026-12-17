@@ -2459,7 +2459,8 @@ gives a lower bound; dissipation adds a correction of order $(T_1^{-1})$).
 [N088 / N089 / N091 / N092 / N093] (Metric Expansion)
 Status: DEMONSTRATED | A=3
 CLAIM: Metric expansion equals global $d_Z$ growth from $Z_{hidden}$ accumulation. This structurally follows from three premises: distance is $d_Z$, $Z_{hidden}$ grows monotonically (Observer Containment Lemma), and Landauer erasure occurs at every transition. The numerical value of $\Lambda$ lives in N199 with its own status: an exact identity at measured $H_\Lambda$ — a consistency check, not a prediction. Cosmological variation requires the accumulation of $Z_{hidden}$ in the vacuum substrate to be physically real.
-NOT: gravity is a force $\cdot$ time is fundamental $\cdot$ collapse is real.
+REMAINING (reality check, CONDITIONAL): whether the expansion rate tracks $\dot Z_{hidden}$ must be checked against registered data — expansion accelerating since $z \sim 0.6$ (SNe Ia), largely adiabatic expansion (CMB photon entropy per comoving volume nearly constant), entropy dominated by supermassive black holes (Egan & Lineweaver 2010), star formation peaking at $z \sim 2$; at first sight entropy production does not track the expansion rate.
+NOT: distance is a projection onto an interface $\cdot$ expansion is a container growing.
 
 TRANSITION TO $L(3,1)$
 
