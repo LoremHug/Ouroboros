@@ -6091,8 +6091,9 @@ edges:
     edge_status: D
     justification: |
       The Z-gauge decomposition splits Z into Z_struct + Z_therm +
-      Z_hidden. Z_hidden is exactly the gap K(F)−K(O) from N112: the
-      structural information unavailable to a contained observer.
+      Z_hidden. Z_hidden is the non-return of registration from N112
+      (registration excludes completeness), not a gap K(F)−K(O)
+      between a contained observer and a full system.
       Without N112 there is no Z_hidden; the decomposition would
       collapse to Z_struct + Z_therm.
     why_forced: |
@@ -19426,14 +19427,14 @@ nodes:
                    is irreversible. The dissipative cost the capital
                    process pays per period — Z_therm by the
                    irreversibility definition (not by timescale).
-        Z_hidden = derivatives — contingent claims on the UNMODELLED
-                   future: they price the K(F)−K(O) gap (market-side
-                   states the firm cannot access). Aperture coord.
+        Z_hidden = derivatives — contingent claims on what the
+                   firm's registration does not cover (no registration
+                   is complete). Non-return coordinate.
 
       Cross-substrate sibling of N_CentralDogmaAsZDecomposition
       (DNA/RNA/Protein) — both read the Z-decomposition by process
-      role (conserved base / irreversible flux-cost / unmodelled
-      aperture), not by surface analogy.
+      role (conserved base / irreversible flux-cost / what
+      registration does not cover), not by surface analogy.
     why_status: |
       DEMONSTRATED via:
       (1) Forced by structural role in cost-of-capital settling:
@@ -19441,10 +19442,10 @@ nodes:
           debt = mandatory irreversible service-cost (interest
           unrecoverable, default irreversible) = Z_therm by the
           IRREVERSIBILITY definition, not timescale; derivatives =
-          contingent claims pricing the unmodelled future
-          (K(F)−K(O)) = Z_hidden.
+          contingent claims on what the firm's registration does not
+          cover = Z_hidden.
       (2) Cross-substrate sibling of the central-dogma process
-          decomposition (same source/flux-cost/aperture roles).
+          decomposition (same source/flux-cost/non-return roles).
     content: |
       Mapping (by structural role in the capital process):
         Z_struct = conserved base:
@@ -19455,10 +19456,10 @@ nodes:
           irreversible; the dissipative cost paid per period. The
           term-bound is a symptom; the structural fact is the
           irreversibility of the service.
-        Z_hidden = unmodelled-future aperture:
+        Z_hidden = what the registration does not cover:
           Derivatives — options, futures, swaps; contingent on
-          states the firm cannot access (K(O) < K(F)); price the
-          unresolved future.
+          what the firm's registration does not cover (no
+          registration is complete); price the unresolved future.
     level: 1
     is_placeholder: false
 
@@ -20567,7 +20568,7 @@ nodes:
         Z_hidden = Protein — the output coordinate that meets the
                    UNMODELLED environment (folding, post-translational
                    modification, cellular context not specified by the
-                   genome: K(O) < K(F)). Sink/aperture coordinate.
+                   genome: no registration is complete). Sink coordinate.
       So the assignment is forced by the process's source/flux/sink
       structure, the structural reading of DEF in the biological
       substrate.
@@ -20602,7 +20603,7 @@ nodes:
           half-life sec–hours). The short life is the SYMPTOM of
           being the throughput coordinate; the structural fact is
           that the irreversible cost of the process lives here.
-        Z_hidden = sink meeting the unmodelled environment (aperture):
+        Z_hidden = sink meeting what the genome's registration does not cover:
           Protein — folding/function/modification depend on cellular
           context the genome does not specify (K(O) < K(F)); the
           environment reads the protein as the gene's output. The
@@ -26277,9 +26278,9 @@ nodes:
   - id: N112
     why_status: |
       DEMONSTRATED via:
-      (1) Categorical: K(O) is algorithmic complexity of observer's representation; K(F) is full system. K(O) cannot exceed K(F) without observer containing more information than system contains — definitional impossibility.
-      (2) Self-application: observer attempting to measure own K(O) requires another observer with K(O') > K(O), recursively bounded — total Z_hidden > 0 always.
-      (3) Inversive: alternative "observer external to system, K(O)=K(F) or K(O)>K(F)" requires impossible configuration (observer contains everything system contains plus measurement apparatus state).
+      (1) Lawvere (kernel self_encoding_bounded): a map with no fixed point excludes a point-surjective self-encoding; the oriented Z_3 step moves every label. Registration is that step, so completeness is excluded.
+      (2) Same input as Landauer (kernel motion_registers): motion gives many-to-one — no return. One fact read as description and as cost.
+      (3) Inversive: rejecting it requires completeness to be registered — an outside position (R2) and a whole with a state (R1).
       (4) Forces all subsequent BPI structure: Z_hidden > 0, Born rule normalisation (per N061), complex phases at sub-r_0 (per N094).
 
   - id: N107
