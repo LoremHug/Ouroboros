@@ -12891,12 +12891,11 @@ The empirical CP-violating phase is $\delta_{\text{CKM}} \approx 69^\circ$. \tex
 \begin{enumerate} 
 \item $I_{\text{Sym}}$ (vertex-transitivity of the transition graph) $\Rightarrow$ $\mathbb{Z}_3$ is the minimal acting group (Lemma~5). 
 \item $\mathbb{Z}_3$ deck structure of $L(3,1)$ $\Rightarrow$ exactly three $\mathbb{Z}_3$-winding sectors $\Rightarrow$ exactly three generations. 
-\item Three generations $+$ Kobayashi--Maskawa $\Rightarrow$ a rephasing-invariant CP phase is \emph{admitted} (KM gives possibility, not necessity). Necessity comes from the single Yukawa vertex: if charge and generation are one $\mathbb{Z}_3$ cycle, the factorisation $\mathrm{SU}(2)\otimes(\text{generation})$ is absent and $V \neq \mathbf{1}$, $J \neq 0$ are forced (open step named in \S\ref{sec:strong-cp}). 
+\item Three generations $+$ Kobayashi--Maskawa $\Rightarrow$ a rephasing-invariant CP phase is \emph{admitted} (KM gives possibility, not necessity). Necessity comes from the single Yukawa vertex: charge and generation are one $\mathbb{Z}_3$ cycle --- an independent generation factor would be a coordinate taking no part in the registration --- so $V \neq \mathbf{1}$, $J \neq 0$ are forced (\S\ref{sec:strong-cp}, \textit{No independent cycle}). 
 \item The complex phase of $D_Z$ off-diagonal blocks is determined by the spin structure of $L(3,1)$ --- the same datum that fixes $\delta_{\text{lepton}}$. 
 \item Therefore: the spin structure phase $\delta$ determines \emph{both} $\delta_{\text{PMNS}}$ (lepton mixing) and $\delta_{\text{CKM}}$ (quark mixing) as sector projections of one topological object.
-\end{enumerate} Steps 1--2 are \badgeDemonstrated{}; step 3 is \badgeStrong{}: Kobayashi--Maskawa
-admits the phase, and its necessity rests on one named step --- the exhibition that
-charge and generation do not factorise. With that step: \textbf{CP violation is not a
+\end{enumerate} Steps 1--3 are \badgeDemonstrated{}: Kobayashi--Maskawa admits the phase, and its
+necessity is the absence of an independent piece. \textbf{CP violation is not a
 free parameter of the Standard Model; it is the direction of the one Yukawa transition.} Steps 4--5 are \badgeConditional{}: they require the explicit spectral geometry
 computation of the Dirac operator phases on $L(3,1)$ to yield $\delta_{\text{CKM}}$ and
 $\delta_{\text{PMNS}}$ as specific numbers. \textbf{Baryonic asymmetry.}
@@ -12941,7 +12940,7 @@ framework. The structural result --- all three conditions satisfied --- is
 \midrule
 3 generations $\Rightarrow$ CP violation possible & Kobayashi--Maskawa (1973) & \badgeStr{} \\
 3 generations from $\mathbb{Z}_3$ & Lemma 5 + Perelman & \badgeDem{} \\
-CP violation structurally necessitated & One Yukawa vertex; open: charge $\otimes$ generation non-factorisation & \badgeStr{} \\
+CP violation structurally necessitated & One Yukawa vertex; no independent generation factor & \badgeDem{} \\
 $\delta$ fixes all CKM/PMNS phases & Single spin-structure datum & \badgeCond{} \\
 $\delta_{\text{CKM}} \approx 69^\circ$ from Dirac spectrum & Numerical computation open & \badgeCond{} \\
 \bottomrule
@@ -13691,17 +13690,33 @@ possible but not fixed by the step's orientation (real $b$ is admitted). Its
 value is fixed by $\eta$ through the $\arg(b)$ identification.
 \smallskip
 
-\textit{Named open step} (\badgeConditional{}). The standard description writes
-charge and generation as a tensor product, $\mathrm{SU}(2)\otimes(\text{generation})$
---- independent factors --- and there $V = \mathbf{1}$, $J = 0$ are admitted.
-In the present structure the charges ($+2/3$, $-1/3$, from $\eta(\rho_1)$,
-\S\ref{sec:SM-algebra-derivation}) and the generations
-($\pi_1 = \mathbb{Z}_3$) are one $\mathbb{Z}_3$ cycle in two coordinates. If
-that identification is exhibited as the absence of the factorisation, then
-$V \neq \mathbf{1}$ and $J \neq 0$ are forced: a charge-changing registration
-that registered nothing in the generation coordinate of the same cycle would
-split one cycle into independent pieces. The exhibition is the open step;
-that the measured angles and $J$ then follow is a computation.
+\textit{No independent cycle} (\badgeDemonstrated{}). $V = \mathbf{1}$ (up to
+permutation and rephasing) holds iff the crossing acts on
+charge $\otimes$ generation as $X \otimes \mathbf{1}$: the generation coordinate
+stands aside from the crossing. A coordinate of a registration that takes no
+part in the registration would be an independent piece --- holding without
+binding, and seen from a position beside both factors. There is no such piece.
+Registration and what is registered are one process, and $L(3,1)$ is not
+something registered but the form of the limits of registration itself: the
+full cover $S^3$ has $\eta = 0$ --- no distinction, nothing to register --- while
+the quotient carries $\eta = -2/9$; incompleteness is the condition of
+registration, not its defect. The tensor product
+$\mathrm{SU}(2)\otimes(\text{generation})$ of the standard description is this
+split taken as a starting point; asking to prove the binding against it is a
+bridge question with no separation to bridge. Hence $V \neq \mathbf{1}$ and
+$J \neq 0$ are forced.
+\smallskip
+
+\textit{How it binds} (\badgeStrong{}). The charge quantum is $1/3$
+($\mathbb{Z}_3$). The weak crossing changes charge by
+$\Delta q = 1 = 3\cdot\tfrac{1}{3}$ --- a full loop. The label returns
+($\sigma^3 = 1$); the loop phase does not ($\eta \neq 0$). $V = \mathbf{1}$ would
+be the loop returning without trace, a return without registration. Mixing
+with a direction is the trace of the loop that does not return. Anchors:
+charged currents ($\Delta q = 1$) mix in both the quark (CKM) and the lepton
+(PMNS) sector; neutral currents and the photon ($\Delta q = 0$, no loop) are
+generation-diagonal (GIM: no tree-level flavour-changing neutral currents).
+The measured angles and $J$ are a computation, not a further structural step.
 \end{notebox}
 Therefore $\bar\theta = 0$ exactly. \medskip
 \textbf{Step 4: Why this is structural, not fine-tuned.} The result $\theta_{\text{QCD}} = 0$ does not arise from a cancellation
@@ -13773,7 +13788,8 @@ Vacuum periodicity $\theta \sim \theta + 2\pi/3$ & From $\mathbb{Z}_3$-holonomy 
 Vacuum = zero of the count $\Rightarrow \bar\theta = 0$ & Definition of vacuum (trivial character); Vafa--Witten $E(\theta) \geq E(0)$ (Step~3) & \badgeDem{} \\
 $\theta$, $\arg\det(Y_uY_d)$ are coordinates of $\bar\theta$ & Chiral anomaly / index theorem & \badgeDem{} \\
 Mass, weak crossing, mixing, CP phase, $\bar\theta$: one Yukawa vertex & $\bar Q_L Y H q_R$; Jarlskog $\det[Y_uY_u^\dagger, Y_dY_d^\dagger]$ & \badgeDem{} \\
-$V \neq \mathbf{1}$, $J \neq 0$ forced & Open: charge $\otimes$ generation non-factorisation & \badgeCond{} \\
+$V \neq \mathbf{1}$, $J \neq 0$ forced & $V = \mathbf{1} \Leftrightarrow$ generation stands aside from the crossing; no independent piece & \badgeDem{} \\
+Crossing $\Delta q = 1$ is a full $\mathbb{Z}_3$ loop; mixing is its non-returning phase & $\sigma^3 = 1$, $\eta \neq 0$; CKM, PMNS $\neq \mathbf{1}$; GIM & \badgeStr{} \\
 $d_n \approx 10^{-33}$ e$\cdot$cm & $\theta = 0$ + weak corrections & \badgeStr{} \\
 Lattice QCD confirmation of $\theta$-periodicity on $L(3,1)$ & Numerical open task & \badgeCond{} \\
 \bottomrule

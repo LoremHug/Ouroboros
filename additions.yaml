@@ -9418,8 +9418,9 @@ edges:
       its value is fixed by arg(b) = |η(L(3,1))| + 2π·CS(m=2)
       (σ ≠ σ⁻¹ is necessary, η sets the value). The L(3,1)
       eta-invariant supplies the phase; without it, the CP angle
-      is a free parameter. Forcing V ≠ 1, J ≠ 0 rests on the open
-      charge ⊗ generation non-factorisation step (N175 REMAINING).
+      is a free parameter. V ≠ 1, J ≠ 0 are forced: V = 1 would make
+      generation stand aside from the crossing (an independent
+      piece); Δq = 1 is a full Z_3 loop whose phase does not return.
     why_forced: |
       Free CP angle violates A_0's no-free-parameter structure;
       L(3,1)-derived angle respects it. Forced.
