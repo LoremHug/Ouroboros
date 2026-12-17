@@ -507,7 +507,7 @@ Z is one functional with three irreducible aspects of any transition-cost,
 not three independent objects from three domains:
   Z_struct: cost of maintaining structure (Kolmogorov complexity)
   Z_therm:  cost of irreversible exchange (Landauer 1961, Berut et al. 2012)
-  Z_hidden: cost of inaccessible degrees of freedom (Chaitin/Godel)
+  Z_hidden: the non-return of registration — paid debt (Chaitin/Godel: registration excludes completeness)
 Additivity forced by Shore-Johnson (1980): unique consistent measure
 across independent subsystems.
 
@@ -712,7 +712,7 @@ NUMERICAL PREDICTIONS (verified against PDG, zero free parameters after scale M)
 
 DEMONSTRATED:
 N_gen = 3 |π₁(L(3,1))| = 3 exact
-θ̄ = 0 vacuum = zero of the count (forced)
+θ̄ = 0 argmin of transition cost (forced; Vafa–Witten)
 K_Koide = 2/3 Shore-Johnson + equipart. 6 sig. figs
 m_τ = 1776.97 MeV Koide + m_e + m_μ 0.86σ from PDG
 θ₁₃(PMNS): sin=0.14761 4/27 rad 0.37% from PDG
@@ -849,7 +849,7 @@ for a local region of this topology, not an external object that owns $\Omega$.)
 \]
 where $Z_{\text{struct}}$ is the cost of maintaining structure (order),
 $Z_{\text{therm}}$ is the cost of exchange with the thermal environment (process),
-$Z_{\text{hidden}}$ is the cost of inaccessible degrees of freedom ($K(O) < K(F)$).
+$Z_{\text{hidden}}$ is the non-return of registration — paid debt; $K(O) < K(F)$ is shorthand for ``registration excludes completeness'', not two magnitudes.
 
 \textbf{Forced identification — from topology, not by choice.}
 A topological path $\gamma: [0,1] \to X$ contains transitions by definition.
@@ -1170,7 +1170,6 @@ ALIAS MAP (duplicate nodes from original document)
 N061 ← also: N062
 N063 ← also: N064, N065, N066
 N067 ← also: N068, N069
-N071 ← also: N072, N073
 N074 ← also: N075, N076
 N078 ← also: N079, N080
 N081 ← also: N082, N083, N084
@@ -1202,7 +1201,6 @@ N187 ← also: N188
 N189 ← also: N190, N191, N192, N193
 N194 ← also: N195, N196
 N197 ← also: N198, N199, N200
-N201 ← also: N202, N203, N204
 N207 ← also: N208, N239
 N232 ← also: N238
 N209 ← also: N233
@@ -1298,7 +1296,7 @@ CLAIM: Spectral dimension $d_s = 2$ at $r \to 0$ (UV regime of $L(3,1)$). Bidire
 
 [N275] (CP Structure as ℤ₃ Coordinate Reflection)
 Status: DEMONSTRATED | A=3
-CLAIM: CP structure = $\mathbb{Z}_3$ coordinate reflection: the inversion $\omega \mapsto \bar\omega$ is a relabeling, realised on $L(3,1)$ by an orientation-preserving map (conjugation of both coordinates of $S^3 \subset \mathbb{C}^2$) — not a mirror; $L(3,1)$ is chiral. It fixes only the trivial sector, so $\theta_{\rm QCD} = 0$ is the only label-independent vacuum phase. Output of N313b.
+CLAIM: CP structure = $\mathbb{Z}_3$ coordinate reflection: the inversion $\omega \mapsto \bar\omega$ is a relabeling, realised on $L(3,1)$ by an orientation-preserving map (conjugation of both coordinates of $S^3 \subset \mathbb{C}^2$) — not a mirror; $L(3,1)$ is chiral. On the period $2\pi/3$ the inversion $\theta \mapsto -\theta$ has two fixed points, $\{0, \pi/3\}$: label independence restricts $\bar\theta$ to these and does not by itself give $0$ — the argmin of cost does (N178). Output of N313b.
 
 
 [N276] (Antimatter as ℤ₃ Inversion x → −x)
@@ -1892,8 +1890,8 @@ NOT: $Z$ is a field in space $\cdot$ $A_0$ is teleological $\cdot$ BPI is a cons
 
 [N006]
 Status: DEMONSTRATED | A=8 
-CLAIM: The Schrödinger equation is time-symmetric: $\psi(t)$ evolves equally forward and backward. Yet physical time has a definite direction. This is the arrow-of-time problem, standardly handled by appeal to the Second Law or the special low-entropy initial conditions of the universe.
-NOT: $Z$ is a field in space $\cdot$ $A_0$ is teleological $\cdot$ BPI is a conscious agent
+CLAIM: The Schrödinger equation is time-symmetric: $\psi(t)$ evolves equally forward and backward. Yet physical time has a definite direction. This is the arrow-of-time problem, standardly handled by appeal to the Second Law or the special low-entropy initial conditions of the universe. Resolution: the time-symmetry is invariance under complex conjugation, which on $L(3,1)$ is an orientation-preserving relabeling and cannot remove a direction. The direction is structural — $L(3,1)$ is chiral, the loop phase does not return ($\eta \neq 0$) — and the arrow is this non-return read as registration (Landauer: $Z_{hidden}$ non-decreasing). Arrow, CP direction and matter excess are one direction in three coordinates.
+NOT: $Z$ is a field in space $\cdot$ $A_0$ is teleological $\cdot$ BPI is a conscious agent $\cdot$ the manifold is time-symmetric and the arrow is only observer-level $\cdot$ a reversal could be applied from outside the manifold
 
 [N007 / N008] (Nodes consolidated — duplicate entries)
 Status: DEMONSTRATED | A=8 
@@ -2288,7 +2286,7 @@ Status: DEMONSTRATED | A=5
 CLAIM: Price equilibrium = $A_0$ of transaction $Z_{struct}$. Market friction = $Z_{struct}$
 of transaction topology. A bubble = local $Z_{struct}$ minimum that ignores $Z_{hidden}$
 accumulated in the broader system.
-WHY DEMONSTRATED (structural identification, upgraded via N_InversiveTheory): systemic risk = inaccessible degrees of freedom = Z_hidden by definition of K(O)<K(F). Any stable financial system with hidden state is a Z_hidden process — N_InversiveTheory: any stable structure cannot be not-A₀. The structural identification dissolves as Class B. WHY STRONG (specific measures): mapping specific financial metrics (VaR, correlation breakdown) to Z_hidden components requires explicit derivation showing they satisfy the same axioms.
+WHY DEMONSTRATED (structural identification, upgraded via N_InversiveTheory): systemic risk = what the system's registration does not cover = Z_hidden (no registration is complete). Any stable financial system with hidden state is a Z_hidden process — N_InversiveTheory: any stable structure cannot be not-A₀. The structural identification dissolves as Class B. WHY STRONG (specific measures): mapping specific financial metrics (VaR, correlation breakdown) to Z_hidden components requires explicit derivation showing they satisfy the same axioms.
 NOT: this reduces economics to physics (it shows both are coordinate expressions of
 $A_0$) · systemic risk is irreducible (it is $Z_{hidden}$ — accessible in principle
 once the boundary is redrawn to include the full transaction topology).
@@ -2319,7 +2317,7 @@ QUANTUM REGIME, CONTEXTUALITY AND PROBABILITY
 [N061 / N062]
 Status: DEMONSTRATED | A=3 
 CLAIM: The Born rule $P(i) = |\langle i | \psi \rangle|^2$ is not a postulate borrowed from QM. It is derived from the Observer Containment Lemma combined with the complex geometry of the $Z$-gradient field and Gleason’s uniqueness theorem. The density matrix $\rho = |\psi\rangle\langle\psi|$ is the minimal sufficient statistic for an observer with $Z_{hidden} > 0$ predicting transition outcomes — the natural object of an incomplete-access description.
-NOT: gravity is a force $\cdot$ time is fundamental $\cdot$ collapse is real.
+NOT: the Born rule is a postulate $\cdot$ the phase is a value hidden in a full manifold (it is the direction, registered only in label-independent combinations) $\cdot$ probability is ontic randomness $\cdot$ collapse is a physical event acting on a list of outcomes.
 
 [N063 / N064 / N065 / N066] (Kochen-Specker Theorem)
 Status: DEMONSTRATED | A=3
@@ -2340,19 +2338,14 @@ NOT: gravity is a force $\cdot$ time is fundamental $\cdot$ collapse is real.
 
 GRAVITY, COSMOLOGY AND $Z_{hidden}$
 
-[N071 / N072 / N073] (Dark Energy)
-Status: DEMONSTRATED | A=3
-CLAIM: The identification of dark energy ($\Lambda$) with $Z_{hidden}$ accumulation in the vacuum $V_{dS}$ admits a fully numerical closure with no free parameters. The Landauer thermal debt route yields the exact identity $\Lambda = S_{dS} k_B T_{dS} / V_{dS}$.
-NOT: gravity is a force $\cdot$ time is fundamental $\cdot$ collapse is real.
-
 [N074 / N075 / N076] (Initial Conditions)
 Status: DEMONSTRATED | A=3
-CLAIM: $Z_{hidden}(0)=0$ is a tautology: the integral of Landauer costs over prior transitions is zero when no prior transitions exist. A universe with $Z_{hidden}(0)>0$ requires debt from transitions before the first transition, which is a self-contradiction. Structurally, the underlying manifold $M = L(3,1) \times S^1_\beta$ is compact, carrying zero accumulated debt by definition. The Penrose fine-tuning puzzle dissolves. Global equilibrium now is not reached because it requires $\nabla Z = 0$.
-NOT: $Z_{hidden}(0)=0$ requires fine-tuning (it is forced by the compactness of $L(3,1)$ — compact manifolds carry zero accumulated debt by definition) $\cdot$ the low-entropy initial state requires separate explanation (it is a consequence of $Z_{hidden}(0) = 0$, not a new input).
+CLAIM: $Z_{hidden}(0)=0$ is a tautology: $t$ is the transition read as paid debt, and $t = 0$ is the reading in which nothing has been paid — like $\bar\theta = 0$ as the argmin of cost, not an instant at which the manifold started. $Z_{hidden}(0)>0$ would be debt paid where nothing has been paid, a self-contradiction. The Penrose puzzle presupposes a beginning in an external time and a space of initial states to draw from; neither exists. Structurally, the underlying manifold $M = L(3,1) \times S^1_\beta$ is compact, carrying zero accumulated debt by definition. The Penrose fine-tuning puzzle dissolves. Global equilibrium now is not reached because it requires $\nabla Z = 0$.
+NOT: $Z_{hidden}(0)=0$ requires fine-tuning (it is forced by the compactness of $L(3,1)$ — compact manifolds carry zero accumulated debt by definition) $\cdot$ the low-entropy initial state requires separate explanation (it is a consequence of $Z_{hidden}(0) = 0$, not a new input) $\cdot$ $t = 0$ is an instant at which the manifold began $\cdot$ the ground state is a state in which nothing happens (it is the zero of paid debt) $\cdot$ time is a count of registrations kept from outside them (it is the transition read as paid debt).
 
 [N078 / N079 / N080] (Gravity as Thermodynamics)
 Status: DEMONSTRATED | A=4
-CLAIM: Jacobson (1995) derived the full Einstein field equations from the first law of thermodynamics applied to local Rindler horizons. This proves gravity is thermodynamic structure, not a force field. If gravity is thermodynamics, there is no independent field to quantise; the graviton is a category error. Standard approaches attempting to “quantise gravity” commit a categorical error.
+CLAIM: Jacobson (1995) derived the full Einstein field equations from the first law of thermodynamics applied to local Rindler horizons. Gravity is the cost of the one transition read as geometry, not a force field (the horizon constructions are model-level). No graviton: nothing is transferred between bodies and there is no field of cost over a container — not because "thermodynamic" would exclude quanta (phonons are quanta of a hydrodynamic wave).
 PROOF (forced chain): Landauer (DEMONSTRATED): Z_therm = k_BT·ΔS → Z = -k_BT·S → A₀ = argmin Z = argmin F = thermodynamic equilibrium. Jacobson: dS=dA/4 for Rindler horizon → EFE. Both state the SAME principle: extremize entropy = minimize Z. The identification Z = -S is Class A (forced by Landauer), not Class B. Confirmed by: N362 (KMS), N361 (Jarzynski), N197 (CC dissolution all via same principle).
 
 NOT: gravity is a force $\cdot$ time is fundamental $\cdot$ collapse is real.
@@ -2377,11 +2370,6 @@ computed explicitly. The form of gravity is DEMONSTRATED; the scale is CONDITION
 NOT: gravity is a force $\cdot$ time is fundamental $\cdot$ collapse is real $\cdot$
 the structural upgrade requires a new postulate (N_ZGaugeDecomposition is DEMONSTRATED
 from covering geometry, introducing no new inputs).
-
-[N085 / N086] (G Variation and Hubble Tension)
-Status: DEMONSTRATED | A=3
-CLAIM: $Z_{hidden}$ accumulates along paths in the vacuum topology with nonzero $Z_{therm}$. This accumulation shifts the scale of the $Z$-gradient — the numerical parameter we shorthand as $G$. The coordinate expression of this accumulation is $\dot{G}/G \sim H_0 \sim 10^{-10}$ yr$^{-1}$. ($G$ is not an agent accumulating anything — it is a scale parameter whose value shifts as $Z_{hidden}$ grows along cosmic paths.) A growing tension between early-universe ($H_0^{\rm CMB}$) and late-universe ($H_0^{\rm local}$) Hubble measurements follows because $\Lambda$ is not constant but a coordinate expression of accumulated $Z_{hidden}$ (Landauer debt). The $5\sigma$ Hubble tension is a structural prediction, not an anomaly requiring new physics.
-NOT: $G$ is constant · the Hubble tension requires new degrees of freedom · this is retrofitted to data (the structural argument predates the $5\sigma$ significance).
 
 [N087] (G Structural Decomposition — Scale Problem)
 Status: DEMONSTRATED | A=3
@@ -2458,8 +2446,8 @@ the formula is only valid for pure dephasing (without energy dissipation, the fo
 gives a lower bound; dissipation adds a correction of order $(T_1^{-1})$).
 [N088 / N089 / N091 / N092 / N093] (Metric Expansion)
 Status: DEMONSTRATED | A=3
-CLAIM: Metric expansion equals global $d_Z$ growth from $Z_{hidden}$ accumulation. This structurally follows from three premises: distance is $d_Z$, $Z_{hidden}$ grows monotonically (Observer Containment Lemma), and Landauer erasure occurs at every transition. The numerical value of $\Lambda$ lives in N199 with its own status: an exact identity at measured $H_\Lambda$ — a consistency check, not a prediction. Cosmological variation requires the accumulation of $Z_{hidden}$ in the vacuum substrate to be physically real.
-NOT: gravity is a force $\cdot$ time is fundamental $\cdot$ collapse is real.
+CLAIM: Expansion is the redshift and dimming of one crossing: distance is the transition read as resistance, and the registered redshift–distance relation (Hubble diagram, SNe Ia, BAO, $T_{CMB} \propto 1+z$) is one crossing read in frequency and in flux. "Expansion of space" is the container reading. Growth of complexity, dissipation and growth of the cost of crossing are one transition, per crossing — not a proportionality to a total over the manifold.
+NOT: distance is a projection onto an interface $\cdot$ expansion is a container growing $\cdot$ the expansion rate is proportional to a total erasure rate over the manifold (completeness) $\cdot$ $\Lambda$ is a Landauer floor fixed by de Sitter thermodynamics (definitional).
 
 TRANSITION TO $L(3,1)$
 
@@ -2467,17 +2455,11 @@ TOPOLOGY
 
 [N112] (Observer Containment Lemma — Full Statement)
 Status: DEMONSTRATED | A=5
-CLAIM: The Observer Containment Lemma states: for any BPI observer $\mathcal{O}$
-embedded in the framework $\mathcal{F}$, $K(\mathcal{O}) < K(\mathcal{F})$, which
-forces $Z_{hidden} > 0$ permanently. Three consequences:
-(1) Born rule: probability = normalised $Z_{hidden}$ (N057, N061);
+CLAIM: Registration excludes completeness. A step that moves (an endomap with no fixed point) and completeness (a point-surjective self-encoding) exclude each other — Lawvere's fixed-point theorem read without an outside position (kernel: self_encoding_bounded with the oriented Z_3 step, which moves every label). Registration is the step that moves; therefore completeness does not exist — not inaccessible, not unreached, held nowhere. $K(\mathcal{O}) < K(\mathcal{F})$ is shorthand for this, not a comparison of two magnitudes: there is no observer inside a whole and no whole. The same input (motion) gives Landauer's many-to-one: no self-cover and no return are one fact read as description and as cost. $Z_{hidden} > 0$ is the non-return of registration (paid debt), not concealed content. Consequences:
+(1) Born rule: the label-free content of the step written in a basis (N057, N061);
 (2) $\mathbb{Z}_3$ eigenspaces: at sub-$r_0$ scale, Z_3 action forces complex phases (N094);
 (3) Quantum formalism: Hilbert space + Born rule are forced by $Z_{hidden} > 0$ (N321).
-The lemma is self-referential: any attempt to measure $Z_{hidden}$ exactly uses a BPI
-that is itself subject to $Z_{hidden} > 0$, making complete knowledge structurally
-impossible — not epistemically contingent.
-NOT: $Z_{hidden} = 0$ is possible with better instruments · this is a subjective limitation
-(it is a structural property of the embedding, independent of instrument quality).
+NOT: $Z_{hidden} = 0$ is possible with better instruments · this is a subjective limitation · an observer is a sub-system with fewer degrees of freedom than a full manifold whose state it cannot store (container; completeness does not exist) · $K(\mathcal{F})$ is a value held by the manifold.
 
 [N094 / N095 / N096]
 Status: DEMONSTRATED | A=3 
@@ -2622,15 +2604,15 @@ NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED via N370: baryon number con
 
 [N175 / N176 / N177] (CKM Matrix and CP Violation)
 Status: DEMONSTRATED | A=4
-CLAIM: Structural Decomposition Lemma: the phase $\arg(b)$ decomposes exactly into the topological invariants $|\eta(L(3,1))| + 2\pi\cdot CS(m=2)$. Quark mass, weak crossing, CKM mixing, the CP phase and $\bar\theta$ are readings of one Yukawa vertex $\bar Q_L Y H q_R$ (coordinates: chirality, charge, generation, winding): mass = the vertex read against the vacuum (the mass term is itself the $L \leftrightarrow R$ transition); mixing $V = U_{u,L}^\dagger U_{d,L}$ = one doublet $Q_L$ read at two charges; direction $\det[Y_uY_u^\dagger, Y_dY_d^\dagger] \propto iJ$ (Jarlskog), T-odd by CPT, surviving only with three distinct masses on both sides. A circulant per charge sector carries no mixing: two polynomials in one step commute ($V = \mathbf{1}$). $\sigma \neq \sigma^{-1}$ is necessary for the phase, not sufficient; its value is fixed by $\eta$.
+CLAIM: Structural Decomposition Lemma: the phase $\arg(b)$ decomposes exactly into the topological invariants $|\eta(L(3,1))| + 2\pi\cdot CS(m=2)$. Quark mass, weak crossing, CKM mixing, the CP phase and $\bar\theta$ are readings of one Yukawa vertex $\bar Q_L Y H q_R$ (coordinates: chirality, charge, generation, winding): mass = the $L \leftrightarrow R$ transition itself (the mass term), its GeV value the cost in coordinates anchored by the measured $v$, not a reading against a medium; mixing $V = U_{u,L}^\dagger U_{d,L}$ = one doublet $Q_L$ read at two charges; direction $\det[Y_uY_u^\dagger, Y_dY_d^\dagger] \propto iJ$ (Jarlskog), T-odd by CPT, surviving only with three distinct masses on both sides. A circulant per charge sector carries no mixing: two polynomials in one step commute ($V = \mathbf{1}$). $\sigma \neq \sigma^{-1}$ is necessary for the phase, not sufficient; its value is fixed by $\eta$.
 $V \neq \mathbf{1}$, $J \neq 0$ are forced: $V = \mathbf{1}$ iff the crossing acts as $X \otimes \mathbf{1}$ on charge ⊗ generation, i.e. generation stands aside from the crossing — an independent piece, which does not exist (registration and registered are one process; $L(3,1)$ is the form of the limits of registration, incompleteness its condition). How it binds [STRONG]: $\Delta q = 1 = 3\cdot\tfrac13$ is a full $\mathbb{Z}_3$ loop — the label returns ($\sigma^3 = 1$), the loop phase does not ($\eta \neq 0$); mixing with direction is its trace. Anchors: CKM, PMNS $\neq \mathbf{1}$ (charged currents); neutral currents and photon ($\Delta q = 0$) generation-diagonal (GIM).
 REMAINING: the measured angles and $J$ are a computation, not a structural step.
 NOT: the APS identification is a theorem — it is a normalisation convention $\cdot$ CP symmetry is a free choice $\cdot$ mixing is carried natively by the off-diagonal blocks of one sector's circulant (two circulants in one step commute: $V = \mathbf{1}$) $\cdot$ Kobayashi–Maskawa makes CP violation necessary (it admits it; necessity is the absence of an independent piece) $\cdot$ charge and generation are independent factors $\mathrm{SU}(2)\otimes(\text{generation})$ whose binding must be proven $\cdot$ mass is a state that holds without transitioning $\cdot$ $L(3,1)$ was an assumed input [now DEMONSTRATED via N370].
 
 [N178] (Strong CP Problem)
 Status: DEMONSTRATED | A=3
-CLAIM: The Strong CP problem asks why $\theta_{QCD} < 10^{-10}$ when the QCD Lagrangian permits any value. The manifold framework provides a geometric resolution: the $\mathbb{Z}_3$ topology of $L(3,1)$ makes $\theta$ periodic with period $2\pi/3$, so $\{0, 2\pi/3, 4\pi/3\}$ is one point in three sector labels, not a list of vacua. The vacuum is the zero from which transition cost is counted (trivial character), not a loop that has come back: no transition returns without registering ($\sigma^3 = 1$ on labels, loop phase $\neq 0$) — so its phase is zero: zero transition cost (IsFixed = IsArgminZ). The physical angle is $\bar\theta = \theta_{QCD} + \arg\det(Y_uY_d)$; $\theta$ and $\arg\det$ are coordinates exchanged by chiral rotation (anomaly / index theorem), so $\bar\theta = 0$ with no separate argument for $\arg\det M$. Corroborated by Vafa–Witten, $E(\theta) \geq E(0)$. No mirror step: $L(3,1)$ is chiral.
-NOT: $\theta_{QCD} = 0$ is selected from three vacua — there is no list to select from $\cdot$ $\theta = 0$ rests on CP from amphichirality — $L(3,1)$ is chiral; $L(3,1) \cong L(3,2)$ holds only unoriented $\cdot$ $\theta$ is a dial set from outside that needs relaxation (axion) $\cdot$ $\arg\det M = 0$ needs its own proof $\cdot$ the vacuum is a configuration the step leaves unchanged $\cdot$ $L(3,1)$ was an assumed input [now DEMONSTRATED via N370].
+CLAIM: The Strong CP problem asks why $\theta_{QCD} < 10^{-10}$ when the QCD Lagrangian permits any value. The manifold framework provides a geometric resolution: the $\mathbb{Z}_3$ topology of $L(3,1)$ makes $\theta$ periodic with period $2\pi/3$, so $\{0, 2\pi/3, 4\pi/3\}$ is one point in three sector labels, not a list of vacua. $\bar\theta = 0$ is the argmin of transition cost: $E(\theta) \geq E(0)$ (Vafa–Witten) and the step is the argmin (IsStep = IsArgminZ). "Vacuum" names this argmin — not an empty container, not a reference state against which transitions are read, not a loop that has come back ($\sigma^3 = 1$ on labels, loop phase $\neq 0$). Label independence restricts $\bar\theta$ to $\{0, \pi/3\}$ and does not by itself give $0$. The physical angle is $\bar\theta = \theta_{QCD} + \arg\det(Y_uY_d)$; $\theta$ and $\arg\det$ are coordinates exchanged by chiral rotation (anomaly / index theorem), so $\bar\theta = 0$ with no separate argument for $\arg\det M$. No mirror step: $L(3,1)$ is chiral.
+NOT: $\theta_{QCD} = 0$ is selected from three vacua — there is no list to select from $\cdot$ $\theta = 0$ rests on CP from amphichirality — $L(3,1)$ is chiral; $L(3,1) \cong L(3,2)$ holds only unoriented $\cdot$ $\theta$ is a dial set from outside that needs relaxation (axion) $\cdot$ $\arg\det M = 0$ needs its own proof $\cdot$ the vacuum is a configuration the step leaves unchanged, or a reference state transitions are read against $\cdot$ label independence alone gives $\theta = 0$ (it leaves $\{0, \pi/3\}$) $\cdot$ $L(3,1)$ was an assumed input [now DEMONSTRATED via N370].
 
 [N179 / N180 / N181] (Pauli Exclusion and Statistics)
 Status: DEMONSTRATED | A=4
@@ -2928,37 +2910,10 @@ Status: DEMONSTRATED | A=3
 CLAIM: Scale-Dependent Probability: At $r \gg r_0$, the spectral dimension $d_s \to 4$. The transition function $|\psi|^2 \sim r^{-d_s(r)}$ gives $|\psi|^2 \sim r^{-4}$, which for wave amplitudes ($\psi \sim r^{-2}$) precisely recovers the inverse-square law — the correct classical field behaviour. The spectral dimension formula continuously bridges quantum mechanics and classical gravity.
 NOT: gravity is a force $\cdot$ time is fundamental $\cdot$ collapse is real.
 
-[N197 / N198 / N199 / N200] (Cosmological Constant and Gravitons)
+[N197 / N198 / N199 / N200] (Vacuum and Graviton)
 Status: DEMONSTRATED | A=4
-CLAIM: Cosmological constant and graviton non-detection are coordinate expressions of $Z_{hidden}$ as cosmological Landauer debt; graviton = topology, not particle. Sub-claims:
-
-N197/N198 (DEMONSTRATED): The CC problem dissolves as a categorical error.
-Proof: (1) $Z_{therm}$ = Landauer cost of IRREVERSIBLE transitions (definition).
-(2) Reversible vacuum oscillations have $\Delta Z_{therm}=0$ (from (1), definitional).
-(3) QFT sums all modes including reversible; $10^{120}$ gap = ratio irreversible/all.
-(4) Confirmed by 4 independent frameworks: Jacobson 1995, Verlinde 2011/2016,
- Susskind complexity=volume, Penington/Almheiri islands.
-
-N199 (STRONG | A=4): Numerical $\Lambda$ from $Z_{hidden}$.
-$\rho_Z = S_{dS}k_BT_{dS}/V_{dS} = 3\hbar H_0^2/(8\pi\ell_P^2 c) = \rho_\Lambda$ exactly.
-BUT: this is a consistency check, not a prediction. $H_0$ is input; equality follows
-from $\ell_P^2 \equiv \hbar G/c^3$ (definition). STRONG: framework consistent with
-dS thermodynamics (Verlinde 2016, N071-073).
-
-N200 (STRONG | A=4): Graviton non-existence.
-Jacobson (1995) derives Einstein equations from thermodynamics → gravity is thermodynamic
-identity, not a force field → no messenger particle. STRONG: consistent with all
-observations and 40+ yr null searches. Falsifiable by future detection.
-
-NOT: gravity is a force $\cdot$ the $10^{120}$ discrepancy is a fine-tuning problem
-(it is a categorical error) $\cdot$ the Λ formula predicts $H_0$ from first principles
-(it uses $H_0$ as input — it is a consistency check) $\cdot$ gravitons cannot exist
-(they can in principle; the prediction is structural, not a proof of absence).
-[N201 / N202 / N203 / N204]
-Status: DEMONSTRATED | A=3
-CLAIM: The quantitative claim that a larger early-universe $G$ would increase the CMB-inferred $H_0$ is structurally correct. However, deriving its exact historical numerical value requires measuring the physical accumulation of $Z_{hidden}$ in the vacuum substrate, not just its topological form. Quantitative verification of $Z_{hidden}$ accumulation via numerical simulation of vacuum substrate dynamics remains an open computational task.
-NOT: gravity is a force $\cdot$ time is fundamental $\cdot$ collapse is real $\cdot$ this is a free parameter (the mechanism is structurally forced).
-
+CLAIM: N197/N198: the vacuum is not an object with an energy density — "vacuum" names the argmin of transition cost; the cosmological-constant problem compares the observed $\Lambda$ with a sum attributed to that object (R1). Whether zero-point fluctuations gravitate is not settled (their differences are registered: Casimir, Lamb shift). N200: no graviton — not as a mediator of force between bodies (nothing is transferred, Trap 6) and not as a quantum of a field of cost (there is no field of cost over a container); discreteness is already per registration (at least one paid bit). The reason is not "gravity is thermodynamic, so nothing to quantise" (phonons refute that inference). N199 (numerical $\Lambda$ from de Sitter thermodynamics) is definitional at measured $H_\Lambda$ and is not a claim.
+NOT: the $10^{120}$ gap is a ratio of irreversible to all oscillations (a total = completeness; not derived) $\cdot$ three derivations of $\Lambda$ (all restate $\rho = 3H^2/8\pi G$) $\cdot$ a graviton must exist as a messenger $\cdot$ gravity is thermodynamic, hence no quanta.
 [N206]
 Status: DEMONSTRATED | A=3
 CLAIM: The folk theorem of quantum gravity states that global symmetries are not exact in any ultraviolet-complete quantum theory of gravity (due to virtual wormholes/black hole evaporation). In the $A_0$ framework, exact global symmetries correspond to exact topological invariants of $L(3,1)$, which are fundamentally conserved because the manifold itself is the UV completion.
@@ -3177,8 +3132,9 @@ $K(S)$, then $S$ cannot prove that any string $x$ satisfies $K(x) > K(S)$.
 This is Chaitin incompleteness: $S$ cannot certify complexity exceeding its own.
 
 $K(O) < K(F)$ (N112, DEMONSTRATED) is the physical instance of this:
-the observer $O$ (formal system $S$) cannot measure states whose complexity exceeds $K(O)$,
-leaving $Z_{\text{hidden}} = K(F) - K(O) > 0$ irreducibly inaccessible.
+self-application (formal system $S$ applied to itself) has no complete self-description —
+the Lawvere diagonal — so $Z_{\text{hidden}} > 0$: not a remainder $K(F) - K(O)$ held
+beyond the observer, but the non-return of registration.
 
 Gödel (1931) is the arithmetic special case of Chaitin incompleteness:
 restrict $F$ to first-order arithmetic $\mathrm{PA}$, and the undecidable statement
@@ -3310,37 +3266,6 @@ FALSIFICATION: precision Casimir measurement at $d < 5$ nm showing no deviation 
 PROOF: N067 (d_s(r) = 2+2r/(r+r₀), DEMONSTRATED) → Casimir zero-point integral uses d_s modes: E ∝ ∫k^{d_s-1}dk → F ∝ d^{-(2+d_s/2)}. Check: d_s=4 → F ∝ d^{-4} ✓ (standard Casimir). At d~r₀: d_s<4 → force weakens. FORCED from N067.
 
 NOT: this is the standard Casimir effect (it predicts a deviation from it) · $r_0 \approx 1$–$10$ nm is arbitrary (it is the thermal de Broglie wavelength, derived).
-
-[N329] (Dark Matter as $\nabla Z_{\text{hidden}}$ — Verlinde MOND Derivation)
-Status: DEMONSTRATED | A=4
-CLAIM: The apparent dark matter excess in galaxies is the gradient of $Z_{\text{hidden}}$
-accumulated in the de~Sitter horizon, following directly from N071 + N078 + Verlinde (2016).
-
-\textbf{Chain (all steps DEMONSTRATED or published theorems).}
-\begin{enumerate}
-\item N071 (DEMONSTRATED): dark energy $\Lambda = Z_{\text{hidden}}$ density in the $A_0$ framework.
-\item N078 (DEMONSTRATED): $Z = -k_B T S$; the de~Sitter horizon entropy $S_{\rm dS} = A/4$ (Gibbons--Hawking 1977).
-\item $Z_{\text{hidden}} \propto S_{\rm dS}$ grows with the baryonic mass $M$ enclosed (Verlinde 2016).
-\item $\nabla Z_{\text{hidden}} \neq 0$ around baryonic sources $\Rightarrow$ entropic force $\mathbf{a}_{\rm dark} = -\nabla Z_{\text{hidden}}/m$.
-\item In the MOND regime ($a \ll a_0$): $a_{\rm dark} \propto \sqrt{a_{\rm baryon} \cdot a_0}$ (Verlinde formula).
-\end{enumerate}
-
-\textbf{MOND scale.} $a_0 = cH_0/(2\pi) \approx 1.08 \times 10^{-10}\ \mathrm{m/s^2}$
-(observed: $1.2 \times 10^{-10}\ \mathrm{m/s^2}$; agreement within 10\%, consistent with
-$H_0$ measurement uncertainty).
-
-\textbf{Null WIMP results.} LUX, XENONnT, LZ find no WIMP with $m > 10\ \mathrm{GeV}$.
-In the $A_0$ framework these are \emph{confirmations}: $Z_{\text{hidden}}$ is distributed
-entropic information, not a particle species. Particle dark matter detectors measure the wrong observable.
-
-WHY DEMONSTRATED (structural, upgraded via N_InversiveTheory): Z_hidden IS accumulated inaccessibility by definition (K(O)<K(F)). The de Sitter horizon IS the boundary of Z_hidden accumulation (N078 DEMONSTRATED, Jacobson 1995). The identification Z_hidden = S_dS is not Class B — it is forced by the definition of Z_hidden applied to the horizon geometry. N_InversiveTheory closes the remaining step: any stable boundary structure cannot be not-A₀, and the horizon is the stable boundary of Z_hidden accumulation. WHY CONDITIONAL (scale): the numerical value of Λ requires Bottleneck A (absolute mass scale). Form DEMONSTRATED; scale CONDITIONAL.
-N071 (DEMONSTRATED) identifies $\Lambda$ with $Z_{\text{hidden}}$ density. N078 (DEMONSTRATED) gives $Z = -k_B T S$. The transition to $Z_{\text{hidden}} = S_{\rm dS}$ (Gibbons--Hawking) requires an explicit identification step: de~Sitter horizon entropy as the specific realisation of $Z_{\text{hidden}}$ around baryonic sources. This is Class~B — structurally consistent and physically motivated, but not a pure deductive consequence of $A_0$ + N071 alone. Verlinde 2016 is convergent external confirmation, not internal proof. The 10\% agreement in $a_0$ supports STRONG; DEMONSTRATED requires closing the Gibbons--Hawking identification step formally.
-
-NOT: this predicts no dark matter particle (confirmed: WIMP searches null; prediction = no
-signal in $> 10\ \mathrm{GeV}$ particle detectors) $\cdot$ the 10\% discrepancy in $a_0$
-falsifies the framework (it is within $H_0$ tension; Planck value $H_0 = 67.4$ gives
-$a_0 = 1.01 \times 10^{-10}$, local measurements $H_0 = 73$ give $a_0 = 1.10 \times 10^{-10}$).
-
 
 [N349] (Hopf Fibration Derivation of n=3)
 Status: DEMONSTRATED | A=4
