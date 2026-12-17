@@ -9427,9 +9427,11 @@ edges:
     edge_status: D
     justification: |
       Strong CP problem dissolves because L(3,1)'s Z_3 topology
-      restricts the periodic vacuum to three equivalent minima with
-      θ_QCD = 0 forced by L(3,1) ≅ L(3,2) symmetry. N370 supplies
-      the topology; N178 supplies the resolution.
+      makes θ periodic with period 2π/3 (the three values are one
+      point in three sector labels, not a list of vacua); the vacuum
+      is the Z_3-step-invariant sector, so θ_QCD = 0 is forced as
+      zero transition cost. No parity step: L(3,1) is chiral. N370
+      supplies the topology; N178 supplies the resolution.
     why_forced: |
       Strong CP without topological restriction requires fine-tuning;
       with restriction, θ_QCD = 0 is forced. Required pair.
@@ -13550,11 +13552,15 @@ edges:
     label: CP_Z3_paired_with_strong_CP_resolution
     edge_status: D
     justification: |
-      N275 (CP = Z_3 reflection, θ_QCD = 0) and N178 (Strong CP
-      problem dissolved via L(3,1) Z_3 vacuum restriction) are
-      paired CP structural claims.
+      N275 (Z_3 inversion ω ↦ ω̄ is a relabeling, realised
+      orientation-preservingly on L(3,1)) and N178 (vacuum = Z_3-
+      step-invariant sector, θ_QCD = 0): the inversion swaps the
+      labels 2π/3 ↔ 4π/3 and fixes only θ = 0, so the vacuum phase
+      is the only label-independent one.
     why_forced: |
-      Strong CP + θ_QCD = 0 paired.
+      θ_QCD = 0 is the phase fixed by both the step (N178) and the
+      relabeling (N275); removing either loses that it does not
+      depend on naming.
 
   - source: N275
     target: N294
@@ -26158,7 +26164,7 @@ nodes:
       (1) N370 (L(3,1)) + N294 (strong CP context) + N178 (Z_3 vacuum restriction) → N275: CP structure as Z_3 coordinate reflection.
       (2) N311 + N313b → N275: output of N313b derivation chain.
       (3) Member of M1 Z-triangle motif (per N_StructuralMotif_ZTriangle): N275 → {N294, N178, N370} demonstrates the structural-recurrence pattern in physics substrate.
-      (4) Inversive: removing N275 breaks θ_QCD=0 confirmation chain; CP structure forced by L(3,1) Z_3 symmetry.
+      (4) Inversive: removing N275 loses the label-independence of the vacuum phase (the inversion fixes only θ = 0). The inversion is a relabeling realised orientation-preservingly, not a mirror: L(3,1) is chiral.
 
   - id: N276
     why_status: |

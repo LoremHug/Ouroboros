@@ -7009,7 +7009,7 @@ No item in this document is a disguised Type~2 labelled as Type~1. \medskip
 \item $\boldsymbol{\sqrt{2}}$: $r = \sqrt{\dim_{\mathbb{C}}(\mathrm{spinor})}$ (\badgeStr{}). 
 \item $\boldsymbol{\pi/12}$ \emph{(neutrino shift only)}: Pancharatnam--Berry geometric phase from the MUB spin path integral. In Brannen's derivation this appears as $e^{i\pi/12}$ in the factor $\eta_g = \sqrt{1/2}\,e^{i\pi/12}\,w^g$. In $A_0$ language: $\pi/12 = \pi/(4q) = \pi/(4\cdot3)$ (\badgeStr{}). \end{enumerate} \medskip \textbf{Relation to $\arg(b) = 132.7324°$.} Brannen's convention $g{=}1{=}e$ uses only $|\eta| = 2/9$ rad as the phase angle. Our convention $k{=}0{=}e$ gives $\arg(b) = |\eta| + 2\pi\cdot CS(m{=}2) = 132.7324°$. Both encode the same physics; the $+2\pi/3 = CS$ term accounts for the $k$-index shift. \medskip \textbf{NOT:} $\pi/12$ is an independent free parameter --- it is determined by the MUB structure of the spin-1/2 path integral ($\sqrt{\pm i} = e^{\pm i\pi/4}$, two MUB transitions, giving $\pi/4 \to \pi/12$ after normalisation by $q = 3$). \end{notebox} \medskip \textbf{Note on Brannen's $\theta \approx -4.8°$.} Brannen (2006) published the lepton Koide phase as $\theta \approx -4.8°$. This appears to conflict with $\delta_{L(3,1)} = 132.7324°$, but is a \emph{convention artefact}: \begin{itemize}[noitemsep,topsep=2pt] 
 \item With ordering $k{=}0{=}e,\; k{=}1{=}\mu,\; k{=}2{=}\tau$ (our convention), computing $\theta$ directly from PDG masses gives $\theta = 132.7329°$, agreeing with $\delta_{L(3,1)} = 132.7324°$ to 0.0004\% (within $\tau$-mass uncertainty $\pm 0.17\,\mathrm{MeV}$). 
-\item Brannen's $-4.8°$ arises from a different reference-generation assignment or sign convention for the angle. Both describe the \emph{same} physical invariant. \end{itemize} The ``genuinely open: $\theta_{\mathrm{Brannen}} \approx -4.8°$'' issue is therefore \badgeDemonstrated{}: the Koide phase \emph{is} $\delta_{L(3,1)} = |\eta| + 2\pi\cdot CS(m{=}2) = 132.7324°$; the $-4.8°$ discrepancy was a convention artefact, not a physical gap. \medskip \textit{Sub-problem~5b: $\arg(b) = 2\pi\cdot CS(m{=}2) + |\eta|$ from explicit $D_F$ construction.} \badgeStrong{} The analytic structure of $\arg(b)$ is now fully identified via three independent steps. \medskip \textbf{Step~5b-i: Twisted spinor sector and non-vanishing of $b$.} \badgeDemonstrated{} The twisted spinor $D^{1/2}\otimes s_{A_2}$ (half-spin representation tensored with the flat $U(1)$ connection of holonomy $e^{4\pi i/3}$, winding $m=2$) transforms under the $\mathbb{Z}_3$ deck action as: \[ \omega \;\times\; e^{4\pi i/3} \;=\; 1 \;\in\; \rho_0. \] Therefore $\gamma(A_2)|v_{\rho_1}\rangle \in H^{\rho_0}$, and the matrix element $b = \langle v_{\rho_0}|\gamma(A_2)|v_{\rho_1}\rangle \neq 0$. The off-diagonal entry is non-vanishing by symmetry sector analysis alone. \medskip \textbf{Step~5b-ii: Exact amplitude via Wigner $d$-matrix integrals.} \badgeDemonstrated{} The amplitude is computed via the Wigner $d$-matrix integrals on $SU(2)/\mathbb{Z}_3$: \[ I\!\left(\tfrac{1}{2},\tfrac{3}{2};-\tfrac{1}{2},\tfrac{1}{2}\right) = \frac{1}{\sqrt{3}}, \qquad I\!\left(\tfrac{3}{2},\tfrac{3}{2};\tfrac{1}{2},\tfrac{1}{2}\right) = \frac{2}{3}. \] This gives the canonical real amplitude: \[ b_{\mathrm{can}} \;=\; 0.910684 \;\in\; \mathbb{R}_+. \] \medskip \textbf{Step~5b-iii: Analytic decomposition of $\arg(b)$.} \badgeStrong{} \begin{lemma}[Structural decomposition of $\arg(b)$]\label{lem:aps-phase} Under APS normalisation of $D_F = \mathrm{circ}(a,b,b^*)$ on $L(3,1)$, the off-diagonal phase decomposes as: \[ \arg(b) \;=\; \underbrace{(\eta_{\rho_1} - \eta_{\rho_0})}_{=\,|\eta(L(3,1))|} \;+\; \underbrace{\bigl(-2\pi\cdot CS(A_2) + \arg(\mathrm{Hol}(A_2))\bigr)}_{=\,2\pi\cdot CS(m=2)} \;=\; \delta_{L(3,1)}. \] The three terms are not three independent numbers: they reduce to exactly the two topological invariants ($|\eta|$ and $2\pi\cdot CS(m{=}2)$) through which $\delta_{L(3,1)}$ is defined. \end{lemma} \begin{proof}[Proof (APS identification $+$ two algebraic identities)] \textit{APS identification (identification step, \badgeStr{}).} The APS normalisation fixes the phase of the eigenvector in the $\rho_k$ sector to $\eta_{\rho_k}(0)$ --- the equivariant $\eta$-invariant restricted to the $\rho_k$ representation (Atiyah--Patodi--Singer 1975, \S4, \textit{Math.\ Proc.\ Cambridge Phil.\ Soc.}\ \textbf{77}:43--69; verified via Boldt arXiv:1504.03121, Cor.~5.2 --- sign convention difference Bär vs.\ APS confirmed, numerical value $|\eta|=2/9$ identical). This is the identification step: once it is granted, the two identities below are forced. \textit{First identity (\badgeDemonstrated{}).} $\eta_{\rho_1} - \eta_{\rho_0} = 0 - (-2/9) = 2/9 = |\eta(L(3,1))|$ follows from CPT symmetry ($\rho_1 \cong \bar\rho_2$ forces $\eta_{\rho_1} = \eta_{\rho_2}$; $\eta_{\rho_1}+\eta_{\rho_2}=0$ forces both to vanish) and $\eta(L(3,1)) = \sum_k \eta_{\rho_k} = -2/9$ (Boldt arXiv:1504.03121, Corollary~5.1). \textbf{RP-gate note.} The $z{\to}1$ regularised equivariant $\eta$-function gives a \emph{different} sector decomposition: $\eta_{\rho_0}^z = -2/9$, $\eta_{\rho_1}^z = +1/9$, yielding the \emph{inter-sector gap} $\eta_{\rho_1}^z - \eta_{\rho_0}^z = 3/9 = 1/3 = \mathrm{CS}(L(3,1),m{=}2) = \mathrm{lk}(L(3,1))$. Both satisfy $\sum_k \eta_{\rho_k} = -2/9$ (Boldt Cor.~5.1). These measure \textbf{distinct spectral quantities}: the CPT-normalised gap $= |\eta| = 2/9$ enters the $\arg(b)$ formula above; the $z$-regularised inter-sector gap $= \mathrm{CS} = \mathrm{lk} = 1/3$ is the topological invariant of $L(3,1)$. The two values are \emph{not} in contradiction: $2/9 \neq 1/3$, and neither is wrong in its respective computational context. (\badgeDem{}) \textit{Second identity (\badgeDemonstrated{}).} $CS(A_2) = 1/3$ for $L(3,1)$, so $2\pi\cdot CS(A_2) = 2\pi/3$. The holonomy $\mathrm{Hol}(A_2) = e^{4\pi i/3}$ is a complex number; its argument is $\arg(\mathrm{Hol}(A_2)) = 4\pi/3$. Therefore: \[ -2\pi\cdot CS(A_2) + \arg(\mathrm{Hol}(A_2)) \;=\; -\tfrac{2\pi}{3} + \tfrac{4\pi}{3} \;=\; \tfrac{2\pi}{3} \;=\; 2\pi\cdot CS(m{=}2). \quad\square \] \end{proof} Applying the lemma, $\arg(b)$ decomposes into three geometric contributions: \[ \arg(b) \;=\; \underbrace{(\eta_{\rho_1} - \eta_{\rho_0})}_{\text{geometric}} \;-\; \underbrace{2\pi\cdot CS(A_2)}_{\text{topological}} \;+\; \underbrace{\tfrac{4\pi}{3}}_{\text{holonomy}} \;=\; \frac{2}{9} + \frac{2\pi}{3} \;=\; 132.7324°. \] PDG value: $132.7325°$. Residual: $0.0001°$. The three contributions are structurally independent: the geometric term $(\eta_{\rho_1}-\eta_{\rho_0}) = 0-(-2/9) = 2/9$ comes from spectral asymmetry (APS Lemma~\ref{lem:aps-phase}); the topological term $-2\pi\cdot CS(A_2) = -2\pi/3$ from the Chern--Simons invariant of the flat connection; the holonomy term $+4\pi/3$ from the $e^{4\pi i/3}$ phase of $A_2$. All three are determined by the geometry of $L(3,1)$ with no free parameters. 
+\item Brannen's $-4.8°$ arises from a different reference-generation assignment or sign convention for the angle. Both describe the \emph{same} physical invariant. \end{itemize} The ``genuinely open: $\theta_{\mathrm{Brannen}} \approx -4.8°$'' issue is therefore \badgeDemonstrated{}: the Koide phase \emph{is} $\delta_{L(3,1)} = |\eta| + 2\pi\cdot CS(m{=}2) = 132.7324°$; the $-4.8°$ discrepancy was a convention artefact, not a physical gap. \medskip \textit{Sub-problem~5b: $\arg(b) = 2\pi\cdot CS(m{=}2) + |\eta|$ from explicit $D_F$ construction.} \badgeStrong{} The analytic structure of $\arg(b)$ is now fully identified via three independent steps. \medskip \textbf{Step~5b-i: Twisted spinor sector and non-vanishing of $b$.} \badgeDemonstrated{} The twisted spinor $D^{1/2}\otimes s_{A_2}$ (half-spin representation tensored with the flat $U(1)$ connection of holonomy $e^{4\pi i/3}$, winding $m=2$) transforms under the $\mathbb{Z}_3$ deck action as: \[ \omega \;\times\; e^{4\pi i/3} \;=\; 1 \;\in\; \rho_0. \] Therefore $\gamma(A_2)|v_{\rho_1}\rangle \in H^{\rho_0}$, and the matrix element $b = \langle v_{\rho_0}|\gamma(A_2)|v_{\rho_1}\rangle \neq 0$. The off-diagonal entry is non-vanishing by symmetry sector analysis alone. \medskip \textbf{Step~5b-ii: Exact amplitude via Wigner $d$-matrix integrals.} \badgeDemonstrated{} The amplitude is computed via the Wigner $d$-matrix integrals on $SU(2)/\mathbb{Z}_3$: \[ I\!\left(\tfrac{1}{2},\tfrac{3}{2};-\tfrac{1}{2},\tfrac{1}{2}\right) = \frac{1}{\sqrt{3}}, \qquad I\!\left(\tfrac{3}{2},\tfrac{3}{2};\tfrac{1}{2},\tfrac{1}{2}\right) = \frac{2}{3}. \] This gives the canonical real amplitude: \[ b_{\mathrm{can}} \;=\; 0.910684 \;\in\; \mathbb{R}_+. \] \medskip \textbf{Step~5b-iii: Analytic decomposition of $\arg(b)$.} \badgeStrong{} \begin{lemma}[Structural decomposition of $\arg(b)$]\label{lem:aps-phase} Under APS normalisation of $D_F = \mathrm{circ}(a,b,b^*)$ on $L(3,1)$, the off-diagonal phase decomposes as: \[ \arg(b) \;=\; \underbrace{(\eta_{\rho_1} - \eta_{\rho_0})}_{=\,|\eta(L(3,1))|} \;+\; \underbrace{\bigl(-2\pi\cdot CS(A_2) + \arg(\mathrm{Hol}(A_2))\bigr)}_{=\,2\pi\cdot CS(m=2)} \;=\; \delta_{L(3,1)}. \] The three terms are not three independent numbers: they reduce to exactly the two topological invariants ($|\eta|$ and $2\pi\cdot CS(m{=}2)$) through which $\delta_{L(3,1)}$ is defined. \end{lemma} \begin{proof}[Proof (APS identification $+$ two algebraic identities)] \textit{APS identification (identification step, \badgeStr{}).} The APS normalisation fixes the phase of the eigenvector in the $\rho_k$ sector to $\eta_{\rho_k}(0)$ --- the equivariant $\eta$-invariant restricted to the $\rho_k$ representation (Atiyah--Patodi--Singer 1975, \S4, \textit{Math.\ Proc.\ Cambridge Phil.\ Soc.}\ \textbf{77}:43--69; verified via Boldt arXiv:1504.03121, Cor.~5.2 --- sign convention difference Bär vs.\ APS confirmed, numerical value $|\eta|=2/9$ identical). This is the identification step: once it is granted, the two identities below are forced. \textit{First identity (\badgeDemonstrated{}, given the identification step).} $\eta_{\rho_1} - \eta_{\rho_0} = 0 - (-2/9) = 2/9 = |\eta(L(3,1))|$, where $\eta_{\rho_0} = \eta(L(3,1)) = -2/9$ (the invariant sector of the cover is the quotient; Boldt arXiv:1504.03121, Corollary~5.1) and $\eta_{\rho_1} = \eta_{\rho_2} = 0$ is the CPT normalisation fixed by the APS identification ($\rho_1 \cong \bar\rho_2$ forces $\eta_{\rho_1} = \eta_{\rho_2}$; the normalisation sets both to zero). This normalised assignment is not a spectral splitting of the cover: it sums to $-2/9$, whereas the spectral sectors sum to $\eta(S^3) = 0$ (RP-gate note below). \textbf{RP-gate note.} The $z{\to}1$ regularised equivariant $\eta$-function gives a \emph{different} sector decomposition: $\eta_{\rho_0}^z = -2/9$, $\eta_{\rho_1}^z = +1/9$, yielding the \emph{inter-sector gap} $\eta_{\rho_1}^z - \eta_{\rho_0}^z = 3/9 = 1/3 = \mathrm{CS}(L(3,1),m{=}2) = \mathrm{lk}(L(3,1))$. The $z$-regularised assignment is a genuine splitting of the spectrum of the cover: $\sum_k \eta^z_{\rho_k} = -2/9 + 1/9 + 1/9 = 0 = \eta(S^3)$, with $\eta^z_{\rho_0} = \eta(L(3,1)) = -2/9$ (Boldt Cor.~5.1); the CPT-normalised assignment sums to $-2/9$ and is a normalisation, not a splitting. These measure \textbf{distinct spectral quantities}: the CPT-normalised gap $= |\eta| = 2/9$ enters the $\arg(b)$ formula above; the $z$-regularised inter-sector gap $= \mathrm{CS} = \mathrm{lk} = 1/3$ is the topological invariant of $L(3,1)$. The two values are \emph{not} in contradiction: $2/9 \neq 1/3$, and neither is wrong in its respective computational context. (\badgeDem{}) \textit{Second identity (\badgeDemonstrated{}).} $CS(A_2) = 1/3$ for $L(3,1)$, so $2\pi\cdot CS(A_2) = 2\pi/3$. The holonomy $\mathrm{Hol}(A_2) = e^{4\pi i/3}$ is a complex number; its argument is $\arg(\mathrm{Hol}(A_2)) = 4\pi/3$. Therefore: \[ -2\pi\cdot CS(A_2) + \arg(\mathrm{Hol}(A_2)) \;=\; -\tfrac{2\pi}{3} + \tfrac{4\pi}{3} \;=\; \tfrac{2\pi}{3} \;=\; 2\pi\cdot CS(m{=}2). \quad\square \] \end{proof} Applying the lemma, $\arg(b)$ decomposes into three geometric contributions: \[ \arg(b) \;=\; \underbrace{(\eta_{\rho_1} - \eta_{\rho_0})}_{\text{geometric}} \;-\; \underbrace{2\pi\cdot CS(A_2)}_{\text{topological}} \;+\; \underbrace{\tfrac{4\pi}{3}}_{\text{holonomy}} \;=\; \frac{2}{9} + \frac{2\pi}{3} \;=\; 132.7324°. \] PDG value: $132.7325°$. Residual: $0.0001°$. The three contributions are structurally independent: the geometric term $(\eta_{\rho_1}-\eta_{\rho_0}) = 0-(-2/9) = 2/9$ comes from spectral asymmetry (APS Lemma~\ref{lem:aps-phase}); the topological term $-2\pi\cdot CS(A_2) = -2\pi/3$ from the Chern--Simons invariant of the flat connection; the holonomy term $+4\pi/3$ from the $e^{4\pi i/3}$ phase of $A_2$. All three are determined by the geometry of $L(3,1)$ with no free parameters. 
 
 \item \textbf{$\mathbb{Z}_3$ discrete anomaly matching: resolved.} Perturbative anomalies cancel via two separate mechanisms: $\sum k = 3\equiv 0$ (mixed $\mathbb{Z}_3\times[G]^2$, cubic $\sum k^3=9\equiv 0$), and SM hypercharge cancellation $\sum Y=0$ for the $[\mathbb{Z}_3]^2\times U(1)$ term (where $\sum k^2=5\not\equiv 0$, so generation structure alone is insufficient). The non-perturbative (SPT) anomaly is non-trivial: $CS(m{=}2) = \tfrac{1}{3} \in H^3(B\mathbb{Z}_3,U(1)) = \mathbb{Z}_3$. 't~Hooft matching holds. This item is closed; see the dedicated notebox in \S\ref{sec:strong-cp}.
 \end{enumerate}
@@ -10446,6 +10446,18 @@ Since $1 \equiv -2 \pmod{3}$ (i.e., $-1 \equiv 2 \pmod{3}$), we have
 $L(3,1) \cong L(3,2)$.
 Therefore there is exactly \textbf{one} homeomorphism class of compact
 orientable 3-manifolds with $\pi_1 = \mathbb{Z}_3$, namely $L(3,1)$.~$\square$ \medskip
+\textit{Orientation.} The homeomorphism $L(3,1) \cong L(3,2)$ is between
+\emph{unoriented} manifolds: $L(3,2) = L(3,-1) = -L(3,1)$ is the mirror image of
+$L(3,1)$. As an oriented manifold $L(3,1)$ is \emph{chiral}: $L(p,q)$ admits an
+orientation-reversing self-homeomorphism iff $q^2 \equiv -1 \pmod p$, and
+$1 \not\equiv -1 \pmod 3$. Equivalently, $\eta(L(3,1)) = -2/9 \neq 0$, while
+$\eta$ is odd under orientation reversal and the spin structure is unique.
+For $L(p,1)$ the condition $q^2 \equiv -1$ reads $1 \equiv -1 \pmod p$: the
+generator of $\mathbb{Z}_p$ equals its own inverse. This holds for $p = 2$ (an
+involution; $L(2,1)$ is amphichiral) and fails for $p = 3$. The chirality of
+$L(3,1)$ is the manifold record of the $\mathbb{Z}_3$ step not being its own
+inverse --- the same condition as the kernel's \texttt{three\_period\_orbit\_distinct}
+and \texttt{bool\_no\_three\_period}: registration closes from one side. \medskip
 \textit{Ontological consequence.}
 $L(3,1)$ is not a postulate about the shape of a substrate.
 It is the unique structure that any BPI that:
@@ -10693,20 +10705,25 @@ cube roots of unity. \textbf{Three consequences, each structural:}
  The combined state carries zero winding number; it is topologically equivalent to the ground state.
  The released photons carry the energy difference. ``Destruction'' is a coordinate-language artefact; the process is a return to $w = 0$.
  \hfill \badgeDemonstrated{}
-\end{enumerate} \textbf{On matter--antimatter asymmetry.} The manifold $\mathcal{F}$ is
-CP-symmetric: $\iota$ is an automorphism, so sector $k$ and sector $-k$
-are structurally identical. The \emph{observed} asymmetry is not a property
-of the static manifold. It is a consequence of reading the manifold through
-an $I_\text{Null}$-fixed time direction: the irreversibility axiom selects
-a preferred arrow of time, and that arrow breaks the $k \leftrightarrow -k$
-symmetry at the level of the observer's history, not at the level of the
-manifold's topology. ``Antimatter'' is a coordinate label assigned by an observer whose
-$I_\text{Null}$ fixes a time direction. The manifold does not prefer $k$
-over $-k$. The observer does. \textbf{NOT:} antimatter is a different kind of matter with different
+\end{enumerate} \textbf{On matter--antimatter asymmetry.} The inversion $\iota$ is an
+automorphism of $\mathbb{Z}_3$, realised on $L(3,1)$ by an
+orientation-\emph{preserving} map (complex conjugation of both coordinates of
+$S^3 \subset \mathbb{C}^2$). Which sector is called $k$ and which $-k$ is
+therefore a naming: no label distinguishes them. What is not a naming is that
+the $\mathbb{Z}_3$ step is not its own inverse ($\sigma \neq \sigma^{-1}$): the
+closure runs one way. This one-sidedness survives every relabeling; its
+label-independent record is $\eta(L(3,1)) = -2/9 \neq 0$ --- $L(3,1)$ is
+chiral (\S\ref{thm:L31-inevitable}, \textit{Orientation}). The excess of one
+sector over its inverse is this one-sidedness read in particle coordinates ---
+the same direction as the registration inequality and the arrow of time
+($I_\text{Null}$), not a symmetry of a static manifold broken by an observer's
+history. There is no observer pole separate from the closure to supply the
+asymmetry. \textbf{NOT:} antimatter is a different kind of matter with different
 internal structure --- it is the same $\mathbb{Z}_3$ sector with inverted
 orientation label.\\
-\textbf{NOT:} matter--antimatter asymmetry is a property of the manifold
---- the manifold is CP-symmetric; asymmetry is an observer-position effect.\\
+\textbf{NOT:} matter--antimatter asymmetry is an observer-position effect on a
+symmetric manifold --- $L(3,1)$ is chiral; the asymmetry is the one-sidedness of
+the $\mathbb{Z}_3$ step itself.\\
 \textbf{NOT:} annihilation is destruction --- it is a topological transition
 $k + (-k) \to 0$, a return to the vacuum winding sector.
 \end{notebox} \subsection*{Proton Stability}
@@ -13493,20 +13510,21 @@ from the ratio of symmetric group to binomial coefficient.
 \label{sec:strong-cp}
 \statusbadge{\badgeDemonstrated{} (structural chain complete)}
 \statusbadge{\badgeConditional{} (nEDM experimental confirmation, Type~1)} \begin{notebox}
-\textbf{Epistemic status upgrade: STRONG $\to$ DEMONSTRATED.}
-\badgeDemonstrated{} This section carried \badgeStr{} status because Step~3 (CP symmetry selects
-$\theta \in \{0,\pi\}$) appeared to borrow an empirical symmetry from QCD phenomenology. The gap is now closed.
-The $L(3,1)$ inevitability theorem (Step~4 of that proof, \S\ref{thm:L31-inevitable},
-\badgeDemonstrated{}) establishes $L(3,1) \cong L(3,2)$ because $1 \equiv -2 \pmod{3}$.
-This homeomorphism is orientation-reversing --- it is precisely the parity transformation~$P$.
-Combined with $\mathbb{Z}_3$ complex conjugation $\omega \mapsto \bar\omega = \omega^2$
-(charge conjugation~$C$), the product $CP$ is a \emph{structural} symmetry of $L(3,1)$,
-derived from topology already demonstrated in this document. Step~3 is therefore forced, not empirical. The full derivation chain is now forced at every step:
-\begin{enumerate}[noitemsep, topsep=2pt] 
-\item $\pi_1(L(3,1)) = \mathbb{Z}_3$ $\to$ topological charge quantised (DEMONSTRATED). 
-\item $\mathbb{Z}_3$ vacuum: $\theta_{\min} \in \{0,\, 2\pi/3,\, 4\pi/3\}$ (forced by Step~1). 
-\item CP structural (amphichirality of $L(3,1)$): $\theta \in \{0,\, \pi\}$ (forced by Step~1). 
-\item Intersection $= \{0\}$: arithmetic (forced).
+\textbf{Structure of the argument.}
+\badgeDemonstrated{} The derivation uses no mirror (parity) step, and needs none.
+$L(3,1)$ is chiral: $L(3,1) \cong L(3,2)$ holds only for unoriented manifolds,
+$L(3,2) = -L(3,1)$ being its mirror image, and no orientation-reversing
+self-homeomorphism exists ($q^2 \not\equiv -1 \pmod 3$; equivalently
+$\eta(L(3,1)) = -2/9 \neq 0$; \S\ref{thm:L31-inevitable}, \textit{Orientation}).
+A selection ``CP forces $\theta \in \{0,\pi\}$'' would therefore have no
+structural source. None is needed: the values $\{0,\, 2\pi/3,\, 4\pi/3\}$ are not
+three candidate vacua awaiting selection but one point of the $\mathbb{Z}_3$
+period written in the three sector labels, and the vacuum is, by definition,
+the sector the step leaves unchanged. The chain:
+\begin{enumerate}[noitemsep, topsep=2pt]
+\item $\pi_1(L(3,1)) = \mathbb{Z}_3$ $\to$ topological charge in thirds (DEMONSTRATED).
+\item Sectors differing by $\Delta Q = 1/3$ are $\mathbb{Z}_3$-equivalent: $\theta \sim \theta + 2\pi/3$, so the three values are one point (Step~2).
+\item The vacuum is the reference from which transitions are counted --- the step-invariant (trivial) sector --- so its phase per step is zero: $\theta = 0$, the point of zero transition cost (Step~3).
 \end{enumerate} \textit{The nEDM experimental confirmation (nEDM@PSI, $\sim$2027--2030) is a
 Type~1 numerical witness} --- an independent empirical projection of a topological
 necessity, not a prerequisite for the structural result.
@@ -13518,9 +13536,11 @@ measurement is an open numerical task.
 The Strong CP problem asks why $\theta_{\text{QCD}} < 10^{-10}$ when the
 QCD Lagrangian permits any value in $[0, 2\pi)$.
 The manifold framework provides a geometric resolution: the $\mathbb{Z}_3$
-topology of $L(3,1)$ restricts the periodic vacuum to three equivalent minima
-$\{0,\, 2\pi/3,\, 4\pi/3\}$, and the CP condition selects the unique
-fixed point $\theta_{\text{QCD}} = 0$ exactly.
+topology of $L(3,1)$ makes $\theta$ periodic with period $2\pi/3$, so
+$\{0,\, 2\pi/3,\, 4\pi/3\}$ is one point written in three sector labels, not a
+list of vacua; the vacuum is the sector the $\mathbb{Z}_3$ step leaves
+unchanged, whose phase is zero: $\theta_{\text{QCD}} = 0$ exactly, as the point
+of zero transition cost.
 The resolution requires no new fields, no axion, and no fine-tuning.
 It is a structural consequence of the same $\mathbb{Z}_3$ geometry that
 generates three colour charges and three generations.
@@ -13586,62 +13606,65 @@ the $\mathbb{Z}_3$-eigenvalues of the charge operator, giving exact periodicity
 \]
 The $N=3$ fractional instanton structure directly encodes $\mathbb{Z}_3$:
 sectors differing by $\Delta Q = 1/3$ (i.e.\ $\Delta k = 1$) are
-$\mathbb{Z}_3$-equivalent under the holonomy of $L(3,1)$. The minima of $E(\theta)$ occur at
-\[ \theta_{\text{min}} \;\in\; \left\{0,\;\frac{2\pi}{3},\;\frac{4\pi}{3}\right\}.
+$\mathbb{Z}_3$-equivalent under the holonomy of $L(3,1)$. The values
+\[ \theta \;\in\; \left\{0,\;\frac{2\pi}{3},\;\frac{4\pi}{3}\right\}
 \]
-This is the correct derivation: the $\mathbb{Z}_3$ restriction on $\theta$ comes from
+are therefore not three distinct vacua but one point of the period, written in
+the three sector labels $\rho_0, \rho_1, \rho_2$. This is the correct derivation: the $\mathbb{Z}_3$ restriction on $\theta$ comes from
 $\pi_1(L(3,1)) = \mathbb{Z}_3$ forcing fractional topological charge in the
 colour gauge sector, not from any claim about $\pi_3$ of the gauge group. \medskip
-\textbf{Step 3: CP symmetry selects $\theta_{\text{QCD}} = 0$ uniquely.} The CP transformation acts on the $\theta$-vacuum as
-\[ \mathrm{CP}: \;\theta \;\longmapsto\; -\theta.
-\]
-A CP-invariant vacuum requires $\theta = -\theta \pmod{2\pi}$, i.e.\
-$\theta \in \{0, \pi\}$. \begin{notebox}
-\textbf{CP symmetry is structural, not empirical.}
-\badgeDemonstrated{} Step~3 uses the CP transformation $\theta \mapsto -\theta$ as an input.
-This may appear to borrow an empirical symmetry from QCD phenomenology.
-It does not. The $L(3,1)$ inevitability theorem (Step~4, \S\ref{thm:L31-inevitable})
-establishes that $L(3,1) \cong L(3,2)$ because $1 \equiv -2 \pmod{3}$.
-This homeomorphism is \emph{orientation-reversing}: it sends $q \mapsto -q$,
-changing the orientation of the lens space.
-An orientation-reversing self-homeomorphism of the spatial manifold
-is precisely the parity transformation $P$. In the $\mathbb{Z}_3$ sector language, complex conjugation
-$\omega \mapsto \bar\omega = \omega^2$ is the charge conjugation $C$. Therefore $CP = P \times C$ is a structural symmetry of $L(3,1)$:
-it is the composition of the amphichiral homeomorphism (parity)
-with $\mathbb{Z}_3$ complex conjugation (charge conjugation). \textit{Consequence.}
-The constraint $\theta \in \{0, \pi\}$ in Step~3 is not derived from
-``QCD is CP-symmetric'' (empirical) but from ``$L(3,1)$ is amphichiral''
-(topological, already demonstrated).
-The $\theta_{\text{QCD}} = 0$ derivation is fully topological.
-\end{notebox} Combining Steps 2 and 3:
-\begin{align*} \text{Step 2:} &\quad \theta_{\text{min}} \in \{0,\, 2\pi/3,\, 4\pi/3\} \\ \text{Step 3:} &\quad \theta \in \{0,\, \pi\}
-\end{align*}
-The intersection of these two sets is
-\[ \{0,\, 2\pi/3,\, 4\pi/3\} \;\cap\; \{0,\, \pi\} \;=\; \{0\}.
-\]
+\textbf{Step 3: The vacuum is the step-invariant sector, so $\theta_{\text{QCD}} = 0$.}
+What remains after Step~2 is not a choice among vacua but the residual phase
+within one period: the phase the $\mathbb{Z}_3$ step carries in the vacuum.
+``Vacuum'' is the reference from which transitions are counted --- the
+configuration the step leaves unchanged. In representation terms this is the
+trivial character $\rho_0$ of $\mathbb{Z}_3$; its phase per step is zero.
+A non-zero residual phase would be a phase acquired under the step, i.e.\ a
+transition being registered: a charged (excited) sector, not a vacuum.
+A ``vacuum with $\theta = 2\pi/3$'' is a contradiction in terms. \begin{notebox}
+\textbf{Distance is transition cost; $\theta = 0$ is the argmin.}
+\badgeDemonstrated{} The separation between two phases is the cost of the
+transition between them. $\theta = 0$ is the distance of the vacuum from itself:
+zero cost, the fixed point of the step --- the kernel identity
+$\mathrm{IsFixed} \leftrightarrow \mathrm{IsArgminZ}$ read in the vacuum
+coordinate. Nothing selects it; there is no list to select from.
+\textit{Independent corroboration.} The Vafa--Witten theorem (1984): in
+vector-like gauge theories, QCD among them, the vacuum energy satisfies
+$E(\theta) \geq E(0)$ --- the minimum of cost lies at $\theta = 0$.
+\textit{Label independence.} The $\mathbb{Z}_3$ inversion
+$\omega \mapsto \bar\omega$ --- a relabeling, realised on $L(3,1)$ by an
+orientation-preserving map --- exchanges the labels $2\pi/3 \leftrightarrow 4\pi/3$
+and fixes only $\theta = 0$: the vacuum phase is the only one whose meaning does
+not depend on naming.
+\textit{No mirror symmetry enters.} $L(3,1)$ is chiral. The route ``CP from a
+parity self-map, then $\{0, 2\pi/3, 4\pi/3\} \cap \{0, \pi\} = \{0\}$'' is not
+available: it reads the unoriented homeomorphism $L(3,1) \cong L(3,2)$ as an
+orientation-reversing self-map, and no such map exists.
+\end{notebox}
 Therefore $\theta_{\text{QCD}} = 0$ exactly. \medskip
 \textbf{Step 4: Why this is structural, not fine-tuned.} The result $\theta_{\text{QCD}} = 0$ does not arise from a cancellation
 between two large numbers, and it does not require a new dynamical field.
-It is a \emph{geometric fixed point}: $\theta = 0$ is the unique value
-simultaneously stable under the $\mathbb{Z}_3$ vacuum structure and invariant
-under CP. In the Peccei--Quinn (1977) mechanism, the axion field relaxes dynamically
+It is a \emph{geometric fixed point}: $\theta = 0$ is the phase of the
+step-invariant sector --- zero transition cost. In the Peccei--Quinn (1977) mechanism, the axion field relaxes dynamically
 to $\theta = 0$ by introducing a new global symmetry $U(1)_{\mathrm{PQ}}$
 and a new Nambu--Goldstone boson.
 That particle has not been detected after $47$ years of intensive search.
 In the present framework, the same value $\theta = 0$ is fixed by the
 pre-existing $\mathbb{Z}_3$ topology: no new symmetry, no new particle,
-no relaxation dynamics. \begin{notebox}
+no relaxation dynamics. Relaxation is needed only when $\theta$ is treated as a
+dial set from outside; here $\theta$ is the step's own phase and sits at the
+argmin by construction. \begin{notebox}
 \textbf{Relationship to the Peccei--Quinn mechanism.}
 The PQ mechanism and the $\mathbb{Z}_3$-geometric mechanism are not
 mutually exclusive: both predict $\theta = 0$.
 They differ in what requires explanation:
 \begin{itemize} 
 \item PQ asks: \textit{why does the axion field settle at $\theta = 0$?} --- answered by the potential minimum. 
-\item $\mathbb{Z}_3$ geometry asks: \textit{why is $\theta = 0$ the only topologically allowed CP-invariant value?} --- answered structurally.
+\item $\mathbb{Z}_3$ geometry asks: \textit{why would $\theta$ sit anywhere but the argmin?} --- it would not: $\theta$ is the phase of the step, not an externally set dial, and the step-invariant (vacuum) sector has phase zero.
 \end{itemize}
 If the axion is eventually detected, it would coexist with the geometric
 fixing: the axion would be a dynamical mode in a theory whose topology
-already selects $\theta = 0$.
+already fixes $\theta = 0$.
 If the axion is not detected (consistent with 47 years of null results),
 the geometric resolution stands without a dynamical partner.
 \end{notebox} \medskip
@@ -13672,7 +13695,7 @@ nEDM@PSI measures $|d_n| \neq 0$ at $10^{-26}$ level & $\theta \neq 0$ at measur
 \midrule
 Standard Model (no resolution) & $\theta$ free parameter & $|d_n|$ up to $10^{-16}$ e$\cdot$cm \\
 Peccei--Quinn + axion & Dynamical relaxation via $U(1)_{\text{PQ}}$ & $d_n \to 0$; requires undetected axion \\
-\textbf{This framework} & $\mathbb{Z}_3$ topology + CP $\Rightarrow$ $\theta = 0$ fixed & $d_n \approx 10^{-33}$ e$\cdot$cm; no new particle \\
+\textbf{This framework} & $\mathbb{Z}_3$ topology: vacuum = step-invariant sector $\Rightarrow$ $\theta = 0$ & $d_n \approx 10^{-33}$ e$\cdot$cm; no new particle \\
 \bottomrule
 \end{tabular}
 \end{center} \medskip
@@ -13685,7 +13708,7 @@ Peccei--Quinn + axion & Dynamical relaxation via $U(1)_{\text{PQ}}$ & $d_n \to 0
 $\mathbb{Z}_3 = Z(\mathrm{SU}(3))$ & Standard group theory & \badgeDem{} \\
 $\pi_1(L(3,1)) = \mathbb{Z}_3$ identifies sectors $|n\rangle \sim |n{+}3\rangle$ & Algebraic topology of lens space & \badgeDem{} \\
 Vacuum periodicity $\theta \sim \theta + 2\pi/3$ & From $\mathbb{Z}_3$-holonomy on $L(3,1)$ & \badgeStr{} \\
-CP condition selects $\theta = 0$ from $\{0, 2\pi/3, 4\pi/3\}$ & Intersection argument (Steps 2--3) & \badgeStr{} \\
+Vacuum = step-invariant sector $\Rightarrow \theta = 0$ & Definition of vacuum (trivial character); Vafa--Witten $E(\theta) \geq E(0)$ (Step~3) & \badgeDem{} \\
 $d_n \approx 10^{-33}$ e$\cdot$cm & $\theta = 0$ + weak corrections & \badgeStr{} \\
 Lattice QCD confirmation of $\theta$-periodicity on $L(3,1)$ & Numerical open task & \badgeCond{} \\
 \bottomrule
@@ -13720,8 +13743,8 @@ The fundamental group $\pi_1(L(3,1)) = \mathbb{Z}_3$ partitions the
 $L^2$-space of the manifold into three eigenspaces $H_0, H_1, H_2$ with
 eigenvalues $\{1, \omega, \omega^2\}$, $\omega = e^{2\pi i/3}$.
 This sector structure generates three particle generations (Chapter~\ref{ch:three-generations})
-and restricts the $\theta$-vacuum to three equivalent minima
-(Section~\ref{sec:strong-cp}).
+and makes $\theta$ periodic with period $2\pi/3$, the vacuum being the
+step-invariant sector (Section~\ref{sec:strong-cp}).
 The $\mathbb{Z}_3^{\mathrm{sector}}$ label is a generation index, not a
 conserved additive charge in the same sense as colour. \medskip
 \textbf{Arithmetic check: proton decay $p \to e^+ + \pi^0$.}
@@ -16666,34 +16689,32 @@ the process itself, expressed as $\mathbb{Z}_3$ holonomy when unfolded into time
 coordinates. \begin{notebox}[title={Dissolution}]
 ``What mechanism broke the symmetry?'' dissolves.
 There was no symmetric prior state to be broken.
-$\mathbb{Z}_3$ topology, when read as a time-asymmetric process (under $I_{\text{Null}}$),
-is inherently directional: the forward unfolding has more matter than the backward reading.
+The $\mathbb{Z}_3$ step is not its own inverse ($\sigma \neq \sigma^{-1}$): the
+closure runs one way, and its label-independent record is the chirality of
+$L(3,1)$, $\eta = -2/9 \neq 0$. Registration's one-sidedness ($\geq$, not $=$),
+the arrow of time ($I_{\text{Null}}$) and the excess of matter are this one
+direction read in three coordinates --- not three facts to be connected.
 The matter asymmetry is not a result of something that happened;
-it is what $L(3,1)$ \emph{is} when projected through an irreversible time coordinate.
+it is how the closure runs.
 \end{notebox}
 
 \begin{notebox}
-\textbf{Reconciliation with the CP structural symmetry of $L(3,1)$.}
-\badgeDemonstrated{} The $L(3,1)$ inevitability theorem (Step~4) proves $L(3,1) \cong L(3,2)$ via an
-orientation-reversing homeomorphism, establishing CP as a \emph{structural} symmetry
-of the spatial manifold (\S\ref{sec:strong-cp}).
-The automorphism $x \mapsto -x$ of $\mathbb{Z}_3$ (equivalently $x \mapsto 2x \pmod 3$)
-IS orientation-reversing: it maps the generator $\omega \mapsto \bar\omega = \omega^2$,
-corresponding exactly to the charge-conjugation $C$ that combines with $P$
-to give the CP symmetry used in the $\theta_{\text{QCD}} = 0$ derivation. This appears to contradict ``matter/antimatter asymmetry is structural.''
-It does not. The distinction is between two levels: \begin{itemize}[noitemsep, topsep=2pt] 
-\item \textbf{Static $L(3,1)$ (spatial manifold):} CP-symmetric --- amphichiral, $L(3,1) \cong L(3,2)$ (DEMONSTRATED). This is what makes $\theta_{\text{QCD}} = 0$. 
-
-\item \textbf{Dynamic $L(3,1) \times \mathbb{R}$ (spacetime):} $I_{\text{Null}}$ forces a preferred time direction. This breaks T (time-reversal). CPT is preserved (structural); CP is preserved (structural); but T is broken by $I_{\text{Null}}$ (irreversibility = arrow of time).
-\end{itemize} The matter/antimatter asymmetry is $I_{\text{Null}}$ expressed in particle-sector language:
-comparing matter ``now'' with antimatter ``in reversed time'' requires T-reversal,
-which $I_{\text{Null}}$ forbids.
-The question ``why more matter than antimatter?'' presupposes a T-symmetric comparison.
-That presupposition dissolves under $I_{\text{Null}}$. \textit{Consequence for $\theta_{\text{QCD}} = 0$:}
-CP symmetry of the static spatial manifold is unaffected by $I_{\text{Null}}$.
-The $\theta$-vacuum is a static configuration; its CP invariance is structural.
-The dynamic matter/antimatter ratio is a time-projection, not a static configuration.
-Both results are internally consistent.
+\textbf{No static/dynamic split is needed.}
+\badgeDemonstrated{} $L(3,1)$ is chiral (\S\ref{thm:L31-inevitable}, \textit{Orientation}):
+$L(3,1) \cong L(3,2)$ holds only for unoriented manifolds, and no
+orientation-reversing self-homeomorphism exists. There is therefore no
+``CP-symmetric static manifold'' on which a time direction would later impose an
+asymmetry. The $\mathbb{Z}_3$ inversion $x \mapsto -x$ (equivalently
+$x \mapsto 2x \pmod 3$, $\omega \mapsto \bar\omega$) is realised on $L(3,1)$ by an
+orientation-\emph{preserving} map --- complex conjugation of both coordinates of
+$S^3 \subset \mathbb{C}^2$, which on $\mathbb{R}^4$ is
+$\mathrm{diag}(1,-1,1,-1)$ with determinant $+1$. It is a relabeling of which
+sector is called matter, not a mirror. The relabeling is free; the
+one-sidedness is not. The spatial slice and the irreversible unfolding are one
+process in two coordinates: the asymmetry does not sit in either ``level''
+separately, because there are not two levels.
+\textit{Consequence for $\theta_{\text{QCD}} = 0$:} none --- that result uses no
+mirror symmetry (\S\ref{sec:strong-cp}, Step~3).
 \end{notebox}
 
 \begin{notebox}
@@ -16705,21 +16726,20 @@ automorphism $x \mapsto -x \pmod{3}$:}
 \[ \text{particle (sector } k) \;\xmapsto{\;C\;}\; \text{antiparticle (sector } {-k} \bmod 3).
 \]
 Equivalently: $\omega^k \mapsto \bar\omega^k = \omega^{2k}$.
-This is charge conjugation $C$ --- the same operation used in the $\theta_{\text{QCD}} = 0$
-derivation (\S\ref{sec:strong-cp}). \textit{Three consequences that follow directly:} \begin{enumerate}[noitemsep, topsep=2pt] 
+This is charge conjugation $C$ --- a relabeling, realised on $L(3,1)$ by an
+orientation-preserving map. \textit{Three consequences that follow directly:} \begin{enumerate}[noitemsep, topsep=2pt] 
 
 \item \textbf{Opposite charge, equal mass.} Electric charge is the $\mathbb{Z}_3$ eigenvalue. The inversion $\omega \mapsto \bar\omega$ reverses the eigenvalue (charge), but the mass depends on $|k|$ (the spectral magnitude of the winding), which is preserved. Particle and antiparticle have equal mass and opposite charge by structure, not by separate postulate. 
 
 \item \textbf{Annihilation = winding cancellation.} A particle (winding $k$) meeting its antiparticle (winding $-k$) produces total winding $k + (-k) = 0 \pmod{3}$ --- the vacuum sector. The energy of the winding is released into the gauge sector (photons, $k=0$). Annihilation is a transition to zero winding, not a destruction of anything. 
 
-\item \textbf{``Anti'' is a coordinate label, not an ontological category.} The manifold $L(3,1)$ is CP-symmetric (amphichiral). The assignment of $\omega$ to ``matter'' and $\bar\omega$ to ``antimatter'' is a convention --- a BPI coordinate choice. The manifold does not distinguish them. What distinguishes them in observation is $I_{\text{Null}}$: we read the $\mathbb{Z}_3$ unfolding in one time direction, which fixes the convention. In reversed time (forbidden by $I_{\text{Null}}$), matter and antimatter exchange labels.
+\item \textbf{``Anti'' is a coordinate label, not an ontological category.} The assignment of $\omega$ to ``matter'' and $\bar\omega$ to ``antimatter'' is a naming --- a BPI coordinate choice: the inversion is realised orientation-preservingly, so no label distinguishes the two. What is not a naming is that the $\mathbb{Z}_3$ step is not its own inverse: the closure runs one way, and which way is fixed by the closure itself, not by an observer. Its label-independent record is the chirality of $L(3,1)$.
 \end{enumerate} \textit{Summary.}
 Antimatter is matter under $\mathbb{Z}_3$ inversion.
-``Anti'' means $\omega \mapsto \bar\omega$.
-The asymmetry (more matter than antimatter) is not a property of the static manifold ---
-it is the result of reading a CP-symmetric manifold through an $I_{\text{Null}}$-fixed
-time direction.
-The manifold has no preferred sector; the observer does.
+``Anti'' means $\omega \mapsto \bar\omega$ --- a naming.
+The asymmetry (more matter than antimatter) is not added to a symmetric manifold
+by an observer: the $\mathbb{Z}_3$ step is not its own inverse, $L(3,1)$ is chiral,
+and the excess of matter is this one direction read in particle coordinates.
 \end{notebox} \bigskip % ----------------------------------------------------------
 \section*{2.\enspace The Fermi Paradox: Where Is Everybody?}
 % ---------------------------------------------------------- \textbf{Standard framing.}
