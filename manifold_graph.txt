@@ -688,7 +688,7 @@ This is the Inevitability Theorem: L(3,1) is the only 3-manifold satisfying all 
 THE MANIFOLD: L(3,1) = S³/ℤ₃
 
 π₁(L(3,1)) = H₁(L(3,1)) = ℤ₃
-L(3,1) ≅ L(3,2) (amphichiral — orientation-reversing self-homeomorphism = P)
+L(3,1) chiral: ≅ L(3,2) = −L(3,1) only unoriented; no orientation-reversing self-map (1 ≢ −1 mod 3 ⟺ ℤ₃ step ≠ its inverse; η ≠ 0)
 |H¹(L(3,1); ℤ₂)| = 1 (unique spin structure → η is unique)
 4D completion: M₄ = L(3,1) × S¹_β (spatial 3-manifold + thermal/time loop)
 
@@ -712,7 +712,7 @@ NUMERICAL PREDICTIONS (verified against PDG, zero free parameters after scale M)
 
 DEMONSTRATED:
 N_gen = 3 |π₁(L(3,1))| = 3 exact
-θ_QCD = 0 amphichirality + η exact (forced)
+θ̄ = 0 vacuum = zero of the count (forced)
 K_Koide = 2/3 Shore-Johnson + equipart. 6 sig. figs
 m_τ = 1776.97 MeV Koide + m_e + m_μ 0.86σ from PDG
 θ₁₃(PMNS): sin=0.14761 4/27 rad 0.37% from PDG
@@ -1298,7 +1298,7 @@ CLAIM: Spectral dimension $d_s = 2$ at $r \to 0$ (UV regime of $L(3,1)$). Bidire
 
 [N275] (CP Structure as ℤ₃ Coordinate Reflection)
 Status: DEMONSTRATED | A=3
-CLAIM: CP structure = $\mathbb{Z}_3$ coordinate reflection. Output of N313b. $\theta_{\rm QCD} = 0$ confirmation.
+CLAIM: CP structure = $\mathbb{Z}_3$ coordinate reflection: the inversion $\omega \mapsto \bar\omega$ is a relabeling, realised on $L(3,1)$ by an orientation-preserving map (conjugation of both coordinates of $S^3 \subset \mathbb{C}^2$) — not a mirror; $L(3,1)$ is chiral. It fixes only the trivial sector, so $\theta_{\rm QCD} = 0$ is the only label-independent vacuum phase. Output of N313b.
 
 
 [N276] (Antimatter as ℤ₃ Inversion x → −x)
@@ -2622,13 +2622,15 @@ NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED via N370: baryon number con
 
 [N175 / N176 / N177] (CKM Matrix and CP Violation)
 Status: DEMONSTRATED | A=4
-CLAIM: Structural Decomposition Lemma: the phase $\arg(b)$ decomposes exactly into the topological invariants $|\eta(L(3,1))| + 2\pi\cdot CS(m=2)$. The off-diagonal blocks $D_{kj}$ of the transition operator encode inter-generation mixing natively. Consequently, Kobayashi-Maskawa CP violation is not a free parameter of the Standard Model; it is a topological necessity forced by the $\mathbb{Z}_3$ manifold structure and the complex geometry of the $Z$-gradient field.
-NOT: the APS identification is a theorem — it is a normalisation convention $\cdot$ CP symmetry is a free choice $\cdot$ $L(3,1)$ was an assumed input [now DEMONSTRATED via N370].
+CLAIM: Structural Decomposition Lemma: the phase $\arg(b)$ decomposes exactly into the topological invariants $|\eta(L(3,1))| + 2\pi\cdot CS(m=2)$. Quark mass, weak crossing, CKM mixing, the CP phase and $\bar\theta$ are readings of one Yukawa vertex $\bar Q_L Y H q_R$ (coordinates: chirality, charge, generation, winding): mass = the vertex read against the vacuum (the mass term is itself the $L \leftrightarrow R$ transition); mixing $V = U_{u,L}^\dagger U_{d,L}$ = one doublet $Q_L$ read at two charges; direction $\det[Y_uY_u^\dagger, Y_dY_d^\dagger] \propto iJ$ (Jarlskog), T-odd by CPT, surviving only with three distinct masses on both sides. A circulant per charge sector carries no mixing: two polynomials in one step commute ($V = \mathbf{1}$). $\sigma \neq \sigma^{-1}$ is necessary for the phase, not sufficient; its value is fixed by $\eta$.
+$V \neq \mathbf{1}$, $J \neq 0$ are forced: $V = \mathbf{1}$ iff the crossing acts as $X \otimes \mathbf{1}$ on charge ⊗ generation, i.e. generation stands aside from the crossing — an independent piece, which does not exist (registration and registered are one process; $L(3,1)$ is the form of the limits of registration, incompleteness its condition). How it binds [STRONG]: $\Delta q = 1 = 3\cdot\tfrac13$ is a full $\mathbb{Z}_3$ loop — the label returns ($\sigma^3 = 1$), the loop phase does not ($\eta \neq 0$); mixing with direction is its trace. Anchors: CKM, PMNS $\neq \mathbf{1}$ (charged currents); neutral currents and photon ($\Delta q = 0$) generation-diagonal (GIM).
+REMAINING: the measured angles and $J$ are a computation, not a structural step.
+NOT: the APS identification is a theorem — it is a normalisation convention $\cdot$ CP symmetry is a free choice $\cdot$ mixing is carried natively by the off-diagonal blocks of one sector's circulant (two circulants in one step commute: $V = \mathbf{1}$) $\cdot$ Kobayashi–Maskawa makes CP violation necessary (it admits it; necessity is the absence of an independent piece) $\cdot$ charge and generation are independent factors $\mathrm{SU}(2)\otimes(\text{generation})$ whose binding must be proven $\cdot$ mass is a state that holds without transitioning $\cdot$ $L(3,1)$ was an assumed input [now DEMONSTRATED via N370].
 
 [N178] (Strong CP Problem)
 Status: DEMONSTRATED | A=3
-CLAIM: The Strong CP problem asks why $\theta_{QCD} < 10^{-10}$ when the QCD Lagrangian permits any value. The manifold framework provides a geometric resolution: the $\mathbb{Z}_3$ topology of $L(3,1)$ restricts the periodic vacuum to three equivalent minima. $L(3,1) \cong L(3,2)$ guarantees an orientation-reversing self-homeomorphism (parity $P$). Combined with $\mathbb{Z}_3$ complex conjugation (charge conjugation $C$), $CP$ is an exact structural symmetry of $L(3,1)$, forcing $\theta_{QCD} = 0$ purely topologically.
-NOT: CP symmetry is empirical — it is derived from $L(3,1)$ amphichirality $\cdot$ $L(3,1)$ was an assumed input [now DEMONSTRATED via N370].
+CLAIM: The Strong CP problem asks why $\theta_{QCD} < 10^{-10}$ when the QCD Lagrangian permits any value. The manifold framework provides a geometric resolution: the $\mathbb{Z}_3$ topology of $L(3,1)$ makes $\theta$ periodic with period $2\pi/3$, so $\{0, 2\pi/3, 4\pi/3\}$ is one point in three sector labels, not a list of vacua. The vacuum is the zero from which transition cost is counted (trivial character), not a loop that has come back: no transition returns without registering ($\sigma^3 = 1$ on labels, loop phase $\neq 0$) — so its phase is zero: zero transition cost (IsFixed = IsArgminZ). The physical angle is $\bar\theta = \theta_{QCD} + \arg\det(Y_uY_d)$; $\theta$ and $\arg\det$ are coordinates exchanged by chiral rotation (anomaly / index theorem), so $\bar\theta = 0$ with no separate argument for $\arg\det M$. Corroborated by Vafa–Witten, $E(\theta) \geq E(0)$. No mirror step: $L(3,1)$ is chiral.
+NOT: $\theta_{QCD} = 0$ is selected from three vacua — there is no list to select from $\cdot$ $\theta = 0$ rests on CP from amphichirality — $L(3,1)$ is chiral; $L(3,1) \cong L(3,2)$ holds only unoriented $\cdot$ $\theta$ is a dial set from outside that needs relaxation (axion) $\cdot$ $\arg\det M = 0$ needs its own proof $\cdot$ the vacuum is a configuration the step leaves unchanged $\cdot$ $L(3,1)$ was an assumed input [now DEMONSTRATED via N370].
 
 [N179 / N180 / N181] (Pauli Exclusion and Statistics)
 Status: DEMONSTRATED | A=4
@@ -3827,7 +3829,7 @@ All $p > 3$ odd: $3 \bmod p = 3 \neq 0$ \texttimes
 \item $Z_{\text{hidden}} > 0 \Rightarrow \pi_1(M) \neq 0$ [forced from BPI]
 \item Fermions require unique spin structure $\Rightarrow p$ odd [theorem: $|\mathrm{Hom}(\mathbb{Z}_p, \mathbb{Z}_2)| = 1 \Leftrightarrow p$ odd]
 \item $\tilde{M} = S^3$ unique [Poincaré--Perelman]
-\item $L(3,1) \cong L(3,2)$ [amphichirality, $\theta_{\rm QCD}=0$]
+\item $L(3,1) \cong L(3,2)$ as unoriented manifolds [$L(3,2) = -L(3,1)$; $L(3,1)$ itself is chiral, $\eta \neq 0$]
 \item $\rho_1^{\otimes 3} = \rho_0 \Leftrightarrow 3 \mid p$ [arithmetic]
 \item Only odd $p>1$ with $3\mid p$: $p = 3$ [QED]
 \end{enumerate}
@@ -3980,12 +3982,12 @@ REMAINING (sub-claims open): the phase $\delta_q = 126.37°$ is DEMONSTRATED (N3
 NOT: quark $D_F$ has the same structure as lepton $D_F$ (the quark sector has $K_q \neq 2/3$ due to $M_3(\mathbb{C})$ geometry, distinct from $\mathbb{H}$ lepton sector) · $\delta_q$ is a free parameter (it is derived via N357 from the same Bär + APS chain as the lepton phase).
 
 
-[N357] (Quark CKM Phase $\delta_q$ — DEMONSTRATED)
+[N357] (Quark Circulant Phase $\delta_q$ — DEMONSTRATED)
 Status: DEMONSTRATED | A=4
 CLAIM: $\delta_{\rm quark} = |\eta(\rho_1)| + 2\pi \cdot \mathrm{CS} = 1/9 + 2\pi/3 = 126.3662°$.
 Same Bär 1992 + APS §4 chain as lepton Step 5b (N354), applied to $\rho_1$ representation.
 DEMONSTRATED by the same proof as N354 Step 5b.
-NOT: $\delta_q = 126.37°$ is fitted to the CKM data (it is derived from $|\eta(\rho_1)| + 2\pi\cdot\mathrm{CS}$ via the same topological chain as N354) · the lepton and quark phases are the same (they differ structurally: lepton phase uses $\rho_2$, quark uses $\rho_1$).
+NOT: $\delta_q$ is the CKM CP phase (it is the down-type circulant phase, the mass reading of the Yukawa vertex; $\delta_{CKM} \approx 66°$ is the mixing reading) $\cdot$ $\delta_q = 126.37°$ is fitted to the quark masses (it is derived from $|\eta(\rho_1)| + 2\pi\cdot\mathrm{CS}$ via the same topological chain as N354) · the lepton and quark phases are the same (they differ structurally: lepton phase uses $\rho_2$, quark uses $\rho_1$).
 
 
 [N358 / N359] (Quark Mass Ratios — Partial Results)
