@@ -9414,9 +9414,12 @@ edges:
     label: CKM_CP_violation_grounds_in_L31_eta
     edge_status: D
     justification: |
-      CKM CP violation is structurally arg(b) = |η(L(3,1))| + 2π·CS(m=2).
-      The L(3,1) eta-invariant supplies the phase; without it, CP
-      angle is free parameter.
+      The CP phase is the direction of the one Yukawa transition;
+      its value is fixed by arg(b) = |η(L(3,1))| + 2π·CS(m=2)
+      (σ ≠ σ⁻¹ is necessary, η sets the value). The L(3,1)
+      eta-invariant supplies the phase; without it, the CP angle
+      is a free parameter. Forcing V ≠ 1, J ≠ 0 rests on the open
+      charge ⊗ generation non-factorisation step (N175 REMAINING).
     why_forced: |
       Free CP angle violates A_0's no-free-parameter structure;
       L(3,1)-derived angle respects it. Forced.
@@ -9429,7 +9432,8 @@ edges:
       Strong CP problem dissolves because L(3,1)'s Z_3 topology
       makes θ periodic with period 2π/3 (the three values are one
       point in three sector labels, not a list of vacua); the vacuum
-      is the Z_3-step-invariant sector, so θ_QCD = 0 is forced as
+      is the zero from which transition cost is counted (trivial
+      character), so θ̄ = θ_QCD + arg det(Y_u Y_d) = 0 is forced as
       zero transition cost. No parity step: L(3,1) is chiral. N370
       supplies the topology; N178 supplies the resolution.
     why_forced: |
@@ -12926,8 +12930,9 @@ edges:
     label: strong_CP_paired_with_CKM_CP
     edge_status: D
     justification: |
-      Strong CP problem and CKM CP violation are paired CP
-      phenomena both resolved through L(3,1) topology.
+      θ̄ and the CKM phase are two readings of one Yukawa vertex:
+      θ̄ = θ + arg det(Y_u Y_d) is its zero of the count, J ∝
+      det[Y_uY_u†, Y_dY_d†] its direction. Same Y's, one transition.
     why_forced: |
       CP-phenomena siblings forced.
 
@@ -13553,8 +13558,8 @@ edges:
     edge_status: D
     justification: |
       N275 (Z_3 inversion ω ↦ ω̄ is a relabeling, realised
-      orientation-preservingly on L(3,1)) and N178 (vacuum = Z_3-
-      step-invariant sector, θ_QCD = 0): the inversion swaps the
+      orientation-preservingly on L(3,1)) and N178 (vacuum = zero of
+      the count, trivial character, θ̄ = 0): the inversion swaps the
       labels 2π/3 ↔ 4π/3 and fixes only θ = 0, so the vacuum phase
       is the only label-independent one.
     why_forced: |

@@ -10677,8 +10677,8 @@ parameters: \begin{itemize}[noitemsep]
 \item \textbf{Three colours.} $\mathbb{Z}_3$ has three sectors; the colour index is the sector index. \hfill\badgeDem{} 
 \item \textbf{Fractional electric charges} ($+2/3$, $-1/3$) follow from the decomposition of $\eta(\rho_1) = 1/9$ across the charge lattice. \hfill\badgeDem{} 
 \item \textbf{Confinement.} $d_Z(\text{isolated quark}) = \infty$; only $\mathbb{Z}_3$-neutral composites have finite $d_Z$. Topological, not dynamical. \hfill\badgeDem{} 
-\item \textbf{CKM mixing.} $\delta_q = 126.37^\circ = |\eta(\rho_1)| + 2\pi\cdot \mathrm{CS}$, derived by the same Bär--APS chain as the leptonic phase. Measured: $126.31^\circ$ (deviation $0.06^\circ$). \hfill\badgeDem{} 
-\item \textbf{Circulant generation structure.} $D_F^{\rm quark} = \mathrm{circ}(a_q, b_q, b_q^*)$ --- $\mathbb{Z}_3$-equivariant by the same proof as the lepton sector. \hfill\badgeDem{}
+\item \textbf{Quark circulant phase.} $\delta_q = 126.37^\circ = |\eta(\rho_1)| + 2\pi\cdot \mathrm{CS}$, derived by the same Bär--APS chain as the leptonic phase. Down-type circulant phase from the measured masses: $126.31^\circ$ (deviation $0.06^\circ$). This is the mass reading of the Yukawa vertex, not the CKM CP phase ($\delta_{\text{CKM}} \approx 66^\circ$): a circulant within one charge sector carries no mixing (\S\ref{sec:strong-cp}, \textit{One vertex, five readings}). \hfill\badgeDem{} 
+\item \textbf{Circulant generation structure.} $D_F^{\rm quark} = \mathrm{circ}(a_q, b_q, b_q^*)$ within each charge sector --- $\mathbb{Z}_3$-equivariant by the same proof as the lepton sector. Two circulants in the same step commute, so mixing is not carried here: it is the one doublet $Q_L$ read at two charges. \hfill\badgeDem{}
 \end{itemize} The absolute mass scale $a_q$ --- how many GeV a $\rho_1$ transition costs at
 $\mu = M_Z$ --- is not a topological invariant. It depends on the single
 dimensionful parameter $r_L$ (the radius of $L(3,1)$), which is fixed by one
@@ -12878,8 +12878,10 @@ framework's scope declaration (Epistemic Status, Scope and Delegation). %\vspace
 \statusbadge{\badgeStrong{} (structural chain); \badgeConditional{} (numerical $\delta_{\text{CKM}}$)}
 %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt} The document already establishes $\delta \approx 132.7^\circ$ as a topological datum
 fixed by the unique spin structure of $L(3,1)$. The off-diagonal blocks $D_{kj}$
-($k \neq j$) of the $D_Z$ operator (\S\ref{sec:SM-algebra-derivation}, Step~5) encode
-inter-generation mixing. These blocks are complex matrices whose phases are phases of
+($k \neq j$) of the $D_Z$ operator (\S\ref{sec:SM-algebra-derivation}, Step~5) couple
+generations within one charge sector; a circulant per sector alone commutes across
+sectors and gives $V = \mathbf{1}$. Mixing is the one doublet $Q_L$ read at two charges
+(\S\ref{sec:strong-cp}, \textit{One vertex, five readings}). These blocks are complex matrices whose phases are phases of
 the Dirac operator on $L(3,1)$ --- they are projections of the same spin-structure datum
 that fixes $\delta_{\text{lepton}}$. \textbf{Kobayashi--Maskawa (1973; Nobel Prize 2008).}
 CP violation in the Standard Model requires a complex phase in the CKM mixing matrix.
@@ -12889,13 +12891,13 @@ The empirical CP-violating phase is $\delta_{\text{CKM}} \approx 69^\circ$. \tex
 \begin{enumerate} 
 \item $I_{\text{Sym}}$ (vertex-transitivity of the transition graph) $\Rightarrow$ $\mathbb{Z}_3$ is the minimal acting group (Lemma~5). 
 \item $\mathbb{Z}_3$ deck structure of $L(3,1)$ $\Rightarrow$ exactly three $\mathbb{Z}_3$-winding sectors $\Rightarrow$ exactly three generations. 
-\item Three generations $+$ Kobayashi--Maskawa $\Rightarrow$ CP violation is \textbf{structurally necessitated}: the CKM matrix acquires an irreducible complex phase. 
+\item Three generations $+$ Kobayashi--Maskawa $\Rightarrow$ a rephasing-invariant CP phase is \emph{admitted} (KM gives possibility, not necessity). Necessity comes from the single Yukawa vertex: if charge and generation are one $\mathbb{Z}_3$ cycle, the factorisation $\mathrm{SU}(2)\otimes(\text{generation})$ is absent and $V \neq \mathbf{1}$, $J \neq 0$ are forced (open step named in \S\ref{sec:strong-cp}). 
 \item The complex phase of $D_Z$ off-diagonal blocks is determined by the spin structure of $L(3,1)$ --- the same datum that fixes $\delta_{\text{lepton}}$. 
 \item Therefore: the spin structure phase $\delta$ determines \emph{both} $\delta_{\text{PMNS}}$ (lepton mixing) and $\delta_{\text{CKM}}$ (quark mixing) as sector projections of one topological object.
-\end{enumerate} Steps 1--3 are \badgeStrong{}: three generations is \badgeDemonstrated{}, and
-Kobayashi--Maskawa is an experimentally confirmed theorem. The structural consequence
-is immediate: \textbf{CP violation is not a free parameter of the Standard Model; it is
-a topological necessity of the $\mathbb{Z}_3$ manifold structure.} Steps 4--5 are \badgeConditional{}: they require the explicit spectral geometry
+\end{enumerate} Steps 1--2 are \badgeDemonstrated{}; step 3 is \badgeStrong{}: Kobayashi--Maskawa
+admits the phase, and its necessity rests on one named step --- the exhibition that
+charge and generation do not factorise. With that step: \textbf{CP violation is not a
+free parameter of the Standard Model; it is the direction of the one Yukawa transition.} Steps 4--5 are \badgeConditional{}: they require the explicit spectral geometry
 computation of the Dirac operator phases on $L(3,1)$ to yield $\delta_{\text{CKM}}$ and
 $\delta_{\text{PMNS}}$ as specific numbers. \textbf{Baryonic asymmetry.}
 The baryon asymmetry of the universe (matter $\gg$ antimatter) requires, by
@@ -12921,7 +12923,7 @@ by $CS(m{=}2) = \tfrac{1}{3} \neq 0 \in H^3(B\mathbb{Z}_3, U(1)) = \mathbb{Z}_3$
 independently of the CKM phase: \begin{enumerate}[noitemsep] 
 \item \textbf{Baryon number violation.} The SPT boundary theory produces a phase difference $e^{i2\pi/3}$ between $B=+1$ and $B=-1$ states. Baryon number is not absolutely conserved at the boundary; the violation amplitude is topologically fixed. 
 
-\item \textbf{CP violation.} Under CP: flat connection $m=2 \to m=-2 \equiv m=1$ (mod~3). Since $CS(m{=}2) = \tfrac{1}{3} \neq CS(m{=}1) = \tfrac{1}{12}$, the Chern--Simons invariant is CP-odd. The phase difference between matter and antimatter vacua is: \[ \Delta CS = CS(m{=}2) - CS(m{=}1) = \tfrac{1}{3} - \tfrac{1}{12} = \tfrac{1}{4}, \qquad 2\pi\cdot\Delta CS = 90°. \] This is a \emph{structural} CP violation from topology, independent of and additional to the CKM CP violation ($\delta_{CP} = 132.7°$). 
+\item \textbf{CP violation.} Under CP: flat connection $m=2 \to m=-2 \equiv m=1$ (mod~3). Since $CS(m{=}2) = \tfrac{1}{3} \neq CS(m{=}1) = \tfrac{1}{12}$, the Chern--Simons invariant is CP-odd. The phase difference between matter and antimatter vacua is: \[ \Delta CS = CS(m{=}2) - CS(m{=}1) = \tfrac{1}{3} - \tfrac{1}{12} = \tfrac{1}{4}, \qquad 2\pi\cdot\Delta CS = 90°. \] This is a \emph{structural} CP violation from topology, independent of and additional to the CKM CP violation ($\delta_{\text{CKM}} \approx 66^\circ$; $132.7^\circ$ is the lepton circulant phase). 
 
 \item \textbf{Departure from thermal equilibrium.} The CS barrier between $m=2$ (matter) and $m=1$ (antimatter) vacua provides an energy barrier at temperature $T < T_c \sim \Lambda_{\text{QCD}}$. Below $T_c$ the system is frozen in a $B \neq 0$ minimum; above $T_c$ thermal fluctuations restore $B \approx 0$. This is the standard sphaleron picture, now topologically motivated by the CS invariant.
 \end{enumerate} \textbf{Quantitative $\eta_B$.}
@@ -12939,7 +12941,7 @@ framework. The structural result --- all three conditions satisfied --- is
 \midrule
 3 generations $\Rightarrow$ CP violation possible & Kobayashi--Maskawa (1973) & \badgeStr{} \\
 3 generations from $\mathbb{Z}_3$ & Lemma 5 + Perelman & \badgeDem{} \\
-CP violation structurally necessitated & Chain steps 1--3 & \badgeStr{} \\
+CP violation structurally necessitated & One Yukawa vertex; open: charge $\otimes$ generation non-factorisation & \badgeStr{} \\
 $\delta$ fixes all CKM/PMNS phases & Single spin-structure datum & \badgeCond{} \\
 $\delta_{\text{CKM}} \approx 69^\circ$ from Dirac spectrum & Numerical computation open & \badgeCond{} \\
 \bottomrule
@@ -13519,12 +13521,12 @@ $\eta(L(3,1)) = -2/9 \neq 0$; \S\ref{thm:L31-inevitable}, \textit{Orientation}).
 A selection ``CP forces $\theta \in \{0,\pi\}$'' would therefore have no
 structural source. None is needed: the values $\{0,\, 2\pi/3,\, 4\pi/3\}$ are not
 three candidate vacua awaiting selection but one point of the $\mathbb{Z}_3$
-period written in the three sector labels, and the vacuum is, by definition,
-the sector the step leaves unchanged. The chain:
+period written in the three sector labels, and the vacuum is the zero from
+which the cost of transitions is counted (the trivial character). The chain:
 \begin{enumerate}[noitemsep, topsep=2pt]
 \item $\pi_1(L(3,1)) = \mathbb{Z}_3$ $\to$ topological charge in thirds (DEMONSTRATED).
 \item Sectors differing by $\Delta Q = 1/3$ are $\mathbb{Z}_3$-equivalent: $\theta \sim \theta + 2\pi/3$, so the three values are one point (Step~2).
-\item The vacuum is the reference from which transitions are counted --- the step-invariant (trivial) sector --- so its phase per step is zero: $\theta = 0$, the point of zero transition cost (Step~3).
+\item The vacuum is the zero from which the cost of transitions is counted --- the trivial character --- so its phase per step is zero: $\bar\theta = 0$, the point of zero transition cost (Step~3).
 \end{enumerate} \textit{The nEDM experimental confirmation (nEDM@PSI, $\sim$2027--2030) is a
 Type~1 numerical witness} --- an independent empirical projection of a topological
 necessity, not a prerequisite for the structural result.
@@ -13538,9 +13540,12 @@ QCD Lagrangian permits any value in $[0, 2\pi)$.
 The manifold framework provides a geometric resolution: the $\mathbb{Z}_3$
 topology of $L(3,1)$ makes $\theta$ periodic with period $2\pi/3$, so
 $\{0,\, 2\pi/3,\, 4\pi/3\}$ is one point written in three sector labels, not a
-list of vacua; the vacuum is the sector the $\mathbb{Z}_3$ step leaves
-unchanged, whose phase is zero: $\theta_{\text{QCD}} = 0$ exactly, as the point
-of zero transition cost.
+list of vacua; the vacuum is the zero from which transition cost is counted
+(the trivial character $\rho_0$), so its phase is zero: $\bar\theta = 0$
+exactly, as the point of zero transition cost. The physical angle is
+$\bar\theta = \theta_{\text{QCD}} + \arg\det(Y_uY_d)$; quark masses, weak
+crossing, CKM mixing, the CP phase and $\bar\theta$ are readings of one Yukawa
+vertex (Step~3, \textit{One vertex, five readings}).
 The resolution requires no new fields, no axion, and no fine-tuning.
 It is a structural consequence of the same $\mathbb{Z}_3$ geometry that
 generates three colour charges and three generations.
@@ -13613,12 +13618,16 @@ are therefore not three distinct vacua but one point of the period, written in
 the three sector labels $\rho_0, \rho_1, \rho_2$. This is the correct derivation: the $\mathbb{Z}_3$ restriction on $\theta$ comes from
 $\pi_1(L(3,1)) = \mathbb{Z}_3$ forcing fractional topological charge in the
 colour gauge sector, not from any claim about $\pi_3$ of the gauge group. \medskip
-\textbf{Step 3: The vacuum is the step-invariant sector, so $\theta_{\text{QCD}} = 0$.}
+\textbf{Step 3: The vacuum is the zero of the count, so $\bar\theta = 0$.}
 What remains after Step~2 is not a choice among vacua but the residual phase
 within one period: the phase the $\mathbb{Z}_3$ step carries in the vacuum.
-``Vacuum'' is the reference from which transitions are counted --- the
-configuration the step leaves unchanged. In representation terms this is the
-trivial character $\rho_0$ of $\mathbb{Z}_3$; its phase per step is zero.
+``Vacuum'' is the zero from which the cost of transitions is counted. It is
+not a loop that has come back unchanged: no transition returns without
+registering (Landauer) --- after three steps the label returns
+($\sigma^3 = 1$), the rephasing-invariant loop phase does not
+($\eta(L(3,1)) \neq 0$). The vacuum is not an event of return but the origin
+of the count. In representation terms this is the trivial character $\rho_0$
+of $\mathbb{Z}_3$; its phase per step is zero.
 A non-zero residual phase would be a phase acquired under the step, i.e.\ a
 transition being registered: a charged (excited) sector, not a vacuum.
 A ``vacuum with $\theta = 2\pi/3$'' is a contradiction in terms. \begin{notebox}
@@ -13641,11 +13650,64 @@ parity self-map, then $\{0, 2\pi/3, 4\pi/3\} \cap \{0, \pi\} = \{0\}$'' is not
 available: it reads the unoriented homeomorphism $L(3,1) \cong L(3,2)$ as an
 orientation-reversing self-map, and no such map exists.
 \end{notebox}
-Therefore $\theta_{\text{QCD}} = 0$ exactly. \medskip
+\begin{notebox}
+\textbf{One vertex, five readings.}
+\badgeDemonstrated{} \textit{The physical angle is $\bar\theta$.} The angle
+that enters observables is
+\[ \bar\theta \;=\; \theta_{\text{QCD}} + \arg\det(Y_u Y_d), \]
+with $Y_u, Y_d$ the quark Yukawa matrices. $\theta_{\text{QCD}}$ and
+$\arg\det(Y_uY_d)$ are two coordinates of one quantity: a chiral rotation of
+the quark fields moves phase from one to the other (the anomaly; equivalently
+the index theorem --- a unit of winding and a chirality flip are one
+transition counted twice). The vacuum argument above applies to $\bar\theta$:
+$\bar\theta = 0$. No separate argument that $\arg\det M = 0$ is needed.
+\smallskip
+
+\textit{One vertex.} The Yukawa vertex $\bar Q_L\, Y\, H\, q_R$ carries every
+quark CP datum; they are readings of this one transition in the coordinates of
+chirality, charge, generation and winding, not separate phenomena:
+\begin{enumerate}[noitemsep, topsep=2pt]
+\item \emph{Mass} --- the vertex read against the vacuum ($H \to v$). The mass
+term is itself the $L \leftrightarrow R$ transition; mass is not a state that
+holds without transitioning.
+\item \emph{Weak crossing} --- the same vertex in the charge coordinate: one
+doublet $Q_L$ enters both $Y_u$ and $Y_d$.
+\item \emph{Mixing} --- $V_{\text{CKM}} = U_{u,L}^\dagger U_{d,L}$: one $Q_L$
+read at two charges, not a bridge between two registrations. A circulant per
+charge sector cannot carry it: two polynomials in the same step commute,
+share the Fourier eigenbasis and give $V = \mathbf{1}$.
+\item \emph{Direction} --- $\det[Y_uY_u^\dagger,\, Y_dY_d^\dagger] \propto
+i\,J\,F_uF_d$ (Jarlskog 1985), $F_u = (m_t^2-m_c^2)(m_t^2-m_u^2)(m_c^2-m_u^2)$
+and $F_d$ likewise; CP-odd is T-odd by CPT. The direction survives only if all
+three masses differ on both sides of the crossing; a degeneracy on either side
+lets a rephasing absorb it.
+\item \emph{Zero of the count} --- $\bar\theta$, built from the same $Y$'s, is
+zero.
+\end{enumerate}
+\textit{Direction is necessary, its value is not set by $\sigma \neq \sigma^{-1}$
+alone.} For $p = 2$, $\sigma = \sigma^{-1}$ merges the coefficients $b, b^*$
+into $2\,\mathrm{Re}\,b$ and no phase survives; for $p = 3$ a phase is
+possible but not fixed by the step's orientation (real $b$ is admitted). Its
+value is fixed by $\eta$ through the $\arg(b)$ identification.
+\smallskip
+
+\textit{Named open step} (\badgeConditional{}). The standard description writes
+charge and generation as a tensor product, $\mathrm{SU}(2)\otimes(\text{generation})$
+--- independent factors --- and there $V = \mathbf{1}$, $J = 0$ are admitted.
+In the present structure the charges ($+2/3$, $-1/3$, from $\eta(\rho_1)$,
+\S\ref{sec:SM-algebra-derivation}) and the generations
+($\pi_1 = \mathbb{Z}_3$) are one $\mathbb{Z}_3$ cycle in two coordinates. If
+that identification is exhibited as the absence of the factorisation, then
+$V \neq \mathbf{1}$ and $J \neq 0$ are forced: a charge-changing registration
+that registered nothing in the generation coordinate of the same cycle would
+split one cycle into independent pieces. The exhibition is the open step;
+that the measured angles and $J$ then follow is a computation.
+\end{notebox}
+Therefore $\bar\theta = 0$ exactly. \medskip
 \textbf{Step 4: Why this is structural, not fine-tuned.} The result $\theta_{\text{QCD}} = 0$ does not arise from a cancellation
 between two large numbers, and it does not require a new dynamical field.
 It is a \emph{geometric fixed point}: $\theta = 0$ is the phase of the
-step-invariant sector --- zero transition cost. In the Peccei--Quinn (1977) mechanism, the axion field relaxes dynamically
+zero of the count --- zero transition cost. In the Peccei--Quinn (1977) mechanism, the axion field relaxes dynamically
 to $\theta = 0$ by introducing a new global symmetry $U(1)_{\mathrm{PQ}}$
 and a new Nambu--Goldstone boson.
 That particle has not been detected after $47$ years of intensive search.
@@ -13660,7 +13722,7 @@ mutually exclusive: both predict $\theta = 0$.
 They differ in what requires explanation:
 \begin{itemize} 
 \item PQ asks: \textit{why does the axion field settle at $\theta = 0$?} --- answered by the potential minimum. 
-\item $\mathbb{Z}_3$ geometry asks: \textit{why would $\theta$ sit anywhere but the argmin?} --- it would not: $\theta$ is the phase of the step, not an externally set dial, and the step-invariant (vacuum) sector has phase zero.
+\item $\mathbb{Z}_3$ geometry asks: \textit{why would $\theta$ sit anywhere but the argmin?} --- it would not: $\theta$ is the phase of the step, not an externally set dial, and the vacuum, the zero of the count, has phase zero.
 \end{itemize}
 If the axion is eventually detected, it would coexist with the geometric
 fixing: the axion would be a dynamical mode in a theory whose topology
@@ -13695,7 +13757,7 @@ nEDM@PSI measures $|d_n| \neq 0$ at $10^{-26}$ level & $\theta \neq 0$ at measur
 \midrule
 Standard Model (no resolution) & $\theta$ free parameter & $|d_n|$ up to $10^{-16}$ e$\cdot$cm \\
 Peccei--Quinn + axion & Dynamical relaxation via $U(1)_{\text{PQ}}$ & $d_n \to 0$; requires undetected axion \\
-\textbf{This framework} & $\mathbb{Z}_3$ topology: vacuum = step-invariant sector $\Rightarrow$ $\theta = 0$ & $d_n \approx 10^{-33}$ e$\cdot$cm; no new particle \\
+\textbf{This framework} & $\mathbb{Z}_3$ topology: vacuum = zero of the count $\Rightarrow$ $\bar\theta = 0$ & $d_n \approx 10^{-33}$ e$\cdot$cm; no new particle \\
 \bottomrule
 \end{tabular}
 \end{center} \medskip
@@ -13708,7 +13770,10 @@ Peccei--Quinn + axion & Dynamical relaxation via $U(1)_{\text{PQ}}$ & $d_n \to 0
 $\mathbb{Z}_3 = Z(\mathrm{SU}(3))$ & Standard group theory & \badgeDem{} \\
 $\pi_1(L(3,1)) = \mathbb{Z}_3$ identifies sectors $|n\rangle \sim |n{+}3\rangle$ & Algebraic topology of lens space & \badgeDem{} \\
 Vacuum periodicity $\theta \sim \theta + 2\pi/3$ & From $\mathbb{Z}_3$-holonomy on $L(3,1)$ & \badgeStr{} \\
-Vacuum = step-invariant sector $\Rightarrow \theta = 0$ & Definition of vacuum (trivial character); Vafa--Witten $E(\theta) \geq E(0)$ (Step~3) & \badgeDem{} \\
+Vacuum = zero of the count $\Rightarrow \bar\theta = 0$ & Definition of vacuum (trivial character); Vafa--Witten $E(\theta) \geq E(0)$ (Step~3) & \badgeDem{} \\
+$\theta$, $\arg\det(Y_uY_d)$ are coordinates of $\bar\theta$ & Chiral anomaly / index theorem & \badgeDem{} \\
+Mass, weak crossing, mixing, CP phase, $\bar\theta$: one Yukawa vertex & $\bar Q_L Y H q_R$; Jarlskog $\det[Y_uY_u^\dagger, Y_dY_d^\dagger]$ & \badgeDem{} \\
+$V \neq \mathbf{1}$, $J \neq 0$ forced & Open: charge $\otimes$ generation non-factorisation & \badgeCond{} \\
 $d_n \approx 10^{-33}$ e$\cdot$cm & $\theta = 0$ + weak corrections & \badgeStr{} \\
 Lattice QCD confirmation of $\theta$-periodicity on $L(3,1)$ & Numerical open task & \badgeCond{} \\
 \bottomrule
@@ -13744,7 +13809,7 @@ $L^2$-space of the manifold into three eigenspaces $H_0, H_1, H_2$ with
 eigenvalues $\{1, \omega, \omega^2\}$, $\omega = e^{2\pi i/3}$.
 This sector structure generates three particle generations (Chapter~\ref{ch:three-generations})
 and makes $\theta$ periodic with period $2\pi/3$, the vacuum being the
-step-invariant sector (Section~\ref{sec:strong-cp}).
+zero of the count, the trivial character (Section~\ref{sec:strong-cp}).
 The $\mathbb{Z}_3^{\mathrm{sector}}$ label is a generation index, not a
 conserved additive charge in the same sense as colour. \medskip
 \textbf{Arithmetic check: proton decay $p \to e^+ + \pi^0$.}
@@ -14056,7 +14121,7 @@ not the numerical value of $M_{\rm GUT}$ or the absolute scale of quark masses.
 The place to look is:
 \begin{itemize}[noitemsep] 
 \item Show $\mathbb{Z}_3$ does not force three generations $\Rightarrow$ $N_{\rm gen}=3$ \badgeRej{} 
-\item Show $\eta(\rho_1)$ does not give $\delta_q = 126.37^\circ$ $\Rightarrow$ CKM phase \badgeRej{} 
+\item Show $\eta(\rho_1)$ does not give $\delta_q = 126.37^\circ$ $\Rightarrow$ quark circulant phase \badgeRej{} 
 \item Show confinement is not $d_Z = \infty$ topologically $\Rightarrow$ baryon structure \badgeRej{} 
 \item Show $g^2 \neq 8/27$ follows from $L(3,1)$ $\Rightarrow$ gauge coupling \badgeRej{}
 \end{itemize}
