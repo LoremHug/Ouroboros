@@ -13332,8 +13332,9 @@ is a separate dimensional input.
 \textbf{NOT:} the gauge, CP, and mixing structures depend on $M_{\mathrm{GUT}}$
 --- they are already structurally fixed independently.
 \end{notebox} \begin{notebox}
-\textbf{SM generation structure and the fine-structure constant: Eddington counting.}
-\badgeConditional{} \begin{notebox}[title={Computation status: spectral action route to $\alpha$}]
+\textbf{SM generation structure and the fine-structure constant.}
+\badgeDemonstrated{} ($\alpha$ is not free: the coupling of the holonomy); the
+Eddington count $136+1$ is a numerical coincidence, not a derivation. \begin{notebox}[title={Computation status: spectral action route to $\alpha$}]
 \textbf{Key technical finding.}
 In Chamseddine--Connes--Marcolli (2007, eq.~4.4--4.9), $f_0$ is the value
 of the cutoff function at zero --- a \emph{free parameter}, not the residue
@@ -13367,21 +13368,58 @@ The unique SM gauge singlet $\nu_R$ ($Y{=}I{=}C{=}0$) is structural, not a free 
 The Dirac operator on $L(3,1)$ has \emph{no zero modes} (Boldt 2017, Thm.~1.1):
 $S^3$ Dirac eigenvalues $=\pm(n+\tfrac{3}{2})/R > 0$; quotienting to $L(3,1)=S^3/\mathbb{Z}_3$
 preserves this. The $+1$ above is $\nu_R$ from $\mathcal{A}_F$, not $\dim\ker D$. \medskip
-\textbf{Eddington counting.}
-Treating each of the 15 non-singlet states as an independent spin-$\tfrac{1}{2}$ mode
-gives maximum angular momentum $j_\mathrm{max} = \tfrac{15}{2}$, with total spin-state count:
-\[ \sum_{j=0}^{15/2}(2j+1) \;=\; \frac{16 \times 17}{2} \;=\; 136 \;=\; \binom{17}{2}
-\]
-Adding the $\nu_R$ singlet:
-\[ \alpha^{-1} \;\approx\; 136 + 1 \;=\; 137 \qquad \text{vs.\ measured } \alpha^{-1} = 137.036\ldots
-\]
-Deviation: $36\,\mathrm{ppm}$ (integer approximation, \emph{not} exact).
-The qubit assignment for the 15 non-singlets requires proof from $\mathcal{A}_F$
-representation theory; the original status was \badgeConditional{}.
-It remains \badgeConditional{}: the route through $q+d=6$ examined below does not
-supply an independent derivation (Step~3). \medskip
+\textbf{What $\alpha$ is in the transition.}
+On $L(3,1)$ flat $U(1)$ connections are $\mathrm{Hom}(\mathbb{Z}_3, U(1)) = \mathbb{Z}_3$,
+with holonomy $e^{2\pi i k/3}$ around the loop: charge is the step read as the phase
+it carries around the loop. Its fractional part is colour triality ($\pi_1$ acts on
+$H_F$ through triality, \S\ref{sec:SM-algebra-derivation}); the global form of the SM
+gauge group, $(\mathrm{SU}(3)\times\mathrm{SU}(2)\times U(1))/\mathbb{Z}_6$, records the
+same $\mathbb{Z}_3$. $\alpha = e^2/4\pi$ (in units $\hbar = c = 1$, a choice of
+coordinates) is the strength with which this phase couples --- the square of the
+holonomy coupling, as in the Aharonov--Bohm phase $e\oint A/\hbar$. It is dimensionless,
+so no choice of units removes it: it is a pure number of the structure, not a
+conversion rate between coordinates like $c$, $\hbar$, $k_B$. Three things are forced.
+\begin{enumerate}[noitemsep, topsep=2pt]
+\item $\alpha$ is not free: a free $\alpha$ needs a dial set from outside, or a space of
+possible worlds to draw from (\S\ref{sec:baryogenesis-dissolution}, fine-tuning).
+\item $\alpha$ is a pure number (dimensional analysis).
+\item $\alpha$ is a function of scale, not one number: $\alpha^{-1} = 137.036$ in the
+low-energy limit, $\approx 128.9$ at $M_Z$ (registered). Any computed value has to say
+at which scale it holds.
+\end{enumerate}
+\textit{Registered and computed are not two shores.} Registration and what is
+registered are one process, and reality is $L(3,1)$: the measured value is $L(3,1)$
+registering the coupling of its own holonomy, not an input carried in from outside. A
+computation, where one exists, is another reading of the same; agreement is one thing
+in two coordinates, and a missing computation is a description that has not yet
+exhibited its composition --- a named gap in the description, not a different kind of
+work across a gap. Two registrations show the fusion directly: the most precise
+$\alpha$ is obtained by inverting the five-loop QED series on the measured electron
+$a_e$ --- the ``measured'' value is already computed; and in the quantum Hall effect
+$\sigma_{xy} = \nu\, e^2/h$ with $\nu$ an integer Chern number, so $e^2/h$ appears as
+the unit of a topological invariant and $\alpha = \mu_0 c\, e^2/(2h)$ --- the charge
+reading and the topology are registered as one. \medskip
+\textbf{The Eddington count is not a reading of this.}
+The count treats the 15 non-singlets as independent spin-$\tfrac{1}{2}$ modes,
+takes $j_{\max} = \tfrac{15}{2}$, sums $\sum_{j=0}^{15/2}(2j+1) = 1+2+\dots+16 = 136$,
+and adds the $\nu_R$ singlet: $137$ (measured $137.036$, $36\,\mathrm{ppm}$). Four seams:
+\begin{enumerate}[noitemsep, topsep=2pt]
+\item \emph{Independent modes} --- the independent piece the structure does not have.
+\item \emph{A count of all modes of the manifold} --- requires a position outside it;
+any registering part has $Z_{\mathrm{hidden}} > 0$ ($K(\mathcal{O}) < K(\mathcal{F})$),
+so no total is available to compare against.
+\item \emph{The sum counts no system's states.} Fifteen (an odd number of) spin-$\tfrac{1}{2}$
+modes compose only to half-integer $j \in \{\tfrac12, \tfrac32, \dots, \tfrac{15}{2}\}$,
+with $\sum(2j+1) = 72$ and total dimension $2^{15}$; $136$ arises only by mixing integer and
+half-integer $j$ in one ladder.
+\item \emph{$+1$ adds a field ($\nu_R$) to a sum of multiplet dimensions} --- two categories
+in one count.
+\end{enumerate}
+$136+1 \approx 137$ is therefore a numerical coincidence, not a conditional result
+awaiting proof. The route through $q+d=6$ examined below does not change this (Step~3).
+\medskip
 \begin{notebox}[title={The scale $r_0$, registration, and the one three (why $q+d=6$ is not a derivation)}]
-\badgeStr{} (Steps~1--2); Step~3: route withdrawn, $137 = 136+1$ stays \badgeConditional{}. \medskip
+\badgeStr{} (Steps~1--2); Step~3: route withdrawn; $136+1$ is a numerical coincidence. \medskip
 \textbf{Step 1 --- Exact form of $Z_{\mathrm{struct}}$.} The correct non-relativistic structural impedance is $Z_{\mathrm{struct}}(r) = \hbar^2/(mr^2)$
 (quantum kinetic energy at scale $r$).
 At $r_0 = \sqrt{\hbar^2/mk_BT}$:
@@ -13448,18 +13486,17 @@ the $15$ fermions are $\Lambda^2(\mathbb{C}^3$ as $\mathbb{R}^6)$ is not exhibit
 one-dimensionality of time is a reading consistent with time as the direction of the
 step; the identification itself is a named open step.
 \end{notebox} \medskip
-\textbf{Two representations of one fact.}
-The impedance interpretation ($\alpha = Z_{\mathrm{EM}}/Z_{\mathrm{quantum}}$,
-vacuum friction of charge) and the combinatorial Eddington count ($136+1 = 137$
-accessible vacuum states of the manifold) are not independent observations ---
-they are two descriptions of the same structural quantity.
-$\alpha$ measures the ratio of available electromagnetic modes to total manifold
-modes; the Eddington count enumerates those modes directly from the $L(3,1)$
-state space via $\mathrm{SO}(6)\cong\mathrm{SU}(4)$.
-That both routes yield $\approx 137$ (one from dynamics, one from combinatorics)
-is the isomorphism, not the coincidence. \medskip
+\textbf{Not a ratio of mode counts.}
+$\alpha$ is not ``the ratio of available electromagnetic modes to total manifold
+modes'': a total is not available to any registering part, and a registered transition
+is not divisible into a registered and an unregistered fraction --- registration is the
+whole transition. The impedance phrasing ``$\alpha = Z_{\mathrm{EM}}/Z_{\mathrm{quantum}}$''
+is admissible only as the coupling of the holonomy read against the quantum of action,
+which in units $\hbar = c = 1$ is $e^2/4\pi$ itself. The agreement $136+1 \approx 137$ is
+not an isomorphism with this. \medskip
 \textbf{Wyler formula (independent).}
-Wyler (1969) derived $\alpha^{-1} = 137.0361$ (0.0001\% from CODATA) from the volumes of
+\textit{Seam to name:} Wyler's value matches the low-energy limit; the scale at which
+the volume formula holds is not stated by it. Wyler (1969) derived $\alpha^{-1} = 137.0361$ (0.0001\% from CODATA) from the volumes of
 the symmetric space $D_5 = \mathrm{SO}(2,4)/\mathrm{SO}(2){\times}\mathrm{SO}(4)$
 and $S^5 = \mathrm{SO}(6)/\mathrm{SO}(5)$.
 Key structural coincidence: $\dim(\mathrm{SO}(6)) = \binom{6}{2} = 15$ equals the SM
@@ -14043,7 +14080,7 @@ $\mathrm{SU}(2)$ gauge & $S^3 =$ Hopf total space & \badgeStr \\
 $\mathrm{SU}(3)$ gauge & $\mathbb{Z}_3 = \pi_1(L(3,1)) \to A_2 \to M_3(\mathbb{C})$ & \badgeStr \\
 $g^2_{\mathrm{GUT}} = 8/27$ & $(2/q)^q$, cube of specific volume & \badgeStr \\
 $\alpha = g^2/(4\pi)$ & $g^2/\mathrm{vol}(S^2)$, Gauss 3D & \badgeStr \\
-$1/\alpha_{\mathrm{em}} \approx 137$ & Wyler $\mathrm{vol}(D_5)$ (Eddington $136{+}1$: \badgeCond{}) & \badgeStr \\
+$1/\alpha_{\mathrm{em}} \approx 137$ & Wyler $\mathrm{vol}(D_5)$ (scale not stated; Eddington $136{+}1$: numerical coincidence) & \badgeStr \\
 $\theta_\nu$ (neutrino Koide) & $|\eta| + \pi/(4q) = 2/9 + \pi/12$ & \badgeStr \\
 Virtual particles & modes of $D$ with $|\lambda_n| < \Lambda$ & \badgeStr \\
 Renormalisation & removal of $a_0, a_2$ from heat kernel expansion & \badgeStr \\
