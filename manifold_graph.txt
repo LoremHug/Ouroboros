@@ -2319,7 +2319,7 @@ QUANTUM REGIME, CONTEXTUALITY AND PROBABILITY
 [N061 / N062]
 Status: DEMONSTRATED | A=3 
 CLAIM: The Born rule $P(i) = |\langle i | \psi \rangle|^2$ is not a postulate borrowed from QM. It is derived from the Observer Containment Lemma combined with the complex geometry of the $Z$-gradient field and Gleason’s uniqueness theorem. The density matrix $\rho = |\psi\rangle\langle\psi|$ is the minimal sufficient statistic for an observer with $Z_{hidden} > 0$ predicting transition outcomes — the natural object of an incomplete-access description.
-NOT: gravity is a force $\cdot$ time is fundamental $\cdot$ collapse is real.
+NOT: the Born rule is a postulate $\cdot$ the phase is a value hidden in a full manifold (it is the direction, registered only in label-independent combinations) $\cdot$ probability is ontic randomness $\cdot$ collapse is a physical event acting on a list of outcomes.
 
 [N063 / N064 / N065 / N066] (Kochen-Specker Theorem)
 Status: DEMONSTRATED | A=3
