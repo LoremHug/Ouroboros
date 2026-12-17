@@ -1892,8 +1892,8 @@ NOT: $Z$ is a field in space $\cdot$ $A_0$ is teleological $\cdot$ BPI is a cons
 
 [N006]
 Status: DEMONSTRATED | A=8 
-CLAIM: The Schrödinger equation is time-symmetric: $\psi(t)$ evolves equally forward and backward. Yet physical time has a definite direction. This is the arrow-of-time problem, standardly handled by appeal to the Second Law or the special low-entropy initial conditions of the universe.
-NOT: $Z$ is a field in space $\cdot$ $A_0$ is teleological $\cdot$ BPI is a conscious agent
+CLAIM: The Schrödinger equation is time-symmetric: $\psi(t)$ evolves equally forward and backward. Yet physical time has a definite direction. This is the arrow-of-time problem, standardly handled by appeal to the Second Law or the special low-entropy initial conditions of the universe. Resolution: the time-symmetry is invariance under complex conjugation, which on $L(3,1)$ is an orientation-preserving relabeling and cannot remove a direction. The direction is structural — $L(3,1)$ is chiral, the loop phase does not return ($\eta \neq 0$) — and the arrow is this non-return read as registration (Landauer: $Z_{hidden}$ non-decreasing). Arrow, CP direction and matter excess are one direction in three coordinates.
+NOT: $Z$ is a field in space $\cdot$ $A_0$ is teleological $\cdot$ BPI is a conscious agent $\cdot$ the manifold is time-symmetric and the arrow is only observer-level $\cdot$ a reversal could be applied from outside the manifold
 
 [N007 / N008] (Nodes consolidated — duplicate entries)
 Status: DEMONSTRATED | A=8 
@@ -2347,8 +2347,8 @@ NOT: gravity is a force $\cdot$ time is fundamental $\cdot$ collapse is real.
 
 [N074 / N075 / N076] (Initial Conditions)
 Status: DEMONSTRATED | A=3
-CLAIM: $Z_{hidden}(0)=0$ is a tautology: the integral of Landauer costs over prior transitions is zero when no prior transitions exist. A universe with $Z_{hidden}(0)>0$ requires debt from transitions before the first transition, which is a self-contradiction. Structurally, the underlying manifold $M = L(3,1) \times S^1_\beta$ is compact, carrying zero accumulated debt by definition. The Penrose fine-tuning puzzle dissolves. Global equilibrium now is not reached because it requires $\nabla Z = 0$.
-NOT: $Z_{hidden}(0)=0$ requires fine-tuning (it is forced by the compactness of $L(3,1)$ — compact manifolds carry zero accumulated debt by definition) $\cdot$ the low-entropy initial state requires separate explanation (it is a consequence of $Z_{hidden}(0) = 0$, not a new input).
+CLAIM: $Z_{hidden}(0)=0$ is a tautology: $t$ is the count of registrations, and $t = 0$ is the zero of that count — the origin from which debt is counted, like the vacuum phase, not an instant at which the manifold started. $Z_{hidden}(0)>0$ would be debt counted before counting began, a self-contradiction. The Penrose puzzle presupposes a beginning in an external time and a space of initial states to draw from; neither exists. Structurally, the underlying manifold $M = L(3,1) \times S^1_\beta$ is compact, carrying zero accumulated debt by definition. The Penrose fine-tuning puzzle dissolves. Global equilibrium now is not reached because it requires $\nabla Z = 0$.
+NOT: $Z_{hidden}(0)=0$ requires fine-tuning (it is forced by the compactness of $L(3,1)$ — compact manifolds carry zero accumulated debt by definition) $\cdot$ the low-entropy initial state requires separate explanation (it is a consequence of $Z_{hidden}(0) = 0$, not a new input) $\cdot$ $t = 0$ is an instant at which the manifold began $\cdot$ the ground state is a state in which nothing happens (it is the origin of the count).
 
 [N078 / N079 / N080] (Gravity as Thermodynamics)
 Status: DEMONSTRATED | A=4

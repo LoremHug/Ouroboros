@@ -1598,13 +1598,19 @@ the Landauer Identity --- no additional postulate is required. \begin{enumerate}
 \item Thermal debt is by definition \textit{irreversible}: reclaiming erased information requires at least the same thermal cost again, which generates additional debt. There is no net-zero information recovery. 
 \item Therefore $Z_{\text{hidden}}$ is monotonically non-decreasing along any physical trajectory: \[ \frac{d}{dt}Z_{\text{hidden}}(t) \;\geq\; 0. \] 
 \item ``Forward in time'' is, by definition, the direction of non-decreasing $Z_{\text{hidden}}$.
-\end{enumerate} The Schrödinger equation's time-symmetry is correct at the topology level (the manifold
-itself has no preferred direction). The arrow of time is a \textbf{description-level}
-phenomenon: it is the direction in which $Z_{\text{hidden}}$ accumulates, which is the
-direction in which an embedded observer ($\mathcal{O} \subsetneq \mathcal{F}$) loses
-access to the manifold's prior states. There is no time-reversal because
-$Z_{\text{hidden}}$ cannot decrease without external forcing --- and even with forcing,
-the source of that forcing adds its own debt elsewhere. \begin{notebox}
+\end{enumerate} The time-symmetry of the Schrödinger equation is invariance under an
+antiunitary map --- complex conjugation --- which on $L(3,1)$ is a relabeling realised
+orientation-preservingly ($g \mapsto g^{-1}$; \S\ref{thm:L31-inevitable},
+\textit{Orientation}). A relabeling cannot remove a direction. The direction is
+structural: $L(3,1)$ is chiral, the step is not its own inverse, and the loop phase does
+not return ($\eta(L(3,1)) \neq 0$). The arrow of time is this non-return read in the
+coordinate of registration: the direction in which $Z_{\text{hidden}}$ accumulates, in
+which an embedded observer ($\mathcal{O} \subsetneq \mathcal{F}$) cannot recover what was
+registered. It is not an observer-level effect laid over a direction-free manifold ---
+the observer's non-recovery and the manifold's chirality are one direction in two
+coordinates. There is no time-reversal: any process that would lower $Z_{\text{hidden}}$
+is itself a registration and adds its own debt; there is no position outside the
+manifold from which a reversal could be applied. \begin{notebox}
 \textbf{Connection to the Second Law.} Entropy increase $\equiv$ $Z_{\text{hidden}}$
 accumulation. The Second Law is not a separate empirical law; it is the Landauer
 Identity applied at thermodynamic scale. The arrow of time, the Second Law, and $A_0$
@@ -1623,9 +1629,10 @@ The arrow of time is a consequence of the Landauer identity --- not a separate p
 
 \textbf{NOT:} the arrow of time is postulated separately from the thermodynamic
 framework --- it is derived from $Z_{\text{hidden}}$ monotonicity (Landauer).\\
-\textbf{NOT:} the manifold has a preferred time direction --- the manifold is
-time-symmetric; the arrow is an observer-level phenomenon (same logic as
-matter--antimatter asymmetry, RP~16).
+\textbf{NOT:} the manifold is time-symmetric and the arrow is only an observer-level
+phenomenon --- $L(3,1)$ is chiral ($\eta \neq 0$); the arrow, the CP direction and the
+matter excess are one direction in three coordinates
+(\S\ref{sec:baryogenesis-dissolution}).
 \end{notebox}
 
 \begin{notebox}
@@ -2009,10 +2016,14 @@ The claim is minimality, not uniqueness of closed structure in general. \medskip
 \noindent\textbf{Status: \badgeDem{}.}
 \end{notebox} \begin{notebox}[title={\badgeDem{}: Time is 1D $= I_{\rm Null}$ in topological space}]
 \textbf{Claim.}
-$I_{\rm Null}$ in topological configuration space selects the minimal connected 1-manifold as the time axis:
-$\mathbb{R}^1$ (or $S^1$ for compact time).
-Higher-dimensional ``time'' manifolds introduce causal degeneracy --- multiple geodesics between events
-with equal action --- violating $I_{\rm Null}$.
+Time is the count of registrations, not an axis along which they are placed. Its
+configuration is one-dimensional: under $I_{\rm Null}$ the count is the minimal
+connected 1-manifold, ordered ($\mathbb{R}^1$ as the coordinate image). A closed time
+($S^1$) is excluded: it would be a loop that returns, and no registration returns
+(the loop phase does not close, $\eta(L(3,1)) \neq 0$); the compact factor
+$S^1_\beta$ of $M = L(3,1) \times S^1_\beta$ is the thermal (Euclidean) circle, not a
+closed real time. Higher-dimensional ``time'' introduces causal degeneracy --- multiple
+geodesics between events with equal action --- violating $I_{\rm Null}$.
 The 1D spectral dimension $d_s \to 1$ at $r\to\infty$ in the $A_0$ RG flow is the same
 constraint in dual language. \medskip
 \noindent\textbf{Distinction from spatial dimension.}
@@ -2020,7 +2031,7 @@ $d_s=2$ (spatial) requires $I_{\rm Bound}+I_{\rm Sym}+I_{\rm Null}$ jointly.
 Temporal dimensionality is the simpler sub-result: $I_{\rm Null}$ alone suffices. \medskip
 \noindent\textbf{NOT.}
 Does not prove $d_s=2$ from $I_{\rm Null}$ alone.
-Does not address whether $t$ is fundamental or emergent --- only that its configuration space is 1D. \medskip
+Does not treat $t$ as a container in which transitions occur --- $t$ is their count; only that its configuration is 1D and does not close. \medskip
 \medskip
 \noindent\textbf{Status: \badgeDem{}.}
 \end{notebox} \begin{notebox}[title={\badgeDem{}: G\"{o}del incompleteness $= K(O) < K(F)$}]
@@ -3278,8 +3289,8 @@ single process in $L(3,1)$, read by a BPI at three distinct scale regimes. \begi
 \textbf{Scale regime} & \textbf{What the BPI sees} & \textbf{Structural account} \\
 \midrule
 $r \ll r_0$ (sub-resolution) & ``Wave'' --- interference, superposition & The three $\mathbb{Z}_3$ winding sectors are not yet resolved. Phase differences among sectors survive in $Z_{\text{hidden}}$ and interfere in the manifold's internal topology. The observer receives no which-sector information. \\
-$r \approx r_0$ (at-boundary) & ``Measurement'' --- single outcome selected & The $S^3 \to \mathbb{Z}_2$ spontaneous symmetry reduction at the BPI boundary: the $A_0$ transaction commits to one sector, generating irreversible Landauer debt. This is not a physical collapse --- it is the manifold's internal process recording an irreversible local transition. \\
-$r \gg r_0$ (super-resolution) & ``Particle'' --- localised, definite properties & One $\mathbb{Z}_3$ sector is selected and registered as $Z_{\text{struct}}$ in the observer region. The other sectors are in $Z_{\text{hidden}}$. The particle appears point-like because only one winding sector is resolved. \\
+$r \approx r_0$ (at-boundary) & ``Measurement'' --- single outcome & Registration at the BPI boundary: the step is registered irreversibly, generating Landauer debt. No outcome is selected from a list; the registration is the step itself. This is not a physical collapse --- it is the manifold's internal process recording an irreversible local transition. \\
+$r \gg r_0$ (super-resolution) & ``Particle'' --- localised, definite properties & The registered step appears as $Z_{\text{struct}}$ in the observer region; what is not registered is $Z_{\text{hidden}}$. The sectors are not places the particle occupied before; the particle appears point-like because registration resolves one winding of the step. \\
 \bottomrule
 \end{tabular}
 \end{center} \medskip
@@ -3338,7 +3349,7 @@ Accelerating expansion & Cosmological constant $\Lambda > 0$ & Autocatalytic Lan
 \textbf{Dark energy} ($\Lambda$) & Unknown repulsive energy density & Cosmological Landauer floor: $\rho_\Lambda = S_\Lambda k_B T_\Lambda/V_\Lambda$ (exact identity, see \S below); numerical agreement $<2\%$ with Planck 2018 \\
 \textbf{Dark matter} & Unknown non-luminous mass & Non-uniform $Z_{\text{hidden}}$ density in information-intensive regions (galaxy formation, stellar evolution, nucleosynthesis) \\
 \textbf{Hubble tension} & Systematic discrepancy between early/late $H_0$ measurements & $\Lambda$ is not a true constant but slowly increasing with $\dot{Z}_{\text{hidden}}$ \\
-Thermal death & Maximum entropy endpoint & $Z_{\text{struct}} \to 0$, $Z_{\text{hidden}} \to \max$: manifold absorbing state (universal Silence/EOS) \\
+Thermal death & Maximum entropy endpoint & $Z_{\text{struct}} \to 0$, $Z_{\text{hidden}} \to \max$: limit of the count (universal Silence/EOS) --- not a final state reached and held, since holding is itself registration \\
 \bottomrule
 \end{tabular}
 \end{center} \subsection*{Why the Early Universe Decelerated} In the early universe, $Z_{\text{hidden, cosmic}}$ was negligible relative to
@@ -3464,7 +3475,7 @@ without any cosmological measurement as input. The numerical agreement
 independent verification. The coincidence problem --- why $\rho_\Lambda \sim
 \rho_{\text{matter}}$ today --- is addressed structurally: $H_\Lambda \sim
 1/t_{\text{now}}$ means the dark energy scale tracks the current epoch by
-construction of the holographic IR cutoff. \subsection*{Initial Conditions: Why the Manifold Started in a Low-Entropy State}
+construction of the holographic IR cutoff. \subsection*{Initial Conditions: The Zero of the Count, Not a Low-Entropy Start}
 \statusbadge{\badgeDemonstrated{}} A classical fine-tuning puzzle in cosmology: why did the universe begin in an
 extraordinarily low-entropy state? Penrose estimates the probability of this initial
 configuration at $1/10^{10^{123}}$ under the assumption that initial conditions are
@@ -3474,14 +3485,18 @@ itself as a category error. \textit{$Z_{\text{hidden}}$ is accumulated thermal d
 integral of Landauer costs over all prior transitions:
 \[ Z_{\text{hidden}}(t) \;=\; \int_0^{t} \dot{N}_{\text{erase}}(t')\cdot k_BT(t')\ln 2\;dt'.
 \]
-At $t = 0$ there are no prior transitions. The integral is zero:
+Here $t$ is not an external clock along which the manifold runs: it is the count of
+registrations itself, and $t = 0$ is the zero of that count --- the origin from which
+debt is counted, not an instant at which the manifold started. The integral over an
+empty count is zero:
 \[ Z_{\text{hidden}}(0) \;=\; 0.
 \]
-This is not a special initial condition. It is a \textbf{tautology}: before the first
-transition, no debt has accumulated. A universe with $Z_{\text{hidden}}(0) > 0$ would
-require debt from transitions that occurred before the first transition --- a
-self-contradiction. The initial low-entropy state is the only logically coherent
-starting configuration. \begin{notebox}
+This is not a special initial condition. It is a \textbf{tautology}, in the same way
+that the vacuum phase is zero (\S\ref{sec:strong-cp}): the origin of a count carries no
+count. $Z_{\text{hidden}}(0) > 0$ would be debt counted before counting began --- a
+self-contradiction. The cosmological puzzle presupposes two outside positions --- a
+beginning as an event in an external time, and a space of possible initial states
+from which this one was drawn; neither exists. \begin{notebox}
 \textbf{Structural grounding: compactness of $M$ and the Dirac ground state.}
 \badgeDemonstrated{} The tautology argument is logically complete, but there is a deeper structural
 reason why $Z_{\text{hidden}}(0) = 0$ is the \emph{only} admissible initial state,
@@ -3493,8 +3508,9 @@ these eigenstates. The thermal impedance
 \[ Z_{\text{hidden}}(t) = \int_0^t \dot{N}_{\text{erase}}(t')\,k_B T(t')\ln 2\;dt'
 \]
 measures \emph{accumulated} Landauer debt relative to this ground state.
-By definition, $|\psi_0\rangle$ carries zero accumulated debt:
-no transitions have occurred \emph{from} the ground state.
+By definition, $|\psi_0\rangle$ carries zero accumulated debt: it is the origin
+from which debt is counted --- not a state in which nothing happens, since no
+transition returns without registering.
 Hence $Z_{\text{hidden}}(|\psi_0\rangle) = 0$ identically. In contrast, on a \emph{non-compact} manifold the spectrum of $\slashed{D}$ is
 continuous and no preferred ground state exists; an initial condition $Z_{\text{hidden}}(0) = 0$
 would then be an unexplained fine-tuning. Compactness of $L(3,1) \times S^1_\beta$
@@ -3509,7 +3525,7 @@ accumulated debt by construction. Both yield the same conclusion.
 \textbf{Why the section badge is \badgeDemonstrated{}, not \badgeStrong{}.} The two arguments have different logical character and different dependencies,
 but both terminate at \badgeDemonstrated{}: \begin{enumerate} 
 
-\item \textbf{Tautology (unconditional, \badgeDemonstrated{}).} $Z_{\text{hidden}}(t) \equiv \int_0^t (\cdots)\,dt'$ by definition. At $t=0$ the domain of integration is empty; the integral is zero. This requires no identification step, no physical assumption, no property of $M$. It is true in any framework that defines $Z_{\text{hidden}}$ as an accumulated quantity starting from $t=0$. 
+\item \textbf{Tautology (unconditional, \badgeDemonstrated{}).} $Z_{\text{hidden}}(t) \equiv \int_0^t (\cdots)\,dt'$ by definition. At $t=0$ the domain of integration is empty; the integral is zero. This requires no identification step, no physical assumption, no property of $M$. It is true in any framework that defines $Z_{\text{hidden}}$ as an accumulated quantity counted from the zero of the count. 
 
 \item \textbf{Structural grounding (\badgeDemonstrated{} conditional on $M = L(3,1) \times S^1_\beta$).} Compactness of $M$ gives a discrete Dirac spectrum with a unique ground state $|\psi_0\rangle$. Zero accumulated debt is the definition of the ground state. The identification $M = L(3,1) \times S^1_\beta$ is itself \badgeDemonstrated{} (the geometric inevitability theorem). The chain is closed.
 \end{enumerate} Same logical pattern as the Koide, Born rule, complex Hilbert space, and equivalence
@@ -3522,8 +3538,9 @@ The badge tracks the mathematical claim. \textbf{NOT:} $Z_{\text{hidden}}(0) = 0
 initial conditions --- it is the tautological value of an empty integral.\\
 \textbf{NOT:} the low-entropy initial state is fine-tuned or anthropically
 selected --- the question is a category error; $Z_{\text{hidden}}(0) > 0$
-is not improbable but self-contradictory (it requires debt from transitions
-before the first transition).
+is not improbable but self-contradictory (debt counted before counting began).\\
+\textbf{NOT:} $t = 0$ is an instant in an external time at which the manifold began ---
+it is the zero of the count of registrations.
 \end{notebox} \textit{Connection to $G(0)$.} From the structural relation $G(t) \propto
 1/Z_{\text{hidden}}(t)$ (derived in the section on gravitational constant):
 \[ Z_{\text{hidden}}(0) \to 0 \quad\Longrightarrow\quad G(0) \to \infty.
@@ -5861,7 +5878,7 @@ step remains.
 \midrule
 $r \ll r_0$ & $\approx 2$ & Quantum (coherent) & $\mathbb{Z}_3$ sectors superposed; $e^{iS/\hbar}$ path-integral weights; uncertainty at minimum. \\
 $r \approx r_0$ & $= 3$ & Critical ($L(3,1)$ scale) & Full $\mathbb{Z}_3$ structure of $L(3,1)$ resolved; three sectors distinct but coupled. \\
-$r \gg r_0$ & $\approx 4$ & Classical & One $\mathbb{Z}_3$ sector selected; $e^{-S_E/\hbar}$ Boltzmann weights; definite trajectories. \\
+$r \gg r_0$ & $\approx 4$ & Classical & Steps registered; $e^{-S_E/\hbar}$ Boltzmann weights; definite trajectories. \\
 \bottomrule
 \end{tabular}
 \end{center} \begin{notebox}[title={Synthesis: wave, particle, and measurement are one process}]
@@ -5873,8 +5890,8 @@ It is a process in $L(3,1)$ that a BPI reads differently at different scales. \b
 \textbf{What we call it} & \textbf{Scale} & \textbf{What is actually happening} \\
 \midrule
 Wave & $r \ll r_0$ & Three $\mathbb{Z}_3$ sectors undistinguished; BPI cannot resolve individual sector \\
-Measurement & $r = r_0$ & $S_3 \to \mathbb{Z}_2$ spontaneous symmetry breaking; $Z_{\mathrm{hidden}}$ separates \\
-Particle & $r \gg r_0$ & One sector selected; definite trajectory in 4D classical coordinates \\
+Measurement & $r = r_0$ & Registration: $Z_{\mathrm{hidden}}$ distinct (the $S_3 \to \mathbb{Z}_2$ form; no prior symmetric state) \\
+Particle & $r \gg r_0$ & Registered steps; definite trajectory in 4D classical coordinates \\
 \bottomrule
 \end{tabular}
 \end{center} \medskip
@@ -5894,15 +5911,15 @@ One thing described in many languages.
 \end{notebox} \medskip
 \textbf{Four standard QM ``mysteries'' resolved geometrically.} \medskip
 \textit{1.\ Wavefunction collapse.}
-The BPI is at scale $r \sim r_0$; three $\mathbb{Z}_3$ sectors
-$H^{(0)}, H^{(1)}, H^{(2)}$ of $L^2(L(3,1))$ are simultaneously accessible.
+The BPI is at scale $r \sim r_0$; below registration the three $\mathbb{Z}_3$
+characters $H^{(0)}, H^{(1)}, H^{(2)}$ of $L^2(L(3,1))$ are not distinguished --- they
+are not three places the system occupies at once, but the unregistered step.
 Measurement couples the observed system to an environment at $r_{\text{env}} \gg r_0$.
-The coupling forces the effective resolution to $r > r_0$; as $d_s \to 4$,
-the three sectors decouple and exactly one becomes the outcome.
-This is a scale crossing, not a physical collapse.
-The ``collapse'' question ``which sector is selected and when'' is the question
-``at what $r$ does the environment crossing occur'' --- an open numerical task,
-not a conceptual mystery. \medskip
+The coupling forces the effective resolution to $r > r_0$; as $d_s \to 4$ the step is
+registered and appears as one outcome. This is a scale crossing, not a physical
+collapse and not a selection from a list. The question ``which sector is selected and
+when'' is malformed (there is no list); its structural form is ``at what $r$ does the
+environment crossing occur'' --- an open numerical task, not a conceptual mystery. \medskip
 \textit{2.\ Decoherence.}
 Decoherence is the process by which environmental coupling drives
 $r_{\text{effective}} \to r_{\text{env}} \gg r_0$.
@@ -9583,15 +9600,18 @@ At $T = T_c$: the three states coexist with equal weight --- exact $\mathbb{Z}_3
 The three Potts states $\{0, 1, 2\}$ correspond to the three sectors
 $H^{(0)}, H^{(1)}, H^{(2)}$ of $L^2(L(3,1))$.
 The critical point of the Potts model corresponds to $d_s = 3$ (the $L(3,1)$ scale):
-the system is simultaneously in three states, exactly as the BPI at $r = r_0$
-is simultaneously in all three winding sectors. \medskip
+the three states coexist with equal weight. The correspondence to $r = r_0$ is a
+structural parallel (Class~B), not an identity: at $r_0$ the three sectors are not
+three states the BPI occupies at once but the characters of one step, read before
+registration. \medskip
 \textit{Hydrodynamic transition (circular Couette / pipe flow).}
 In rotating pipe flow near the critical Reynolds number $Re_c \approx 2300$,
 the first unstable non-axisymmetric modes have azimuthal wavenumber $m = 3$
 in certain geometric configurations.
 Before the transition: laminar, $\mathbb{Z}_3$-symmetric.
-At the transition: superposition of all three azimuthal sectors (classical
-analogue of the quantum superposition at $r = r_0$).
+At the transition: all three azimuthal modes present (a Class~B parallel to
+$r = r_0$; the ``before/after'' here is a laboratory sequence in a fluid, not a
+symmetric prior state of the manifold).
 After the transition: symmetry broken, turbulent.
 The laminar-to-turbulent transition is an $A_0$ scale crossing:
 $r < r_c$ (turbulent, $d_s < 3$) $\leftrightarrow$ $r > r_c$ (laminar, $d_s > 3$). \medskip
@@ -11808,8 +11828,10 @@ The three sectors have \emph{identical gauge quantum numbers}
 (Lemma~7: $\mathbb{Z}_3 \leq Z(\mathrm{SU}(3))$ acts trivially on the adjoint),
 which is why three generations exist and are gauge-copies of each other. The sector masses $m_0 \ll m_1 \ll m_2$ are \emph{different} because they
 are eigenvalues of the Dirac operator $D_F$ in each sector.
-$D_F$ is not $\mathbb{Z}_3$-invariant: it encodes the phase $\delta_{L(3,1)}$
-of the $L(3,1)$ spin structure, which breaks $\mathbb{Z}_3$ spontaneously.
+$D_F$ is not a scalar on the sectors: it carries the phase $\delta_{L(3,1)}$ of the
+step itself (spin structure of $L(3,1)$). The masses differ because this one phase is
+read in the three characters of the step --- not because a prior $\mathbb{Z}_3$-symmetric
+state is broken; there is no such prior state.
 The Koide parameterisation $\sqrt{m_k} = A(1 + \sqrt{2}\cos(\delta + 2\pi k/3))$
 makes this explicit: the $\mathbb{Z}_3$ rotation by $2\pi/3$ shifts the phase
 but does not preserve individual mass values. In summary: \textbf{$\mathbb{Z}_3$ acts on sector labels and winding numbers;
@@ -13355,19 +13377,25 @@ The three definitions of $r_0$ (spectral, statistical, impedance) are one condit
 in three coordinate systems. \medskip
 \textbf{Step 2 --- Variational structure and Observer Containment.} The functional $F(Z_s, Z_t, Z_h) = (Z_s{-}Z_t)^2 + (Z_t{-}Z_h)^2 + (Z_h{-}Z_s)^2$
 is $S_3$-symmetric (invariant under all permutations of the three impedance components).
-Its global minimum is $Z_s = Z_t = Z_h$. But the Observer Containment Lemma (\badgeDemonstrated{}, Section~\ref{sec:reduction3})
-makes $Z_{\mathrm{hidden}}$ ontologically special: it is the unique component that the
-BPI cannot access about itself --- not by choice but by structure
-($K(\mathcal{O}) < K(\mathcal{F})$ forbids complete self-measurement).
-The Lagrangian is symmetric; the initial conditions are not. Result: at $r_0$ the variational minimum is \emph{partial} ---
-$Z_{\mathrm{struct}} = Z_{\mathrm{therm}}$ (residual $\mathbb{Z}_2$ exchange symmetry),
-while $Z_{\mathrm{hidden}}$ separates.
-This is $S_3 \to \mathbb{Z}_2$ spontaneous symmetry breaking. \medskip
+Its formal minimum is $Z_s = Z_t = Z_h$. That point is not a state the structure
+occupies and then leaves: equal access to all three components would be complete
+self-measurement, which $K(\mathcal{O}) < K(\mathcal{F})$ excludes (Observer Containment
+Lemma, \badgeDemonstrated{}, Section~\ref{sec:reduction3}) --- complete information,
+with nothing to register (as on the cover $S^3$, $\eta = 0$). $Z_{\mathrm{hidden}}$ is
+the aperture of registration itself, not a component split off from a symmetric
+prior state and not an asymmetry of initial conditions. Registration takes place
+only with $Z_{\mathrm{hidden}}$ distinct: at $r_0$ the minimum is \emph{partial} ---
+$Z_{\mathrm{struct}} = Z_{\mathrm{therm}}$ (residual $\mathbb{Z}_2$ exchange),
+$Z_{\mathrm{hidden}}$ distinct. In the standard vocabulary this reads as
+$S_3 \to \mathbb{Z}_2$ breaking; structurally there is no symmetric state before it
+and no breaking event --- $S_3 \to \mathbb{Z}_2$ is the form of registration. \medskip
 \textit{Note on measurement.}
 The standard ``collapse'' problem asks: how does superposition become a definite outcome?
-Here it is the $S_3 \to \mathbb{Z}_2$ breaking of $F$ with $Z_{\mathrm{hidden}}$ as the
-separating sector.
-Collapse is not a mystery --- it is this symmetry event. \medskip
+``Superposition'' is the not-yet-registered (incompleteness); ``outcome'' is the
+registration itself, the irreversible step. There is no list of outcomes from which one
+is selected and no instant at which a selection is made: what registers is the step,
+which is unique (IsStep $=$ IsArgminZ). Collapse is not a mystery because it is not an
+event acting on a set of possibilities. \medskip
 \textbf{Step 3 --- Why $q+d=6$ after separation.} After the breaking, $Z_{\mathrm{hidden}}$ is parametrised by the independent axes available
 to the BPI at $r_0$.
 Two families of axes are simultaneously activated at $r_0$: \begin{itemize}[noitemsep, topsep=2pt] 

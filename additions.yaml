@@ -10142,8 +10142,9 @@ edges:
     label: initial_Z_hidden_zero_via_observer_containment
     edge_status: D
     justification: |
-      Z_hidden(0) = 0 because Z_hidden is integral of Landauer costs
-      over prior transitions; with no prior, integral is zero.
+      Z_hidden(0) = 0 because Z_hidden is counted from the zero of the
+      count of registrations; the origin of a count carries no count
+      (not an instant at which the manifold began).
       N112's containment definition makes the tautology rigorous.
     why_forced: |
       Without N112's structural form, the tautology is verbal; with
