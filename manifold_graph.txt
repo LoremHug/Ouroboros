@@ -2468,7 +2468,7 @@ TOPOLOGY
 [N112] (Observer Containment Lemma — Full Statement)
 Status: DEMONSTRATED | A=5
 CLAIM: Registration excludes completeness. A step that moves (an endomap with no fixed point) and completeness (a point-surjective self-encoding) exclude each other — Lawvere's fixed-point theorem read without an outside position (kernel: self_encoding_bounded with the oriented Z_3 step, which moves every label). Registration is the step that moves; therefore completeness does not exist — not inaccessible, not unreached, held nowhere. $K(\mathcal{O}) < K(\mathcal{F})$ is shorthand for this, not a comparison of two magnitudes: there is no observer inside a whole and no whole. The same input (motion) gives Landauer's many-to-one: no self-cover and no return are one fact read as description and as cost. $Z_{hidden} > 0$ is the non-return of registration (paid debt), not concealed content. Consequences:
-(1) Born rule: the label-independent reading of the unregistered step (N057, N061);
+(1) Born rule: the label-free content of the step written in a basis (N057, N061);
 (2) $\mathbb{Z}_3$ eigenspaces: at sub-$r_0$ scale, Z_3 action forces complex phases (N094);
 (3) Quantum formalism: Hilbert space + Born rule are forced by $Z_{hidden} > 0$ (N321).
 NOT: $Z_{hidden} = 0$ is possible with better instruments · this is a subjective limitation · an observer is a sub-system with fewer degrees of freedom than a full manifold whose state it cannot store (container; completeness does not exist) · $K(\mathcal{F})$ is a value held by the manifold.

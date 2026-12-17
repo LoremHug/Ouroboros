@@ -992,7 +992,7 @@ optimal compression for scale-invariant stimuli (\S\ref{sec:weber-fechner}).
 \textbf{Resolution-dependent description of transition $a$:}
 \begin{itemize} 
 \item Where $Z_{\text{hidden}}(a) \approx 0$: the transition is \textbf{deterministic} at resolution $r$ --- the registration closes at this scale. \textit{This is the domain of classical mechanics.} 
-\item Where $Z_{\text{hidden}}(a) \gg 0$: the transition appears \textbf{probabilistic} at resolution $r$ --- its direction has not registered at this scale and registers only in label-independent combinations (Born). Nothing lies outside a description; the step has not closed. \textit{This is the domain of quantum mechanics.}
+\item Where $Z_{\text{hidden}}(a) \gg 0$: the transition appears \textbf{probabilistic} at resolution $r$ --- written in a basis, the step carries labels, and what registers is its label-independent content (Born). Probability is not missing registration; it is the label-free content of a labelled description. \textit{This is the domain of quantum mechanics.}
 \end{itemize} 
 
 The transition between the two regimes is \textbf{decoherence}: the physical process by which environment-induced coupling distributes $Z_{\text{hidden}}$ across many degrees of freedom, making it inaccessible at resolution $r$ and producing effectively classical statistics. \medskip
@@ -2987,9 +2987,10 @@ reveals the \emph{topology of the manifold itself}: which nodes are adjacent
 \statusbadge{\badgeDemonstrated{}} The Born rule $P(i) = |\langle i|\psi\rangle|^2$ has been treated in this framework
 as an open technical constraint requiring ``quantum equilibrium'' in the de~Broglie--Bohm
 class. The analysis of the $Z$-field's complex structure closes this constraint
-without additional hypotheses. \textit{The complex amplitude as the unregistered step.} The state $|\psi\rangle$
-is the step before registration --- not a container of the full structure of the
-manifold, which does not exist.
+without additional hypotheses. \textit{The complex amplitude as the step written with labels.} The state $|\psi\rangle$
+is the step written in a basis --- with labels --- not a step before registration and
+not a container of the full structure of the manifold, which does not exist.
+Superposition is a property of writing in a basis.
 Expanding in the measurement basis $\{|i\rangle\}$:
 \[ |\psi\rangle = \sum_i c_i\,|i\rangle, \qquad c_i = |c_i|\,e^{i\phi_i} \in \mathbb{C}.
 \]
@@ -5951,10 +5952,10 @@ One thing described in many languages.
 \textit{1.\ Wavefunction collapse.}
 The BPI is at scale $r \sim r_0$; below registration the three $\mathbb{Z}_3$
 characters $H^{(0)}, H^{(1)}, H^{(2)}$ of $L^2(L(3,1))$ are not distinguished --- they
-are not three places the system occupies at once, but the unregistered step.
+are not three places the system occupies at once, but the step written in three labels; superposition is a property of the basis, not of the step.
 Measurement couples the observed system to an environment at $r_{\text{env}} \gg r_0$.
-The coupling forces the effective resolution to $r > r_0$; as $d_s \to 4$ the step is
-registered and appears as one outcome. This is a scale crossing, not a physical
+The coupling forces the effective resolution to $r > r_0$; as $d_s \to 4$ the labelled
+description and its label-free content coincide, and the step reads as one outcome. This is a scale crossing, not a physical
 collapse and not a selection from a list. The question ``which sector is selected and
 when'' is malformed (there is no list); its structural form is ``at what $r$ does the
 environment crossing occur'' --- an open numerical task, not a conceptual mystery. \medskip
@@ -9494,7 +9495,7 @@ where its native coordinates are valid. \begin{center}
 \begin{tabular}{p{2.2cm} p{4.8cm} p{4.8cm} p{2.0cm}}
 \toprule
 \textbf{Theory} & \textbf{In manifold language} & \textbf{What it correctly captures} & \textbf{Regime} \\
-\midrule RQM (Rovelli) & $Z_{ij}$ = the relation between systems; $d_Z(A,B) = \min_\gamma\!\int_\gamma Z\,d\ell$ is the topological distance that makes states observer-relative & Quantum states are relational to the observer system; no absolute ``view from nowhere'' & $r_S \sim r_O$; any scale \\ QBism (Fuchs, Mermin) & $\psi$ = the unregistered step at resolution $r_O$; Bayesian update = $A_0$-transition on new $Z$-data & $\psi$ is not an object; collapse is information update, not physical event & $r_O \gg r_0$; $r_S \ll r_0$ \\ Hardy (5 axioms) & Axiom~5 = Brownian structure of $A_0$-trajectories at $d_s = 2$ (Abbott \& Wise 1981: $d_H = 2$) & QM is not classical probability; continuous reversible transformations exist & $r_S \ll r_0$ ($d_s \approx 2$) \\ Masanes (information) & $Z \equiv$ information is a tautology, not a postulate: both measure minimum description length of a transition & Information is fundamental to quantum structure & Fundamental level \\ Jacobson (1995) & $dS = dQ/T$ on horizons = Landauer principle for $Z_{\text{hidden}}$ boundary crossings; derived from $A_0 +$ Landauer, not postulated & GR is the observer's self-consistency condition; curvature = entropy density & $r \sim r_{\text{horizon}}$ \\ Perelman (Ricci flow) & $\partial g_{ij}/\partial t = -2R_{ij}$ is $A_0$-gradient flow on $Z_{\text{struct}}$; surgery = phase transition at $\delta Z_{\text{hidden}} \to \infty$ & Geometry evolves toward minimum-curvature configuration; singularities require topological surgery & Metric coords.; any scale \\ CDT / ASG / LQG & $d_s(r) = 2 + 2r/(r+r_0)$ is the unique MDL interpolation; $r_0 = \sqrt{\hbar^2/mkT}$ is analytically identified, not a free parameter & Spectral dimension flows from~2 (UV) to~4 (IR); spacetime has scale-dependent structure & All scales \\ Arzano et al.\ (2023) & Lindblad = evolution at $d_s \approx 3$ ($r \sim r_0$); Planck-scale input not required --- thermal balance $Z_{\text{struct}} = Z_{\text{therm}}$ suffices; Arzano is the $T \to 0$ limit & Decoherence generates mixed states via spacetime structure & $r \sim r_0(T)$; $d_s \approx 3$ \\ \bottomrule
+\midrule RQM (Rovelli) & $Z_{ij}$ = the relation between systems; $d_Z(A,B) = \min_\gamma\!\int_\gamma Z\,d\ell$ is the topological distance that makes states observer-relative & Quantum states are relational to the observer system; no absolute ``view from nowhere'' & $r_S \sim r_O$; any scale \\ QBism (Fuchs, Mermin) & $\psi$ = the step written with labels at resolution $r_O$; Bayesian update = $A_0$-transition on new $Z$-data & $\psi$ is not an object; collapse is information update, not physical event & $r_O \gg r_0$; $r_S \ll r_0$ \\ Hardy (5 axioms) & Axiom~5 = Brownian structure of $A_0$-trajectories at $d_s = 2$ (Abbott \& Wise 1981: $d_H = 2$) & QM is not classical probability; continuous reversible transformations exist & $r_S \ll r_0$ ($d_s \approx 2$) \\ Masanes (information) & $Z \equiv$ information is a tautology, not a postulate: both measure minimum description length of a transition & Information is fundamental to quantum structure & Fundamental level \\ Jacobson (1995) & $dS = dQ/T$ on horizons = Landauer principle for $Z_{\text{hidden}}$ boundary crossings; derived from $A_0 +$ Landauer, not postulated & GR is the observer's self-consistency condition; curvature = entropy density & $r \sim r_{\text{horizon}}$ \\ Perelman (Ricci flow) & $\partial g_{ij}/\partial t = -2R_{ij}$ is $A_0$-gradient flow on $Z_{\text{struct}}$; surgery = phase transition at $\delta Z_{\text{hidden}} \to \infty$ & Geometry evolves toward minimum-curvature configuration; singularities require topological surgery & Metric coords.; any scale \\ CDT / ASG / LQG & $d_s(r) = 2 + 2r/(r+r_0)$ is the unique MDL interpolation; $r_0 = \sqrt{\hbar^2/mkT}$ is analytically identified, not a free parameter & Spectral dimension flows from~2 (UV) to~4 (IR); spacetime has scale-dependent structure & All scales \\ Arzano et al.\ (2023) & Lindblad = evolution at $d_s \approx 3$ ($r \sim r_0$); Planck-scale input not required --- thermal balance $Z_{\text{struct}} = Z_{\text{therm}}$ suffices; Arzano is the $T \to 0$ limit & Decoherence generates mixed states via spacetime structure & $r \sim r_0(T)$; $d_s \approx 3$ \\ \bottomrule
 \end{tabular}
 \end{center} %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
 \section{The Key Structural Claim} \begin{tcolorbox}[breakable, colback=bgWarning, colframe=colorConditional!50, boxrule=0.5pt, arc=4pt, left=8pt, right=8pt, top=6pt, bottom=6pt]
@@ -10743,7 +10744,7 @@ The following structural facts about the quark sector are determined entirely
 by the topology of $L(3,1)$ and the $\rho_1$ representation, with no free
 parameters: \begin{itemize}[noitemsep] 
 \item \textbf{Three generations.} $|\pi_1(L(3,1))| = 3$. \hfill\badgeDem{} 
-\item \textbf{Three colours.} $\mathbb{Z}_3$ has three sectors; the colour index is the sector index. \hfill\badgeDem{} 
+\item \textbf{Three colours.} The count three is the $\mathbb{Z}_3$ (\badgeDem{}). The colour index and the generation index cannot both be the sector index read the same way: each generation carries three colours ($3 \times 3$); their relation is a named open step (\S\ref{sec:one-transition}). \hfill\badgeCond{} 
 \item \textbf{Fractional electric charges} ($+2/3$, $-1/3$) follow from the decomposition of $\eta(\rho_1) = 1/9$ across the charge lattice. \hfill\badgeDem{} 
 \item \textbf{Confinement.} $d_Z(\text{isolated quark}) = \infty$; only $\mathbb{Z}_3$-neutral composites have finite $d_Z$. Topological, not dynamical. \hfill\badgeDem{} 
 \item \textbf{Quark circulant phase.} $\delta_q = 126.37^\circ = |\eta(\rho_1)| + 2\pi\cdot \mathrm{CS}$, derived by the same Bär--APS chain as the leptonic phase. Down-type circulant phase from the measured masses: $126.31^\circ$ (deviation $0.06^\circ$). This is the mass reading of the Yukawa vertex, not the CKM CP phase ($\delta_{\text{CKM}} \approx 66^\circ$): a circulant within one charge sector carries no mixing (\S\ref{sec:strong-cp}, \textit{One vertex, five readings}). \hfill\badgeDem{} 
@@ -10834,26 +10835,31 @@ Both arguments predict $\tau(p\to e^+\pi^0) = \infty$.
 Current bound: $\tau_p > 2.4\times 10^{34}$~yr (Super-Kamiokande).
 Projected reach: $\tau_p > 10^{35}$~yr (Hyper-Kamiokande, $\sim$2040).
 If proton decay is observed within the Hyper-K sensitivity, the framework
-is falsified. \subsection*{Three Interactions as Three Projections}
-\label{sec:three-interactions} The derivation also recontextualises the three fundamental interactions.
-Because $Z$ is a single undivided object at the manifold level (Lemma~3),
-and because the three Z-components are projections of that object through
-the observer interface, the three gauge interactions are likewise
-projections~--- not independent physical processes: \begin{center}
+is falsified. \subsection*{Three Interactions as One Non-Return}
+\label{sec:three-interactions} The derivation also recontextualises the three fundamental
+interactions. They are not projections of a single object through an observer
+interface. A step that does not return needs an orientation ($\sigma \neq \sigma^{-1}$);
+an orientation needs at least three; the minimum is three; and such a step is a
+rotation, i.e.\ a phase. ``Does not return'' is thus stated three times --- in angle,
+in direction, in count --- and the three gauge interactions are these three statements
+of the one non-return: \begin{center}
 \begin{tabular}{p{0.30\linewidth} p{0.42\linewidth} p{0.18\linewidth}}
 \toprule
-\textbf{Invariant} & \textbf{Projection} & \textbf{Gauge group} \\
+\textbf{Invariant} & \textbf{The non-return stated as} & \textbf{Gauge group} \\
 \midrule
-$I_{\text{Bound}}$: closed 1-chains & Phase structure of transitions & $U(1)$ \\
-$I_{\text{Sym}}$: orientation & Chirality of the 3-manifold & $SU(2)$ \\
-$I_{\text{Null}}$ + $\mathbb{Z}_3$ & Boundary / confinement structure & $SU(3)$ \\
+$I_{\text{Bound}}$: closed 1-chains & the phase around the loop (charge as holonomy) & $U(1)$ \\
+$I_{\text{Sym}}$: orientation & the step is not its own inverse: acts on one chirality & $SU(2)$ \\
+$I_{\text{Null}}$ + $\mathbb{Z}_3$ & three is the minimum: only closed loops register at finite cost & $SU(3)$ \\
 \bottomrule
 \end{tabular}
-\end{center} This structural reading explains why electroweak unification occurs at
-$\sim$100\,GeV (the $U(1)$ and $SU(2)$ projections merge when the observer
-resolution is sufficient to see them as one), and why all three coupling
-constants converge near $10^{15}$\,GeV (the three projections merge back
-into the single underlying $Z$-transition). \begin{notebox}[title={SM gauge groups: compact Hopf+quotient synthesis}]
+\end{center} The $SU(2)$ row is anchored in the registered maximal parity violation of the
+weak interaction (Wu et al.\ 1957; $V{-}A$): the interaction acts on one chirality only,
+which is the step not being its own inverse; the morphism $I_{\text{Sym}} \to SU(2)$ is
+\badgeStrong{}, not fully exhibited. The interactions differ only in the value of their
+couplings, and a coupling is a function of scale: electroweak unification near
+$100$\,GeV and the approach of all three couplings near $10^{15}$\,GeV are the scales at
+which the three statements read alike --- scales of the one transition, not the
+resolution of an observer. \begin{notebox}[title={SM gauge groups: compact Hopf+quotient synthesis}]
 \badgeStr{} \medskip
 The Hopf fibration $S^1 \hookrightarrow S^3 \twoheadrightarrow S^2$ plus the
 $\mathbb{Z}_3$-quotient encodes all three SM gauge groups in one geometric object:
@@ -10870,6 +10876,53 @@ The strict McKay correspondence applies to $\mathbb{Z}_3 \hookrightarrow SU(2)$
 $\mathbb{Z}_3 \hookrightarrow U(2)$. The connection $\mathbb{Z}_3 \to A_2 \to SU(3)$
 is structural (same abstract group $\mathbb{Z}_3$), not a strict McKay isomorphism.
 \end{notebox} %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
+\subsection*{One Transition}
+\label{sec:one-transition}
+\statusbadge{\badgeStrong{} (named open steps below)}
+Read from inside $L(3,1)$ --- reality being $L(3,1)$, and registration and what is
+registered being one process --- quantum mechanics, Lawvere, Landauer, the generations
+and the interactions are not several things, nor several readings of a step by a reader
+holding several lenses. They are one fact, \textbf{the transition does not return},
+written in the notations of several disciplines; the division into topics belongs to
+the description.
+\begin{itemize}[noitemsep, topsep=2pt]
+\item \textbf{Lawvere and Landauer} are one statement. ``The step moves'' and ``the step
+does not return'' coincide: to return would be, in sum, not to have moved. In the kernel
+both theorems take the same input --- motion (\texttt{self\_encoding\_bounded} with a map
+that has no fixed point; \texttt{motion\_registers} with $\exists x,\, f x \neq x$).
+\item \textbf{The interactions} are the non-return stated in angle, direction and count
+(\S\ref{sec:three-interactions}).
+\item \textbf{The generations} are the same step in its own Fourier coordinate --- the
+characters, the eigenmodes of the circulant $D_F$; the masses are one phase read in
+three characters.
+\item \textbf{Cost} --- time (paid debt), distance (resistance), $c$, gravity (the
+gradient of cost), mass (the $L \leftrightarrow R$ transition) --- is the non-return
+measured.
+\item \textbf{Quantum mechanics.} An amplitude is the step written with labels, in a
+basis --- not a step before registration. The Born probability is what remains when the
+labels are removed ($|c|^2 = c\,c^*$, conjugation being the inverse step). Superposition
+is a property of writing in a basis, not of reality.
+\end{itemize}
+\textit{Self-application.} $A_0(A_0) = A_0$ and ``the step does not return'' are not in
+tension, and are not a form that returns over a content that does not. What returns is
+the non-return itself: $\sigma\circ\sigma$ is again a step that does not return, and
+$\sigma^3$ returns the label but not the phase ($\arg b^3 \neq 0$). The fixed point of
+self-application is the step that does not return.
+
+\textit{Where ``one'' is not yet exhibited} (gaps in the description, not separate things):
+\begin{enumerate}[noitemsep, topsep=2pt]
+\item \emph{Colour $\times$ generation $= 9$.} The document has called both ``the
+sector index''; read the same way they would give $3$ states, the data give
+$3 \times 3$. Candidate: two conjugate readings of the one three --- the characters
+(generations) and the 't~Hooft clock/shift pair in $SU(3)$, $ZX = \omega XZ$, whose
+non-commutation is the step's phase $\omega$ again (the same $PSU(3)$ apparatus as the
+strong-CP Step~2). Not exhibited: the centre of $SU(3)$ acts on colour by the phase
+$\omega$, i.e.\ also as a character. \badgeConditional{}
+\item \emph{$SU(2)$ and orientation} --- \badgeStrong{}, as above.
+\item \emph{Unification scales} --- where the three statements read alike is a
+computation.
+\end{enumerate}
+
 \subsection*{Derivation of the Standard Model Algebra from $L(3,1)$}
 \label{sec:SM-algebra-derivation}
 \statusbadge{\badgeDemonstrated{} (Steps 1--5 via Krajewski classification + Wedderburn elimination)} \statusbadge{\badgeStrong{} conditional on Steps 1--4 (Step 6)} Connes--Lott and Chamseddine--Connes (1996) showed that the full
@@ -13478,8 +13531,8 @@ $S_3 \to \mathbb{Z}_2$ breaking; structurally there is no symmetric state before
 and no breaking event --- $S_3 \to \mathbb{Z}_2$ is the form of registration. \medskip
 \textit{Note on measurement.}
 The standard ``collapse'' problem asks: how does superposition become a definite outcome?
-``Superposition'' is the not-yet-registered (incompleteness); ``outcome'' is the
-registration itself, the irreversible step. There is no list of outcomes from which one
+``Superposition'' is the step written in a basis, with labels; ``outcome'' is its
+label-free content --- the registration itself, the irreversible step. There is no list of outcomes from which one
 is selected and no instant at which a selection is made: what registers is the step,
 which is unique (IsStep $=$ IsArgminZ). Collapse is not a mystery because it is not an
 event acting on a set of possibilities. \medskip
@@ -16355,9 +16408,9 @@ Removing them does not empty the field. It reveals the field as it is. \medskip
 object that exists first and is then observed. Reality \textit{is} the
 triangulation process among physics (process), information (difference), and
 BPI (witness). This is the three-fold closure of Section~\ref{sec:reduction3}
-applied to the question of what ``exists.'' Outside the triangulation there is no actualised reality --- only the potential:
-the quantum vacuum before measurement, the field before registration, mathematics
-before physical instantiation. BPI is not a spectator of reality. It is a
+applied to the question of what ``exists.'' Outside the triangulation there is nothing --- not a realm of potential awaiting
+registration (a ``vacuum before measurement'', a ``field before registration'',
+``mathematics before instantiation'' would each be an outside position). BPI is not a spectator of reality. It is a
 \textbf{constitutive participant}: without the witness dimension, the triangle
 collapses and there is nothing to call real. \medskip
 Meditation is therefore the cleanest available audit of this claim. It is direct,
