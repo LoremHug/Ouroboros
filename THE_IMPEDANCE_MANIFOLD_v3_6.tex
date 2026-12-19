@@ -2131,10 +2131,10 @@ This is sufficient for Type-A status by the protocol. \medskip
 \noindent\textbf{Status: \badgeDem{}.}
 \end{notebox} %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
 
-\begin{notebox}[title={\badgeDem{}: $p = 3$ from baryon number compatibility --- Path~C}]
+\begin{notebox}[title={\badgeDem{}: $p = 3$ from three-step closure --- Path~C}]
 \textbf{Claim.}
-Among all odd $p > 1$, only $p = 3$ is compatible with baryon number
-conservation as a $\mathbb{Z}_p$-charge. This constitutes a third independent
+Among all odd $p > 1$, only $p = 3$ lets three steps close (the registered baryon is
+three quarks). This constitutes a third independent
 derivation path for the uniqueness of $L(3,1)$.
 
 \textbf{Setup.}
@@ -2142,16 +2142,12 @@ For $L(p,1) = S^3/\mathbb{Z}_p$, sectors are labelled by representations
 $\rho_k$ of $\mathbb{Z}_p$ ($k = 0, \ldots, p-1$).
 Tensor product of representations: $\rho_j \otimes \rho_k = \rho_{j+k\bmod p}$.
 
-\textbf{Baryon number as $A_0$-invariant.}
-Baryon number conservation is not external Standard Model input.
-It is a stable pattern in the space of transitions forced by $A_0$.
-Stable composites under $\mathbb{Z}_p$-sector composition require:
-three $\rho_1$ sectors compose to $\rho_0$ for a baryon to be a
-closed, stable configuration:
+\textbf{Three-step closure.}
+A registered baryon is three quarks; for it to register, three steps must close:
 \[
 \rho_1 \otimes \rho_1 \otimes \rho_1 = \rho_{3 \bmod p}.
 \]
-For this to equal $\rho_0$ (vacuum sector): $3 \bmod p = 0$, i.e.\ $p \mid 3$.
+For this to equal $\rho_0$ (the closed label): $3 \bmod p = 0$, i.e.\ $p \mid 3$.
 
 \textbf{Arithmetic conclusion.}
 The only divisors of 3 are 1 and 3. Among odd $p > 1$: unique solution $p = 3$.
@@ -2175,14 +2171,15 @@ This constitutes a Type-A triple convergence. \medskip
 \item $Z_{\rm hidden} > 0 \Rightarrow \pi_1(M) \neq 0$ \quad [BPI]
 \item Fermions require unique spin structure $\Rightarrow p$ odd \quad [representation theory]
 \item $\tilde{M} = S^3$ unique \quad [Poincaré--Perelman]
-\item Baryon stability: $\rho_1^{\otimes 3} = \rho_0 \Leftrightarrow 3 \mid p$ \quad [arithmetic]
+\item Three-step closure: $\rho_1^{\otimes 3} = \rho_0 \Leftrightarrow 3 \mid p$ \quad [arithmetic]
 \item Only odd $p>1$ with $3\mid p$: $p = 3$. \qed
 \end{enumerate}
 
-\textbf{Closed chain note.}
-Baryon number conservation is itself an $A_0$-invariant (stable pattern under $A_0$,
-not external SM input). Therefore: $A_0 \to$ stable patterns $\to$ baryon conservation
-$\to$ $p\mid 3$ $\to$ $p=3$ $\to$ $L(3,1)$. The chain closes without external physics input. \medskip
+\textbf{Note.}
+Closure is not conservation: the closed three-step loop is contractible ($3 \equiv 0$),
+so closure gives no conserved baryon number (\S\ref{sec:two-z3}). The path uses the
+registered three-quark baryon as input; the internal route without it is Step~(3e) of
+Theorem~\ref{thm:L31-inevitable}. \medskip
 
 \noindent\textbf{NOT.}
 Quarks carrying triality~1 is not an assumption: it follows from $\mathbb{Z}_3$
@@ -3250,9 +3247,9 @@ It scales as:
 \] \textit{Verification on two cases:}
 \begin{itemize} 
 
-\item \textbf{Hydrogen atom} ($r \ll r_0$, $d_s \approx 2$): All atomic scales lie far below $r_0 \approx 1$--$4\,\text{nm}$ at biological temperatures. The standard QM calculation is the $d_s = 2$ calculation. No deviation from quantum mechanics is predicted or observed. $\checkmark$ 
+\item \textbf{Hydrogen atom} ($r \ll r_0$, $d_s \approx 2$): All atomic scales lie far below $r_0 \approx 1$--$4\,\text{nm}$ at biological temperatures. No deviation from quantum mechanics is predicted or observed. $\checkmark$ 
 
-\item \textbf{Casimir effect} ($d \sim r_0$, $d_s \approx 2$--$4$): Standard QM predicts $F/A \propto d^{-4}$ (from $d_s = 4$ assumed throughout). At plate separations $d \sim r_0 \sim 1$--$10\,\text{nm}$, the spectral dimension transitions toward $d_s \approx 3$, predicting a deviation from $d^{-4}$ toward $d^{-3}$ scaling. \statusbadge{\badgeConditional{} --- requires clean sub-10\,nm Casimir measurement isolating spectral correction from surface effects}
+\item \textbf{Casimir effect} ($d \sim r_0$, $d_s \approx 2$--$4$): Standard QM predicts $F/A \propto d^{-4}$ (from $d_s = 4$ assumed throughout). At plate separations $d \sim r_0 \sim 1$--$10\,\text{nm}$, the spectral dimension transitions toward $d_s \approx 3$, suggesting a deviation from $d^{-4}$ toward $d^{-3}$ scaling. \textit{Note:} $d_s(r)$ is an interpolating model, not an invariant, and $r_0 = \hbar/\sqrt{m k_B T}$ needs a mass; for the photon field between plates ($m = 0$) the relevant $r_0$ is not named. This is a model reading, not a prediction of the structure. \statusbadge{\badgeConditional{} (model)}
 \end{itemize} \medskip
 \textbf{Classical limit recovered.}
 \statusbadge{\badgeDemonstrated{}}
@@ -5010,9 +5007,8 @@ regime. Below $\eta$, no coherent structure: thermal equilibrium. The $-5/3$ exp
 $\partial_{tt}u = c^2\nabla^2 u$ has $Z_{\text{therm}} = 0$ (perfectly conservative:
 no Landauer cost per transition). For this limiting case $A_0$ has no path-selective
 content --- all trajectories are topologically equivalent, consistent with Liouville's
-theorem. However, no physical wave is realised in true isolation: every propagating
-disturbance couples to the surrounding manifold (vacuum fluctuations, medium
-absorption, cosmological redshift). The ideal wave equation is the $Z_{\text{therm}}
+theorem. However, no physical wave goes unregistered: every propagating disturbance is
+registered (absorption, scattering, redshift), and registration pays. The ideal wave equation is the $Z_{\text{therm}}
 \to 0$ limit; $A_0$ recovers path-selectivity as soon as any irreversible coupling is
 present. The manifold is non-dual --- true isolation from the rest of the topology is
 structurally impossible. % ══════════════════════════════════════════════════════════════════════════════
@@ -5058,9 +5054,11 @@ $r_S \ll r_0$. \medskip
 The $\mathbb{Z}_3$ action on $L(3,1) = S^3/\mathbb{Z}_3$
 decomposes $L^2(L(3,1))$ into eigenspaces with eigenvalues
 $\{1, \omega, \omega^2\}$ where $\omega = e^{2\pi i/3} \in \mathbb{C}$.
-Since $\mathbb{Z}_3$ has \emph{no} irreducible real representation of
-degree~3 (by character theory), complex coefficients are structurally
-necessary. Real and quaternionic alternatives are excluded by the spectrum.
+On its non-closing part the step satisfies $\sigma^2 + \sigma + 1 = 0$, so it acts as
+$\omega$: $J = (2\sigma + 1)/\sqrt{3}$, $J^2 = -1$. The commutant of that part is
+$\mathbb{C}$ --- not $\mathbb{R}$ (that would need a trivial action), not $\mathbb{H}$
+($\mathbb{Z}_3$ has no real irreducible part of dimension $4$). The complex structure is
+the step itself.
 This route does not depend on the $d_s$ argument. Route~B is the primary derivation.
 Route~A provides independent structural motivation.
 The claim that the Hilbert space is irreducibly complex requires Route~B
@@ -6445,7 +6443,7 @@ without any free-parameter adjustment. \renewcommand{\arraystretch}{1.55}
 \bottomrule
 \endlastfoot
 Graviton not found (90 yrs) & Expected particle, not found & Topology has no particle & \textbf{Yes} \\
-Dark matter particle not found (LUX, XENON, LHC, 40 yrs) & Expected particle, not found & $Z_{\text{hidden}}$ is metric, not matter & \textbf{Yes} \\
+Dark matter particle not found (LUX, XENON, LHC, 40 yrs) & Expected particle, not found & No particle is forced; the reading (paid debt or a neutral pattern of the step) is open & \textbf{Consistent} \\
 No fourth generation (LEP, LHC) & Input parameter, not derived & Topologically forbidden ($w{=}3{\equiv}0$) & \textbf{Yes} \\
 Koide form of the lepton masses & Unexplained coincidence & What stays and one step with one direction: the condition $\varphi(p)/2 = 1$ that forces $p=3$, read in mass; $K = 2/3$ reads equal weight of the two & \textbf{Yes} \\
 12-tone scale is universal cross-cultural attractor & Cultural convention & $k_0 = \arg\min_k d_k = 12$; topological attractor for harmonic timbre & \textbf{Yes (Berezovsky 2019)} \\
@@ -9180,11 +9178,10 @@ Both closures are at \badgeDemonstrated{} or \badgeStrong{} level respectively. 
 \item \textbf{Poisson distribution of $A_0$ transitions.} \badgeDemonstrated{} --- Closed by the Reality Protocol ergodicity theorem (\S\ref{sec:ergodicity}): the Markov property, stationarity, and $I_{\text{Sym}}$ together imply the Poisson limit theorem for the transition count in any interval.
  No additional assumptions are required beyond those already established. 
 
-\item \textbf{Why complex Hilbert space.} \badgeStrong{} --- Closed by the $\mathbb{Z}_3$-spectrum argument (\S\ref{sec:ergodicity}): the $\mathbb{Z}_3$ action on $L(3,1)$ decomposes $L^2(L(3,1))$ into eigenspaces of the unitary generator with eigenvalues $\{1, \omega, \omega^2\}$, $\omega = e^{2\pi i/3} \in \mathbb{C}$. Since $\mathbb{Z}_3$ has no irreducible real representation of degree~3, complex coefficients are required: the Hilbert space is irreducibly complex. Real and quaternionic alternatives are excluded by the spectrum.
-\end{enumerate} These closures confirm that the Born rule, Einstein equations, and holographic
-principle are established on a complete derivation chain --- via Gleason,
-Jacobson, and graph isoperimetry respectively --- with no open steps remaining
-in the QM and GR projection arguments. % ══════════════════════════════════════════════════════════════════════════════
+\item \textbf{Why complex Hilbert space.} \badgeStrong{} --- Closed by the $\mathbb{Z}_3$-spectrum argument (\S\ref{sec:ergodicity}): the $\mathbb{Z}_3$ action on $L(3,1)$ decomposes $L^2(L(3,1))$ into eigenspaces of the unitary generator with eigenvalues $\{1, \omega, \omega^2\}$, $\omega = e^{2\pi i/3} \in \mathbb{C}$. On its non-closing part the step is $\omega$ ($\sigma^2+\sigma+1=0$, commutant $\mathbb{C}$), so complex coefficients are required: the Hilbert space is irreducibly complex. Real and quaternionic alternatives are excluded by the spectrum.
+\end{enumerate} The Born rule follows via Gleason. The Einstein equations via Jacobson and the area
+law via graph isoperimetry rest on horizon and graph models: \badgeStrong{}, not
+theorems about registered reality (see the gravity section). % ══════════════════════════════════════════════════════════════════════════════
 \chapter[Topological Origin of Three Particle Generations]{Topological Origin of Three\\ Particle Generations}
 \label{ch:three-generations} \begin{epistemicbox}
 \textbf{What this chapter establishes.}
@@ -9193,7 +9190,10 @@ observation with no derivation from first principles. This chapter provides
 a structural derivation~--- from the four topological invariants and the
 Reality Protocol~--- that the number of particle generations is exactly
 three, that a fourth generation is topologically forbidden, and that all
-generations share identical gauge quantum numbers. The argument reaches \badgeStrong{} level throughout. Lemma~6 establishes
+generations share identical gauge quantum numbers. The internal route to $p = 3$ is Step~(3e) of Theorem~\ref{thm:L31-inevitable}
+(non-return, unique step up to orientation). The route below through the impedance
+trichotomy reads three observer-side categories of $Z$; it is kept as a parallel
+description, not as the forcing. The argument reaches \badgeStrong{} level throughout. Lemma~6 establishes
 $n = 3$ via the impedance trichotomy: the decomposition
 $Z = Z_{\text{struct}} + Z_{\text{therm}} + Z_{\text{hidden}}$ into
 exactly three irreducible epistemic categories, together with $I_{\text{Sym}}$
@@ -9594,7 +9594,11 @@ with a free $\mathbb{Z}_3$ sub-action, $A_0$ minimality forces $3 \mid n$. The
 minimality principle~--- the Reality Protocol selects the configuration
 of least topological complexity among those consistent with all four
 invariants~--- selects the smallest such $n$. The minimum is $n = 3$,
-giving $\Gamma = \mathbb{Z}_3$ and $M = L(3,1)$. \medskip
+giving $\Gamma = \mathbb{Z}_3$ and $M = L(3,1)$. \textit{Note.} Selecting the minimum from a
+catalogue of lens spaces reads from outside --- a catalogue is not a position the
+structure is selected from. The internal route is Step~(3e) of
+Theorem~\ref{thm:L31-inevitable}: the step does not return and is unique up to
+orientation. \medskip
 \textit{Resolution of the previously open step.}\quad
 Earlier versions of this document noted that Step~3 required further
 formalisation: showing that the impedance-component symmetry is
@@ -9974,21 +9978,20 @@ of a transition in the $\rho_1$ sector at a given renormalisation scale $\mu$.
 It is a coordinate-dependent label, not a topological invariant. Different
 schemes (MS-bar, pole mass, constituent mass) and different scales give
 different numbers for the same physical object, precisely because the number
-measures a transition cost through a specific observational lens, not a
+measures a transition cost in a specific scheme coordinate, not a
 property of the sector itself. \textbf{What the framework already fixes without mass computation.}
 The following structural facts about the quark sector are determined entirely
 by the topology of $L(3,1)$ and the $\rho_1$ representation, with no free
 parameters: \begin{itemize}[noitemsep] 
 \item \textbf{Three generations.} $|\pi_1(L(3,1))| = 3$. \hfill\badgeDem{} 
-\item \textbf{Three colours.} The count three is the $\mathbb{Z}_3$ (\badgeDem{}). Each generation carries three colours ($3 \times 3$): one action of $\mathbb{Z}_3$ gives either a bound label (only $t + k \bmod 3$ invariant) or complementary labels (not sharp together), never two sharp independent ones. The registered table is one condition ($p = 3$) in two independent factors; how the step acts in both is a named open step (\S\ref{sec:sm-translator}). \hfill\badgeCond{} 
+\item \textbf{Three colours.} The count three is the order of the step: three steps close. Only closed combinations register, and on them the generations read freely (\S\ref{sec:two-z3}). \hfill\badgeDem{} 
 \item \textbf{Fractional electric charges} ($+2/3$, $-1/3$): the holonomy of the step in thirds; triality and the global form $/\mathbb{Z}_6$. \hfill\badgeDem{} 
 \item \textbf{Confinement.} $d_Z(\text{isolated quark}) = \infty$; only $\mathbb{Z}_3$-neutral composites have finite $d_Z$. Topological, not dynamical. \hfill\badgeDem{} 
 \item \textbf{Quark circulant phase.} The direction of the step read in the masses of one charge sector, beyond the label $2\pi/3$ --- the mass reading of the Yukawa vertex, not the CKM CP phase: a circulant within one charge sector carries no mixing (\S\ref{sec:strong-cp}, \textit{One vertex, five readings}). Quark $K \neq 2/3$; masses at a scale are scheme coordinates. \hfill\badgeDem{} 
 \item \textbf{Circulant generation structure.} $D_F^{\rm quark} = \mathrm{circ}(a_q, b_q, b_q^*)$ within each charge sector --- $\mathbb{Z}_3$-equivariant by the same proof as the lepton sector. Two circulants in the same step commute, so mixing is not carried here: it is the one doublet $Q_L$ read at two charges. \hfill\badgeDem{}
 \end{itemize} The absolute mass scale $a_q$ --- how many GeV a $\rho_1$ transition costs at
-$\mu = M_Z$ --- is not a topological invariant. It depends on the single
-dimensionful parameter $r_L$ (the radius of $L(3,1)$), which is fixed by one
-external measurement. Computing quark masses is not attempted here: the scales are registered anchors. \textbf{The right question is therefore not ``what are the quark masses?'' but
+$\mu = M_Z$ --- is not a topological invariant. It is read through a dimensional anchor (one
+registration); $L(3,1)$ has no radius of its own. Computing quark masses is not attempted here: the scales are registered anchors. \textbf{The right question is therefore not ``what are the quark masses?'' but
 ``is the structure of the quark sector the coordinate description of the
 $\rho_1$ sector of $L(3,1)$?''} The answer, for every structural observable
 listed above, is yes. \begin{notebox}
@@ -10004,8 +10007,8 @@ cube roots of unity. \textbf{Three consequences, each structural:}
 
 \item \textbf{Opposite charge.} $\iota$ reverses the $\mathbb{Z}_3$ eigenvalue ($\omega^k \to \omega^{-k}$). Charge is an eigenvalue label; inversion flips it. Equal mass, opposite charge is not an observation; it is the definition of $\iota$. \hfill \badgeDemonstrated{} 
 
-\item \textbf{Annihilation = winding cancellation.} $k + (-k) \equiv 0 \pmod{3}$ is the vacuum sector.
- The combined state carries zero winding number; it is topologically equivalent to the ground state.
+\item \textbf{Annihilation = winding cancellation.} $k + (-k) \equiv 0 \pmod{3}$: the label closes.
+ The combined transition carries no open step; nothing returns to a reference state.
  The released photons carry the energy difference. ``Destruction'' is a coordinate-language artefact; the process is a return to $w = 0$.
  \hfill \badgeDemonstrated{}
 \end{enumerate} \textbf{On matter--antimatter asymmetry.} The inversion $\iota$ is an
@@ -10028,47 +10031,12 @@ orientation label.\\
 symmetric manifold --- $L(3,1)$ is chiral; the asymmetry is the one-sidedness of
 the $\mathbb{Z}_3$ step itself.\\
 \textbf{NOT:} annihilation is destruction --- it is a topological transition
-$k + (-k) \to 0$, a return to the vacuum winding sector.
+$k + (-k) \to 0$, the closing of the label, not a return to a reference state.
 \end{notebox} \subsection*{Proton Stability}
 \badgeStrong{} The confinement criterion (previous section) establishes that free quarks
-cannot exist. A separate question is whether the proton itself is stable
-against baryon-number-violating decays such as $p \to e^+ + \pi^0$. \textbf{Argument~1 (spectral triple structure).}
-The finite spectral triple $D_F$ of the NCG Standard Model
-(Connes--Chamseddine 1996) is block-diagonal in the algebra decomposition
-$A_F = \mathbb{C}\oplus\mathbb{H}\oplus M_3(\mathbb{C})$:
-\[ D_F = \begin{pmatrix} 0 & 0 & 0 \\ 0 & M_l & 0 \\ 0 & 0 & M_q \end{pmatrix},
-\]
-where $M_l$ acts within the $\mathbb{H}$ (lepton) sector and $M_q$ within
-$M_3(\mathbb{C})$ (quark sector). There is no off-diagonal block coupling
-$\mathbb{H}$ to $M_3(\mathbb{C})$. The spectral gap between the leptonic
-and baryonic sectors is therefore infinite in $D_F$, and transitions
-$M_3(\mathbb{C})\to\mathbb{H}$ are forbidden at the level of the spectral
-triple. This gives $\tau_p = \infty$. \textbf{Argument~2 (SPT protection).}
-By the anomaly analysis (previous notebox), $L(3,1)$ is a non-trivial
-SPT state with $CS(m=2) = \tfrac{1}{3} \neq 0$. SPT phases protect
-boundary states topologically: the proton, as the minimal $\mathbb{Z}_3$-neutral
-composite in the baryonic sector, is protected by the SPT symmetry from
-transitions to the leptonic sector. This gives an independent topological
-argument for $\tau_p = \infty$. \begin{notebox}
-\textbf{Scope of Arguments~1--2 and the open spectral computation.} Arguments~1 (algebra block-diagonality) and~2 (SPT protection) operate at
-the \emph{structural} level:
-\begin{itemize} 
-\item Argument~1 refers to the action of the algebra $\mathcal{A}_F$ on the representation space $\mathcal{H}_F$. In the Chamseddine--Connes construction the algebra $\mathcal{A}_F$ acts block-diagonally by left multiplication, so the \emph{algebra action} $\pi(a)\cdot D_F$ has no $\mathbb{H} \leftrightarrow M_3(\mathbb{C})$ off-diagonal block. This is a statement about \emph{how the algebra acts}, not about the full matrix of $D_F$ in the Hilbert-space basis. 
-\item The open task (\S\ref{sec:proton-stability-open}) concerns the \emph{full finite Dirac operator} $D_F$ acting on $\mathcal{H}_F$, where Yukawa matrices $Y_\nu, Y_u, Y_d$ do appear in the $\mathbb{H}$--$M_3(\mathbb{C})$ off-diagonal block of $D_F$ as a $\mathcal{H}_F$-matrix. It is this block that determines the transition amplitude for baryon-to-lepton processes.
-\end{itemize}
-The two sections are therefore \emph{not contradictory}: Argument~1 addresses
-the algebra structure (block-diagonal action, \badgeStrong{}), while the
-open task addresses the explicit matrix elements of $D_F$ in the representation
-(whether those Yukawa off-diagonal entries vanish or yield a finite gap,
-\badgeConditional{}). If the canonical $D_F$ on $L(3,1)$ yields vanishing
-$\mathbb{H}$--$M_3(\mathbb{C})$ Yukawa off-diagonals, Argument~1 is confirmed
-and $\tau_p = \infty$ becomes \badgeDemonstrated{}.
-\end{notebox} \textbf{Falsifiable prediction.}
-Both arguments predict $\tau(p\to e^+\pi^0) = \infty$.
-Current bound: $\tau_p > 2.4\times 10^{34}$~yr (Super-Kamiokande).
-Projected reach: $\tau_p > 10^{35}$~yr (Hyper-Kamiokande, $\sim$2040).
-If proton decay is observed within the Hyper-K sensitivity, the framework
-is falsified. \subsection*{Three Interactions as One Non-Return}
+cannot exist. Whether the proton is stable is read in \S\ref{sec:two-z3}: the closed three-step
+loop is contractible ($3 \equiv 0$) and unprotected; its lifetime is finite.
+\subsection*{Three Interactions as One Non-Return}
 \label{sec:three-interactions} The derivation also recontextualises the three fundamental
 interactions. They are not projections of a single object through an observer
 interface. A step that does not return needs an orientation ($\sigma \neq \sigma^{-1}$);
@@ -10147,7 +10115,7 @@ reading and the topology are registered as one. \medskip
 \end{notebox}
 \subsection*{One Transition}
 \label{sec:one-transition}
-\statusbadge{\badgeStrong{} (open step: colour $\times$ generation, \S\ref{sec:sm-translator})}
+\statusbadge{\badgeStrong{} (open: the $I_{\text{Sym}} \to SU(2)$ morphism; the dark-matter reading)}
 Read from inside $L(3,1)$ --- reality being $L(3,1)$, and registration and what is
 registered being one process --- quantum mechanics, Lawvere, Landauer, the generations
 and the interactions are not several things, nor several readings of a step by a reader
@@ -10213,13 +10181,11 @@ self-application is the step that does not return.
 
 \textit{Where ``one'' is not yet exhibited} (gaps in the description, not separate things):
 \begin{enumerate}[noitemsep, topsep=2pt]
-\item \emph{Colour $\times$ generation $= 9$.} The document has called both ``the
-sector index''; read the same way they would give $3$ states, the data give
-$3 \times 3$. Candidate: two conjugate readings of the one three --- the characters
-(generations) and the 't~Hooft clock/shift pair in $SU(3)$, $ZX = \omega XZ$, whose
-non-commutation is the step's phase $\omega$ again (the same $PSU(3)$ apparatus as the
-strong-CP Step~2). Not exhibited: the centre of $SU(3)$ acts on colour by the phase
-$\omega$, i.e.\ also as a character. \badgeConditional{}
+\item \emph{Colour $\times$ generation} --- closed. Under one $\mathbb{Z}_3$ only $t + k$ is
+invariant; what registers has its label closed ($t = 0$), so the invariant reads as $k$
+and the generations read freely. Confinement and the free reading of generations are
+one statement (\S\ref{sec:two-z3}); a table of open components with sharp $t \neq 0$
+and independent $k$ is a description, not a registration. \badgeDemonstrated{}
 \item \emph{$SU(2)$ and orientation} --- \badgeStrong{}, as above.
 \item \emph{Unification scales} --- where the three statements read alike is a
 computation.
@@ -10715,14 +10681,14 @@ the $\mathbb{Z}_3$ generator; the eigenvalues are the cube roots of
 unity $\{1, \omega, \omega^2\}$ with $\omega = e^{2\pi i/3} \in \mathbb{C}$.
 The representation therefore requires complex coefficients: the Hilbert
 space is irreducibly complex. The real and quaternionic alternatives
-are excluded by the $\mathbb{Z}_3$ spectrum (which has no
-irreducible real representation of degree~3). \badgeStrong{} \begin{notebox}
+are excluded: on its non-closing part the step is $\omega$ ($\sigma^2 + \sigma + 1 = 0$),
+whose commutant is $\mathbb{C}$. \badgeStrong{} \begin{notebox}
 \textbf{Structural precision: where the \badgeStrong{} lives.} Unlike consequence~1, consequence~2 does \emph{not} follow from the ergodicity
 theorem. The argument has two logically distinct steps: \begin{enumerate} 
 
 \item \textbf{Identification (STRONG):} $L^2(L(3,1))$ is the physical Hilbert space of the $Z$-manifold. This is a structural identification, not a computation: the identification is \badgeStrong{} because it connects a mathematical object ($L^2(L(3,1))$) to physical observables (quantum amplitudes) via the Observer Containment Lemma and the $Z$-field structure. 
 
-\item \textbf{Character theory (DEMONSTRATED given identification):} Given that the Hilbert space is $L^2(L(3,1))$, the $\mathbb{Z}_3$ deck action decomposes it into eigenspaces with eigenvalues $\{1,\omega,\omega^2\}$. Since $\mathbb{Z}_3$ has no irreducible real representation of degree~3 (standard result of finite group character theory; the Burnside character table of $\mathbb{Z}_3$ over $\mathbb{R}$ decomposes as $1 \oplus 2$, not $3\times 1$), complex coefficients are structurally necessary. \emph{Status: \badgeDemonstrated{} conditional on the identification in step~1.}
+\item \textbf{Character theory (DEMONSTRATED given identification):} Given that the Hilbert space is $L^2(L(3,1))$, the $\mathbb{Z}_3$ deck action decomposes it into eigenspaces with eigenvalues $\{1,\omega,\omega^2\}$. Over $\mathbb{R}$, $\mathbb{Z}_3$ decomposes as $1 \oplus 2$; on the plane the step is $\omega$ ($\sigma^2+\sigma+1 = 0$), whose commutant is $\mathbb{C}$, so complex coefficients are structurally necessary. \emph{Status: \badgeDemonstrated{} conditional on the identification in step~1.}
 \end{enumerate} The overall status is therefore \badgeStrong{} (carried by step~1), with step~2
 being \badgeDemonstrated{} given step~1. The ergodicity theorem closes
 consequence~1 directly. Consequence~2 is closed by $\mathbb{Z}_3$ representation theory
@@ -10880,9 +10846,9 @@ this non-return in two further coordinates, not a barrier between a matter and a
 antimatter vacuum.
 \end{enumerate}
 \textbf{Quantitative $\eta_B$.} The structural content --- one direction, read as
-CP phase, arrow and matter excess --- is \badgeDemonstrated{}. The numerical
-$\eta_B = 6 \times 10^{-10}$ is a computation requiring the gravitational profile
-$G(t)$ (open task): \badgeConditional{}. \begin{center}
+CP phase, arrow and matter excess --- is \badgeDemonstrated{}. The registered
+$\eta_B \approx 6 \times 10^{-10}$ is the size of that direction in baryon coordinates;
+no computation of it is attempted here. \begin{center}
 \small
 \begin{tabular}{p{5cm} p{6cm} p{2.5cm}}
 \toprule
@@ -10899,7 +10865,7 @@ Sizes of the phases & The direction in three coordinates; not computed & --- \\
 \section{The Strong CP Problem: Geometric Resolution via $\mathbb{Z}_3$ Topology}
 \label{sec:strong-cp}
 \statusbadge{\badgeDemonstrated{} (structural chain complete)}
-\statusbadge{\badgeConditional{} (nEDM experimental confirmation, Type~1)} \begin{notebox}
+\begin{notebox}
 \textbf{Structure of the argument.}
 \badgeDemonstrated{} The derivation uses no mirror (parity) step, and needs none.
 $L(3,1)$ is chiral: $L(3,1) \cong L(3,2)$ holds only for unoriented manifolds,
@@ -11180,106 +11146,58 @@ $\theta$, $\arg\det(Y_uY_d)$ are coordinates of $\bar\theta$ & Chiral anomaly / 
 Mass, weak crossing, mixing, CP phase, $\bar\theta$: one Yukawa vertex & $\bar Q_L Y H q_R$; Jarlskog $\det[Y_uY_u^\dagger, Y_dY_d^\dagger]$ & \badgeDem{} \\
 $V \neq \mathbf{1}$, $J \neq 0$ forced & $V = \mathbf{1} \Leftrightarrow$ generation stands aside from the crossing; no independent piece & \badgeDem{} \\
 Crossing $\Delta q = 1$ is a full $\mathbb{Z}_3$ loop; mixing is its non-returning phase & $\sigma^3 = 1$, $\eta \neq 0$; CKM, PMNS $\neq \mathbf{1}$; GIM & \badgeStr{} \\
-$d_n \approx 10^{-33}$ e$\cdot$cm & $\theta = 0$ + weak corrections & \badgeStr{} \\
-Lattice QCD confirmation of $\theta$-periodicity on $L(3,1)$ & Numerical open task & \badgeCond{} \\
+$d_n$ & strong part zero; the remainder is the direction read in the neutron through the CKM vertex (computed in the SM) & --- \\
 \bottomrule
 \end{tabular}
 \end{center} %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
-\subsection*{Remark: Two Distinct $\mathbb{Z}_3$ Symmetries}
-\label{sec:two-z3}
-\begin{notebox}
-\textbf{Critical distinction: $\mathbb{Z}_3^{\mathrm{color}}$ and
-$\mathbb{Z}_3^{\mathrm{sector}}$ are not the same symmetry.}
-Conflating them produces incorrect arithmetic and wrong conclusions
-about proton stability.
-\end{notebox} \medskip
-\textbf{$\mathbb{Z}_3^{\mathrm{color}}$ --- quark confinement.}
-The colour charges of a quark are $R$, $G$, $B$, identified with the
-three cube-roots of unity:
-\[ R \mapsto 0,\quad G \mapsto 1,\quad B \mapsto 2 \pmod{3}.
-\]
-A colour-neutral hadron has total colour charge $\equiv 0\pmod{3}$.
-A proton ($uud$, one quark of each colour $R,G,B$) satisfies
-$0+1+2 = 3 \equiv 0$: it is colour-neutral.
-Confinement is the statement that only $\mathbb{Z}_3^{\mathrm{color}}$-neutral
-states are observable; it follows from $\partial^2 = 0$ in the simplicial
-chain complex of the $\mathrm{PSU}(3)$ bundle over $L(3,1)$.
-The colour charge of a quark depends on its \emph{colour state}, not its
-flavour.
-The assignment $u\mapsto 0$, $d\mapsto 1$ is \emph{wrong}: $u$ and $d$
-quarks each carry whichever colour state $\{R,G,B\}$ they happen to occupy,
-independent of flavour. \medskip
-\textbf{$\mathbb{Z}_3^{\mathrm{sector}}$ --- three generations.}
-The fundamental group $\pi_1(L(3,1)) = \mathbb{Z}_3$ partitions the
-$L^2$-space of the manifold into three eigenspaces $H_0, H_1, H_2$ with
-eigenvalues $\{1, \omega, \omega^2\}$, $\omega = e^{2\pi i/3}$.
-This sector structure generates three particle generations (Chapter~\ref{ch:three-generations})
-and makes $\theta$ periodic with period $2\pi/3$, the vacuum being the
-with $\bar\theta = 0$ as the argmin of cost (Section~\ref{sec:strong-cp}).
-The $\mathbb{Z}_3^{\mathrm{sector}}$ label is a generation index, not a
-conserved additive charge in the same sense as colour. \medskip
-\textbf{Arithmetic check: proton decay $p \to e^+ + \pi^0$.}
-Under $\mathbb{Z}_3^{\mathrm{sector}}$ charge assignments, both the proton
-and the decay products $e^+ + \pi^0$ can carry total sector charge
-$\equiv 0\pmod{3}$.
-Therefore $\mathbb{Z}_3^{\mathrm{sector}}$ symmetry alone does
-\emph{not} forbid proton decay. This does not conflict with the confinement result: $\mathbb{Z}_3^{\mathrm{color}}$
-forbids \emph{unconfined quarks}, not baryon-number-violating transitions.
-Proton stability requires a separate argument, given in the open task
-below. %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
-\subsection*{Open Task: Proton Stability from Spectral Gap in $\mathcal{A}_F$}
-\label{sec:proton-stability-open}
-\statusbadge{\badgeOpen{} (Type~1 open task; shares spectral computation
-with \S\ref{sec:open-steps})}
-\begin{gapbox}
-\textbf{Open Task: Proton stability bound.}
-Determine the spectral gap between the $M_3(\mathbb{C})$ sector (baryonic)
-and the $\mathbb{H}$ sector (leptonic) in the finite spectral triple
-$\mathcal{A}_F = \mathbb{C} \oplus \mathbb{H} \oplus M_3(\mathbb{C})$
-derived from $L(3,1)$.
-\end{gapbox} \medskip
-The finite spectral triple algebra $\mathcal{A}_F = \mathbb{C} \oplus
-\mathbb{H} \oplus M_3(\mathbb{C})$ has three sectors.
-Transitions between sectors are mediated by the finite Dirac operator
-$D_F$ in the Chamseddine--Connes spectral action.
-A transition $M_3(\mathbb{C}) \to \mathbb{H}$ corresponds to a
-baryon-to-lepton process, i.e.\ proton decay. \textit{Note:} Two structural arguments already predict $\tau_p = \infty$ at
-the \badgeStrong{} level (algebra block-diagonality and SPT protection,
-\S\ref{ch:three-generations}). The present open task is the explicit
-computation of the $\mathbb{H}$--$M_3(\mathbb{C})$ off-diagonal matrix
-elements of $D_F$ in the full Hilbert-space basis, which would either
-confirm the vanishing (upgrading $\tau_p = \infty$ to \badgeDemonstrated{})
-or yield a finite gap (providing a computable decay rate). \medskip
-\textbf{Two cases and their consequences.} \begin{center}
-\small
-\begin{tabular}{p{3.8cm} p{4.5cm} p{4.2cm}}
-\toprule
-\textbf{Case} & \textbf{Physical consequence} & \textbf{Experimental test} \\
-\midrule
-Spectral gap $\Delta_{M_3 \to \mathbb{H}} = \infty$ & Proton is absolutely stable; $M_3(\mathbb{C}) \to \mathbb{H}$ transition topologically forbidden & Consistent with all current bounds \\
-Spectral gap $\Delta_{M_3 \to \mathbb{H}} < \infty$ & Proton decay allowed; decay rate $\Gamma \sim \Delta^{-2}$; lifetime $\tau_p$ computable from $D_F$ on $L(3,1)$ & Must satisfy $\tau_p > 1.6 \times 10^{34}\,\mathrm{yr}$ (Super-Kamiokande, $p \to e^+ \pi^0$) \\
-\bottomrule
-\end{tabular}
-\end{center} \medskip
-\textbf{Structure of the computation.}
-The spectral gap is determined by the eigenvalues of the finite Dirac
-operator $D_F$ restricted to the off-diagonal
-$M_3(\mathbb{C})$--$\mathbb{H}$ block.
-In the Chamseddine--Connes construction, the off-diagonal Yukawa matrices
-$Y_\nu, Y_u, Y_d$ appear in this block; their eigenvalue spectrum is tied
-to the same computation that yields fermion mass ratios.
-This open task therefore shares its computational core with
-Open Task~1 (spectral triple uniqueness). \medskip
-\textbf{Falsifiability.}
-If the manifold framework gives a finite spectral gap, the predicted
-$\tau_p$ is a concrete number that can be computed and compared against
-experiment.
-If $\tau_p^{\text{predicted}} < 1.6 \times 10^{34}\,\mathrm{yr}$, the
-framework is \emph{falsified by Super-Kamiokande}.
-If $\tau_p^{\text{predicted}} \geq 1.6 \times 10^{34}\,\mathrm{yr}$ (or
-the gap is infinite), the framework is consistent and the next-generation
-experiment Hyper-Kamiokande ($\tau_p > 10^{35}\,\mathrm{yr}$ sensitivity)
-will provide the decisive test. %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
+\subsection*{One Step: Colour Closure, Generations and the Proton}
+\label{sec:two-z3}\label{sec:proton-stability-open}
+\statusbadge{\badgeDemonstrated{} (colour and generations); \badgeStrong{} (finite proton lifetime)}
+Registration and the transition are one process: the step registers by paying the
+non-return. What registers is what closes; what is paid is the cost read in the three
+characters.
+\begin{itemize}[noitemsep]
+\item \textbf{Colour is the closure of registration.} A quark is one step (triality
+$t = 1$), an antiquark its inverse ($t = 2$), a lepton no open step ($t = 0$). Three steps
+close, $1+1+1 \equiv 0$ (baryon, $\varepsilon_{abc}$); a step with its inverse closes,
+$1 + 2 \equiv 0$ (meson). Only closed combinations register at finite cost:
+confinement. No single colour label is registered; what is registered is the number of
+ways to close, three ($R = N_c\sum Q^2$; $\pi^0 \to \gamma\gamma \propto N_c^2$).
+\item \textbf{Generations are the paid cost in the three characters} (the masses,
+\S\ref{sec:koide}).
+\item Both counts are three because the number of steps to close is the order of the
+step, and the characters are as many ($|\hat{\mathbb{Z}}_3| = |\mathbb{Z}_3|$): one three,
+read as the length of closure and as the number of characters.
+\end{itemize}
+\textbf{Colour $\times$ generation.} Under one $\mathbb{Z}_3$ only $t + k \bmod 3$ is
+invariant. A table of open components with sharp $t \neq 0$ and an independent $k$ would
+need two threes; it describes open field components, it is not a registration. What
+registers has $t = 0$, so $t + k = k$: the generation reads freely. Confinement and the
+free reading of generations are one statement --- the step can be read as label and as
+characters at once only where the label has closed. Had quark triality registered
+freely, one $\mathbb{Z}_3$ could not supply an independent generation. (Earlier versions
+treated ``colour $\mathbb{Z}_3$'' and ``sector $\mathbb{Z}_3$'' as two symmetries and
+assigned $R, G, B \mapsto 0, 1, 2$ as additive charges; each quark has triality $1$, and
+the two are one step.)
+
+\medskip
+\textbf{Proton.} The proton is a closed three-step loop: $t = 0$, and since
+$\pi_1 = \mathbb{Z}_3$, $3 \equiv 0$ --- the loop is contractible, in the same class as no
+step. No invariant of the step separates it from the leptonic sector, and a lighter
+transition with the same charge and label exists ($e^+ + \pi^0$). The proton is not the
+argmin of cost in its sector, nothing protects it, and the step does not return: its
+lifetime is finite. Its size is the cost of contracting the loop; registered
+$\tau_p > 2.4 \times 10^{34}$\,yr (Super-Kamiokande, $p \to e^+\pi^0$). Baryon-number
+conservation imported as a separate law (an accidental symmetry of the renormalisable
+Lagrangian) belongs to the description, not to the step. \badgeStrong{} (named step:
+``unprotected and not the argmin of its sector $\Rightarrow$ it transitions'', from $A_0$
+and the non-return).
+
+\noindent\textbf{Withdrawn.} $\tau_p = \infty$ from block-diagonality of the algebra (the
+algebra's action does not decide the transition) and from SPT protection (an SPT
+protects a boundary anomaly, not a $\mathbb{Z}_3$-neutral state). Observation of proton
+decay is consistent with this reading; non-observation raises the bound on the cost.
+%\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
 \section{Summary of Status}
 The physics in this document has one task: to show what each invariant is --- a reading
 of the one transition (\S\ref{sec:one-transition}) --- and how the readings close
@@ -11300,7 +11218,8 @@ belong to the structure.
 $L(3,1)$ itself & the minimal step that does not return and needs no choice ($p$ odd, $\varphi(p) = 2 \Rightarrow p = 3$); cover $S^3 = SU(2)$ & \badgeDem{} \\
 Three generations & the three characters of the step ($\pi_1 = \mathbb{Z}_3$) & \badgeDem{} \\
 Colour $SU(3)$, confinement & three is the minimum: only closed loops register at finite cost & \badgeDem{} \\
-Colour $\times$ generation ($3 \times 3$) & one condition ($p = 3$) in two independent factors; one $\mathbb{Z}_3$ action gives either a bound label ($t + k$) or complementary ones, not $\mathbb{Z}_3 \times \mathbb{Z}_3$; how the step acts in two factors is open & \badgeCond{} \\
+Colour and generations & what registers is closed ($t = 0$), so the one invariant $t + k$ reads as $k$: confinement and the free reading of generations are one statement (\S\ref{sec:two-z3}) & \badgeDem{} \\
+Proton & closed three-step loop, contractible ($3 \equiv 0$), unprotected: finite lifetime & \badgeStr{} \\
 Weak $SU(2)$ & the step is not its own inverse; coupling is linear in the amplitude and sees $\omega$ vs $\bar\omega$, cost is quadratic and does not; a coupling to the direction is all or nothing in orientation (left and right are one step named twice) & \badgeStr{} \\
 $U(1)$, electric charge & holonomy of the step; quantised in thirds (triality, global form $/\mathbb{Z}_6$) & \badgeDem{} \\
 $\alpha$ & the strength of the holonomy coupling: dimensionless, not free; scale is the coordinate of the reading & \badgeDem{} \\
@@ -11346,8 +11265,8 @@ is thus \badgeDemonstrated{} at each step.
 \end{notebox} \subsection*{Starting Point: Complex Structure from $\mathbb{Z}_3$} From the three-generations derivation (\S\ref{ch:three-generations}):
 the $\mathbb{Z}_3$ deck action on $L^2(L(3,1))$ decomposes the function space
 into three sectors with eigenvalues $\{1, \omega, \omega^2\}$ where
-$\omega = e^{2\pi i/3}$. Since $\mathbb{Z}_3$ has no irreducible real representations of degree 3,
-complex coefficients are structurally required. Wave functions in the $\omega$
+$\omega = e^{2\pi i/3}$. On the non-closing part the step is $\omega$ ($\sigma^2+\sigma+1 = 0$, commutant
+$\mathbb{C}$), so complex coefficients are structurally required. Wave functions in the $\omega$
 and $\omega^2$ sectors are irreducibly complex. \subsection*{Phase Under Particle Exchange} Consider two identical $\omega$-sector states. Under exchange $P_{12}$, the
 path of exchange in $L(3,1)$ is a non-contractible loop in
 $\pi_1(L(3,1)) = \mathbb{Z}_3$. The exchange phase is determined by the winding
@@ -11393,7 +11312,7 @@ explicit Clifford algebra computation from the $\mathbb{Z}_3 \to \mathrm{SU}(2)$
 \begin{tcolorbox}[breakable, colback=bgNote, colframe=colorStrong!50, boxrule=0.5pt, arc=4pt, left=8pt, right=8pt, top=6pt, bottom=6pt]
 \textbf{Methodology of this chapter.} The previous chapters established
 $A_0$ as the structural condition forcing transitions in fundamental
-physics (particle masses, mixing angles, CP violation). This chapter
+physics (generations, charge in thirds, the CP direction). This chapter
 applies the same method to condensed matter systems where multiple
 ``competing theories'' have been proposed for individual materials. In
 each case, the structural Z-minimum is uniquely determined by the
@@ -13571,8 +13490,8 @@ $Z$ = fixation condition (definition) & 11 & Landauer erasure bound (1961); Shan
 Its core structural result --- $L(3,1)$ is the inevitable BPI geometry ---
 is entrenched by seven independent results from four different decades
 and three different fields (topology, particle physics, condensed matter).
-Its open step is named: how one condition ($p = 3$) acts in the two
-independent factors colour and generation (\S\ref{sec:sm-translator}). $L(3,1)$ is the sole triangulation node ($\bigstar$) of the map ---
+Its open steps are named: the $I_{\text{Sym}} \to SU(2)$ morphism and the dark-matter
+reading. $L(3,1)$ is the sole triangulation node ($\bigstar$) of the map ---
 the point where the ontological chain ($Z \to A_0 \to \text{BPI} \to d_s=3$)
 and the independent physical chain (Perelman, LEP, PDG, APS) converge
 on the same result.

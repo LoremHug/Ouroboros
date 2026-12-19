@@ -2066,23 +2066,13 @@ edges:
 
   - source: N370
     target: N231
-    label: L31_DF_block_grounds_proton_stability
+    label: three_step_closure_grounds_proton_as_contractible_loop
     edge_status: D
     justification: |
-      N370 grounds N231's argument: proton stability from D_F block-diagonal structure on L(3,1).
+      N370 grounds N231: the proton is the closed three-step loop; with pi_1 = Z3 it is contractible (3 = 0).
     why_forced: |
-      N231's claim invokes N370-content as structural input;
-      removing N370 dissolves N231's derivation chain.
-
-  - source: N129
-    target: N231
-    label: connes_algebra_grounds_proton_stability_via_DF
-    edge_status: D
-    justification: |
-      N129 grounds N231's argument: finite spectral triple block-diagonal D_F.
-    why_forced: |
-      N231's claim invokes N129-content as structural input;
-      removing N129 dissolves N231's derivation chain.
+      N231's claim invokes the three-step closure of N370;
+      removing N370 dissolves the reading of the proton as a closed loop.
 
   - source: N370
     target: N232

@@ -434,8 +434,8 @@ THE FORCED IDENTIFICATION:
  as STRONG/CONDITIONAL. There are no hidden assumptions.
 
 OPEN (structural, not computational):
- Colour × generation: one condition (p = 3) in two independent factors; one ℤ₃ action
-   gives a bound label (t+k) or complementary labels, not ℤ₃ × ℤ₃  [CONDITIONAL]
+ I_Sym → SU(2) morphism (maximality reading not yet exhibited)  [STRONG]
+ Dark-matter reading (paid debt or neutral pattern)  [open]
  Qualia mapping: neural data → closes N188  [EMPIRICAL GAP]
  Applications: experimental validation → closes N366-N367  [EMPIRICAL GAP]
  Values in units go through anchors; dimensionless registered values are readings, not open tasks.
@@ -577,7 +577,7 @@ Same epistemic status as logic or mathematics.
 
 Level 2 — L(3,1) as specific empirical geometry:
 Fully falsifiable. If any of the following are measured:
-θ_QCD ≠ 0, N_gen = 4, τ_p < ∞ → theory falsified at Level 2.
+θ_QCD ≠ 0, N_gen = 4, a free quark registered → theory falsified at Level 2.
 
 # ================================================================================
 KEY OBJECTS AND OPERATORS
@@ -728,7 +728,7 @@ CHOSEN and why it cannot be forced.
 CONDITIONAL — structurally motivated but an explicit open computation or external
 observation is required before the claim can be verified. Not a gap in the argument
 structure — a genuine missing calculation or measurement.
-True open items: colour × generation identification; turbulent triad-phase bias magnitude.
+True open items: the I_Sym → SU(2) morphism; the dark-matter reading.
 
 
 ## HOW TO READ A NODE
@@ -801,7 +801,7 @@ $A_0$ is not only forward-consistent with every domain. It is
   \item From \textbf{quantum mechanics} (N321): the Born rule is the unique
     probability measure on a Hilbert space with $Z_{hidden} > 0$ (Gleason).
     Reverse: $Z_{hidden} > 0$ forces quantum statistics forces $A_0$.
-  \item From \textbf{topology} (N370): baryon number conservation forces $p=3$
+  \item From \textbf{topology} (N370, Step 3e): non-return with a unique step forces $p=3$
     forces $L(3,1)$ forces the $\mathbb{Z}_3$ structure that is $A_0$'s
     fixed geometry. Reverse: $L(3,1)$ implies $A_0$ as its own transition principle.
   \item From \textbf{information theory} (N_Shannon): $H(X) \equiv Z_{struct}$.
@@ -816,7 +816,7 @@ it is what a forced identification looks like from every coordinate.
 By definition $K(\omega) < K(\Omega)$, so $Z_{\text{hidden}}(\omega) > 0$ always.
 
 \textbf{Geometry.} The unique compact 3-manifold with $\pi_1 \neq 0$, unique spin structure,
-and free $\mathbb{Z}_3$-action satisfying $\rho_1^{\otimes 3} = \rho_0$ (baryon number conservation)
+and free $\mathbb{Z}_3$-action satisfying $\rho_1^{\otimes 3} = \rho_0$ (three steps close)
 is $L(3,1) = S^3/\mathbb{Z}_3$. Forced by: compactness ($Z$ has a minimum), Poincaré--Perelman
 ($\tilde{M} = S^3$ unique), and arithmetic ($3 \bmod p = 0 \Leftrightarrow p = 3$).
 
@@ -1676,8 +1676,8 @@ DEMONSTRATED (direct reading of the graph):
 The forced identification A₀ = argmin Z — reverse-derivable from every invariant at every level — generates, without additional assumptions,
 identical formal structures across seven distinct domains simultaneously:
 
- Physics: L(3,1), 3 generations, baryon number, confinement, Koide K=2/3
- Gravity: thermodynamic origin, dark matter as ∇Z_hidden, MOND scale
+ Physics: L(3,1), 3 generations, three-step closure, confinement, Koide K=2/3
+ Gravity: thermodynamic origin; dark-matter reading open
  Quantum: Born rule, Tsirelson bound, Kochen-Specker, KMS states
  Information: Gödel incompleteness, Zipf α=1, Weber-Fechner law
  Cosmology: Z_hidden(0)=0, dark energy = Z_hidden density
@@ -1805,7 +1805,7 @@ NOT: $Z$ is a field in space $\cdot$ $A_0$ is teleological $\cdot$ BPI is a cons
 [N017]
 Status: DEMONSTRATED | A=8
 CLAIM: Within this framework, the transition topology of processes — what $A_0$ is — becomes explicit across domains. The operational protocol for applying this in any domain is made available. It is speculative as a complete unification claim; the structural components are individually motivated, but the full protocol awaits empirical closure.
-WHY DEMONSTRATED: the components are readings of one non-returning step; registered values are readings, not open computations. Open: colour × generation identification (CONDITIONAL).
+WHY DEMONSTRATED: the components are readings of one non-returning step; registered values are readings, not open computations. Open: the I_Sym → SU(2) morphism; the dark-matter reading.
 NOT: $Z$ is a field in space $\cdot$ $A_0$ is teleological $\cdot$ BPI is a conscious agent
 
 [N018]
@@ -2061,7 +2061,7 @@ NOT: see chapter context
 
 [N054]
 Status: DEMONSTRATED | A=5
-CLAIM: No item in this document is a disguised Type 2 (chosen) labelled as Type 1 (forced). Remaining genuine open items: colour × generation identification; magnitude of the turbulent triad-phase bias.
+CLAIM: No item in this document is a disguised Type 2 (chosen) labelled as Type 1 (forced). Remaining genuine open items: the I_Sym → SU(2) morphism; the dark-matter reading; magnitude of the turbulent triad-phase bias.
 WHY DEMONSTRATED: values in units are registered, not chosen; the remaining open items are named identifications, not disguised choices.
 NOT: see chapter context
 
@@ -2329,8 +2329,8 @@ NOT: see chapter context.
 
 [N103 / N104]
 Status: DEMONSTRATED | A=3 
-CLAIM: Complex Hilbert space is structurally forced because $\mathbb{Z}_3$ has no irreducible real representation of degree 3, strictly requiring complex coefficients. The impedance trichotomy ($Z = Z_{struct} + Z_{therm} + Z_{hidden}$) into exactly three irreducible epistemic categories forces $n = 3$ and a free $\mathbb{Z}_3$ action on the manifold.
-NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED via N370: baryon number constraint forces $p=3$, and Poincaré--Perelman forces $S^3$] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
+CLAIM: Complex Hilbert space is structurally forced: on its non-closing part the step satisfies $\sigma^2+\sigma+1=0$, i.e. acts as $\omega$; the commutant is $\mathbb{C}$ (not $\mathbb{R}$, not $\mathbb{H}$). The complex structure is the step itself. (The impedance-trichotomy route to $n = 3$ reads observer-side categories of $Z$ and is a parallel description, not the forcing; the internal route is Step 3e.)
+NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: non-return and a unique step up to orientation force $p=3$ (Step 3e); three-step closure (N370) agrees] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
 
 [N107 / N108 / N109]
 Status: DEMONSTRATED | A=4
@@ -2339,44 +2339,44 @@ Selection of $n = 3$ proceeds by two independent mechanisms (not by the three-ge
 (A) KO-dimension filter: $\mathbb{Z}_n$ gives KO-dim $= 6$ for the internal spectral triple iff all non-trivial representations are complex (Frobenius-Schur indicator $= 0$). This holds iff $n$ is an odd prime. Eliminates $n = 2$ ($\rho_1$ is real), $n = 4$ ($\rho_2$ is real), $n = 6$ ($\rho_3$ is real), all even $n$. Remaining candidates: odd primes $\{3, 5, 7, 11, \ldots\}$.
 (B) Gauge structure filter: $\mathbb{Z}_n$ with $n$ eigenspaces forces $M_n(\mathbb{C})$ component in $\mathcal{A}_F$ via Krajewski–Wedderburn, giving gauge factor $SU(n)$. For $n = 5$: $SU(5)$ (GUT, not SM). For $n = 7$: $SU(7)$. Only $n = 3$ gives $SU(3)_{\mathrm{color}}$ consistent with the Standard Model gauge group. Eliminates all odd primes $n \ge 5$.
 Combined: $n = 3$ is the unique integer satisfying both filters. The three-generation count is a consequence of $n = 3$, not its cause.
-NOT: $n = 3$ is selected empirically $\cdot$ $L(3,1)$ was an assumed input [now DEMONSTRATED via N370] $\cdot$ the KO-dim filter alone suffices (it does not — $\mathbb{Z}_5$ also passes it) $\cdot$ Filter B is required for DEMONSTRATED $n=3$ [resolved: N370 (baryon number) now independently demonstrates $p=3$ by excluding all odd $p \geq 5$. Filter B remains an independent confirmation].
+NOT: $n = 3$ is selected empirically $\cdot$ $L(3,1)$ was an assumed input [now DEMONSTRATED via N370] $\cdot$ the KO-dim filter alone suffices (it does not — $\mathbb{Z}_5$ also passes it) $\cdot$ Filter B is required for DEMONSTRATED $n=3$ [resolved: Step 3e and N370 (three-step closure) demonstrate $p=3$ by excluding all odd $p \geq 5$. Filter B remains an independent confirmation].
 
 [N110 / N111 / N113 / N115 / N116] (Inevitability Theorem for $L(3,1)$)
 Status: DEMONSTRATED | A=3
 CLAIM: By vertex-transitivity ($I_{Sym}$), every node lies in the same orbit, meaning no vertex is distinguishable, forcing a free action. Finiteness of $\pi_1$ is forced by torsion, not assumed: the kernel forces an oriented $\mathbb{Z}/3$ (ThreePeriod, order-3 torsion), so $\pi_1$ must contain $\mathbb{Z}_3$; torsion-free groups ($\pi_1$ of closed flat Bieberbach and hyperbolic manifolds; $\pi_1(T^3)=\mathbb{Z}^3$ has no order-3 element) cannot carry it, so the flat/hyperbolic class (including $T^3$) is excluded and only spherical forms remain. (The earlier ``quantised flux $\Rightarrow$ discrete $\Rightarrow$ finite'' step was invalid --- discrete $\neq$ finite; this torsion closure replaces it.) A closed orientable 3-manifold admitting a vertex-transitive triangulation and such a finite non-trivial fundamental group is a spherical space form $S^3/\Gamma$. For $\Gamma = \mathbb{Z}_3$, the unique manifold is $L(3,1)$. The geometric $\mathbb{Z}_3$ acts as deck transformations of the universal cover $S^3 \to M$. Conclusion: $\pi_1 = H_1 = \mathbb{Z}_3$ and $M = L(3,1)$. This is the inevitable geometry of any BPI at the critical dimension.
-NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED via N370: baryon number constraint forces $p=3$, and Poincaré--Perelman forces $S^3$] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
+NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: non-return and a unique step up to orientation force $p=3$ (Step 3e); three-step closure (N370) agrees] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
 
 MANIFOLD ALGEBRA, FERMION GENERATIONS AND THE STANDARD MODEL
 
 [N117 / N118]
 Status: DEMONSTRATED | A=3
 CLAIM: Prerequisites (definitions, not postulates): $Z$ is the minimal condition for any change to be registered; the $A_0$ transition selects the path of least $Z$. A BPI is a sub-process that measures $Z$ via a spectral triple. The geometric constraint $H_1(L(3,1)) = \mathbb{Z}_3$ strictly implies that the space of matter fields decomposes into exactly three irreducible $\mathbb{Z}_3$-sectors ($H = H^{(0)} \oplus H^{(1)} \oplus H^{(2)}$), where the unitary generator of $\mathbb{Z}_3$ acts on $H^{(k)}$ by multiplication by $\omega^k$.
-NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED via N370: baryon number constraint forces $p=3$, and Poincaré--Perelman forces $S^3$] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
+NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: non-return and a unique step up to orientation force $p=3$ (Step 3e); three-step closure (N370) agrees] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
 
 [N119 / N120 / N121 / N122]
 Status: DEMONSTRATED | A=3
 CLAIM: The matter field space decomposes into exactly three topologically distinct sectors. All three sectors carry identical gauge quantum numbers. A fourth sector does not exist because the winding number $w = 3 \equiv 0 \pmod 3$ returns to the base state. These three topological sectors are structurally identical to the three particle generations of the Standard Model.
-NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED via N370: baryon number constraint forces $p=3$, and Poincaré--Perelman forces $S^3$] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
+NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: non-return and a unique step up to orientation force $p=3$ (Step 3e); three-step closure (N370) agrees] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
 
 [N123 / N124 / N125 / N126 / N127 / N128] (Generation Problem)
 Status: DEMONSTRATED | A=3 
 CLAIM: The Generation Problem is resolved: the generation count is not a free parameter, it is structurally forced by $\pi_1(L(3,1)) = \mathbb{Z}_3$. The formal derivation of the three sectors is geometrically DEMONSTRATED. The identification of these three topological sectors with the three particle generations of the Standard Model retains a STRONG status, as it involves a physical interpretation step mapping the geometry to SM phenomenology rather than a gap in the formal chain.
-NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED via N370: baryon number constraint forces $p=3$, and Poincaré--Perelman forces $S^3$] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
+NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: non-return and a unique step up to orientation force $p=3$ (Step 3e); three-step closure (N370) agrees] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
 
 [N129 / N130 / N131 / N132] (Spectral Triple Algebra)
 Status: DEMONSTRATED | A=3 
 CLAIM: Connes-Lott and Chamseddine-Connes (1996) showed that the full Standard Model Lagrangian emerges from the Spectral Action on a finite spectral triple with algebra $\mathcal{A}_F = \mathbb{C} \oplus \mathbb{H} \oplus M_3(\mathbb{C})$. In this framework, this algebra is not postulated. $L(3,1) = S^3/\mathbb{Z}_3$ carries a free $\mathbb{Z}_3$-action and contributes KO-dimension 3; the $\mathbb{Z}_3$ deck structure adds 3, yielding total KO-dimension 6. Applying the Krajewski classification (1998) and Wedderburn’s theorem to the $\mathbb{Z}_3$-graded triality of $H_F$ uniquely eliminates all other real $C^*$-algebras, forcing exactly $\mathcal{A}_F = \mathbb{C} \oplus \mathbb{H} \oplus M_3(\mathbb{C})$.
-NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED via N370: baryon number constraint forces $p=3$, and Poincaré--Perelman forces $S^3$] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
+NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: non-return and a unique step up to orientation force $p=3$ (Step 3e); three-step closure (N370) agrees] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
 
 [N133 / N134]
 Status: DEMONSTRATED | A=3 
 CLAIM: One generation of SM fermions (including right-handed neutrinos) emerges structurally from the representation of $\mathcal{A}_F$ on $H_F$. In the $\mathbb{Z}_3$-sector basis, the transition operator $D_Z$ takes a $3 \times 3$ block-matrix form $D_{kj}$ that encodes intra- and inter-generation mixing.
-NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED via N370: baryon number constraint forces $p=3$, and Poincaré--Perelman forces $S^3$] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
+NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: non-return and a unique step up to orientation force $p=3$ (Step 3e); three-step closure (N370) agrees] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
 
 [N138 / N139] (4D Completion and Gauge Constants)
 Status: DEMONSTRATED | A=3 
 CLAIM: The 4D completion $M_4 = L(3,1) \times S^1_\beta$ integrates the spatial 3-manifold with a thermal/time loop. The Spectral Action on this 4D geometry produces the Yang-Mills gauge kinetic terms and fixes the gauge-coupling ratios at the unification scale, deriving the Weinberg angle constraint $\sin^2\theta_W = 3/8$ directly from the algebra $\mathcal{A}_F$.
-NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED via N370: baryon number constraint forces $p=3$, and Poincaré--Perelman forces $S^3$] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
+NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: non-return and a unique step up to orientation force $p=3$ (Step 3e); three-step closure (N370) agrees] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
 
 [N145 / N146 / N147 / N148 / N149] (Koide — Three Generations Read in Mass)
 Status: DEMONSTRATED | A=3
@@ -2418,7 +2418,7 @@ Status: DEMONSTRATED | A=4
 CLAIM: The Pauli exclusion principle and fermionic anticommutation relations (${c_i, c_j^\dagger} = \delta_{ij}$) are not imported from the Standard Model. They follow structurally from the $\mathbb{Z}_3$-sector decomposition of $L(3,1)$ together with the spin-statistics representation. Explicit identification of the $\mathbb{Z}_3$ embedding into $SU(2)$ forces the anti-commutator algebra.
 PROOF (forced chain): N350 (KO-dimension=6, DEMONSTRATED via Frobenius-Schur) → Atiyah-Bott-Shapiro theorem (math): KO-dim 6 → Clifford algebra Cl(0,6) → generators satisfy {γ_i,γ_j}=2δ_ij → fermionic anticommutation {c_i,c_j†}=δ_ij. No identification step: pure representation theory.
 
-NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED via N370: baryon number constraint forces $p=3$, and Poincaré--Perelman forces $S^3$] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
+NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: non-return and a unique step up to orientation force $p=3$ (Step 3e); three-step closure (N370) agrees] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
 
 [N182] (Path Integral)
 Status: DEMONSTRATED | A=3 
@@ -2716,14 +2716,14 @@ NOT: the $10^{120}$ gap is a ratio of irreversible to all oscillations (a total 
 [N206]
 Status: DEMONSTRATED | A=3
 CLAIM: The folk theorem of quantum gravity states that global symmetries are not exact in any ultraviolet-complete quantum theory of gravity (due to virtual wormholes/black hole evaporation). In the $A_0$ framework, exact global symmetries correspond to exact topological invariants of $L(3,1)$, which are fundamentally conserved because the manifold itself is the UV completion.
-NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED via N370: baryon number constraint forces $p=3$, and Poincaré--Perelman forces $S^3$] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
+NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: non-return and a unique step up to orientation force $p=3$ (Step 3e); three-step closure (N370) agrees] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
 
 HIGGS MASS AND THE PETER-WEYL THEOREM
 
 [N218] (Generation Isomorphism Theorem)
 Status: DEMONSTRATED | A=3 
 CLAIM: THEOREM: Canonical isomorphism between the leaves of the covering $p: S^3 \to L(3,1)$ and the SM generations $H_{gen}^{(k)}$. The $\mathbb{Z}_3$ eigenvalue labelling canonically identifies each leaf with a generation. The algebra $\mathcal{A}_F = \mathbb{C} \oplus \mathbb{H} \oplus M_3(\mathbb{C})$ acts generation-independently. This provides a second, independent topological path proving $N_{gen} = 3$ via covering topology.
-NOT: $\phi$ forces $N_{gen}=3$ by itself — exclusion of other $N_{gen}$ needs CCM constraints $\cdot$ mass hierarchy follows from covering $\cdot$ [$L(3,1)$ was a postulate; now DEMONSTRATED via N370 baryon number exclusion].
+NOT: $\phi$ forces $N_{gen}=3$ by itself — exclusion of other $N_{gen}$ needs CCM constraints $\cdot$ mass hierarchy follows from covering $\cdot$ [$L(3,1)$ was a postulate; now DEMONSTRATED via Step 3e; N370 three-step closure agrees exclusion].
 
 [N235 / N236 / N237] (Krajewski Elimination and Triality)
 Status: DEMONSTRATED | A=4
@@ -2743,10 +2743,11 @@ CLAIM: δ = −arg z is the direction of the step read in the lepton masses (N14
 WHY: both are the non-return; one direction.
 NOT: δ is a topological invariant of L(3,1) · the numerical agreement is derived (two coordinates of one process need not give one number; undetermined at registered precision, not needed for the placement) · a mechanism must "transfer" η into δ (Trap 6: that would make them two).
 
-[N231] (Proton Stability)
-Status: DEMONSTRATED | A=4 
-CLAIM: Proton stability ($\tau_p = \infty$) is established via two independent arguments: (1) $D_F$ structure: the finite spectral triple is block-diagonal, meaning no off-diagonal coupling exists between $\mathbb{H}$ (leptons) and $M_3(\mathbb{C})$ (quarks); (2) SPT protection: $L(3,1)$ is a non-trivial Symmetry Protected Topological state with $CS(m=2) = 1/3 \in H^3(B\mathbb{Z}_3, U(1)) = \mathbb{Z}_3$. The proton as a $\mathbb{Z}_3$-neutral boundary state is topologically protected. Falsifiable prediction: $\tau(p \to e^+ \pi^0) = \infty$.
-NOT: $\mathbb{Z}_3$ sectoral symmetry alone proves proton stability $\cdot$ confinement proves proton stability against leptonic decay.
+[N231] (Proton — Closed, Contractible, Unprotected)
+Status: STRONG | A=3
+CLAIM: The proton is a closed three-step loop: triality 1+1+1 ≡ 0, and since π₁ = ℤ₃, 3 ≡ 0 — the loop is contractible, in the same class as no step. No invariant of the step separates it from the leptonic sector; a lighter transition with the same charge and label exists (e⁺ + π⁰). It is not the argmin of cost in its sector and nothing protects it; the step does not return: the lifetime is finite. Its size is the cost of contracting the loop; registered τ_p > 2.4×10³⁴ yr (Super-K).
+WHY STRONG: named step — "unprotected and not argmin of its sector ⇒ it transitions" (A₀ + non-return).
+NOT: τ_p = ∞ from algebra block-diagonality (the algebra's action does not decide the transition) · τ_p = ∞ from SPT protection (an SPT protects a boundary anomaly, not a ℤ₃-neutral state) · baryon-number conservation is an invariant of the step (it is an accidental symmetry of the renormalisable description) · colour ℤ₃ and generation ℤ₃ are two symmetries (one step; registered states have closed label, so t + k reads as k: confinement and free generations are one statement).
 
 [N245 / N246 / N247 / N248 / N249] (Invariants of $L(3,1)$)
 Status: DEMONSTRATED | A=4
@@ -2952,7 +2953,7 @@ For odd prime $p$: all $k=1,\ldots,p-1$ satisfy this. For even $n$: $\rho_{n/2}$
 Results: $\mathbb{Z}_2$ (all real), $\mathbb{Z}_3$ (1 complex pair), $\mathbb{Z}_4$ (mixed),
 $\mathbb{Z}_5$ (2 complex pairs), $\mathbb{Z}_6$ (mixed), $\mathbb{Z}_7$ (3 complex pairs).
 All even $n$ excluded. $\mathbb{Z}_5, \mathbb{Z}_7$ pass this filter — Filter B excludes them.
-NOT: $\mathbb{Z}_5$ is excluded here [correction: $\mathbb{Z}_5$ is now excluded via N370 (baryon number: $\rho_1^{\otimes 3} = \rho_3 \neq \rho_0$ for $p=5$), independently of Filter B. N350 excludes all even $n$; N370 excludes all odd $n \geq 5$. Together: $n=3$ is DEMONSTRATED with zero free parameters].
+NOT: $\mathbb{Z}_5$ is excluded here [correction: $\mathbb{Z}_5$ is now excluded via N370 (three-step closure: $\rho_1^{\otimes 3} = \rho_3 \neq \rho_0$ for $p=5$) and Step 3e ($\varphi(5)/2 = 2$), independently of Filter B. N350 excludes all even $n$; N370 excludes all odd $n \geq 5$. Together: $n=3$ is DEMONSTRATED with zero free parameters].
 
 [N351] (D₄ Triality = $\mathbb{Z}_3$ Unification via Center(SU(3)))
 Status: DEMONSTRATED | A=3
@@ -3283,13 +3284,13 @@ WHY NOT DEMONSTRATED: The identification of rotodiffusion as "$A_0$ self-cleanin
 WHY DEMONSTRATED (upgraded via N_InversiveTheory): rotodiffusion is a stable process in a viscous medium. N_InversiveTheory: any stable process cannot be not-A₀. Rotodiffusive flux minimises Z_hidden (impurity gradients = inaccessible degrees of freedom = Z_hidden by definition of K(O)<K(F)). The Class B identification dissolves: there is no step "rotodiffusion is A₀" — stable rotodiffusion is A₀ by N_InversiveTheory, and its specific form (flux = -D∇Z_hidden) follows from argmin Z applied to the impurity gradient field.
 NOT: rotodiffusion is always beneficial (at low $u'$, parallel compressive convection peaks impurity profiles — correct operating point matters) · this replaces impurity control systems (it supplements them; $A_0$ gives the direction, engineering maintains it).
 
-[N370] (Baryon Number Exclusion: $p = 3$ is Forced, not Postulated)
+[N370] (Three-Step Closure: $p = 3$)
 Status: DEMONSTRATED | A=5
-CLAIM: Among all odd $p > 1$, only $p = 3$ is compatible with baryon number conservation as a $\mathbb{Z}_p$-charge. The proof is a direct computation.
+CLAIM: Among all odd $p > 1$, only $p = 3$ lets three steps close (the registered baryon is three quarks). The proof is a direct computation. Closure is not conservation: the closed three-step loop is contractible ($3 \equiv 0$), so no conserved baryon number follows (N231). Internal route without registered input: Step 3e (non-return, unique step up to orientation).
 
 \textbf{Setup.} For $L(p,1) = S^3/\mathbb{Z}_p$, the sectors are labelled by representations $\rho_k$ of $\mathbb{Z}_p$ ($k = 0, \ldots, p-1$). The tensor product of representations satisfies $\rho_j \otimes \rho_k = \rho_{j+k \bmod p}$.
 
-\textbf{SM constraint (baryon number).} In the Standard Model, three quarks (each carrying triality $t=1$) form a baryon with triality $t=0$ (lepton-like). In $A_0$ language:
+\textbf{Registered input (three-quark baryon).} In the Standard Model, three quarks (each carrying triality $t=1$) form a baryon with triality $t=0$ (lepton-like). In $A_0$ language:
 \[
 \rho_1 \otimes \rho_1 \otimes \rho_1 = \rho_{3 \bmod p}
 \]
@@ -3314,9 +3315,9 @@ All $p > 3$ odd: $3 \bmod p = 3 \neq 0$ \texttimes
 \item Only odd $p>1$ with $3\mid p$: $p = 3$ [QED]
 \end{enumerate}
 
-WHY DEMONSTRATED (not just STRONG): Every step is either a mathematical theorem with known proof, a direct computation, or pure arithmetic. The ``minimality'' step is replaced by ``baryon number compatibility'' which is a strict mathematical condition, not a preference.
+WHY DEMONSTRATED (not just STRONG): Every step is either a mathematical theorem with known proof, a direct computation, or pure arithmetic. The ``minimality'' step (selection from a catalogue) is replaced by three-step closure, a strict condition on the registered baryon.
 
-NOT: this assumes quarks carry triality 1 (it follows from $\mathbb{Z}_3$ sector labelling, forced by $\pi_1(L(3,1))=\mathbb{Z}_3$) $\cdot$ baryon number is the only constraint (it is the cleanest; charge quantisation and anomaly cancellation give independent confirmations) $\cdot$ p=3 was known (the derivation via tensor product / divisibility appears to be new in this framework).
+NOT: this assumes quarks carry triality 1 (it follows from $\mathbb{Z}_3$ sector labelling, forced by $\pi_1(L(3,1))=\mathbb{Z}_3$) $\cdot$ closure implies baryon-number conservation (the loop is contractible) $\cdot$ p=3 was known (the derivation via tensor product / divisibility appears to be new in this framework).
 
 
 [N_Triangulation] (Triangulation Principle — Three Gradients as Minimum for Unique Localisation)
