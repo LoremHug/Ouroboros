@@ -452,7 +452,7 @@ $L(3,1)$, three generations, $\bar\theta = 0$, the lepton mass-ratio phase ---
 were not predicted or targeted. They appeared because the structure of $A_0$
 is isomorphic to the structure that physical reality instantiates. This framework is
 itself a coordinate description of $A_0$, as are topology, logic, mathematics,
-and every physical invariant: each is $A_0$ viewed from a different vantage.
+and every physical invariant: each is $A_0$ read in a different coordinate.
 This is verifiable by inversion: $A_0$ can be re-derived from any of them.
 
 The physics results therefore serve as \textbf{verification artifacts} ---
@@ -1817,7 +1817,7 @@ raises the prior that it has identified something structurally real. \begin{note
 Makes it precise by identifying three coordinate expressions of $A_0 = \operatorname{argmin} Z$: \medskip
 \textbf{(1) Logic = minimal $Z$-transitions.}
 Classical logic is not an independent abstract structure.
-It is the algebra of distinguishable transitions for a BPI with $K(O)<K(F)$:
+It is the algebra of distinguishable transitions for a registration that does not cover itself:
 \begin{itemize} 
 \item \emph{Modus ponens}: a minimal-length $Z$-chain (no intermediate state lowers $Z$ further). 
 \item \emph{Excluded middle}: $\Delta Z \geq 0$ --- there is no third option because any undecided state has higher $Z$ than either resolved state. 
@@ -1849,7 +1849,7 @@ This is a concrete proof-theoretic task, not a philosophical one. \medskip\hrule
 $P(A) := Z_{\text{hidden}}(A) / Z_{\text{total}}$:
 the probability of event $A$ is the normalised fraction of hidden $A_0$-paths leading to $A$.
 Under this definition, the three Kolmogorov axioms are structural consequences: \begin{itemize} 
-\item \textbf{K1} ($P\geq0$): $Z_{\text{hidden}}\geq0$ by Observer Containment (\badgeDem{}, $K(O)<K(F)$ implies $Z_{\text{hidden}}>0$). 
+\item \textbf{K1} ($P\geq0$): $Z_{\text{hidden}}\geq0$ by Observer Containment (\badgeDem{}, no self-cover implies $Z_{\text{hidden}}>0$). 
 \item \textbf{K2} ($P(\Omega)=1$): tautology of normalisation; $\Omega$ is all hidden states $= Z_{\text{total}}$, so $P(\Omega)=Z_{\text{total}}/Z_{\text{total}}=1$ identically. 
 
 \item \textbf{K3} (countable additivity): for $A\cap B=\varnothing$, events correspond to non-overlapping $A_0$-trajectories in disjoint subspaces. Under $I_{\text{Bound}}+I_{\text{Sym}}$ (finite boundary, vertex-transitivity), $Z_{\text{hidden}}$ decomposes additively for independent subspaces. Therefore $P(A\cup B)=P(A)+P(B)$.
@@ -2061,27 +2061,17 @@ Does not prove $d_s=2$ from $I_{\rm Null}$ alone.
 Does not treat $t$ as a container in which transitions occur --- $t$ is the transition read as paid debt; only that its configuration is 1D and does not close. \medskip
 \medskip
 \noindent\textbf{Status: \badgeDem{}.}
-\end{notebox} \begin{notebox}[title={\badgeDem{}: G\"{o}del incompleteness $= K(O) < K(F)$}]
+\end{notebox} \begin{notebox}[title={\badgeDem{}: G\"{o}del incompleteness as no self-cover}]
 \textbf{Claim.}
-G\"{o}del's First Incompleteness Theorem is the statement $K(O) < K(F)$:
-the observer's compressed model $O$ has strictly lower Kolmogorov complexity than the full formal system $F$.
-The unprovable sentence $G$ encodes the complexity gap.
-Under $A_0$, this is a boundary condition: any physical observer satisfying $I_{\rm Null}$ has
-$K(O) < K(\text{universe})$, so G\"{o}delian incompleteness is not a defect but a necessary feature of any
-$A_0$-consistent observer. \medskip
-\noindent\textbf{Evidence base.}
-The Kolmogorov identification $K(O)<K(F) \Leftrightarrow$ incompleteness is standard in algorithmic information
-theory (Chaitin 1975, 1987).
-The $A_0$ boundary-condition interpretation --- that $I_{\rm Null}$ forces $K(O) < K(\text{universe})$ ---
-is a new claim. \medskip
-\noindent\textbf{Open step for \badgeDem{}.}
-Prove formally that $I_{\rm Null}$ imposes $K(O) < K(F)$ as a theorem within the $A_0$ framework. \medskip
-\noindent\textbf{NOT.}
-This is an identification step (STRONG, not DEMONSTRATED): the mapping G\"{o}del $\leftrightarrow$ $K$-gap
-is standard, but the specific $A_0$ boundary-condition interpretation is new and not yet formally proved. \medskip
-\medskip
-\noindent\textbf{Status: \badgeStr{}.}
-Promoted to \badgeDem{} when: $I_{\rm Null} \Rightarrow K(O)<K(F)$ is proved as a theorem.
+G\"odel's First Incompleteness Theorem is the Lawvere diagonal read in arithmetic: a
+system that can encode its own sentences does not cover itself. It is not a gap between
+an observer's model and a ``full formal system'' or a ``universe'' of larger complexity
+--- there is no such whole. Read in physics the same statement is: registration excludes
+completeness (Observer Containment). G\"odelian incompleteness is not a defect but what
+registration is. \medskip
+\noindent\textbf{Evidence base.} Lawvere (1969) for the diagonal; Chaitin (1975, 1987) for
+the Kolmogorov reading. \medskip
+\noindent\textbf{Status: \badgeDem{}} (kernel \texttt{self\_encoding\_bounded}).
 \end{notebox} \begin{notebox}[title={\badgeDem{}: $I_{\rm Null}$ = four coordinate expressions of one asymmetry principle}]
 \textbf{Claim.}
 The irreversibility constraint $I_{\rm Null}$ is one principle expressed in four distinct configuration spaces,
@@ -2344,11 +2334,11 @@ Discount factor $\gamma < 1$ encodes $I_{\rm Null}$ (finite horizon) but its exa
 The Heisenberg uncertainty relation $\Delta x\,\Delta p \geq \hbar/2$ is the phase-space coordinate
 expression of $Z_{\rm hidden} > 0$ (Observer Containment, \badgeDem{}). \medskip
 \noindent\textbf{Derivation chain.}
-($K(O) < K(F)$ $\Rightarrow$ $Z_{\rm hidden} > 0$) $+$ (HJ $\to$ QM: $\psi = e^{iS/\hbar}$)
+(no self-cover $\Rightarrow$ $Z_{\rm hidden} > 0$) $+$ (HJ $\to$ QM: $\psi = e^{iS/\hbar}$)
 $\Rightarrow$ $S$ is known only to precision $\Delta S = Z_{\rm hidden} > 0$
 $\Rightarrow$ $\partial S/\partial x = p$ is known only to $\Delta p = \Delta S/\Delta x$
 $\Rightarrow$ $\Delta x\,\Delta p = Z_{\rm hidden} \geq \hbar/2$. The inequality saturates ($\Delta x\,\Delta p = \hbar/2$) at minimum hidden impedance (ground state).
-Reverse: $K(O) = K(F)$ $\Rightarrow$ $Z_{\rm hidden}=0$ $\Rightarrow$ $\Delta x\,\Delta p = 0$ $\Rightarrow$ classical mechanics. \medskip
+There is no reverse: $Z_{\rm hidden} = 0$ would be a complete registration, which does not exist; the classical reading is the labels closing in sum, not $\Delta x\,\Delta p = 0$. \medskip
 \noindent\textbf{NOT.}
 Does not derive the numerical value $\hbar/2$ from $A_0$ alone --- $\hbar$ is a substrate unit-conversion
 factor. The value $Z_{\rm hidden,min} = \hbar/2$ requires the $A_0$ fixed-point computation on
@@ -2707,7 +2697,7 @@ The numerical result $k_0 = 12$ for harmonic timbre and $k_0 = 16$ for
 inharmonic timbre are concrete A$_0$ predictions confirmed independently by
 Berezovsky (2019) through a completely different parameterisation (statistical
 mechanics free energy), establishing that both approaches are coordinate
-expressions of the same underlying topology.
+expressions of the same topology.
 The most precise example of a coordinate theorem in this document is
 Benford's law (\S\ref{sec:benford}): the first-digit distribution of natural
 numbers is not a separate empirical regularity but the \emph{exact same}
@@ -3668,7 +3658,7 @@ in the thermodynamic limit. Berezovsky arrived at the same result through
 a different parameterisation of the same manifold. Two independent methods ---
 $A_0$ impedance minimisation and Landau free energy --- converge on identical
 numerical answers. This convergence is structural confirmation that both
-methods are coordinate expressions of a single underlying topology.
+methods are coordinate expressions of one topology.
 \end{axiombox} \medskip
 \begin{center}
 \begin{tabular}{p{0.38\textwidth}ll}
@@ -4305,7 +4295,7 @@ They are the same $A_0$ process read in the human neural substrate --- a reading
 not a projection of a manifold.
 The correlation $r = 0.698$ is therefore a \textbf{coordinate theorem}:
 two readings of the same transition (MDL metric and neural response) agree
-because they are both expressions of the same underlying topology.
+because they are both expressions of the same topology.
 Where they differ, it is because the human BPI includes additional
 $Z_{\text{struct}}$ components (cultural, contextual, historical) not
 captured by the purely geometrical $K(P)$ and $G$.
@@ -4423,8 +4413,7 @@ derivable from another's), rules and game-state as carrier. Walkover,
 random play, and solo play all break engagement by removing one of the
 three conditions.
 
-These are not separate aesthetics. They are observation angles from
-which the same BPI engagement criterion appears in different sensory
+These are not separate aesthetics. They are the same BPI engagement criterion read in different sensory
 channels.
 
 \subsection*{Resolves the Birkhoff Failure}
@@ -4649,14 +4638,14 @@ if and only if the input it tracks contains triangulation structure:
 multiplicity of prediction streams, non-reducibility of the joint model,
 and a relation that holds the streams as one localizable task.
 The signal experienced as engagement, pleasure, beauty, or aesthetic
-response --- across all observation angles where a BPI tracks transitions
+response --- across all readings where a BPI tracks transitions
 through time --- is the structural state of the BPI when input passes this
 triangulation requirement.
 
-The same mechanism (one BPI architecture with $K(O) < K(F)$) gives one
+The same mechanism (one BPI architecture, which does not cover itself) gives one
 criterion across art forms, cuisine, conversation, mathematical insight,
 and any domain where humans report engagement. ``Substrate'' is a label
-for BPI observation angle, not a property of the structure.
+for BPI reading, not a property of the structure.
 
 \subsection*{Forced from Triangulation}
 
@@ -4725,14 +4714,12 @@ in working experiments with Suno (collapse mode) versus Gemini Lyria
 with seed context (preserves streams).
 \end{enumerate}
 
-\subsection*{Substrate as Observation Angle}
+\subsection*{Substrate as Coordinate of Reading}
 
 ``Music'', ``cuisine'', ``architecture'', ``narrative'', ``visual art'',
 ``conversation'', ``mathematical insight'' are not separate domains where
-the principle independently applies. They are observation angles from
-which one BPI architecture (the human cognitive system, with $K(O)$
-bounded by neural substrate) sees inputs through different sensory
-channels.
+the principle independently applies. They are readings of one BPI architecture (the human cognitive system)
+in different sensory channels.
 
 The criterion for engagement is the same because the BPI is the same.
 Substrates differ in which channel delivers input; the engagement signal
@@ -7067,7 +7054,7 @@ In the ecological early warning signal literature, lag-1 autocorrelation
 is routinely described as an indicator of rising hidden structure ---
 the system becoming less predictable as it approaches a bifurcation.
 Translating this into $Z$-coordinates: autocorrelation was proposed as
-a proxy for $Z_{\rm hidden}$ (hidden information deficit, $K(O) < K(F)$).
+a proxy for $Z_{\rm hidden}$ (no self-cover).
 
 \textbf{RP gate check.}
 $Z_{\rm hidden}$ is defined as the irreducible information deficit:
@@ -11431,7 +11418,7 @@ fixed material parameters. The 30-year ``order parameter controversy''
 (one-component versus two-component interpretations in the literature)
 dissolves: the Ghosh (2020) ultrasound $c_{66}$ measurement and the
 Mattoni (2025) shear-strain $T_c$ coupling probe the same structure in
-reading at the BPI scale with different time-scales --- fast resonant response
+readings with different time-scales --- fast resonant response
 within a domain versus slow domain reconfiguration --- not different
 structures.
 
@@ -11535,8 +11522,8 @@ two-component order parameter.
 \item Mattoni (2025) shear-strain: response consistent with
 single-component domain reorganisation.
 \end{itemize}
-The structural resolution: both measure the same Z-minimum in different
-readings at the BPI scale with different time-scales. Fast resonant response
+The structural resolution: both measure the same Z-minimum in readings
+with different time-scales. Fast resonant response
 within a single chiral domain (Ghosh) probes the two-component nature
 of the local $E_g$ block. Slow domain reconfiguration (Mattoni) probes
 the same $E_g$ block via macroscopic domain dynamics. Apparent
@@ -13090,7 +13077,7 @@ this question presupposes a position outside the BPI from which
 alternative qualia structures could be inspected and the actual one
 explained. No such position exists. The questioner is the BPI; the BPI
 crystallised from the field through evolutionary trajectory in forced
-physical substrate ($L(3,1)$ topology, Landauer constraints, $K(O)<K(F)$
+physical substrate ($L(3,1)$ topology, Landauer constraints, no self-cover
 bound). Alternative qualia structures would require alternative
 substrate-architecture-evolution chain at some level. Within the actual
 chain that constitutes the questioner, the qualia structures are the
@@ -13188,16 +13175,12 @@ BPI-coordinatisation of that constraint at a specific scale $r_{\mathcal{O}}$. %
 \textbf{Pseudoquestion~1: ``What is the substrate of $Z$?''} This question presupposes the category of \emph{substance}: a thing that
 properties inhere in, distinct from the properties themselves.
 But the substance category is a Level~1 construct.
-It arises from reading at the BPI scale: when an observer at scale $r_{\mathcal{O}}$
-coordinatises the manifold, extended objects with persistent identity appear
-as readings of topologically stable $Z$-gradients.
+It arises when a reading at organism scale is taken for a thing: patterns that hold
+(steps re-registering themselves) get reified as bearers of properties.
 ``Matter'' and ``field'' are names for classes of such readings. To ask ``what substance underlies $Z$'' is to ask for the Level~0 origin
 of a Level~1 category --- a category that does not exist at Level~0.
-The question is not unanswered; it is undefined. Formally: let $\mathcal{M}$ be the impedance manifold and $\Pi_{r}$ the
-reading at the BPI scale at scale $r$. The substance category exists in
-$\Pi_r(\mathcal{M})$ for any finite $r$, but has no preimage in $\mathcal{M}$
-itself. ``Substrate of $Z$'' asks for $\Pi_r^{-1}(\text{substance})$,
-which is the empty set. \medskip
+The question is not unanswered; it is undefined. There is no manifold behind the reading of which ``substance'' could be the image:
+``substrate of $Z$'' asks for what lies under a reading, and nothing lies under it. \medskip
 \textbf{Pseudoquestion~2: ``Why does $Z$ exist rather than nothing?''} This question is self-referential in a way that makes it unanswerable
 \emph{in principle}, not merely in practice. ``Nothing'' requires a container in which nothing is present.
 A container is a region with a defined boundary.
@@ -13305,7 +13288,7 @@ positive masses and require no BPI frame choice: \begin{enumerate}
 \item $z_1 + z_2 + z_3 = 0$ (\S\ref{sec:koide-45deg}): the $\mathbb{Z}_3$ cyclic sum of amplitude vectors vanishes identically, as a consequence of $1+\omega+\omega^2=0$. This is mass-independent and ordering-independent. 
 \item $\eta(L(3,1)) = -2/9$: the APS $\eta$-invariant of $L(3,1)$ (established in Thm.~\ref{thm:L31-inevitable}). This depends on the $L(3,1)$ geometry but not on any further BPI coordinatisation.
 \end{enumerate} All other quantities in the framework are Level~1 (require the $L(3,1)$ geometry
-(Thm.~\ref{thm:L31-inevitable}) and a Dirac-operator reading at the BPI scale) or Level~2
+(Thm.~\ref{thm:L31-inevitable}) and a Dirac-operator reading) or Level~2
 (additionally require the
 open algebraic step linking $\mathbb{Z}_3$ sectors to the Krajewski input data).
 The purity metric $\Phi$ uses all levels as invariants, with weights
@@ -13517,12 +13500,12 @@ as $Z_{\text{hidden}}$ direction --- each achieve $\Phi_{\text{anchor}} \geq 5$.
 There are no provisional identifications in the core derivation chain. \medskip
 \textbf{The third axis: completeness.} RP and $\Phi$ close two orthogonal failure modes --- dishonesty and thin grounding.
 There is a third axis that neither addresses: \emph{completeness}.
-The manifold ($F$) is larger than any description an observer can give of it
-($K(O) < K(F)$, Observer Containment).
+No description covers itself (no self-cover, Observer Containment); there is no
+manifold larger than its descriptions waiting behind them.
 A claim can pass RP (honest, forced) and carry $\Phi_{\text{anchor}} \geq 5$
 (entrenched, deeply confirmed) and still be \emph{incomplete} ---
-not because it is wrong, but because it describes a reading,
-not the full structure. This is not a hidden failure mode.
+not because it is wrong, but because every description is a registration and
+registration excludes completeness --- there is no full structure it falls short of. This is not a hidden failure mode.
 It is a known structural bound with a measurable address:
 \begin{itemize}[noitemsep, topsep=2pt] 
 \item The \emph{address} is Observer Containment: any description is a registration, and registration excludes completeness --- not a window of finite width onto a larger whole. 
@@ -13551,7 +13534,7 @@ and incompleteness beyond that scope is structurally expected, not a defect.
 \textbf{Claim} & $A(C)$ & \textbf{Independent external anchors} & \textbf{Depth} \endhead
 \midrule\endfoot
 \bottomrule\endlastfoot
-$Z$ = fixation condition (definition) & 11 & Landauer erasure bound (1961); Shannon entropy (1948); Kolmogorov complexity (algorithmic incompressibility); Free Energy Principle --- Friston (2010); Boltzmann $H$-theorem; Wheeler ``it from bit'' (1990); Levin--Zurek logical irreversibility; Zipf's law (1949, cross-domain); thermodynamics of computation (Bennett 1982); Minimum Description Length --- Rissanen (1978): $\arg\min$ description length $=$ $A_0$ structurally; Holographic bound --- Bekenstein (1973), Bousso (2002): $K(O) \leq S_{\text{BH}} = A/4$ is the physical upper bound on Observer Containment & Foundational \\ $A_0$ minimises $Z$ (structural principle) & 10 & Principle of least action (Hamilton 1833); Feynman path integral (1948); Fokker--Planck gradient flow; Fermat's principle (optics); Free Energy Principle (action minimisation formulation); evolutionary fitness maximisation (Fisher 1930); Landauer minimum-dissipation trajectory; Onsager reciprocal relations (1931): irreversible flows $= -L\nabla Z_{\text{therm}}$, gradient-flow minimisation near equilibrium; Prigogine minimum entropy production (1945): non-equilibrium stationary states minimise $\dot{S}$ --- same attractor as $A_0$; Jaynes MaxEnt (1957): the ``least chosen'' distribution is the $\arg\min Z_{\text{hidden}}$ distribution --- MaxEnt is $A_0$ applied to prior selection & Foundational \\ Winding monotone with mass $+$ $\dim = 8$ spectral triple & 3 & Weyl spectral law (eigenvalue growth rate fixes dimension); $\mathbb{Z}_2 \not\subset \mathrm{Spin}(3)$ (representation theory, no spin-$\tfrac{1}{2}$ for $\pi_1 = \mathbb{Z}_2$); Connes bimodule axiom (real structure $J$ fixes KO-dimension) & Deep \\ $L(3,1)$ inevitable $\bigstar$ (Thm.~\ref{thm:L31-inevitable}) & 9 & \textit{Triangulation node: ontological stream} ($Z \to A_0 \to \text{BPI} \to d_s=3$) \textit{meets external stream independently.} Perelman geometrisation (2003); Connes reconstruction (2008); Weyl spectral law (1912); APS $\eta$-invariant $-2/9$ (1975); LEP $N_{\text{gen}}=3$ (1989--2000); PDG lepton masses (three generations confirmed); hydrodynamic $m=3$ modes at $Re_c$; Thurston geometrisation (1982): $L(3,1)$ is the unique spherical 3-manifold with $\pi_1 = \mathbb{Z}_3$ admitting a spin structure --- independent topological characterisation (\emph{note}: Thurston classified all eight 3-manifold geometries and established this uniqueness result in 1982; Perelman (2003) provided the global existence proof that every 3-manifold admits one of these geometries --- two logically distinct contributions counted as separate invariant anchors); Kobayashi--Maskawa (1973): $N_{\text{gen}} \geq 3$ is \emph{necessary} for CP violation via the CKM phase --- independent particle-physics derivation of the generation bound & Very deep \\ $\mathbb{Z}_3 \Rightarrow N_{\text{gen}} = 3$ & 3 & LEP direct $Z^0$ decay width; LHC (no 4th-gen quarks $< 500\,\text{GeV}$); APS topology ($\pi_1 = \mathbb{Z}_3$ admits exactly 3 inequivalent sectors) & Deep \\ Koide $K = 2/3$ (registered; form forced) & 4 & Koide (1982) original observation; PDG 2022 precision masses (deviation $< 0.07\%$); Radler et al.\ (2022) re-derivation via $\mathbb{Z}_3$ symmetry; Brannen (2006) neutrino extension: $\Delta m^2_{21}$ and $\Delta m^2_{31}$ satisfy Koide-type relation independently of charged lepton sector & Deep \\ $\theta_{\text{QCD}} = 0$ (structural) & 4 & nEDM upper bound $d_n < 1.8 \times 10^{-26}\,e\cdot\text{cm}$ (Abel et al.\ 2020); strong CP problem existence (Peccei--Quinn 1977, confirming $\theta \approx 0$ is non-trivial); Di~Vecchia--Veneziano (1980): $\theta = 0$ is the stationary point of QCD vacuum energy $E(\theta) \propto -\cos\theta$ --- independent field-theoretic derivation; Witten effect (1979): $\theta \neq 0$ forces fractional electric charge on magnetic monopoles; non-observation of fractional charges provides independent upper bound $|\theta| \ll 1$ & Deep \\ $d_s(r)$ crossing $d_s = 3$ at $r_0$ & 2 & Fractal dimension of crystal $d_f = 3.0$ maps to $r/r_0 = 1.0$ (zero free params); cortex $d_f \approx 2.73$ maps to $r/r_0 \approx 0.65$ (Kiselev et al.\ 2003) & Solid \\ \multicolumn{4}{l}{\textit{$A \geq 5$: very deep. $A = 3$--$4$: deep. $A = 2$: solid. $A = 1$: frontier.}} \\
+$Z$ = fixation condition (definition) & 11 & Landauer erasure bound (1961); Shannon entropy (1948); Kolmogorov complexity (algorithmic incompressibility); Free Energy Principle --- Friston (2010); Boltzmann $H$-theorem; Wheeler ``it from bit'' (1990); Levin--Zurek logical irreversibility; Zipf's law (1949, cross-domain); thermodynamics of computation (Bennett 1982); Minimum Description Length --- Rissanen (1978): $\arg\min$ description length $=$ $A_0$ structurally; Holographic bound --- Bekenstein (1973), Bousso (2002): $S \leq A/4$ (a horizon-model bound, not a capacity of an observer inside a whole) & Foundational \\ $A_0$ minimises $Z$ (structural principle) & 10 & Principle of least action (Hamilton 1833); Feynman path integral (1948); Fokker--Planck gradient flow; Fermat's principle (optics); Free Energy Principle (action minimisation formulation); evolutionary fitness maximisation (Fisher 1930); Landauer minimum-dissipation trajectory; Onsager reciprocal relations (1931): irreversible flows $= -L\nabla Z_{\text{therm}}$, gradient-flow minimisation near equilibrium; Prigogine minimum entropy production (1945): non-equilibrium stationary states minimise $\dot{S}$ --- same attractor as $A_0$; Jaynes MaxEnt (1957): the ``least chosen'' distribution is the $\arg\min Z_{\text{hidden}}$ distribution --- MaxEnt is $A_0$ applied to prior selection & Foundational \\ Winding monotone with mass $+$ $\dim = 8$ spectral triple & 3 & Weyl spectral law (eigenvalue growth rate fixes dimension); $\mathbb{Z}_2 \not\subset \mathrm{Spin}(3)$ (representation theory, no spin-$\tfrac{1}{2}$ for $\pi_1 = \mathbb{Z}_2$); Connes bimodule axiom (real structure $J$ fixes KO-dimension) & Deep \\ $L(3,1)$ inevitable $\bigstar$ (Thm.~\ref{thm:L31-inevitable}) & 9 & \textit{Triangulation node: ontological stream} ($Z \to A_0 \to \text{BPI} \to d_s=3$) \textit{meets external stream independently.} Perelman geometrisation (2003); Connes reconstruction (2008); Weyl spectral law (1912); APS $\eta$-invariant $-2/9$ (1975); LEP $N_{\text{gen}}=3$ (1989--2000); PDG lepton masses (three generations confirmed); hydrodynamic $m=3$ modes at $Re_c$; Thurston geometrisation (1982): $L(3,1)$ is the unique spherical 3-manifold with $\pi_1 = \mathbb{Z}_3$ admitting a spin structure --- independent topological characterisation (\emph{note}: Thurston classified all eight 3-manifold geometries and established this uniqueness result in 1982; Perelman (2003) provided the global existence proof that every 3-manifold admits one of these geometries --- two logically distinct contributions counted as separate invariant anchors); Kobayashi--Maskawa (1973): $N_{\text{gen}} \geq 3$ is \emph{necessary} for CP violation via the CKM phase --- independent particle-physics derivation of the generation bound & Very deep \\ $\mathbb{Z}_3 \Rightarrow N_{\text{gen}} = 3$ & 3 & LEP direct $Z^0$ decay width; LHC (no 4th-gen quarks $< 500\,\text{GeV}$); APS topology ($\pi_1 = \mathbb{Z}_3$ admits exactly 3 inequivalent sectors) & Deep \\ Koide $K = 2/3$ (registered; form forced) & 4 & Koide (1982) original observation; PDG 2022 precision masses (deviation $< 0.07\%$); Radler et al.\ (2022) re-derivation via $\mathbb{Z}_3$ symmetry; Brannen (2006) neutrino extension: $\Delta m^2_{21}$ and $\Delta m^2_{31}$ satisfy Koide-type relation independently of charged lepton sector & Deep \\ $\theta_{\text{QCD}} = 0$ (structural) & 4 & nEDM upper bound $d_n < 1.8 \times 10^{-26}\,e\cdot\text{cm}$ (Abel et al.\ 2020); strong CP problem existence (Peccei--Quinn 1977, confirming $\theta \approx 0$ is non-trivial); Di~Vecchia--Veneziano (1980): $\theta = 0$ is the stationary point of QCD vacuum energy $E(\theta) \propto -\cos\theta$ --- independent field-theoretic derivation; Witten effect (1979): $\theta \neq 0$ forces fractional electric charge on magnetic monopoles; non-observation of fractional charges provides independent upper bound $|\theta| \ll 1$ & Deep \\ $d_s(r)$ crossing $d_s = 3$ at $r_0$ & 2 & Fractal dimension of crystal $d_f = 3.0$ maps to $r/r_0 = 1.0$ (zero free params); cortex $d_f \approx 2.73$ maps to $r/r_0 \approx 0.65$ (Kiselev et al.\ 2003) & Solid \\ \multicolumn{4}{l}{\textit{$A \geq 5$: very deep. $A = 3$--$4$: deep. $A = 2$: solid. $A = 1$: frontier.}} \\
 \end{longtable}
 
 \begin{notebox}
@@ -14297,8 +14280,8 @@ under analysis.
 ADAP was derived through music substrate but is not music-specific. The
 energy-economy argument (Section~\ref{sec:music-stability}) and triangulation
 principle (Section~\ref{sec:triangulation-principle}) are substrate-independent;
-their reading onto music substrate yields the six-component template,
-but reading onto other substrates yields structurally analogous templates.
+read in the music substrate they yield the six-component template;
+read in other substrates they yield structurally analogous templates.
 
 \subsection*{Independent Cross-Substrate Recognition}
 
@@ -14445,8 +14428,8 @@ or they will fail to scale to long-form coherent output.
 \section{Relationship to Existing Framework Primitives}
 \label{sec:adap-primitives}
 
-ADAP is not a new theoretical primitive. It is the reading of existing
-primitives onto time-extended trajectory substrates with intuitive
+ADAP is not a new theoretical primitive. It is existing primitives read in
+time-extended trajectory substrates with intuitive
 listener/reader/observer feedback. The mapping is direct:
 
 \begin{itemize}
@@ -14577,7 +14560,7 @@ It was not designed to predict the Higgs mass. It was designed to navigate
 structure without ontological traps. The Higgs mass appeared because the
 structure of $A_0$ is the structure the Higgs sector instantiates.
 Topology, logic, mathematics, and physical invariants are each coordinate
-descriptions of $A_0$ from different vantage points. This document is one more. The method is falsifiable at its own level --- not through the Higgs mass
+readings of $A_0$ in different coordinates. This document is one more. The method is falsifiable at its own level --- not through the Higgs mass
 or quark sector, but through the four audits and $A_0$ itself.
 If $A_0$ contains a hidden postulate, the whole structure degrades.
 The attack surface is deliberately the largest possible: the document
