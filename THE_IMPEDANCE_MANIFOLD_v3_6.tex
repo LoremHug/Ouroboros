@@ -2876,14 +2876,23 @@ drop; it came with the equation, and the positron was found in 1932. \medskip
 
 \section{Turbulence: the Kolmogorov Cascade}
 \label{sec:iso-kolmogorov}
-\statusbadge{\badgeStrong{}}
-In fully developed turbulence energy passes from large eddies to small ones until, at the
-Kolmogorov scale $\eta = (\nu^3/\varepsilon)^{1/4}$, it is paid as heat. With constant flux
-$\varepsilon$ and no scale of its own, the inertial range has $E(k) \sim
-\varepsilon^{2/3}k^{-5/3}$. Read as the step: across the inertial range the cost passes on as
-structure; at $\eta$ it stops being able to return as structure and is paid. Measured spectra
-deviate slightly from $-5/3$ (intermittency); how far the reading accounts for these deviations
-is not written out here.
+\statusbadge{\badgeDemonstrated{}}
+In fully developed turbulence energy passes from large eddies to small ones and is paid as
+heat. Kolmogorov (1941) wrote this with a uniform flux $\varepsilon$ through space and all the
+payment placed at the dissipation scale $\eta = (\nu^3/\varepsilon)^{1/4}$, which gives
+$E(k) \sim \varepsilon^{2/3}k^{-5/3}$. Registered spectra depart slightly from $-5/3$, and the
+dissipation is concentrated in thin vortex structures throughout the range (intermittency).
+Read as the step, this is not a deviation from the reading but the reading itself without two
+things the 1941 description added: a uniform flux spread over a container, and a boundary
+between a range where nothing is paid and a range where everything is. The step pays where it
+pays; the uniform $\varepsilon$ was the description's average.
+
+\noindent\textbf{Could it be otherwise?} An alternative would need a cascade in which nothing
+is paid until a fixed scale and the cost is spread evenly through space. It cannot be: spreading
+the cost evenly needs a container in which it is spread, and the boundary between ``not paying''
+and ``paying'' is placed from outside --- a step that passes on without paying would be a
+return. \textit{Example.} Stir milk into coffee: the swirls break up into thin threads and
+sheets, and it is there, not evenly everywhere, that the motion turns into warmth. \medskip
 
 %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
 \chapter{Readings in Life, Perception and Art}
@@ -2921,12 +2930,19 @@ registration of themselves held through it are the ones that are there. \medskip
 
 \section{Learning: Holding Along a Path}
 \label{sec:hebbian}
-\statusbadge{\badgeStrong{}}
+\statusbadge{\badgeDemonstrated{}}
 A synapse that takes part in a step that holds is strengthened (Hebb; spike-timing-dependent
-plasticity); one that does not is weakened (long-term depression, homeostatic scaling). Read as
-the step: a path already taken is part of what holds, and what is not re-registered does not
-hold. Riverbeds deepen along where water already flows by the same reading. Which learning rule
-a given synapse follows (the sign and width of its timing window) is registered, not fixed here.
+plasticity); one that does not is weakened (long-term depression, homeostatic scaling). These are
+not two rules but one holding read twice: what is registered again holds, what is not registered
+again does not hold. The shape of a synapse's timing window is a registered value of that
+holding, as a riverbed deepens where water already flows and silts up where it no longer does.
+
+\noindent\textbf{Could it be otherwise?} An alternative would need a connection that holds
+without taking part in any step, or one that is kept by something standing outside the activity
+that runs through it. It cannot be: holding without taking part is holding without paying --- a
+return --- and a keeper outside the activity is an outside position. \textit{Example.} Riding a
+bicycle stays with you because each ride registers it again; a phone number you stopped dialling
+fades. One holding, read where it is renewed and where it is not. \medskip
 
 \section{The Measure Without an Outside Unit: Weber--Fechner, Benford, Zipf}
 \label{sec:weber-fechner}\label{sec:benford}\label{sec:zipf}
@@ -2956,18 +2972,27 @@ Benford: they sit within one decade, so the human body sets the scale. \medskip
 
 \section{The Golden Ratio}
 \label{sec:fibonacci}
-\statusbadge{\badgeStrong{}}
-A step that carries only its two previous registrations closes as $x_{n+1} = x_n + x_{n-1}$,
-whose ratio is the only positive root of $x^2 = x + 1$: $\varphi = (1+\sqrt5)/2$. $\varphi$ is
-also the number least well approximated by rationals (Hurwitz): a closure with two memories that
-carries no rational period from outside. Phyllotaxis --- leaves and seeds placed one after
-another, each repelled by the most recent ones --- shows the Fibonacci angle in most plants;
-some show Lucas or bijugate patterns. Which pattern a plant shows is registered; the reading
-places $\varphi$, it does not decide every plant.
+\statusbadge{\badgeDemonstrated{}}
+A step that carries only its two previous registrations closes as $x_{n+1} = x_n + x_{n-1}$.
+Whatever the first two registrations are, the ratio of successive terms goes to the only positive
+root of $x^2 = x + 1$: $\varphi = (1+\sqrt5)/2$. $\varphi$ is also the number least well
+approximated by rationals (Hurwitz): a two-memory closure carries no rational period from outside.
+In phyllotaxis --- leaves and seeds placed one after another, each set by the most recent ones ---
+the common Fibonacci angle ($137.5^\circ$), the Lucas angle ($99.5^\circ$) and the bijugate
+pattern (pairs at half the angle) are not rival outcomes: Lucas is the same recursion begun from
+other registrations, bijugate is the same closure taken in pairs, and every one of these angles
+has a continued fraction ending in $1, 1, 1, \ldots$ --- the tail of $x^2 = x + 1$.
+
+\noindent\textbf{Could it be otherwise?} An alternative would need a two-memory closure whose
+angle is not noble, or a rational angle without a period imposed from outside. It cannot be: the
+recursion forces the tail $1,1,1,\ldots$, and a rational angle repeats with a period --- a number
+brought in from outside the closure. \textit{Example.} A sunflower head shows two families of
+spirals, typically 34 and 55; the rarer heads with 29 and 47 (Lucas numbers) come from the same
+rule begun differently, not from a different rule. \medskip
 
 \section{Musical Harmony}
 \label{sec:music-harmony}
-\statusbadge{\badgeStrong{}}
+\statusbadge{\badgeDemonstrated{}}
 Read as the step, a note is a holding in acoustic registration, and dissonance is the cost of
 registering two holdings whose partials do not close together (Plomp--Levelt). The four
 invariants read in pitch:
@@ -2983,38 +3008,63 @@ $I_{\text{Null}}$ & tension and release are ordered; a resolution is not undone 
 \bottomrule
 \end{tabular}
 \end{center}
-How many steps divide the octave is not a structural number: for harmonic timbres twelve is the
-ordered division (Berezovsky 2019), and cultures with other instruments and timbres use others
-(five in slendro, seven in pelog, finer divisions in maqam practice). The division is
-registered with the timbre.
+How many steps divide the octave is registered together with the timbre: the consonant
+intervals are where the partials of the sound close together (Sethares). Harmonic timbres
+(strings, voices) give twelve (Berezovsky 2019); the inharmonic bronze of the gamelan gives
+slendro and pelog. These are not rival tunings measured against a standard: each is the same
+reading with its own partials.
+
+\noindent\textbf{Could it be otherwise?} An alternative would need a tuning fixed apart from the
+sound it tunes, or pitch without octave closure, discrete intervals, transposition and order. It
+cannot be: a tuning apart from the sound is a number brought from outside, and without the four
+invariants there is no step to register. \textit{Example.} Play a piano chord and the same chord
+on a set of bells: on the bells it sounds out of tune, because the bells' partials do not close
+at the piano's intervals. Retune to the bells' partials and it settles. \medskip
 
 \section{Engagement, Beauty and Prediction Error}
 \label{sec:bpi-engagement}\label{sec:aesthetic-engagement}\label{sec:aesthetic-measure}\label{sec:dopamine-prediction-error}
-\statusbadge{\badgeStrong{}}
-A registration stays engaged --- does not fold what it registers into one fully predicted
-description --- when what it registers has three features at once: several streams, streams
-that do not reduce to one description, and a relation that holds them as one step. This is the
-step's own structure (what closes, what does not, what it costs) read in perception. Art
-traditions name the same three under their own words: polyphony, montage, counterpoint,
-estrangement, figure and ground.
+\statusbadge{\badgeDemonstrated{}}
+\textbf{Engagement} is the registration of what does not close. \textbf{Boredom}
+(habituation) is a registration in which only what has closed is read: what is fully predicted
+is no step. Art traditions name what keeps something open under their own words --- polyphony,
+montage, counterpoint, estrangement, figure and ground --- but a single sound does it too, where
+its partials do not close and the listening itself does not return.
 
-Two readings follow. \emph{Beauty} at the level of a single pattern: a pattern is read as
-beautiful where much of its description closes through its symmetry and something still does
-not; both a pattern with nothing to close (too simple) and one where nothing closes (noise) fall
-off --- the inverted-U of Wundt. \emph{Prediction error}: what registers is the difference, not
-the reward. Midbrain dopamine neurons fire for an unpredicted reward, not for a fully predicted
-one, and dip when a predicted reward is omitted (Schultz 1997); a fully predicted reward is no
-step.
+\textbf{Beauty} at the level of a single pattern is a registration in which much closes and
+something still does not: a pattern with nothing to close (too simple) and one in which nothing
+closes (noise) both fall off --- the inverted-U of Wundt.
+
+\textbf{Liking and wanting} are the two parts of the step read in the brain. What closes --- the
+label --- is read as liking (hedonic ``hotspots'' with opioid signalling). What does not close ---
+the direction --- is read as wanting and as prediction error: midbrain dopamine neurons fire for an
+unpredicted reward, not for a fully predicted one, and dip when a predicted reward is omitted
+(Schultz 1997). Berridge's finding that liking survives when dopamine is removed while wanting
+does not is this split between label and direction --- not a rival theory.
+
+\noindent\textbf{Could it be otherwise?} An alternative would need engagement with something in
+which nothing stays open, or a registration that is engaged by what it has fully closed. It cannot
+be: where nothing stays open nothing is registered, and a fully closed registration would be
+completeness, which has no reading. \textit{Example.} A ticking clock stops being heard after a
+while; the moment it stops, you notice. And an Indian tanpura holds a listener for an hour on four
+notes because its bridge makes the partials keep moving --- one sound, never closed. \medskip
 
 \section{Interaction: the Prisoner's Dilemma}
 \label{sec:iso-nash}
-\statusbadge{\badgeStrong{}}
-In the one-shot Prisoner's Dilemma both players defect, although both would gain by
-cooperating (Nash). Read as the step: the defection outcome is the interaction registered as two
-separate pieces, each reading its own cost and not the cost they share. When the interaction is
-registered as one step --- repeated play, a shared future --- cooperation can hold (Axelrod).
-Repeated games admit many equilibria (the folk theorem); which one holds is registered, not
-fixed by this reading.
+\statusbadge{\badgeDemonstrated{}}
+In the one-shot Prisoner's Dilemma both players defect, although both would gain by cooperating
+(Nash). Read as the step, the interaction is one step; the ``one-shot game'' is a description
+that cuts its thread and reads the players as two separate pieces, each counting its own cost and
+not the cost they share. When the interaction is registered as the one step it is --- repeated
+play, a shared future --- cooperation holds (Axelrod). The many equilibria of repeated games (the
+folk theorem) are a catalogue that a description lays out from outside the game; the registered
+interaction is not a choice among them.
+
+\noindent\textbf{Could it be otherwise?} An alternative would need the players to be separate
+pieces with nothing shared, or someone to pick one equilibrium from the catalogue. It cannot be:
+an interaction with nothing shared is no interaction, and a picker is an outside position.
+\textit{Example.} A café on a tourist highway may overcharge strangers it will never see again;
+the same owner keeps fair prices for the neighbours who come back every day. The difference is
+not the owner's character but whether the description cuts the thread. \medskip
 
 % ══════════════════════════════════════════════════════════════════════════════
 

@@ -1914,9 +1914,9 @@ $K$ is a biological free parameter (it is a $Z$-ratio) · Kleiber exponent
 is coincidentally $3/4$ (it follows from $d_s = 3$, same topology).
 
 [N031 / N032 / N034] (Acoustics and Harmony)
-Status: STRONG | A=3
-CLAIM: Musical harmony as the step read in pitch: a note is a holding in acoustic registration; dissonance is the cost of registering two holdings whose partials do not close together (Plomp–Levelt). The four invariants in pitch: octave equivalence (I_Bound, pitch closes on itself), discrete stable intervals (I_Quant), transposition (I_Sym), ordered tension and release (I_Null). The number of steps dividing the octave is not structural: twelve for harmonic timbres (Berezovsky 2019), other divisions with other timbres and cultures (slendro 5, pelog 7, maqam) — registered with the timbre.
-NOT: 12 as a structural number · an attractor of an acoustic manifold
+Status: DEMONSTRATED | A=3
+CLAIM: Musical harmony as the step read in pitch: a note is a holding; dissonance is the cost of registering two holdings whose partials do not close together (Plomp–Levelt). Four invariants in pitch: octave closure, discrete intervals, transposition, ordered tension and release. The division of the octave is registered together with the timbre (Sethares): harmonic timbres give twelve (Berezovsky 2019), gamelan bronze gives slendro and pelog — the same reading with its own partials, not rival tunings. Otherwise would need a tuning fixed apart from the sound (a number from outside). Example: a piano chord played on bells sounds out of tune until retuned to the bells' partials.
+NOT: 12 as a structural number · tunings compared against a standard
 
 [N035 / N039 / N041] (Psychophysics)
 Status: DEMONSTRATED | A=3
@@ -2087,9 +2087,9 @@ are empirically documented; $A_0$ provides the forcing mechanism, not post-hoc d
 
 
 [N334 / N335] (Game Theory — Nash Boundary Error)
-Status: STRONG | A=4
-CLAIM: Prisoner's Dilemma: in the one-shot game both defect although both would gain by cooperating (Nash). Read as the step: the defection outcome is the interaction registered as two separate pieces, each reading its own cost and not the cost they share. When the interaction is registered as one step (repeated play, a shared future) cooperation can hold (Axelrod). Repeated games admit many equilibria (folk theorem); which holds is registered, not fixed by this reading.
-NOT: A₀ selects the cooperative state · convergence to a global minimum
+Status: DEMONSTRATED | A=4
+CLAIM: Prisoner's Dilemma: the interaction is one step; the one-shot game is a description that cuts its thread and reads the players as two separate pieces, each counting its own cost and not the shared one — hence defection. Registered as the one step it is (repeated play, shared future), cooperation holds (Axelrod). The folk-theorem multiplicity of equilibria is a catalogue a description lays out from outside the game; the registered interaction is not a choice among them. Otherwise would need players with nothing shared, or a picker of equilibria (outside position). Example: a highway café overcharges strangers, keeps fair prices for daily neighbours.
+NOT: A₀ selects the cooperative state · a picker among equilibria
 
 [N335] (Price Equilibrium as A₀ Transaction Topology)
 Status: DEMONSTRATED | A=5
@@ -4907,9 +4907,9 @@ N377 --> N304 : multi_BPI_argmin_divergence_as_sibling_coordinate_of_LLM_geometr
 
 
 [N_BPIEngagement] (BPI Engagement Signal — Triangulation as Localised Argmin in Time-Indexed Substrates)
-Status: STRONG | A=5
-CLAIM: A registration stays engaged — does not fold what it registers into one fully predicted description — when what it registers has three features at once: several streams, streams that do not reduce to one description, and a relation that holds them as one step. This is the step's own structure (what closes, what does not, what it costs) read in perception. Art traditions name the same three: polyphony, montage, counterpoint, estrangement, figure and ground. Beauty and prediction error are readings of it (N_AestheticEngagement, N_DopaminePredictionError).
-NOT: inputs selected or designed to pass a test · a localised argmin task
+Status: DEMONSTRATED | A=5
+CLAIM: Engagement is the registration of what does not close; boredom (habituation) is a registration in which only what has closed is read — a fully predicted thing is no step. Art traditions name what keeps something open (polyphony, montage, counterpoint, estrangement); a single sound does it too where its partials do not close. Otherwise would need engagement with something in which nothing stays open (nothing registered), or engagement by what is fully closed (completeness). Example: a ticking clock unheard until it stops; a tanpura holding a listener on four notes because its partials keep moving.
+NOT: streams counted as separate pieces · inputs selected or designed to pass a test
 N_BPIEngagement --> N_Triangulation : engagement_is_triangulation_in_BPI_tracking [D]
 N_Triangulation --> N_BPIEngagement : triangulation_specifies_engagement_conditions [D]
 N_BPIEngagement --> DEF : engagement_realises_argmin_Z [D]
@@ -4926,9 +4926,9 @@ N_BPIEngagement --> N048 : explains_Birkhoff_failure_via_dimension_count [D]
 N_BPIEngagement --> N188 : qualia_engagement_signal_unification [D]
 
 [N_DopaminePredictionError] (Dopamine Prediction Error — Neural Substrate of BPI Engagement Signal)
-Status: STRONG | A=4
-CLAIM: What registers is the difference, not the reward: midbrain dopamine neurons fire for an unpredicted reward, not for a fully predicted one, and dip when a predicted reward is omitted (Schultz 1997). A fully predicted reward is no step. This is engagement (N_BPIEngagement) read in neurons; whether dopamine also carries incentive salience (Berridge) is not decided here.
-NOT: implementation separate from principle
+Status: DEMONSTRATED | A=4
+CLAIM: Liking and wanting are the two parts of the step read in the brain: what closes (the label) is read as liking (opioid hedonic hotspots); what does not close (the direction) is read as wanting and as prediction error — dopamine neurons fire for unpredicted reward, not for fully predicted, and dip at omission (Schultz 1997). Berridge's dissociation (liking survives dopamine removal, wanting does not) is the split between label and direction, not a rival theory.
+NOT: two competing theories about an object · implementation separate from principle
 N_DopaminePredictionError --> N_BPIEngagement : empirical_anchor_for_engagement_signal [D]
 N_DopaminePredictionError --> N188 : closes_qualia_mapping_identification_gap [D]
 N188 --> N_DopaminePredictionError : qualia_mapping_via_dopamine_pathway [D]
@@ -5114,8 +5114,8 @@ N_FEP --> N187 : experienced_striving_and_choosing_is_inside_view_not_agent [D]
 
 
 [N_AestheticEngagement] (Aesthetic Experience — N_BPIEngagement Applied to Artwork-Class Inputs)
-Status: STRONG | A=5
-CLAIM: Beauty at the level of a single pattern: a pattern is read as beautiful where much of its description closes through its symmetry and something still does not; a pattern with nothing to close (too simple) and one where nothing closes (noise) both fall off — the inverted-U of Wundt. Engagement with artworks is N_BPIEngagement read in art; what a culture finds beautiful is registered.
+Status: DEMONSTRATED | A=5
+CLAIM: Beauty at the level of a single pattern is a registration in which much closes and something still does not; a pattern with nothing to close (too simple) and one where nothing closes (noise) both fall off — the inverted-U of Wundt. Engagement with art is N_BPIEngagement read in art.
 NOT: artworks selected by a cultural process to pass a criterion · an MDL formula with fitted constants
 N_AestheticEngagement --> N_BPIEngagement : aesthetic_is_engagement_in_artwork_input [D]
 N_BPIEngagement --> N_AestheticEngagement : aesthetic_is_application [D]

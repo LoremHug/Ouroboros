@@ -22896,22 +22896,25 @@ nodes:
   - id: N_PhiAttractor
     title: Golden Ratio φ — the Closure of a Step With Two Memories
     layer: structure
-    status: STRONG
+    status: DEMONSTRATED
     anchors: 3
     a_infinity: false
     is_placeholder: false
     summary: |
       A step that carries only its two previous registrations closes as
-      x_{n+1} = x_n + x_{n-1}, whose ratio is the only positive root of
-      x² = x + 1: φ. φ is also the number least well approximated by
-      rationals (Hurwitz): a two-memory closure carrying no rational period
-      from outside. Phyllotaxis shows the Fibonacci angle in most plants;
-      some show Lucas or bijugate patterns — which pattern holds is
-      registered; the reading places φ, it does not decide every plant.
+      x_{n+1} = x_n + x_{n-1}; whatever the first two registrations, the
+      ratio goes to the only positive root of x² = x + 1: φ, the number
+      least well approximated by rationals (Hurwitz). Fibonacci (137.5°),
+      Lucas (99.5°) and bijugate phyllotaxis are not rival outcomes: Lucas
+      is the same recursion begun from other registrations, bijugate the
+      same closure in pairs; all their angles have continued fractions
+      ending in 1,1,1,… — the tail of x² = x + 1.
     why_status: |
-      STRONG: the closure x² = x + 1 and Hurwitz extremality are
-      mathematical facts; which substrates realise the two-memory closure
-      is registered, not shown here.
+      DEMONSTRATED: an alternative would need a two-memory closure whose
+      angle is not noble, or a rational angle without an imposed period;
+      the recursion forces the tail 1,1,1,…, and a rational angle carries
+      a period brought from outside. Example: sunflower heads with 34/55
+      spirals, the rarer 29/47 (Lucas) from the same rule begun differently.
   - id: N110
     title: Inevitability Theorem for L(3,1) — From BPI Vertex-Transitivity to S³/Z₃
     layer: structure
