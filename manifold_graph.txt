@@ -2411,7 +2411,7 @@ NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: non-return and a unique st
 
 [N182] (Path Integral)
 Status: DEMONSTRATED | A=3 
-CLAIM: The $A_0$ path of least resistance and the Feynman path integral are isomorphic. The isomorphism is exact in the classical limit ($\hbar \to 0$). In the full quantum regime, $A_0$ is the classical residue; the reduction requires either $\hbar \to 0$ or $Z_{hidden} \to 0$ (full scale of the reading, which is structurally inaccessible to any finite BPI).
+CLAIM: The $A_0$ path of least resistance and the Feynman path integral are isomorphic. The isomorphism is exact in the classical limit ($\hbar \to 0$). In the full quantum regime, $A_0$ is the classical residue; the reduction requires either $\hbar \to 0$ or $Z_{hidden} \to 0$ (a complete registration, which does not exist).
 NOT: see chapter context.
 
 COGNITIVE SYSTEMS, NEUROSCIENCE AND CONSCIOUSNESS
