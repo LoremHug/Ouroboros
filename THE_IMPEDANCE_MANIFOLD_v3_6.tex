@@ -597,7 +597,7 @@ If \textbf{chosen}: the step is incomplete; a hidden assumption survives. This c
 \end{itemize}
 \textit{Applications throughout this document.} The cosmological constant problem: summing reversible vacuum oscillations as if they were irreversible Landauer transactions --- a thermodynamic class error. The graviton: reifying a $Z$-gradient topology as a particle --- a process/object error. The measurement problem: separating two aspects of one non-dual process into independently existing entities --- a reification error. The four dissolved mysteries: each presupposes a substrate-object or predecessor state that does not exist at Level~0 --- an ontological level error. The Wyler--Dixon argument: applying a worldsheet sigma-model (defined on string target spaces $T^n/G$) to the conformal boundary of a Hermitian symmetric space --- a domain error with no structure-preserving map between the two categories. \medskip
 
-\textbf{On single-observer limits.} Observer Containment ($K(\mathcal{O}) < K(\mathcal{F})$, \badgeDemonstrated{}) predicts that no single observer sees the complete structure of the field. This applies to the \emph{process of discovery} as much as to measurement. A single analyst will reliably find one projection of a structure --- the projection accessible from their particular BPI condensation. A second analyst will find a different projection. The \textbf{triangulation of multiple perspectives} is not a limitation of the method and not a sign that the structure is unclear. It is the method operating correctly at the discovery level: the same triangulation principle that makes physical measurement possible also makes structural discovery possible. Consequence: the $A_0$ method is not designed for solitary deduction. It is designed for \textbf{iterative triangulation} --- each step exposing one more projection, each projection making the next question more precise. \textit{The correct question} is already half the answer, because a correctly formulated question contains the structural shape of what is being sought. \medskip
+\textbf{On single-observer limits.} Observer Containment (no self-cover, \badgeDemonstrated{}) says that no registration covers itself; there is no complete structure of the field to be seen. This applies to the \emph{process of discovery} as much as to measurement. A single analyst will reliably find one projection of a structure --- the projection accessible from their particular BPI condensation. A second analyst will find a different projection. The \textbf{triangulation of multiple perspectives} is not a limitation of the method and not a sign that the structure is unclear. It is the method operating correctly at the discovery level: the same triangulation principle that makes physical measurement possible also makes structural discovery possible. Consequence: the $A_0$ method is not designed for solitary deduction. It is designed for \textbf{iterative triangulation} --- each step exposing one more projection, each projection making the next question more precise. \textit{The correct question} is already half the answer, because a correctly formulated question contains the structural shape of what is being sought. \medskip
 
 \textbf{The name of the method.} \textit{$A_0$ ontological method}, or \textit{method of structural revelation}.\\
 Principle: if all assumptions are removed and something remains --- that is reality. Because reality is precisely what cannot be removed.
@@ -936,8 +936,8 @@ inside a larger manifold whose full state it cannot store. There is no observer 
 a whole and no whole: ``the full manifold $\mathcal{F}$'', ``its current state'' and
 ``$K(\mathcal{F})$'' would each be completeness, which does not exist. $L(3,1)$ is not
 looked at from inside a container; reality is $L(3,1)$, and registration is it.
-The notation $K(\mathcal{O}) < K(\mathcal{F})$ is kept below only as shorthand for
-``registration excludes completeness''; it does not compare two magnitudes.
+Below, ``no self-cover'' names this lemma; the older notation $K(\mathcal{O}) <
+K(\mathcal{F})$ is not used, since it reads as a comparison of two magnitudes.
 
 \begin{notebox}
 \textbf{Entanglement.} Entanglement is not a sub-system reaching beyond its size toward
@@ -1233,10 +1233,11 @@ physical fact.
 \textit{Symptom:} Attributing ontological randomness to physical events; treating
 probability as a fundamental property of reality.
 \textit{Topological reality:} Probability is exclusively a formalisation of
-$Z_{\text{hidden}}$ --- the observer's computational inability to access the full impedance
-state prior to a transition. The manifold executes transitions deterministically via
-$\operatorname{argmin} Z$; the observer experiences this as ``probability'' because it lacks
-the resolution to compute the outcome in advance. 
+$Z_{\text{hidden}}$ --- the part of the step that does not return as a label. There is no
+full state prior to a transition that an observer fails to access (that would be
+completeness, and local hidden states are excluded by registered Bell tests). The Born
+probability is the amplitude with its label removed ($|c|^2 = c\,c^*$): the language of
+the non-closing part, not ignorance of a determined outcome. 
 
 \paragraph{Artifact 3 --- The Agency Illusion.}
 \textit{Symptom:} Attributing purpose, intent, free choice, or moral direction to a system,
@@ -1458,7 +1459,7 @@ Wheeler Identity ($Z \equiv I$) & Synthesis: impedance $=$ algorithmic informati
 \midrule
 $Z_{\text{struct}}$ & Kolmogorov complexity $K(x)$: structural description length & $Z_{\text{struct}} \approx K(x)$ & Identity (MDL) \\
 $Z_{\text{therm}}$ & Bit erasure cost (Landauer) & $\Delta Z_{\text{therm}} \geq k_B T \ln 2 \cdot \Delta K$ & Exact (verified) \\
-$Z_{\text{hidden}}$ & Missing information: unresolvable $K$ for sub-system observer & $Z_{\text{hidden}} = K(x) - K_{\text{obs}}(x)$ & Definitional \\
+$Z_{\text{hidden}}$ & What does not return as a label: paid debt (one reading with $Z_{\text{therm}}$) & no self-cover; no $K(\mathcal{F})$ & Definitional \\
 $Z_{\text{proxy}}$ & Shannon surprisal $I(a \mid S_t) = -\log_2 P(a \mid S_t)$ & $Z = I$ & Exact (LLM) \\
 $Z_{\text{acoustic}}$ & Harmonic entropy $H_{\text{harm}} = -\sum_i p_i \log_2 p_i$ & $Z_{\text{acoustic}} = H_{\text{harm}}$ & Identity (Erlich) \\
 $Z_{\text{social}}$ & $-S_n^{\text{int}} = -\ln\binom{N}{n}$ (negative Boltzmann entropy) & $Z_{\text{social}} \approx -S^{\text{int}}$ & Homomorphism \\
@@ -1477,8 +1478,11 @@ description. The manifold $\mathcal{F}$ \textit{is} the information field; $Z$
 \textbf{Objection resolved: three mathematically distinct objects, not one.}
 A careful reading finds that $Z_{\text{struct}} = K(x)$,
 $Z_{\text{therm}} = k_BT\ln 2 \cdot \Delta K$, and
-$Z_{\text{hidden}} = K(\mathcal{F}) - K_{\text{obs}}(x)$
-are three formally distinct constructs.
+$Z_{\text{hidden}}$ (what does not return as a label)
+are three formally distinct constructs. ($Z_{\text{hidden}}$ is not
+$K(\mathcal{F}) - K_{\text{obs}}$: $K(\mathcal{F})$ would be completeness, which does not
+exist; and $Z_{\text{hidden}}$ and $Z_{\text{therm}}$ are one reading --- what cannot be
+recovered is what was paid.)
 Surprisal depends on a distribution; Kolmogorov complexity is
 distribution-independent and uncomputable; Landauer cost is a thermodynamic
 lower bound. The objection is correct at the level of formal definitions but
@@ -1489,7 +1493,7 @@ formalisation of the single underlying quantity: local resistance to transition.
 Each is a \textbf{measurement instrument applied to $Z$ from a distinct
 epistemic position}: \begin{itemize} 
 \item Surprisal $-\log_2 P(a \mid S_t)$ measures $Z$ from the observer's accessible distribution at resolution $r < 1$: it is $Z$ projected onto the observer's probability simplex, averaged over hidden configurations. 
-\item Kolmogorov complexity $K(x)$ measures $Z$ from the oracle position $r \to 1$: the minimum description of the state without distributional assumptions. It is uncomputable \textit{precisely because} $r = 1$ is inaccessible to any embedded observer (Observer Containment Lemma) --- the incomputability is the formal expression of $Z_{\text{hidden}} > 0$, not a defect in the identity. 
+\item Kolmogorov complexity $K(x)$ measures $Z$ from the oracle position $r \to 1$: the minimum description of the state without distributional assumptions. It is uncomputable because no registration covers itself (Lawvere; Chaitin) --- not because an oracle position exists that an observer cannot reach. The incomputability is the formal expression of $Z_{\text{hidden}} > 0$, not a defect in the identity. 
 \item Landauer cost $k_BT\ln 2 \cdot \Delta K$ measures $Z$ from the thermodynamic record: the cost of the irreversible transitions that have already occurred, read after the fact in physical units. It is the empirical trace of $Z_{\text{therm}}$.
 \end{itemize} Three instruments on one quantity yield different formal expressions for the
 same reason that a ruler, a scale, and a thermometer yield different numbers
@@ -1953,8 +1957,8 @@ sequentially but mutually and simultaneously.
 \begin{itemize}
   \item $A_0$ (argmin $Z$ of stable transitions) is what topology studies when
     asking which paths exist; what logic does when selecting the minimum-$Z$
-    inference; what mathematics computes when $Z_{\text{therm}} = 0$,
-    $Z_{\text{hidden}} = 0$; what the invariants name when all unstable
+    inference; what mathematics computes when the cost is not read in thermal units
+    (its own incompleteness --- G\"odel, Lawvere --- is $Z_{\text{hidden}} > 0$); what the invariants name when all unstable
     alternatives are removed.
   \item \textbf{Topology} (which transitions are continuous) requires $A_0$ to
     define path stability; generates logic as path-existence in formal topology;
@@ -1966,7 +1970,7 @@ sequentially but mutually and simultaneously.
     system fully describes itself; $I_{\text{Null}}$: inference has direction;
     $I_{\text{Quant}}$: discrete steps; $I_{\text{Sym}}$: validity is
     context-independent).
-  \item \textbf{Mathematics} ($A_0$ at $Z_{\text{therm}} = 0$, $Z_{\text{hidden}} = 0$)
+  \item \textbf{Mathematics} ($A_0$ with the cost not read in thermal units; $Z_{\text{hidden}} > 0$ as its own incompleteness)
     is the purest expression of topology; generates logic as its inference
     structure; requires all four invariants for its own consistency (G\"{o}del
     incompleteness = $I_{\text{Bound}}$; the direction of proof = $I_{\text{Null}}$).
@@ -2587,8 +2591,7 @@ origin of quantum-mechanical probability: \textbf{not a fundamental property
 of the manifold, but a coordinate artefact of observer resolution}.
 
 \textbf{Why DEMONSTRATED.} The chain is forced through DEMONSTRATED
-anchors. The Observer Containment Lemma ($K(\mathcal{O}) < K(\mathcal{F})
-\Rightarrow Z_{\text{hidden}} > 0$) is itself DEMONSTRATED. Coordinate
+anchors. The Observer Containment Lemma (no self-cover, hence $Z_{\text{hidden}} > 0$) is itself DEMONSTRATED. Coordinate
 Freedom (above) is DEMONSTRATED. The conjunction of these gives that
 sub-resolution structure must appear as a distribution over states ---
 the descriptive form QM uses --- at the observer's resolution. No
@@ -2895,7 +2898,7 @@ purification, continuity, simplicity, and reversibility. None of these axioms
 presupposes a specific ontology. The decisive bridge is
 \textbf{purification}: every mixed state is the marginal of a pure state of a
 larger system. This is a direct structural consequence of the Observer
-Containment Lemma ($K(\mathcal{O}) < K(\mathcal{F})$): any observer's
+Containment Lemma (no self-cover): any observer's
 incomplete description of $\mathcal{F}$ is a marginal of the full pure state of
 $\mathcal{F}$. OC $\Rightarrow$ purification $\Rightarrow$ QM axioms (Hardy /
 Masanes--M\"{u}ller). The derivation is \textbf{interpretation-neutral}: it does not require
@@ -3077,7 +3080,7 @@ in dimension $\geq 3$. \medskip
 exists}, which is exactly what the $A_0$ definition already states --- $Z(S_t, a)$
 depends irreducibly on $a$. \subsection*{Theorem: Contextuality as a Corollary of Observer Containment} \begin{axiombox}
 \textbf{Theorem (KS-contextuality from OC).}
-\badgeStrong{} Let $\mathcal{O}$ be an observer with $K(\mathcal{O}) < K(\mathcal{F})$.
+\badgeStrong{} Let $\mathcal{O}$ be a registration (no self-cover).
 Let $\{M_\alpha\}$ be the set of admissible measurement contexts available to
 $\mathcal{O}$ at state $S_t$. Then there is no value assignment
 \[ v: \{\text{observables}\} \to \mathbb{R}
@@ -3099,7 +3102,7 @@ that is invariant under the choice of $M_\alpha$.
 $(S_t, \text{measure-spin-z})$ has a definite $Z$-value --- but this is a
 property of the transition event, not of the electron in isolation. This is precisely the distinction that KS permits: \textbf{contextual} value
 assignments are not ruled out. The $Z$-manifold is contextual by the definition
-of $A_0$ as a two-argument function. \subsection*{Connection to Observer Containment} The OC Lemma ($K(\mathcal{O}) < K(\mathcal{F})$) provides the physical reason:
+of $A_0$ as a two-argument function. \subsection*{Connection to Observer Containment} The OC Lemma (no self-cover) provides the physical reason:
 an observer with incomplete access to $\mathcal{F}$ cannot simultaneously hold
 all measurement contexts open. Each actual measurement collapses to a specific
 $A_0$-transition in a specific context. The contextuality of quantum mechanics
@@ -3398,7 +3401,7 @@ gravitate is not settled by this; their differences are registered (Casimir effe
 shift), their gravitational weight is not.
 
 \section{Gravity: The Cost of the One Transition}
-\statusbadge{\badgeDemonstrated{} (structural core); one named open step}
+\statusbadge{\badgeDemonstrated{} (structural core)}
 Gravity is not a fourth reading of the step beside angle, direction and count
 (\S\ref{sec:three-interactions}). It is the same step that does not return, read in
 cost: a loop of comparisons of what has been paid does not close.
@@ -3463,8 +3466,17 @@ is $G_{\mu\nu} + \Lambda g_{\mu\nu}$. So
 is the closure of the cost reading, with $\Lambda$ part of the form and its size a
 reading. This needs no model horizons (Jacobson's derivation from horizon
 thermodynamics reaches the same equations through a model construction;
-\S\ref{sec:two-levels}, Formula~4). \badgeStrong{} --- named open step: why at most
-second derivatives.
+\S\ref{sec:two-levels}, Formula~4).
+
+\textit{Why the minimal loop.} The metric is the comparison of cost, the connection the
+comparison of comparisons, the curvature the loop of comparisons that does not return
+--- the minimal non-return, one loop. Higher derivatives are non-returns of
+non-returns: compositions, not a further reading. The closure identifies the minimal
+non-return with what is paid. Whether terms of higher order are present is a question
+of their size, not of the form; their coefficients would be readings, and none has been
+registered (binary pulsars, short-range tests of the inverse-square law). Asking the
+structure to fix them at zero asks it for a value. \badgeStrong{} (the identification of
+the closure with the minimal loop).
 
 \subsection*{Light and Gravity Are Not the Same Kind}
 Light is the phase reading of the step ($U(1)$, charge as holonomy): it couples only
@@ -3518,7 +3530,8 @@ an exterior observer'' is a container picture; the horizon is where the count of
 transition compared from outside goes to zero in one reading --- a model construction.
 
 \subsection*{Open}
-Why the closure is at most second order in the metric (the Lovelock input).
+No structural step is open here: higher-order terms are a question of size (registered:
+none), and the closure is read at the minimal loop.
 
 \begin{notebox}
 \textbf{Status.}
@@ -3534,7 +3547,7 @@ Attraction only, no screening & \badgeDem{} --- cost $\geq 0$; no screening regi
 Inertial $=$ gravitational mass: one cost, two readings & \badgeDem{} --- steps compared, not things; MICROSCOPE $10^{-15}$; ALPHA-g 2023 \\[3pt]
 No graviton (no mediator, no field of cost) & \badgeDem{} --- Trap~6; discreteness already per registration \\[3pt]
 Light and gravity distinct kinds; light cone as the exchange rate of distance and time & \badgeStr{} --- GW170817; non-classical statistics of light \\[3pt]
-Einstein equations: Bianchi (closure) $=$ cost conservation; form by Lovelock & \badgeStr{} --- open step: at most second order \\[3pt]
+Einstein equations: Bianchi (closure) $=$ cost conservation; form by Lovelock at the minimal loop & \badgeStr{} --- higher orders are a question of size; none registered \\[3pt]
 Dark matter $=$ the step read only as cost (no holonomy) & \badgeStr{} --- lensing, rotation, CMB, Bullet Cluster \\[3pt]
 $G$ as a dimensional anchor & \badgeDem{} --- dimensional analysis; lunar laser ranging \\
 \bottomrule
@@ -3710,8 +3723,8 @@ generation rules for music production in parallel coordinates
 \normalsize \subsection*{After Reduction: What Is a Perceiver?} Standard psychophysics describes a ``subject'' that ``perceives stimuli'' and
 formulates Weber--Fechner as an empirical generalisation.
 After removing the postulate of an independent subject (Reduction~3): the BPI
-is a compression operator of bounded capacity $K(\mathcal{O}) < K(\mathcal{F})$
-that maps the full $Z$-manifold onto a finite navigational interface.
+is a registration that does not cover itself (no self-cover); it does not map a full
+$Z$-manifold onto an interface --- there is no full manifold to map.
 Sensory coding is the problem of optimal information extraction under a
 thermodynamic budget. \subsection*{The Variational Problem} The BPI has $N$ internal states; each state transition costs $k_B T \ln 2$
 (Landauer's principle, Reduction~3).
@@ -3743,7 +3756,7 @@ scale-invariant manifold.
 The Weber--Fechner law is not an adaptation to the environment ---
 it is the environment's topology expressed in neural architecture. \subsection*{Theorem (A$_0$--Landauer Optimality)} \begin{axiombox}
 \textbf{Theorem --- Weber--Fechner law from $A_0$.}
-\badgeDemonstrated{} (under $p(I) \propto 1/I$; \badgeStrong{} for the prior itself) \textit{Given:} Observer Containment ($K(\mathcal{O}) < K(\mathcal{F})$),
+\badgeDemonstrated{} (under $p(I) \propto 1/I$; \badgeStrong{} for the prior itself) \textit{Given:} Observer Containment (no self-cover),
 Landauer's principle (state cost $= k_B T \ln 2$), $A_0$ optimisation
 (maximum gradient information per unit $Z_{\text{therm}}$), and
 scale invariance of the manifold ($p(I) \propto 1/I$). \textit{Then:} the unique optimal encoding is
@@ -4628,8 +4641,7 @@ The structural reading: rotodiffusion is a stable transport process in a
 viscous magnetised medium. Stable processes cannot be not-$A_0$, since
 stability under iteration is the definition of $A_0$ in local coordinates.
 Impurity gradients are inaccessible degrees of freedom for the bulk plasma
-configuration --- which is the definition of $Z_{\text{hidden}}$ when
-$K(\mathcal{O}) < K(\mathcal{F})$. The flux therefore minimises
+configuration --- which is $Z_{\text{hidden}}$: what the bulk does not register as a label. The flux therefore minimises
 $Z_{\text{hidden}}$ by definition of both terms; the identification is
 not a Class~B step but a coordinate translation.
 
@@ -5699,7 +5711,7 @@ is a necessary but not sufficient condition. %\vspace{2pt}\noindent\rule{\linewi
 \section{Hallucination as Structural Thermal Debt}
 \label{sec:ai-hallucination}
 \statusbadge{\badgeDemonstrated{}}
-%\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt} \textbf{Subtraction proof.} The claim follows directly from Observer Containment Lemma ($K(\mathcal{O}) < K(\mathcal{F})$, \S\ref{sec:reduction4}, already \badgeDemonstrated{}) applied to an embedded inference process. To reject hallucination as forced thermal debt requires postulating either (i) the model has full access to $Z_{\text{struct}}$ at its resolution $r_{\mathcal{O}}$ (contradicts Observer Containment), or (ii) the architecture can suspend token emission at every step of high $Z_{\text{hidden}}$ (contradicts the autoregressive structure: emission is forced at every position). Both rejection paths require R-imports that fail RP gate. The structural framing is the forced remainder. \badgeDemonstrated{}. A language model ``hallucinates'' when it generates tokens that are
+%\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt} \textbf{Subtraction proof.} The claim follows directly from Observer Containment Lemma (no self-cover, \S\ref{sec:reduction4}, already \badgeDemonstrated{}) applied to an embedded inference process. To reject hallucination as forced thermal debt requires postulating either (i) the model has full access to $Z_{\text{struct}}$ at its resolution $r_{\mathcal{O}}$ (contradicts Observer Containment), or (ii) the architecture can suspend token emission at every step of high $Z_{\text{hidden}}$ (contradicts the autoregressive structure: emission is forced at every position). Both rejection paths require R-imports that fail RP gate. The structural framing is the forced remainder. \badgeDemonstrated{}. A language model ``hallucinates'' when it generates tokens that are
 statistically plausible within the $Z_{\text{parse}}$ landscape
 (the distribution over surface-level linguistic patterns)
 but structurally inconsistent with $Z_{\text{struct}}$
@@ -5862,7 +5874,7 @@ boundary (asymmetric, identified earlier with $I_{\text{Null}}$).
 expectation, $\mathbb{E}[-\ln p] = H = Z_{\text{struct}}$ (the Shannon
 isomorphism established in the information-theory chapter).
 \item The Markov blanket separating internal from external states is
-the formal expression of the BPI bound $K(\mathcal{O}) < K(\mathcal{F})$
+the formal expression of no self-cover
 --- the $Z_{\text{hidden}}$ constraint.
 \end{itemize}
 Minimising $F$ is therefore minimising a weighted combination of
@@ -6697,7 +6709,7 @@ for non-equivalent functionals.
 \item ``Geometric relations on $\Omega$ are structural'' $=$
 inversive-method principle applied to the stable relations themselves.
 \item ``Relations carry information about horizons'' $=$ forced by
-$K(\mathcal{O}) < K(\mathcal{F})$ structure of BPI and $Z_{\text{hidden}}$
+the absence of self-cover of BPI and $Z_{\text{hidden}}$
 definition in DEF.
 \item ``Object-framing of `feature absorbed by feature' dissolves'' $=$
 grammar-trap principle applied to the received terminology.
@@ -7770,9 +7782,9 @@ topological description. \begin{itemize}
 \item \textbf{Second law of thermodynamics}: $Z_{\text{therm}}$ accumulates monotonically.
  This is already a topological claim embedded in classical statistical mechanics; the framework provides the structural reason for it (Landauer's principle as a topological necessity of irreversible transitions). 
 
-\item \textbf{Heisenberg uncertainty}: $\Delta x \cdot \Delta p \geq \hbar/2$. In the topological frame, this is the Observer Containment Lemma expressed in the momentum-position coordinate system: a subsystem observer cannot simultaneously resolve both conjugate variables because $K(\mathcal{O}) < K(\mathcal{F})$. Uncertainty is not a mysterious property of nature --- it is the coordinate projection of $Z_{\text{hidden}} > 0$. 
+\item \textbf{Heisenberg uncertainty}: $\Delta x \cdot \Delta p \geq \hbar/2$. In the topological frame, this is the Observer Containment Lemma expressed in the momentum-position coordinate system: two conjugate readings cannot both close: their non-commutation ($[x,p] = i\hbar$) is the phase of the step. Uncertainty is not a mysterious property of nature, nor a limit of a subsystem observer --- it is $Z_{\text{hidden}} > 0$ in the phase reading. 
 
-\item \textbf{General Relativity field equations}: the relationship between curvature and energy-momentum is the relationship between $Z$-field curvature and $Z_{\text{struct}}$ density, expressed in the spacetime coordinate system. GR is the topological $Z$-field description projected onto the 4D spatial-temporal interface.
+\item \textbf{General Relativity field equations}: the relationship between curvature and energy-momentum is the relationship between $Z$-field curvature and $Z_{\text{struct}}$ density, expressed in the spacetime coordinate system. GR is the cost reading closing on itself (Bianchi identity $=$ cost conservation), not a projection onto an interface.
 \end{itemize} In each case, the established result is not overturned, extended, or replaced. It is
 \textbf{re-read as a topological theorem} that was already correct within its coordinate
 system. The frame shift does not require discarding any verified prediction; it provides
@@ -8342,8 +8354,8 @@ A music transition pattern produces a stable BPI prediction trajectory if and
 only if it satisfies eight forced conditions. Stability alone (without contrast)
 yields background-grade trajectory --- engaging only as ambient backdrop, not
 as foreground attention. Each condition is forced by the structural requirement
-of the BPI as finite-resolution predictor maintaining $K(\mathcal{O}) <
-K(\mathcal{F})$ inference over time-indexed acoustic input.
+of the BPI as a registration that does not cover itself, predicting over
+time-indexed acoustic input.
 
 \subsection*{The Eight Forced Patterns}
 
@@ -8400,8 +8412,7 @@ Shift partial failure (perceptual report: ``my hearing runs ahead, the track
 brakes'' --- diagnostic of P7 violation despite P3 correctly implemented).
 
 \paragraph{P8 --- Anticipation-fulfillment cycles.} BPI predicts next state;
-track fulfils or violates for effect. Forced: $K(\mathcal{O}) < K(\mathcal{F})$
-prediction economy --- engagement requires non-zero prediction error rate, but
+track fulfils or violates for effect. Forced: the absence of self-cover (prediction economy) --- engagement requires non-zero prediction error rate, but
 error rate must be controlled (neither zero, which trivialises, nor saturating,
 which overwhelms).
 
@@ -9233,8 +9244,9 @@ generations share identical gauge quantum numbers. The internal route to $p = 3$
 trichotomy reads three observer-side categories of $Z$; it is kept as a parallel
 description, not as the forcing. The argument reaches \badgeStrong{} level throughout. Lemma~6 establishes
 $n = 3$ via the impedance trichotomy: the decomposition
-$Z = Z_{\text{struct}} + Z_{\text{therm}} + Z_{\text{hidden}}$ into
-exactly three irreducible epistemic categories, together with $I_{\text{Sym}}$
+$Z = Z_{\text{struct}} + Z_{\text{therm}} + Z_{\text{hidden}}$ (notation for readings,
+not parts; $Z_{\text{hidden}}$ and $Z_{\text{therm}}$ coincide) into
+three epistemic categories, together with $I_{\text{Sym}}$
 and the Observer Containment Lemma, forces a free $\mathbb{Z}_3$ action on
 the $Z$-manifold. The previously open formalisation step --- showing that this
 impedance symmetry is a \emph{geometric} symmetry rather than a labelling
@@ -9515,15 +9527,20 @@ element moves every vertex. Therefore any $\mathbb{Z}_3 \subset
 \textbf{Lemma 6 --- $n = 3$ under the minimality principle.}
 \badgeDemonstrated \textit{The three $Z$-components are not a modelling choice: they are the
 necessary and exhaustive categories forced by the Observer Containment Lemma
-($K(\mathcal{O}) < K(\mathcal{F})$) applied to any embedded observer, as shown
+(no self-cover) applied to any embedded observer, as shown
 in Step~1 below.} From Lemma~2: $H_1 = \mathbb{Z}_n$, $n \geq 2$.
 From Lemma~4: the $Z$-graph is a spherical space form $S^3/\Gamma$ with
 $\pi_1 = \Gamma$ finite. \medskip
 \textbf{Step 1 --- The impedance decomposition forces exactly three
 components.} The total computational impedance decomposes as
 $Z = Z_{\text{struct}} + Z_{\text{therm}} + Z_{\text{hidden}}$.
-This is not an arbitrary choice: each component corresponds to a distinct
-\emph{epistemic category} for any embedded observer. \begin{itemize} 
+\textit{Note.} The sum is notation for readings, not a sum of parts: three readings of one
+cost added would count it three times. $Z_{\text{hidden}}$ and $Z_{\text{therm}}$ are one
+reading (what cannot be recovered is what was paid; Corollary in
+\S\ref{sec:reduction3}), which leaves what closes and what does not. This route is kept
+as a parallel description; the forcing of $p = 3$ is Step~(3e) of
+Theorem~\ref{thm:L31-inevitable}. In the earlier formulation each component corresponds
+to a distinct \emph{epistemic category} for any embedded observer. \begin{itemize} 
 \item $Z_{\text{struct}}$: information accessible \emph{now} (current state of the system). 
 \item $Z_{\text{therm}}$: information accessible \emph{in the past} (accumulated irreversible cost; always $> 0$ after the first transition by $I_{\text{Null}}$). 
 \item $Z_{\text{hidden}}$: information \emph{permanently inaccessible} (the observer's own computational substrate; always $> 0$ by the Observer Containment Lemma).
@@ -9745,9 +9762,10 @@ orientation. No empirical input (baryon number, $d_s$) is used in (3e). \begin{n
 a transition requires three sectors --- \textsc{before}, \textsc{during},
 \textsc{after} --- because oriented change cannot be reduced to a two-state
 contrast. The $Z$-decomposition derives the same $\mathbb{Z}_3$ from thermodynamics:
-$Z = Z_{\text{struct}} + Z_{\text{therm}} + Z_{\text{hidden}}$ are three
+$Z = Z_{\text{struct}} + Z_{\text{therm}} + Z_{\text{hidden}}$ was read as three
 irreducible epistemic categories forced by $A_0$ + Observer Containment
-+ $I_{\text{Null}}$. These are not two independent arguments that happen to give the same group.
++ $I_{\text{Null}}$ (kept as a parallel description; $Z_{\text{hidden}}$ and
+$Z_{\text{therm}}$ are one reading, and the forcing is Step~(3e)). These are not two independent arguments that happen to give the same group.
 They are the \textbf{same decomposition} seen from two descriptions: \begin{center}
 \renewcommand{\arraystretch}{1.3}
 \small
@@ -10096,8 +10114,18 @@ weak interaction (Wu et al.\ 1957; $V{-}A$): the interaction acts on one chirali
 which is the step not being its own inverse; maximality is the coupling reading the one
 direction: a partial coupling ($g_L \neq g_R$, both nonzero) would need left and right as
 two orientations with separate weights, while they are one step named twice; the photon's
-vector coupling reads the label, not the direction, and is the same for both. The
-morphism $I_{\text{Sym}} \to SU(2)$ is \badgeStrong{}, not fully exhibited. The interactions differ only in the value of their
+vector coupling reads the label, not the direction, and is the same for both.
+\textit{SU(2) as the symmetry of the one-sided step.} $SU(2)$ is not a group the
+orientation is mapped into: it is the step's own cover ($S^3 = SU(2)$, the unit
+quaternions, the $\mathbb{H}$ of $\mathcal{A}_F$). The step acts from one side
+($L(3,1) = S^3/\mathbb{Z}_3$, left multiplication). On that side only the step's own
+circle survives as a symmetry (the centraliser of $\mathbb{Z}_3$ in $SU(2)$ is $U(1)$); on
+the other side all of $SU(2)$ survives. Hence
+$\mathrm{Isom}_0(L(3,1)) = (U(1)\times SU(2))/\mathbb{Z}_2 = U(2)$ --- the global form of
+the electroweak group. ``Acts on one chirality'' is the inequality of the two sides.
+Not yet exhibited: spin and weak isospin register independently, so, as with colour,
+something must close in registration; the candidate is the $L \leftrightarrow R$
+transition (mass), which leaves the charge $Q = T_3 + Y/2$ sharp. \badgeStrong{}. The interactions differ only in the value of their
 couplings, and a coupling is a function of scale: electroweak unification near
 $100$\,GeV and the approach of all three couplings near $10^{15}$\,GeV are the scales at
 which the three statements read alike --- scales of the one transition, not the
@@ -10153,7 +10181,7 @@ reading and the topology are registered as one. \medskip
 \end{notebox}
 \subsection*{One Transition}
 \label{sec:one-transition}
-\statusbadge{\badgeStrong{} (open: the $I_{\text{Sym}} \to SU(2)$ morphism; the second-order input of the Einstein closure)}
+\statusbadge{\badgeStrong{} (open: what closes weak isospin in registration)}
 Read from inside $L(3,1)$ --- reality being $L(3,1)$, and registration and what is
 registered being one process --- quantum mechanics, Lawvere, Landauer, the generations
 and the interactions are not several things, nor several readings of a step by a reader
@@ -10224,7 +10252,9 @@ invariant; what registers has its label closed ($t = 0$), so the invariant reads
 and the generations read freely. Confinement and the free reading of generations are
 one statement (\S\ref{sec:two-z3}); a table of open components with sharp $t \neq 0$
 and independent $k$ is a description, not a registration. \badgeDemonstrated{}
-\item \emph{$SU(2)$ and orientation} --- \badgeStrong{}, as above.
+\item \emph{$SU(2)$ and orientation} --- $\mathrm{Isom}_0(L(3,1)) = U(2)$, the symmetry
+left by the one-sided step; what closes weak isospin in registration (candidate: the
+$L \leftrightarrow R$ transition) is not exhibited. \badgeStrong{}
 \item \emph{Unification scales} --- where the three statements read alike is a
 computation.
 \end{enumerate}
@@ -11258,7 +11288,7 @@ Three generations & the three characters of the step ($\pi_1 = \mathbb{Z}_3$) & 
 Colour $SU(3)$, confinement & three is the minimum: only closed loops register at finite cost & \badgeDem{} \\
 Colour and generations & what registers is closed ($t = 0$), so the one invariant $t + k$ reads as $k$: confinement and the free reading of generations are one statement (\S\ref{sec:two-z3}) & \badgeDem{} \\
 Proton & closed three-step loop, contractible ($3 \equiv 0$), unprotected: finite lifetime & \badgeStr{} \\
-Weak $SU(2)$ & the step is not its own inverse; coupling is linear in the amplitude and sees $\omega$ vs $\bar\omega$, cost is quadratic and does not; a coupling to the direction is all or nothing in orientation (left and right are one step named twice) & \badgeStr{} \\
+Weak $SU(2) \times U(1)$ & the symmetry left by the one-sided step: $\mathrm{Isom}_0(L(3,1)) = U(2)$ ($U(1)$ on the side the step acts, $SU(2)$ on the other); coupling to the direction is all or nothing in orientation; what closes isospin in registration not exhibited & \badgeStr{} \\
 $U(1)$, electric charge & holonomy of the step; quantised in thirds (triality, global form $/\mathbb{Z}_6$) & \badgeDem{} \\
 $\alpha$ & the strength of the holonomy coupling: dimensionless, not free; scale is the coordinate of the reading & \badgeDem{} \\
 Masses & the $L \leftrightarrow R$ transition; three generations as what stays and one step with one direction (Koide, \S\ref{sec:koide}); MeV through the anchor $v$ & \badgeDem{} \\
@@ -13125,8 +13155,8 @@ Meditation is therefore the cleanest available audit of this claim. It is direct
 without intermediary, and reproducible. When the commentary layer is suspended,
 the triangulation continues --- but now the observer is aware of being the third
 vertex, not a separate entity looking in from outside. This is not mysticism.
-It is the structural consequence of Observer Containment
-$K(\mathcal{O}) < K(\mathcal{F})$ made experientially transparent.
+It is the structural consequence of Observer Containment (no self-cover) made
+experientially transparent.
 \end{notebox} % ══════════════════════════════════════════════════════════════════════════════
 \chapter{The Ontological Status of $Z$}
 \label{ch:ontology}
@@ -13347,7 +13377,7 @@ forced identification nodes at the base of the derivation tree.
 \end{notebox} \textbf{Component 2 --- Chain coherence.}
 \begin{equation} \Phi_{\text{chain}}(T_n) \;=\; \begin{cases} 1 & \text{if } A(T_n) \leq A(T_{n-1}) \;\;\text{(monotonic)} \\[6pt] 1 & \text{if } T_n \text{ is a triangulation node } (\bigstar) \\[6pt] 0 & \text{if } A(T_n) > A(T_{n-1}) \;\;\text{(non-triangulation)} \end{cases} \label{eq:phi-chain}
 \end{equation}
-where $T_n, T_{n-1}$ are consecutive claims in the derivation chain. The metric measures whether each step in the chain occupies a structurally legitimate position --- not whether ratios match a specific target value. \textbf{Why monotonicity, not specific ratio.} A derivation chain transits from foundational claims (cross-substrate, accessible through many independent BPI parsings) toward derived claims (substrate-specific, accessible through one specific measurement chain). Anchor count must non-increase along the chain because Observer Containment ($K(\mathcal{O}) < K(\mathcal{F})$) bounds substrate accessibility: as a claim becomes more specific to one substrate, the count of independent external substrates that could falsify it monotonically decreases. This is a structural property of derivation, not a chosen quality target. \textbf{Exception: triangulation node ($\bigstar$).}
+where $T_n, T_{n-1}$ are consecutive claims in the derivation chain. The metric measures whether each step in the chain occupies a structurally legitimate position --- not whether ratios match a specific target value. \textbf{Why monotonicity, not specific ratio.} A derivation chain transits from foundational claims (cross-substrate, accessible through many independent BPI parsings) toward derived claims (substrate-specific, accessible through one specific measurement chain). Anchor count must non-increase along the chain because Observer Containment (no self-cover) bounds substrate accessibility: as a claim becomes more specific to one substrate, the count of independent external substrates that could falsify it monotonically decreases. This is a structural property of derivation, not a chosen quality target. \textbf{Exception: triangulation node ($\bigstar$).}
 If $A(T_n) > A(T_{n-1})$ and $T_n$ is confirmed by two independent
 streams simultaneously --- an ontological stream (derivation from prior steps)
 \emph{and} an external stream (independent empirical or mathematical results
@@ -13376,7 +13406,7 @@ $\theta_{\text{QCD}} = 0$) accumulate fewer because they are
 onto them. \medskip
 
 This is the Observer Containment Lemma applied to the structure of theory itself:
-$K(\mathcal{O}) < K(\mathcal{F})$ implies that no single substrate parsing
+the absence of self-cover implies that no single substrate parsing
 accesses all structural claims, but foundational claims sit at the intersection
 of many parsings, while derived claims sit at the intersection of fewer.
 A monotonicity violation (later claim with more anchors than its predecessor)
@@ -13529,8 +13559,8 @@ $Z$ = fixation condition (definition) & 11 & Landauer erasure bound (1961); Shan
 Its core structural result --- $L(3,1)$ is the inevitable BPI geometry ---
 is entrenched by seven independent results from four different decades
 and three different fields (topology, particle physics, condensed matter).
-Its open steps are named: the $I_{\text{Sym}} \to SU(2)$ morphism and the second-order
-input of the Einstein closure. $L(3,1)$ is the sole triangulation node ($\bigstar$) of the map ---
+Its open step is named: what closes weak isospin in registration (the electroweak
+$U(2)$ is read as $\mathrm{Isom}_0(L(3,1))$). $L(3,1)$ is the sole triangulation node ($\bigstar$) of the map ---
 the point where the ontological chain ($Z \to A_0 \to \text{BPI} \to d_s=3$)
 and the independent physical chain (Perelman, LEP, PDG, APS) converge
 on the same result.
@@ -13588,7 +13618,7 @@ The sharp transition between the two tiers is structurally forced. It marks
 the point where the chain transits from claims accessible through many
 independent BPI parsings (foundational) to claims accessible through one
 specific parsing chain (derived). This is the Observer Containment Lemma
-manifested in the structure of theory: $K(\mathcal{O}) < K(\mathcal{F})$
+manifested in the structure of theory: the absence of self-cover
 implies that no registration is complete (there is no full manifold to access), but observers
 sharing the foundational substrate-class can converge on foundational claims
 through diverse routes, while substrate-specific claims require the
@@ -13614,7 +13644,7 @@ its own derivation depth.
 \textbf{Anchors for the substrate-breadth transition principle.}
 
 \begin{itemize}[noitemsep,topsep=2pt]
-\item Observer Containment Lemma ($K(\mathcal{O}) < K(\mathcal{F})$) ---
+\item Observer Containment Lemma (no self-cover) ---
   \badgeDemonstrated{} elsewhere in this document.
 \item $K(\mathcal{O})$ bound on accessible substrates --- structural
   consequence of finite parser capacity.

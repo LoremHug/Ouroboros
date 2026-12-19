@@ -78,7 +78,7 @@ Z-component it represents.
 Definitions for verification:
   Z_struct: minimum description length of the observable sequence (Kolmogorov)
   Z_therm: irreversibility cost (Landauer: kT·ln2 per erased bit)
-  Z_hidden: what is irreducibly absent from any same-type observation (K(O) < K(F))
+  Z_hidden: what does not return as a label — paid debt; one reading with Z_therm (no self-cover; no K(F))
 Documented errors:
   Autocorrelation = Z_hidden proxy → wrong. Autocorrelation measures
     predictability from recent observations: high autocorrelation means
@@ -326,7 +326,7 @@ AUDIT GROUND (mandatory pre-check before (a)-(d)):
  R2 — No grounded claim requires a privileged observer geometry. The BPI is
       embedded in the topology it describes. There is no outside view.
       Claims that require an external observer position → R2 violation.
- R3 — No grounded claim requires an independent observer. K(O) < K(F) always.
+ R3 — No grounded claim requires an independent observer. no self-cover always.
       The observer is a self-referential process, not a separate entity.
       Claims that presuppose observer/observed separation → R3 violation.
  R4 — No grounded claim requires conscious choice or purpose. Transitioning
@@ -434,8 +434,8 @@ THE FORCED IDENTIFICATION:
  as STRONG/CONDITIONAL. There are no hidden assumptions.
 
 OPEN (structural, not computational):
- I_Sym → SU(2) morphism (maximality reading not yet exhibited)  [STRONG]
- Einstein closure: why at most second order (Lovelock input)  [open]
+ Electroweak U(2) = Isom₀(L(3,1)); what closes weak isospin in registration (candidate: L↔R)  [STRONG]
+ Einstein closure at the minimal loop; higher orders a question of size (none registered)  [STRONG, not open]
  Qualia mapping: neural data → closes N188  [EMPIRICAL GAP]
  Applications: experimental validation → closes N366-N367  [EMPIRICAL GAP]
  Values in units go through anchors; dimensionless registered values are readings, not open tasks.
@@ -595,8 +595,8 @@ KL divergence = Z-transition cost at BPI boundary (asymmetric = I_Null)
 Z_therm ≥ k_B T ln2 · ΔK [Landauer erasure price; cost of irreversible transition]
 Confirmed experimentally: Bérut et al., Nature 2012
 
-Z_hidden = K(F) - K_obs(x) [inaccessible complexity; source of apparent randomness]
-Always > 0 by Observer Containment Lemma (K(O) < K(F) always)
+Z_hidden = what does not return as a label (paid debt); not K(F) − K_obs: K(F) would be completeness, which does not exist
+Always > 0 by Observer Containment (no self-cover: registration excludes completeness)
 Δx·Δp ≥ ℏ/2 is the phase-space expression of Z_hidden > 0
 Born rule P(i) = |⟨i|ψ⟩|² is the normalisation of Z_hidden
 
@@ -608,7 +608,7 @@ If A’ = ∅: immediate EOS / Silence (valid absorbing state)
 BPI (Biological/Bounded Perceptual Interface)
 Any observer subsystem O ⊊ F. Not a conscious agent — a compression operator
 mapping the full Z-manifold onto a finite navigational interface.
-Defines the observer’s “resolution” r(O) = K(O)/K(F) ∈ (0,1).
+"Resolution" names the scale at which a registration reads; not a ratio K(O)/K(F) (no K(F)).
 r → 0: quantum regime; r → 1: classical limit (structurally inaccessible)
 
 r₀ (decoherence boundary)
@@ -630,7 +630,7 @@ limits, not derived analytically from first principles.
 # ================================================================================
 THE FOUR STRUCTURAL INVARIANTS
 
-I_Bound Boundedness of any observer: K(O) < K(F). Observer cannot equal system.
+I_Bound No self-cover: a registration does not cover itself (Lawvere). Not a part smaller than a whole.
 Consequence: Z_hidden > 0 always. Basis of quantum formalism.
 
 I_Quant Quantised flux: transitions have discrete minimum cost (Landauer unit).
@@ -728,7 +728,7 @@ CHOSEN and why it cannot be forced.
 CONDITIONAL — structurally motivated but an explicit open computation or external
 observation is required before the claim can be verified. Not a gap in the argument
 structure — a genuine missing calculation or measurement.
-True open items: the I_Sym → SU(2) morphism; the second-order input of the Einstein closure.
+True open item: what closes weak isospin in registration (electroweak U(2) read as Isom₀(L(3,1))).
 
 
 ## HOW TO READ A NODE
@@ -752,7 +752,7 @@ for a local region of this topology, not an external object that owns $\Omega$.)
 \]
 where $Z_{\text{struct}}$ is the cost of maintaining structure (order),
 $Z_{\text{therm}}$ is the cost of exchange with the thermal environment (process),
-$Z_{\text{hidden}}$ is the non-return of registration — paid debt; $K(O) < K(F)$ is shorthand for ``registration excludes completeness'', not two magnitudes.
+$Z_{\text{hidden}}$ is the non-return of registration — paid debt; written "no self-cover" (registration excludes completeness), not a comparison of two magnitudes.
 
 \textbf{Forced identification — from topology, not by choice.}
 A topological path $\gamma: [0,1] \to X$ contains transitions by definition.
@@ -1269,7 +1269,7 @@ validity is reachability, not a property of the symbols themselves. In this limi
 (2) Mathematical existence = stability under $A_0$. A structure exists mathematically
     iff it is a fixed point of the iterative application of $A_0$ to formal systems.
     Unstable structures ($Z \to \infty$) are not false — they are not reachable.
-(3) Incompleteness (Gödel/Chaitin, N310): $K(O) < K(F)$ for any formal system
+(3) Incompleteness (Gödel/Chaitin, N310): no self-cover for any formal system
     observing itself. The system cannot reach its own fixed point from inside —
     forced by $I_{Bound}$. This is not a limitation of mathematics; it is the
     mathematical expression of $Z_{hidden} > 0$.
@@ -1295,10 +1295,9 @@ on a pre-existing space — they are what transitioning-with-stability unfolds i
 Remove any one: paths either stop converging (unstable) or cannot be uniquely
 traced (under-constrained). Unpacked:
 
-$I_{Bound}$ ($K(O) < K(F)$): remove all descriptions where the observer has full
-access to the system. Such descriptions are self-contradictory (an observer that
-contains itself fully has $Z_{hidden} = 0$, but then $K(O) = K(F)$ contradicts
-$K(O) < K(F)$). What remains: every stable observer is bounded.
+$I_{Bound}$ (no self-cover): remove all descriptions in which a registration covers
+itself. Such descriptions are self-contradictory (a step that covers itself has a
+fixed point and does not move; Lawvere). What remains: every registration is incomplete.
 
 $I_{Sym}$: remove all descriptions where different states have structurally
 different roles. Asymmetric descriptions introduce unchosen preferred states —
@@ -1321,7 +1320,7 @@ WHY DEMONSTRATED: the elimination argument is constructive — each invariant na
 what remains after removing identifiable unstable transitioning patterns. No
 identification step is required: each removal follows from the definition of
 stable transitioning itself.
-Anchors: $I_{Bound}$ ($K(O) < K(F)$ tautology — N112 DEMONSTRATED),
+Anchors: $I_{Bound}$ (no self-cover tautology — N112 DEMONSTRATED),
 $I_{Quant}$ (Landauer + Berut 2012 — N078 DEMONSTRATED),
 $I_{Null}$ (second law: permanent activity has no equilibrium — N078 DEMONSTRATED),
 $I_{Sym}$ (unchosen asymmetry is by definition not forced by $A_0$ — definitional),
@@ -1343,7 +1342,7 @@ category error applied to a topological domain.
 
 In topology there are no objects. There are processes, some of which are stable.
 A "thing" is a stable process whose stability timescale exceeds the observation
-window of the BPI describing it. The BPI itself is a stable process with $K(O) < K(F)$.
+window of the BPI describing it. The BPI itself is a stable process with no self-cover.
 When a stable process observes another stable process and calls it an "object",
 it is naming its own parsing artifact — not an ontological primitive.
 
@@ -1356,7 +1355,7 @@ not deep — they are mal-formed, lacking a topological referent.
 
 Examples of dissolved pseudo-problems:
 \begin{itemize}
-  \item "What is consciousness?" $\to$ K(O) $<$ K(F): a self-referential process
+  \item "What is consciousness?" $\to$ no self-cover: a self-referential process
     cannot fully describe itself. No object called "consciousness" exists.
   \item "What is matter?" $\to$ stable $Z_{struct}$ nodes in the transition topology.
     No substrate called "matter" underlies them.
@@ -1386,7 +1385,7 @@ on reality. They are what "the topology has stable paths" means when unpacked.
 Asking "why do these invariants hold?" is asking why a topological space has the
 structure it has — which is asking why it is the space it is.
 
-WHY DEMONSTRATED: the four audits (R1-R4) remove unverified assumptions in sequence — each step is forced. R1 removes "fundamental objects" (no measurement establishes object-independent boundaries). R2 removes "privileged perception geometry" (spectral dimension $d_s(r)$ is scale-dependent — N067; GR: spacetime curvature; QM non-locality — N059). R3 removes "independent observer" (KS theorem: no context-independent value assignment — N063/N064; (K(O)<K(F) = definition). R4 removes "separate purposive subject" (BPI = self-referential process = definition). What remains after four forced removals is not a choice — it is the topological structure that survives. The category error of ontology is DEMONSTRATED by the same chain: ontology's primitive ("object") has no topological referent by definition of topological space.
+WHY DEMONSTRATED: the four audits (R1-R4) remove unverified assumptions in sequence — each step is forced. R1 removes "fundamental objects" (no measurement establishes object-independent boundaries). R2 removes "privileged perception geometry" (spectral dimension $d_s(r)$ is scale-dependent — N067; GR: spacetime curvature; QM non-locality — N059). R3 removes "independent observer" (KS theorem: no context-independent value assignment — N063/N064; (no self-cover = definition). R4 removes "separate purposive subject" (BPI = self-referential process = definition). What remains after four forced removals is not a choice — it is the topological structure that survives. The category error of ontology is DEMONSTRATED by the same chain: ontology's primitive ("object") has no topological referent by definition of topological space.
 WHY NOT A=∞: the claim that every specific pseudo-problem dissolves requires domain-by-domain verification. DEMONSTRATED: hard problem (N187), measurement problem (N112/KS), "why something" (referent absent by definition), free will (same dissolution — R1 boundary postulate removed). Further domains (e.g., personal identity across time) await explicit derivation.
 NOT: when using words "object", "thing", "entity" in responses — this does not mean N_Ontology is violated. Ontological language as shorthand for stable processes is permitted and useful. Only the ontological interpretation of these shorthands as primitives is excluded $\cdot$ this is eliminativist (it does not eliminate processes — it removes the
 category of "object" which was never topologically grounded) $\cdot$ we still
@@ -1441,7 +1440,7 @@ whether X is being treated as a primitive object or as a stability pattern.
 Ontological phrasing $\to$ topological equivalent (shorthand permitted, primitives not):
 "a photon is absorbed" $\to$ "an energy-transition occurs with $Z_{therm} = h\nu$"
 "an electron exists" $\to$ "a stable $Z_{struct}$-pattern persists at this scale"
-"consciousness is subjective" $\to$ "$K(O) < K(F)$ for self-referential processes"
+"consciousness is subjective" $\to$ "no self-cover for self-referential processes"
 
 The shorthand (ontological language) is permitted and useful. The primitive
 interpretation (objects prior to relations) is the error.
@@ -1508,7 +1507,7 @@ independent thing). The flag is: "(shorthand — X is a stable process label, no
 a primitive)".
 
 \textbf{Common cases pre-resolved:}
-"What is consciousness?" $\to$ self-referential process with $K(O) < K(F)$.
+"What is consciousness?" $\to$ self-referential process with no self-cover.
 "What is matter?" $\to$ stable $Z_{struct}$ nodes at large timescales.
 "Why is there something rather than nothing?" $\to$ referent absent: "nothing"
   is not a topological state. Question dissolves.
@@ -1548,7 +1547,7 @@ that preserves all empirical content while removing the ungrounded primitive:
 "What is X?" & "What Z-pattern is stable under the name X?" \\
 "Why does X exist?" & "What condition makes the X-pattern a stable attractor?" \\
 "What is X made of?" & "What sub-processes maintain the stability of X?" \\
-"What is consciousness?" & "Self-referential process with $K(O) < K(F)$" \\
+"What is consciousness?" & "Self-referential process with no self-cover" \\
 "What is matter?" & "Stable $Z_{struct}$-nodes at large timescales" \\
 "Why is there something?" & "Referent absent — dissolves" \\
 "What is time?" & "Coordinate of $Z_{hidden}$ accumulation along paths" \\
@@ -1558,7 +1557,7 @@ that preserves all empirical content while removing the ungrounded primitive:
 "Does X exist?" & "Is X a stable process in the BPI observation window?" \\
 "What is information?" & "$Z_{struct}$ — the cost of maintaining a description" \\
 "What is energy?" & "The capacity to sustain $Z_{therm}$-increasing transitions" \\
-"What is the mind-body problem?" & "Pseudo-problem: dissolves under $K(O) < K(F)$" \\
+"What is the mind-body problem?" & "Pseudo-problem: dissolves under no self-cover" \\
 "What is free will?" & "Pseudo-problem — dissolves. The question applies S-V-O grammar to the BPI's own transitions, generating an imagined object ('will') and asking if it is bounded ('free'). R1 removes the interior/exterior boundary of an embedded BPI: no such boundary exists. 'Could have done otherwise' requires a viewpoint outside the topology — inaccessible by $I_{Bound}$. Referent absent — same dissolution as 'why is there something?'." \\
 \end{tabular}
 
@@ -1606,7 +1605,7 @@ compared (hydrodynamics and cognition); there is one process flowing through dif
 topological coordinates.
 
 \textbf{The inverse problem.}
-Direct measurement of the $Z$-landscape is blocked by $I_{Bound}$: $K(O) < K(F)$.
+Direct measurement of the $Z$-landscape is blocked by $I_{Bound}$: no self-cover.
 But $\nabla Z$ is observable through trajectory: where flow accelerates, where it stalls,
 where it circulates. Systematic trajectory observation $\to$ gradient field reconstruction
 $\to$ $Z$-landscape inference. This is standard inverse field theory applied to BPI dynamics.
@@ -1627,7 +1626,7 @@ a domain that was always describing topology.
 WHY DEMONSTRATED: N029 (Arrhenius = $A_0$ rate law, DEMONSTRATED), N365 (Taylor
 relaxation = $\operatorname{argmin} Z_{struct}$, DEMONSTRATED), N021 (evolution = gradient
 descent in $Z$-space, DEMONSTRATED), N020 (path hysteresis = $Z$-reduction, DEMONSTRATED).
-All are the same flow equation in different substrates. $I_{Bound}$ forces $K(O) < K(F)$
+All are the same flow equation in different substrates. $I_{Bound}$ forces no self-cover
 $\to$ trajectory observable, landscape not $\to$ inverse problem is structurally necessary,
 not a methodological choice.
 NOT: this is a metaphor (it is Class A — same equation, different substrate;
@@ -1792,20 +1791,20 @@ NOT: see chapter context
 
 [N015]
 Status: DEMONSTRATED | A=8 
-CLAIM: The Coordinate Freedom Principle has a non-trivial consequence for the status of quantum mechanics itself. From the Observer Containment Lemma: $K(O) < K(F) \implies Z_{hidden} > 0$. When the observer attempts to describe manifold structure at scales below their interface resolution — when $Z_{hidden}$ exceeds the observer’s descriptive capacity — the manifold does not appear deterministic.
+CLAIM: The Coordinate Freedom Principle has a non-trivial consequence for the status of quantum mechanics itself. From the Observer Containment Lemma: $no self-cover \implies Z_{hidden} > 0$. When the observer attempts to describe manifold structure at scales below their interface resolution — when $Z_{hidden}$ exceeds the observer’s descriptive capacity — the manifold does not appear deterministic.
 NOT: isomorphisms are metaphors $\cdot$ QM is fundamental
 
 [N016]
 Status: DEMONSTRATED | A=5
 CLAIM: Chalmers’ (1995) philosophical zombie argument relies on conceptual analysis and structural reasoning, not empirical measurement. The “hard problem of consciousness” does not need to be solved here — it dissolves as a badly posed question once its hidden presupposition (the independent observer as an object) is identified.
-WHY DEMONSTRATED (core): under process-lens, qualia are not objects to be mapped to Z-patterns — they ARE the Z-transitioning patterns as experienced from inside a self-referential process with $K(O) < K(F)$. This is definitional, not empirical. The hard problem dissolves because the "gap" was an ontological artefact: there is no gap between a process and its inside-view. Core = DEMONSTRATED.
+WHY DEMONSTRATED (core): under process-lens, qualia are not objects to be mapped to Z-patterns — they ARE the Z-transitioning patterns as experienced from inside a self-referential process with no self-cover. This is definitional, not empirical. The hard problem dissolves because the "gap" was an ontological artefact: there is no gap between a process and its inside-view. Core = DEMONSTRATED.
 WHY STILL STRONG (qualia specifics): identifying which specific Z-component patterns correspond to which specific qualia (pain, red, etc.) requires neuroscientific measurement. This is not a conceptual gap but an empirical one — N188, CONDITIONAL.
 NOT: $Z$ is a field in space $\cdot$ $A_0$ is teleological $\cdot$ BPI is a conscious agent
 
 [N017]
 Status: DEMONSTRATED | A=8
 CLAIM: Within this framework, the transition topology of processes — what $A_0$ is — becomes explicit across domains. The operational protocol for applying this in any domain is made available. It is speculative as a complete unification claim; the structural components are individually motivated, but the full protocol awaits empirical closure.
-WHY DEMONSTRATED: the components are readings of one non-returning step; registered values are readings, not open computations. Open: the I_Sym → SU(2) morphism; the second-order input of the Einstein closure.
+WHY DEMONSTRATED: the components are readings of one non-returning step; registered values are readings, not open computations. Open: what closes weak isospin in registration.
 NOT: $Z$ is a field in space $\cdot$ $A_0$ is teleological $\cdot$ BPI is a conscious agent
 
 [N018]
@@ -1944,7 +1943,7 @@ NOT: see chapter context
 
 [N035 / N039 / N041] (Psychophysics)
 Status: DEMONSTRATED | A=3
-CLAIM: The Weber-Fechner logarithmic law ($S = k \log I$) is not a mere empirical generalisation of sensory psychology, but emerges as an $A_0$ theorem expressing optimal information extraction under thermodynamic budget constraints by a BPI compression operator. After Audit 3, there is no independent “subject” that “perceives stimuli”. The BPI is a compression operator of bounded capacity $K(O) < K(F)$ mapping the full $Z$-manifold onto a finite navigational interface. The “subject” is a compressed output, not the compressor.
+CLAIM: The Weber-Fechner logarithmic law ($S = k \log I$) is not a mere empirical generalisation of sensory psychology, but emerges as an $A_0$ theorem expressing optimal information extraction under thermodynamic budget constraints by a BPI compression operator. After Audit 3, there is no independent “subject” that “perceives stimuli”. The BPI is a compression operator of bounded capacity no self-cover mapping the full $Z$-manifold onto a finite navigational interface. The “subject” is a compressed output, not the compressor.
 NOT: see chapter context
 
 [N336] (Ebbinghaus Forgetting Curve — $Z_{\text{struct}}$ Decay as $\int \exp(-t/\tau) P(\tau)\,\mathrm{d}\tau$)
@@ -2061,7 +2060,7 @@ NOT: see chapter context
 
 [N054]
 Status: DEMONSTRATED | A=5
-CLAIM: No item in this document is a disguised Type 2 (chosen) labelled as Type 1 (forced). Remaining genuine open items: the I_Sym → SU(2) morphism; the second-order input of the Einstein closure; magnitude of the turbulent triad-phase bias.
+CLAIM: No item in this document is a disguised Type 2 (chosen) labelled as Type 1 (forced). Remaining genuine open items: what closes weak isospin in registration; magnitude of the turbulent triad-phase bias.
 WHY DEMONSTRATED: values in units are registered, not chosen; the remaining open items are named identifications, not disguised choices.
 NOT: see chapter context
 
@@ -2071,7 +2070,7 @@ CLAIM: Four social invariants follow directly from DEMONSTRATED $A_0$ nodes,
 with no free identification steps.
 
 \textbf{N330 — Polarisation.}
-Under information overload ($K(F) \gg K(O)$, N112), BPI must compress. The $A_0$-optimal
+Under information overload (no self-cover, N112), BPI must compress. The $A_0$-optimal
 compression of an $n$-dimensional input to a budget-$K(O)$ representation is
 the minimum non-trivial partition: two states.
 ($Z_{\rm parse}$ = shorthand for the cost of maintaining distinctions under $K(O)$ budget;
@@ -2105,7 +2104,7 @@ N332 via I$_{\rm Null}$, N333 via N011 + Z$_{\rm struct}$ hysteresis.
 
 NOT: these are analogies (they are structural projections — the same mathematical
 relation in a different coordinate regime) $\cdot$ social systems are ``too complex''
-(complexity is the mechanism: it is precisely $K(F) \gg K(O)$ that forces binarisation
+(complexity is the mechanism: it is precisely the absence of self-cover that forces binarisation
 in N330) $\cdot$ these require verification (polarisation and institutional sclerosis
 are empirically documented; $A_0$ provides the forcing mechanism, not post-hoc description).
 
@@ -2202,7 +2201,7 @@ NOT: $Z_{hidden}(0)=0$ requires fine-tuning (it is forced by the compactness of 
 
 [N078 / N079 / N080] (Gravity — the Non-Return Read in Cost)
 Status: DEMONSTRATED | A=4
-CLAIM: Time is the transition read as paid debt (the count of its own steps), distance as resistance; neither is a container (no outer clock, no place before steps). Two clocks are two transitions compared by a third; the registered counts disagree according to the paid cost the link crosses (Pound–Rebka, GPS, Chou 2010, Bothwell 2022, GRAVITY 2018). Around a closed loop the comparison does not return: curvature is this holonomy (Ambrose–Singer). Gravity is the step's non-return read in cost, as charge is the non-return read in phase. Cost ≥ 0 ⟹ the disagreement has one sign: attraction only, no screening. Steps are compared, not things ⟹ inertial = gravitational mass (MICROSCOPE 10⁻¹⁵). The disagreement is itself paid: non-linearity. Least resistance = largest own count (free fall extremises proper time): resistance and paid steps are reciprocal readings. Closure: Bianchi (∂² = 0, identically) = cost conservation (∇·T = 0); Lovelock fixes G + Λg in 4D at second order [STRONG: second-order input open]. Jacobson reaches the same equations through model horizons.
+CLAIM: Time is the transition read as paid debt (the count of its own steps), distance as resistance; neither is a container (no outer clock, no place before steps). Two clocks are two transitions compared by a third; the registered counts disagree according to the paid cost the link crosses (Pound–Rebka, GPS, Chou 2010, Bothwell 2022, GRAVITY 2018). Around a closed loop the comparison does not return: curvature is this holonomy (Ambrose–Singer). Gravity is the step's non-return read in cost, as charge is the non-return read in phase. Cost ≥ 0 ⟹ the disagreement has one sign: attraction only, no screening. Steps are compared, not things ⟹ inertial = gravitational mass (MICROSCOPE 10⁻¹⁵). The disagreement is itself paid: non-linearity. Least resistance = largest own count (free fall extremises proper time): resistance and paid steps are reciprocal readings. Closure: Bianchi (∂² = 0, identically) = cost conservation (∇·T = 0); Lovelock fixes G + Λg in 4D at the minimal loop (curvature = one loop of comparisons; higher derivatives are non-returns of non-returns, a question of size — none registered) [STRONG]. Jacobson reaches the same equations through model horizons.
 NOT: gravity is a force or a field over a container · time is an outer clock in which steps go faster or slower · a graviton mediates (Trap 6) or quantises a field of cost (there is none; discreteness is per registration) · "thermodynamic" excludes quanta (phonons are quanta of a hydrodynamic wave).
 
 [N081 / N082 / N083 / N084]
@@ -2438,10 +2437,10 @@ NOT: see chapter context.
 Status: DEMONSTRATED | A=5
 CLAIM: The ``hard problem of consciousness'' (Chalmers 1995) is an Observer Containment
 error (N112): the question ``why is there subjective experience?'' presupposes the BPI
-can stand outside itself to inspect its own inner states. This is exactly $K(O) < K(F)$.
+can stand outside itself to inspect its own inner states. This is exactly no self-cover.
 
 \textbf{Core argument (Class A).}
-N112 (DEMONSTRATED): BPI is a self-referential process; $K(O) < K(F)$ always.
+N112 (DEMONSTRATED): BPI is a self-referential process; no self-cover always.
 \emph{Subjectivity} = the inside view of a self-referential process.
 BPI is by definition a process that measures itself.
 Therefore: BPI $\equiv$ subjectivity (definitional, not empirical).
@@ -2459,7 +2458,7 @@ specialist work that unfolds the compressed structure in the neural domain. Q2
 being open does not lower the node's structural status.
 
 WHY DEMONSTRATED (upgraded via N_InversiveTheory): the former open step "BPI self-reference = subjectivity" was an R1+R4 artefact. Subjectivity was treated as an object "produced by" a mechanism — postulating two entities with a production relation (R1) and a producing agent (R4). Under process lens: subjectivity = stable self-referential measurement process. N_InversiveTheory: any stable process cannot be not-A₀. Subjectivity IS a stable process — therefore IS A₀. The question "what else could produce it" dissolves with the postulate that something "produces" subjective experience as an object. The hard problem does not have a direction — it dissolves when R1 is removed from its formulation.
-Two separate questions, not conflated: (Q1) is the structure forced? — yes. Subjectivity = the inside view (coordinate-locality) of a self-referential process is forced: rejecting it imports subjectivity-as-produced-object (R1), a producing agent (R4), or an external position to compare experience with process (R2, denied by K(O)<K(F)). Forced → Class A, DEMONSTRATED → the node is structurally correct. (Q2) is there Popperian empirical closure within framework scope? — no; the specific neural mapping (N188) is specialist downstream work. Q2 being open does NOT lower Q1: reading "no empirical closure yet" as "structurally not forced" conflates the two and is Trap 5 (verification demanded as a status condition) at the empirical level.
+Two separate questions, not conflated: (Q1) is the structure forced? — yes. Subjectivity = the inside view (coordinate-locality) of a self-referential process is forced: rejecting it imports subjectivity-as-produced-object (R1), a producing agent (R4), or an external position to compare experience with process (R2, denied by no self-cover). Forced → Class A, DEMONSTRATED → the node is structurally correct. (Q2) is there Popperian empirical closure within framework scope? — no; the specific neural mapping (N188) is specialist downstream work. Q2 being open does NOT lower Q1: reading "no empirical closure yet" as "structurally not forced" conflates the two and is Trap 5 (verification demanded as a status condition) at the empirical level.
 
 NOT: ``consciousness is solved'' (the hard problem is \emph{dissolved}, not solved —
 the question is revealed as malformed, not answered within its own framing) $\cdot$
@@ -2482,7 +2481,7 @@ transition, held together by evolutionary calibration.
 \textbf{Forced from already-DEMONSTRATED chain.}
 The argument does not require new postulates:
 \begin{enumerate}
-\item BPI is a self-referential measurement process with $K(O) < K(F)$
+\item BPI is a self-referential measurement process with no self-cover
   (N112, DEMONSTRATED).
 \item BPI = subjectivity by definitional identity (N187, DEMONSTRATED via
   N_InversiveTheory): the inside view of a self-referential process is
@@ -2514,7 +2513,7 @@ constant problem (N197), and ontological-primitive questions (N_OntologyGate).
 The questioner is the BPI; there is no ``outside the BPI'' from which to ask.
 Furthermore, the BPI architecture is not arbitrary — it crystallised from
 its context through evolutionary trajectory in forced physical substrate
-(Landauer constraints, $L(3,1)$ topology, $K(O)<K(F)$ bound). Alternative
+(Landauer constraints, $L(3,1)$ topology, no self-cover bound). Alternative
 qualia structures would require alternative substrate-architecture-evolution
 chain at some level. Within our actual chain, the qualia structures we have
 are the ones that BPIs of our architecture, calibrated by our evolutionary
@@ -2783,18 +2782,18 @@ Status: DEMONSTRATED | A=3
 CLAIM: Mathematics is the coordinate expression of $A_0$. Logical modus ponens = minimal $Z$-chain. Kolmogorov probability rules = normalised $Z_{hidden}$ (forced by $Z_{hidden} \geq 0$ structure). DLA (Diffusion-Limited Aggregation) = $A_0$ in the $r < r_0$ regime. $A_0$ argmin is strictly unique — uniqueness is definitional (the strict minimiser of $Z$), not a consequence of Banach contraction; Banach is one coordinate-discharger of the same fixed-point conclusion, not its mechanism. Time (1D) is the expression of $I_{Null}$. The minimal closed structure for non-trivial CS invariant is $\mathbb{Z}_3$.
 NOT: this collapses logic into physics (they share variational structure) $\cdot$ DLA applies to hierarchical super-hubs.
 
-[N310] (Gödel's Theorem as Corollary of $K(O) < K(F)$)
+[N310] (Gödel's Theorem as Corollary of no self-cover)
 Status: DEMONSTRATED | A=3
-CLAIM: Gödel's First Incompleteness Theorem is not merely analogous to $K(O) < K(F)$ (N112) —
+CLAIM: Gödel's First Incompleteness Theorem is not merely analogous to no self-cover (N112) —
 it is a \emph{special case} of it, via Chaitin's incompleteness theorem (1975).
 
 \textbf{Chain.} Chaitin (1975) proves: if a formal system $S$ has Kolmogorov complexity
 $K(S)$, then $S$ cannot prove that any string $x$ satisfies $K(x) > K(S)$.
 This is Chaitin incompleteness: $S$ cannot certify complexity exceeding its own.
 
-$K(O) < K(F)$ (N112, DEMONSTRATED) is the physical instance of this:
+no self-cover (N112, DEMONSTRATED) is the physical instance of this:
 self-application (formal system $S$ applied to itself) has no complete self-description —
-the Lawvere diagonal — so $Z_{\text{hidden}} > 0$: not a remainder $K(F) - K(O)$ held
+the Lawvere diagonal — so $Z_{\text{hidden}} > 0$: not a remainder held
 beyond the observer, but the non-return of registration.
 
 Gödel (1931) is the arithmetic special case of Chaitin incompleteness:
@@ -2803,18 +2802,18 @@ $G_S$ is precisely the string $x$ with $K(x) > K(S)$ that $S$ cannot prove.
 
 Logical chain (all steps are theorems with known proofs):
 \[
- K(O) < K(F) \xrightarrow{\text{Chaitin 1975}} \text{Chaitin incompleteness}
+ no self-cover \xrightarrow{\text{Chaitin 1975}} \text{Chaitin incompleteness}
  \xrightarrow{\text{restrict to PA}} \text{Gödel 1931}.
 \]
 
 WHY DEMONSTRATED: Chaitin's theorem is a published mathematical result (G.J.\ Chaitin,
 ``A theory of program size formally identical to information theory'',
 \textit{J.\ ACM} 22, 329--340, 1975). The restriction to arithmetic recovers Gödel's original
-theorem. $K(O) < K(F)$ is DEMONSTRATED (N112). The chain is deductive, not analogical.
+theorem. no self-cover is DEMONSTRATED (N112). The chain is deductive, not analogical.
 
-NOT: Gödel and $K(O)<K(F)$ are formally identical (Gödel requires arithmetic capability;
+NOT: Gödel and no self-cover are formally identical (Gödel requires arithmetic capability;
 Chaitin incompleteness does not — the $A_0$ statement is strictly more general) $\cdot$
-this makes $K(O)<K(F)$ ``just'' a theorem of logic (it is a physical principle independently
+this makes no self-cover ``just'' a theorem of logic (it is a physical principle independently
 derived; Gödel being its corollary confirms the framework, not the converse).
 
 
@@ -3253,7 +3252,7 @@ CLAIM: The tokamak confinement problem can be reformulated as an $A_0$ optimisat
 \begin{align*}
  Z_{\text{struct}} &= \int B^2 dV / (2\mu_0 P_{\text{fusion}}) \quad (\text{magnetic energy per fusion power})\\
  Z_{\text{therm}} &= E_{\text{thermal}} / \tau_E \quad (\text{thermal energy loss rate})\\
- Z_{\text{hidden}} &= \chi_{\text{turb}} \int n |\nabla T|^2 dV \quad (\text{turbulent transport; } K(O) < K(F))
+ Z_{\text{hidden}} &= \chi_{\text{turb}} \int n |\nabla T|^2 dV \quad (\text{turbulent transport; } no self-cover)
 \end{align*}
 The optimal operating point for fusion is $\text{argmin} Z = \text{argmin}(Z_{\text{struct}} + Z_{\text{therm}} + 1.5 Z_{\text{hidden}})$.
 
@@ -3279,7 +3278,7 @@ Connection to N365 and N366: High rotation at high $q_{95}$ gives a double benef
 
 WHY NOT DEMONSTRATED: The identification of rotodiffusion as "$A_0$ self-cleaning" is Class B — structurally natural but requires a derivation that the rotodiffusive flux is the $A_0$-gradient of $Z_{\text{hidden}}$(impurities). Quantitative GKW agreement is DEMONSTRATED for AUG, not for all tokamaks.
 
-WHY DEMONSTRATED (upgraded via N_InversiveTheory): rotodiffusion is a stable process in a viscous medium. N_InversiveTheory: any stable process cannot be not-A₀. Rotodiffusive flux minimises Z_hidden (impurity gradients = inaccessible degrees of freedom = Z_hidden by definition of K(O)<K(F)). The Class B identification dissolves: there is no step "rotodiffusion is A₀" — stable rotodiffusion is A₀ by N_InversiveTheory, and its specific form (flux = -D∇Z_hidden) follows from argmin Z applied to the impurity gradient field.
+WHY DEMONSTRATED (upgraded via N_InversiveTheory): rotodiffusion is a stable process in a viscous medium. N_InversiveTheory: any stable process cannot be not-A₀. Rotodiffusive flux minimises Z_hidden (impurity gradients = inaccessible degrees of freedom = Z_hidden by definition of no self-cover). The Class B identification dissolves: there is no step "rotodiffusion is A₀" — stable rotodiffusion is A₀ by N_InversiveTheory, and its specific form (flux = -D∇Z_hidden) follows from argmin Z applied to the impurity gradient field.
 NOT: rotodiffusion is always beneficial (at low $u'$, parallel compressive convection peaks impurity profiles — correct operating point matters) · this replaces impurity control systems (it supplements them; $A_0$ gives the direction, engineering maintains it).
 
 [N370] (Three-Step Closure: $p = 3$)
@@ -3398,7 +3397,7 @@ This action simultaneously and inseparably generates:
 \begin{itemize}
 \item three covering sheets (geometric language: $S^3 \to L(3,1)$, deck group $\mathbb{Z}_3$)
 \item winding labels $k = 0, 1, 2$ as $\mathbb{Z}_3$-representation sectors (algebraic language)
-\item accessibility levels $k = 0, 1, 2$ for any embedded observer (Z-language: $K(O) < K(F)$)
+\item accessibility levels $k = 0, 1, 2$ for any embedded observer (Z-language: no self-cover)
 \end{itemize}
 These are not three things that correspond. They are one action read in three
 coordinate systems. No identification step exists — the $\mathbb{Z}_3$ action IS
@@ -3415,7 +3414,7 @@ This is $Z_{\text{therm}}$ by definition. Algebraically: $\mathbb{H}$ — the no
 summand, $SU(2)$ gauge symmetry, parity violation.
 
 $k=2$: the sheet maximally inaccessible to any observer fixed on $k=0$.
-$K(O) < K(F)$ forces this inaccessibility for any embedded BPI. This is $Z_{\text{hidden}}$
+no self-cover forces this inaccessibility for any embedded BPI. This is $Z_{\text{hidden}}$
 by definition. Algebraically: $M_3(\mathbb{C})$ — the full matrix summand, $SU(3)$
 gauge symmetry, colour confinement.
 
@@ -3430,7 +3429,7 @@ $\mathbb{Z}_3$ acts on $S^3$: N110 DEMONSTRATED.
 $Z = Z_{\text{struct}} + Z_{\text{therm}} + Z_{\text{hidden}}$: DEF DEMONSTRATED.
 $\mathcal{A}_F = \mathbb{C} \oplus \mathbb{H} \oplus M_3(\mathbb{C})$ forced by $L(3,1)$:
 N129 DEMONSTRATED. The reading of Z-components as covering-sheet accessibility levels
-follows from the definition of $Z_{\text{hidden}}$ ($K(O) < K(F)$) applied to the
+follows from the definition of $Z_{\text{hidden}}$ (no self-cover) applied to the
 covering geometry — no new postulate.
 
 NOT: this is an analogy between Z and gauge theory (it is a coordinate identity, not
@@ -3710,7 +3709,7 @@ DEMONSTRATED parents:
  N_Shannon: H(S|w,ctx) ≡ Z_hidden proxy [DEMONSTRATED]
  N_Sweller: chunks ≡ Z_struct proxy [DEMONSTRATED]
  N336 (Ebbinghaus): order* [DEMONSTRATED]
- N078: Z_hidden = K(F)-K_obs [DEMONSTRATED]
+ N078: Z_hidden = what does not return as a label (paid debt) [DEMONSTRATED]
  N001: argmin Z principle [DEMONSTRATED]
  N_LeDoux: threshold θ [DEMONSTRATED]
  N_MI: high-Z_hidden strategy [DEMONSTRATED]
@@ -4974,7 +4973,7 @@ identification step remains:
     non-equivalent functionals
   — "Geometric relations on Ω are structural" = N_InversiveTheory applied
     to the stable relations themselves
-  — "Relations carry information about horizons" = forced by K(O)<K(F)
+  — "Relations carry information about horizons" = forced by no self-cover
     structure of BPI and Z_hidden definition in DEF
   — "Object-framing of 'feature absorbed by feature' dissolves" =
     N_GrammarTrap applied to the received terminology
@@ -5045,7 +5044,7 @@ pleasure, beauty, aesthetic response — across all observation angles where
 a BPI tracks transitions through time — is the structural state of BPI
 when input passes this triangulation requirement. ``Substrate'' is a label
 for BPI observation angle, not a property of the structure. The same
-mechanism (one BPI architecture with K(O) < K(F)) gives one criterion
+mechanism (one BPI architecture with no self-cover) gives one criterion
 across art forms, cuisine, conversation, mathematical insight, and any
 domain where humans report engagement.
 
@@ -5305,7 +5304,7 @@ Each term maps to a graph component:
   = $ Shannon entropy $H = Z_{\text{struct}}$ (DEMONSTRATED isomorphism,
   graph line 462)
 \item Markov blanket separating internal/external = formal expression of
-  $K(O) < K(F)$, the BPI bound — Z_hidden constraint
+  no self-cover, the BPI bound — Z_hidden constraint
 \end{itemize}
 Minimising $F$ = minimising weighted combination of $Z_{\text{struct}}$
 (complexity of model), $Z_{\text{therm}}$-related (KL transition cost),
@@ -5383,7 +5382,7 @@ Two distinct claims travel under the one name ``FEP'' and must be split
 (same Q1/Q2 discipline as N187). \emph{Forced} (DEMONSTRATED, above):
 $F$ is $\operatorname{argmin} Z$ in Bayesian coordinates --- the
 $F \leftrightarrow Z$ isomorphism, self-evidencing as $f(x)=x$, the Markov
-blanket as $K(O)<K(F)$. A coordinate reading of $A_0$; correct, and
+blanket as no self-cover. A coordinate reading of $A_0$; correct, and
 unfalsifiable only in the MaxEnt / least-action sense. \emph{Postulated}
 (not forced): that a system \emph{performs} $F$-minimisation as its
 mechanism --- that ``minimising $F$'' names an operation the system carries
