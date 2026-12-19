@@ -875,9 +875,9 @@ Every step in this chain is a \textbf{process} --- an $A_0$ transition sequence.
 
 \textbf{The postulate.} Quantum probability is a fundamental property of nature --- not a consequence of incomplete observer access, but irreducible randomness built into the fabric of reality. 
 
-\textbf{Empirical status.} This postulate has never been verified. No experiment can distinguish ``truly random'' from ``determined by hidden variables inaccessible at current resolution.'' The Born rule accurately predicts statistics; the attribution of those statistics to ontological randomness (rather than epistemic incompleteness) is an interpretive addition with no independent empirical support. 
+\textbf{Empirical status.} The Born rule predicts the statistics; ``irreducible randomness built into a completed reality'' is an addition. So is its opposite, ``a determined outcome hidden from an observer'': local hidden states are excluded by registered Bell tests, and a full state to be hidden would be completeness. 
 
-\textbf{What remains after removal.} Apparent randomness is the mathematical signature of $Z_{\text{hidden}} > 0$: the observer's incomplete access to the full $Z$-topology. Probability is epistemological --- a precise measure of structural ignorance --- not ontological. This does not change any quantum prediction. It changes only the interpretation. 
+\textbf{What remains after removal.} Probability is the amplitude with its label removed ($|c|^2 = c\,c^*$): the language of the part of the step that does not return as a label ($Z_{\text{hidden}} > 0$). It is neither ignorance of a full state nor randomness in a completed reality. This does not change any quantum prediction. 
 
 \textbf{Supporting result.} The Born rule is derivable from the $Z$-topology alone (Observer Containment Lemma + non-negativity of $Z$ + Gleason's theorem) without invoking ontological randomness. See Part~IV for the full derivation. 
 
@@ -885,7 +885,7 @@ Every step in this chain is a \textbf{process} --- an $A_0$ transition sequence.
 
 \textbf{The postulate.} The experimenter freely and independently chooses measurement parameters, standing outside the system being measured. 
 
-\textbf{Empirical status.} This postulate has \textit{never been empirically verified}. Every Bell test (Aspect 1982; Zeilinger 2018) attempted to \textit{engineer} independence via random-number generators or cosmic photons. Engineering a workaround is not a proof of the underlying claim. The Observer Containment Lemma (Section~\ref{sec:reduction3} below) establishes structural impossibility: any $\mathcal{O} \subsetneq \mathcal{F}$ has $Z_{\text{hidden}} > 0$ by the physical degrees-of-freedom bound. Perfect independence from the system under observation is structurally impossible --- not merely technically difficult. 
+\textbf{Empirical status.} This postulate has \textit{never been empirically verified}. Every Bell test (Aspect 1982; Zeilinger 2018) attempted to \textit{engineer} independence via random-number generators or cosmic photons. Engineering a workaround is not a proof of the underlying claim. The Observer Containment Lemma (Section~\ref{sec:reduction3} below) establishes structural impossibility: registration excludes completeness, so $Z_{\text{hidden}} > 0$ for every registration. Perfect independence from the system under observation is structurally impossible --- not merely technically difficult. 
 
 \textbf{What remains after removal.} The observer is an aspect of the observation process --- not a subject positioned outside the manifold, but a process within it. This removes the conceptual asymmetry between ``measurer'' and ``measured.'' Both are manifold processes; the interaction between them is a single manifold transition. 
 
@@ -904,7 +904,7 @@ Every step in this chain is a \textbf{process} --- an $A_0$ transition sequence.
 
 \textit{This is not ``determinism'' in the Laplacian sense.} Laplacian determinism imports three BPI artifacts: a beginning in time (``initial conditions''), external laws imposed on the manifold (``laws of nature''), and a temporal sequence (``future fixed from past''). All three are coordinate descriptions, not topological facts. Process Completeness makes no claim about initial conditions, external laws, or temporal direction. It states only: the manifold is what it is, and it transitions according to its own $Z$-structure. The question ``is it deterministic?'' applied to the manifold as a whole is a categorical error --- it imports the observer's temporal embedding into a structure that is atemporal at the topological level. \medskip
 
-\textit{What ``determinism'' means at the observer level.} An embedded observer with resolution $r < 1$ experiences the manifold's transitions as a mixture of apparently deterministic and apparently probabilistic events, proportional to the local $Z_{\text{hidden}}$ of each transition. Classical mechanics is the regime of low $Z_{\text{hidden}}$. Quantum mechanics is the regime of high $Z_{\text{hidden}}$. Both are correct resolution-appropriate descriptions of the same topology.
+\textit{What ``determinism'' and ``probability'' are.} Neither is a property of a completed manifold seen by an observer of limited resolution. Where the labels of a registration close, it reads as definite (classical); where they do not, it reads with the label removed, as probability (quantum). Both are readings of the one transition at its scale.
 \end{tcolorbox} 
 
 \begin{notebox}
@@ -994,9 +994,9 @@ optimal compression for scale-invariant stimuli (\S\ref{sec:weber-fechner}).
 \item Where $Z_{\text{hidden}}(a) \gg 0$: the transition appears \textbf{probabilistic} at resolution $r$ --- written in a basis, the step carries labels, and what registers is its label-independent content (Born). Probability is not missing registration; it is the label-free content of a labelled description. \textit{This is the domain of quantum mechanics.}
 \end{itemize} 
 
-The transition between the two regimes is \textbf{decoherence}: the physical process by which environment-induced coupling distributes $Z_{\text{hidden}}$ across many degrees of freedom, making it inaccessible at resolution $r$ and producing effectively classical statistics. \medskip
+The transition between the two regimes is \textbf{decoherence}: the physical process by which environment-induced coupling distributes $Z_{\text{hidden}}$ across many degrees of freedom, so that the phase no longer returns in any label-independent combination: the readings become effectively classical. \medskip
 
-\textbf{Synthesis: Classical and Quantum Mechanics are not competing ontologies.} They are descriptions of the same manifold $\mathcal{F}$ from different observer resolutions: 
+\textbf{Synthesis: Classical and Quantum Mechanics are not competing ontologies.} They are readings of the one transition at different scales: 
 
 \begin{table}[h]
 \centering
@@ -1019,10 +1019,9 @@ $r \ll 1$ (many-body avg.) & $Z_{\text{hidden}}$ averages out & Effectively dete
 
 A classical puzzle in the foundations of physics and the philosophy of science: if two observers make different measurements of the ``same'' event, which description is correct? The puzzle presupposes that two distinct observers \textit{should} produce identical data. This presupposition is a BPI artefact --- the reification of topological sampling nodes into independent agents who share a common ``objective reality'' standing outside the manifold. Within the impedance framework, no such shared external reality exists: 
 \begin{itemize} 
-\item Each observer-node $\mathcal{O}_i \subset \mathcal{F}$ occupies a unique topological position with a unique set of $d_Z$-distances to all other nodes. 
-\item Its accessible projection is exactly the portion of $\mathcal{F}$ that lies within its resolution envelope. 
-\item For any two nodes $\mathcal{O}_i, \mathcal{O}_j$ with $d_Z(\mathcal{O}_i, \mathcal{O}_j) > 0$: \[ \Pi_{\mathcal{O}_i}(\mathcal{F}) \;\neq\; \Pi_{\mathcal{O}_j}(\mathcal{F}). \] 
-\item Identical projections would require $d_Z = 0$, meaning the two nodes have collapsed into one. Distinct nodes \textbf{structurally cannot} receive identical data.
+\item Each registration is a step with its own resistance to every other ($d_Z$); there is no whole of which registrations are parts or projections. 
+\item Two registrations with $d_Z(\mathcal{O}_i, \mathcal{O}_j) > 0$ are two different steps, so their readings differ. 
+\item Identical readings would require $d_Z = 0$: one step, not two. Distinct registrations \textbf{structurally cannot} read identically.
 \end{itemize} 
 
 The ``conflict'' between observer descriptions is therefore not a paradox requiring resolution --- it is the structural \textit{signature} of their distinct $d_Z$-positions. Disagreement on position-dependent data is expected and necessary.
@@ -1059,7 +1058,7 @@ definition of process-identity. This is the same proof structure as
 the metric topology, not by an additional postulate. No identification
 step remains. 
 
-\textit{Falsification criterion.} If two physically distinct processes could be constructed and shown to evolve identically under all conditions with no divergence arising from their different topological positions, the framework is falsified. The prediction is strong: any two processes at $d_Z > 0$ must diverge when coupled to the full manifold, because their $Z_{\text{hidden}}$ histories differ. 
+\textit{Falsification criterion.} If two physically distinct processes could be constructed and shown to evolve identically under all conditions with no divergence arising from their different topological positions, the framework is falsified. The prediction is strong: any two processes at $d_Z > 0$ must diverge, because their paid histories differ. 
 
 \textit{The information-copying objection dissolved.} An apparent counterexample: information can be copied exactly (two files with identical content). Does this constitute two identical processes? The distinction is between two different types of $Z$:
 \begin{itemize} 
@@ -1072,7 +1071,7 @@ The act of copying is itself a transition in the manifold. It generates Landauer
 \textit{Connection to the quantum no-cloning theorem.} The no-cloning theorem (Wootters \& Zurek, 1982) states that an arbitrary quantum state cannot be perfectly copied. The standard derivation uses the linearity of quantum mechanics. In $Z$-topology, the result is immediate: any copying attempt is a manifold transition that places the ``copy'' at a new $d_Z$-position with its own $Z_{\text{hidden}}$ history. The quantum state (phase structure of the $Z$-gradient) cannot be duplicated because the phase lives in $Z_{\text{hidden}}$ of the original position --- transferring it to a new position requires a transition that consumes the phase. The no-cloning theorem is the quantum-coordinate expression of the process non-duplicability principle. 
 
 \begin{notebox}
-\textbf{Consequence for Process Completeness (Reduction~3).} Process Completeness is no longer merely a declared position. Within the framework, it is a \textit{structural necessity}: any manifold with non-separable topology (Reduction~3) and any embedded observer satisfying $\mathcal{O} \subsetneq \mathcal{F}$ (Reduction~4) \textit{must} produce $Z_{\text{hidden}} > 0$. The Copenhagen interpretation and the Born rule are the \textbf{correct, resolution-appropriate descriptions} of this necessity --- not errors, not illusions, but the mathematically optimal tools for computing outcomes at observer resolution $r < 1$. 
+\textbf{Consequence for Process Completeness (Reduction~3).} Process Completeness is no longer merely a declared position. Within the framework, it is a \textit{structural necessity}: every registration (Reductions~3--4: registration excludes completeness) \textit{must} have $Z_{\text{hidden}} > 0$. The Copenhagen interpretation and the Born rule are the \textbf{correct, resolution-appropriate descriptions} of this necessity --- not errors, not illusions, but the mathematically optimal tools for computing outcomes at observer resolution $r < 1$. 
 
 The question ``does probability really exist?'' is resolved: probability exists \textit{at the level of description} for any $\mathcal{O}$ with $r < 1$. The topology is process-complete. Quantum mechanics is correct at our resolution. These statements are not in tension.
 \end{notebox} 
@@ -1086,7 +1085,7 @@ The question ``does probability really exist?'' is resolved: probability exists 
 
 \textbf{The postulate.} The observer stands outside the system, studying it from a neutral external vantage point. Science requires this separation for objectivity. 
 
-\textbf{Empirical status.} Never verified. No observer has ever demonstrated access to a vantage point outside the physical manifold. The Observer Containment Lemma establishes: $\mathcal{O} \subsetneq \mathcal{F}$ always, with strict inequality. The postulate of the external observer is not a scientific result; it is a methodological convenience elevated to ontological status. 
+\textbf{Empirical status.} Never verified. No observer has ever demonstrated access to a vantage point outside the physical manifold. The Observer Containment Lemma establishes: there is no outside and no whole --- registration excludes completeness. The postulate of the external observer is not a scientific result; it is a methodological convenience elevated to ontological status. 
 
 \textbf{What remains after removal.} The observer is an aspect of the observation process --- a process within the manifold, not outside it. Observer and observed are not two entities interacting across a boundary; they are one manifold process at a specific resolution. The BPI constructs the experience of ``looking at something'' from what is, topologically, a single self-referential $Z$-transition. 
 
@@ -1473,8 +1472,8 @@ or computational cost of resolving uncertainty.}
 \textbf{Consequence.} The question ``what is more fundamental --- information or
 impedance?'' is an epistemic artefact of the classical hardware/software metaphor.
 Within the $A_0$ manifold, they are the same physical quantity at different levels of
-description. The manifold $\mathcal{F}$ \textit{is} the information field; $Z$
-\textit{is} the local information density; the admissibility gate $\mathcal{A}'$
+description. Information is not a field laid over a container; $Z$ \textit{is}
+the transition read as what it costs to distinguish; the admissibility gate $\mathcal{A}'$
 \textit{is} Wheeler's binary distinction, instantiated as a topological filter. \begin{notebox}
 \textbf{Objection resolved: three mathematically distinct objects, not one.}
 A careful reading finds that $Z_{\text{struct}} = K(x)$,
@@ -1493,8 +1492,8 @@ They assert that each one, in its respective domain, is the correct
 formalisation of the single underlying quantity: local resistance to transition.
 Each is a \textbf{measurement instrument applied to $Z$ from a distinct
 epistemic position}: \begin{itemize} 
-\item Surprisal $-\log_2 P(a \mid S_t)$ measures $Z$ from the observer's accessible distribution at resolution $r < 1$: it is $Z$ projected onto the observer's probability simplex, averaged over hidden configurations. 
-\item Kolmogorov complexity $K(x)$ measures $Z$ from the oracle position $r \to 1$: the minimum description of the state without distributional assumptions. It is uncomputable because no registration covers itself (Lawvere; Chaitin) --- not because an oracle position exists that an observer cannot reach. The incomputability is the formal expression of $Z_{\text{hidden}} > 0$, not a defect in the identity. 
+\item Surprisal $-\log_2 P(a \mid S_t)$ measures $Z$ in the probability reading: the registration with its label removed, not an average over hidden configurations. 
+\item Kolmogorov complexity $K(x)$ measures $Z$ as the shortest description, without distributional assumptions. It is uncomputable because no registration covers itself (Lawvere; Chaitin) --- not because an oracle position exists that an observer cannot reach. The incomputability is the formal expression of $Z_{\text{hidden}} > 0$, not a defect in the identity. 
 \item Landauer cost $k_BT\ln 2 \cdot \Delta K$ measures $Z$ from the thermodynamic record: the cost of the irreversible transitions that have already occurred, read after the fact in physical units. It is the empirical trace of $Z_{\text{therm}}$.
 \end{itemize} Three instruments on one quantity yield different formal expressions for the
 same reason that a ruler, a scale, and a thermometer yield different numbers
@@ -1627,7 +1626,7 @@ the Landauer Identity --- no additional postulate is required. \begin{enumerate}
 \item Every irreversible transition erases at least one bit. By Landauer, this costs $k_B T \ln 2$ and adds to $Z_{\text{therm}}$. 
 \item Thermal debt is by definition \textit{irreversible}: reclaiming erased information requires at least the same thermal cost again, which generates additional debt. There is no net-zero information recovery. 
 \item Therefore $Z_{\text{hidden}}$ is monotonically non-decreasing along any physical trajectory: \[ \frac{d}{dt}Z_{\text{hidden}}(t) \;\geq\; 0. \] 
-\item ``Forward in time'' is, by definition, the direction of non-decreasing $Z_{\text{hidden}}$.
+\item Time is the count of paid steps; ``forward in time'' is not identified with this direction --- it is this direction.
 \end{enumerate} The time-symmetry of the Schrödinger equation is invariance under an
 antiunitary map --- complex conjugation --- which on $L(3,1)$ is a relabeling realised
 orientation-preservingly ($g \mapsto g^{-1}$; \S\ref{thm:L31-inevitable},
@@ -1635,8 +1634,7 @@ orientation-preservingly ($g \mapsto g^{-1}$; \S\ref{thm:L31-inevitable},
 structural: $L(3,1)$ is chiral, the step is not its own inverse, and the loop phase does
 not return ($\eta(L(3,1)) \neq 0$). The arrow of time is this non-return read in the
 coordinate of registration: the direction in which $Z_{\text{hidden}}$ accumulates, in
-which an embedded observer ($\mathcal{O} \subsetneq \mathcal{F}$) cannot recover what was
-registered. It is not an observer-level effect laid over a direction-free manifold ---
+which what was registered does not return. It is not an observer-level effect laid over a direction-free manifold ---
 the observer's non-recovery and the manifold's chirality are one direction in two
 coordinates. There is no time-reversal: any process that would lower $Z_{\text{hidden}}$
 is itself a registration and adds its own debt; there is no position outside the
@@ -1651,11 +1649,11 @@ dynamics.
 \begin{notebox}
 \textbf{Epistemic structure of the arrow-of-time argument.} The argument has two steps. \begin{enumerate} 
 
-\item \textbf{Identification.} ``Forward in time'' is identified with the direction of non-decreasing $Z_{\text{hidden}}$. This is a stable structural relation between two coordinate readings: the manifest thermodynamic time direction and the $Z$-topology accumulation direction. Earlier framings classified this identification as Class~B (a STRONG-status step requiring further closure). Inversive-method principle resolves the residual: any stable structural relation between coordinate readings of one process cannot be not-$A_0$. The two ``directions'' are not separate objects requiring a bridging mechanism --- they are one dynamics in two coordinate languages, and stability of that correspondence is what makes both legitimate readings of the same underlying process. No identification step remains.
+\item \textbf{No identification.} Time is the count of paid steps, so ``forward in time'' and the direction of non-decreasing $Z_{\text{hidden}}$ are not two things to be identified. Earlier framings treated this as an identification step (Class~B). Inversive-method principle resolves the residual: any stable structural relation between coordinate readings of one process cannot be not-$A_0$. The two ``directions'' are not separate objects requiring a bridging mechanism --- they are one dynamics in two coordinate languages, and stability of that correspondence is what makes both legitimate readings of the same underlying process. No identification step remains.
 
-\item \textbf{Consequence.} Once ``forward in time'' and ``$Z_{\text{hidden}}$-increasing direction'' are recognised as the same dynamics in two coordinate readings, Landauer's principle (\badgeDemonstrated{}) immediately implies the monotonicity $d Z_{\text{hidden}}/dt \geq 0$.
+\item \textbf{Consequence.} Since time is the paid count, Landauer's principle (\badgeDemonstrated{}) immediately implies the monotonicity $d Z_{\text{hidden}}/dt \geq 0$.
 The arrow of time is a consequence of the Landauer identity --- not a separate postulate.
-\end{enumerate} The section badge \badgeDemonstrated{} reflects both steps once the inversive-method closure is applied: the identification is a coordinate translation, the consequence is forced by Landauer.
+\end{enumerate} The section badge \badgeDemonstrated{} reflects both steps once the inversive-method closure is applied: there is nothing to identify, and the consequence is forced by Landauer.
 
 \textbf{NOT:} the arrow of time is postulated separately from the thermodynamic
 framework --- it is derived from $Z_{\text{hidden}}$ monotonicity (Landauer).\\
@@ -1674,8 +1672,8 @@ equals the integral of scalar curvature:
 \]
 --- the Einstein--Hilbert action.
 Time in the manifold is action in the coordinate language.
-The quantity physicists call ``action'' is the coordinate projection of
-irreversible $A_0$-transition count.
+The quantity physicists call ``action'' is the transition count read as phase
+(in units of $\hbar$), not a projection of it.
 \statusbadge{\badgeStrong{} --- via Lemma~3 (Jacobson); coordinate theorem}
 \end{notebox} %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}─
 \section{Self-Referential Closure: $A_0$ as Triangulation of Its Own Gradients}
@@ -2006,7 +2004,7 @@ that does not yield the others --- no such case has been found across all verifi
 \textbf{Claim.}
 The $A_0$ update operator $T\colon \psi \mapsto A_0(\psi)$ is a contraction on the Hilbert space of
 configurations with norm $\|\cdot\|_I$.
-The Banach Fixed-Point Theorem then guarantees a unique fixed point, which is the physical ground state.
+The Banach Fixed-Point Theorem then guarantees a unique fixed point. It is not a state at which motion stops (a step with a fixed point does not move and registers nothing; Lawvere, Landauer); it is the step returning itself under self-application ($A_0(A_0) = A_0$) --- the non-return that returns as non-return.
 Contraction ratio $\kappa < 1$ is set by the spectral gap of the Laplacian on $L(3,1)$. \medskip
 The Banach FPT is a coordinate expression of the uniqueness established by the three invariants ---
 it adds the \emph{constructive} convergence guarantee (iterated application converges), not a new physical claim. \medskip
@@ -2209,7 +2207,11 @@ The mathematical theorem is self-contained: uniqueness $+$ contraction $+$
 $\mathbb{Z}_3$ minimal closure $+$ vertex-transitivity $\to$ exactly one $\mathbb{Z}_3$-invariant
 fixed point. \medskip
 \noindent\textbf{Status: \badgeDem{}.}
-\end{notebox} \begin{notebox}[title={\badgeStr{}: $A_0$ $\mathbb{Z}_3$-symmetric fixed point $=$ Standard Model vacuum}]
+\end{notebox} \begin{notebox}[title={Withdrawn: $A_0$ fixed point as the Standard Model vacuum}]
+\textbf{Withdrawn.} A fixed point read as a ground state where motion stops is a resting
+state; it registers nothing and contradicts ``vacuum names the argmin of cost, not a
+reference state'' (\S\ref{sec:strong-cp}). The fixed point is the step returning itself
+under self-application. The earlier text is kept below for the record. \medskip
 \textbf{Claim.}
 The unique $\mathbb{Z}_3$-symmetric $A_0$ fixed point (\badgeDem{}, established above) is identified with the Standard
 Model vacuum. Three-sector matter decomposition, colour gauge group $SU(3)/\mathbb{Z}_3$, and
@@ -2405,14 +2407,13 @@ I_{\text{Null}}, I_{\text{Sym}}$) hold at every $\sigma(\mathcal{O})$. This is n
 special property of certain natural objects --- it is the \textbf{default appearance} of
 a scale-free topology when projected through a spatially-encoding BPI. The ubiquity of fractal structure in biological systems (lungs, vasculature, neural
 arborisation, coastlines, protein folding) is not a biological mystery. It is the expected
-projection of an $A_0$-governed topology onto a spatial coordinate system at varying
-$\sigma(\mathcal{O})$. \subsection*{The Holographic Principle as a Derived Coordinate Theorem} The Bekenstein bound ($I_{\text{Bound}}$: information of a volume encoded on its
+reading of an $A_0$-governed transition in spatial coordinates at varying scale. \subsection*{The Holographic Principle as a Derived Coordinate Theorem} The Bekenstein bound ($I_{\text{Bound}}$: information of a volume encoded on its
 boundary) and Maldacena's AdS/CFT duality are standardly treated as surprising
 fundamental results. Within the $A_0$ framework they are \textbf{derived coordinate
 theorems}: \begin{enumerate} 
 \item $A_0$ is scale-invariant (established above). 
 \item A scale-invariant field theory in the bulk has a conformal field theory on its boundary (standard result of CFT/AdS correspondence). 
-\item Therefore the boundary description is complete: $I_{\text{Bound}}$ is the coordinate-space projection of scale-invariance, not an independent physical law.
+\item Therefore the boundary description is complete: $I_{\text{Bound}}$ is scale-invariance read at a boundary, not an independent physical law.
 \end{enumerate} The holographic principle approached this conclusion but retained object language ---
 ``information,'' ``bits,'' ``transfer between boundary and volume.'' This framing
 preserves a categorical error: it treats the boundary-volume relationship as a
@@ -2492,9 +2493,9 @@ $A_0 = \operatorname{argmin} Z$ together with Landauer's principle: \begin{itemi
 
 \item \textbf{$I_{\text{Quant}}$} follows from $A_0 +$ Landauer: a non-integer mode generates destructive self-interference, increasing the cycle's $Z_{\text{therm}}$ relative to an integer mode of the same amplitude. Since $A_0$ selects the minimum-$Z$ path, non-integer modes are rejected. The Bohr--Sommerfeld quantisation condition $\oint p\,dq = nh$ is the canonical expression of the same selection rule. 
 
-\item \textbf{$I_{\text{Null}}$} follows from $A_0 +$ Landauer: nodal configurations (zero kinetic energy) minimise $Z_{\text{therm}}$ --- no motion means no Landauer erasure cost per cycle. $A_0$ collapses iteratively toward nodal accumulation points. Anti-nodal activity is transient; nodal structure is the fixed point. 
+\item \textbf{$I_{\text{Null}}$} follows from $A_0 +$ Landauer: nodal configurations (zero kinetic energy) minimise $Z_{\text{therm}}$ --- no motion means no Landauer erasure cost per cycle. $A_0$ collapses iteratively toward nodal accumulation points. Anti-nodal activity is transient; nodal structure is what holds --- the step re-registering itself, not a state where motion stops. 
 
-\item \textbf{$I_{\text{Sym}}$} follows from $\operatorname{argmin} Z$: asymmetry generates a permanent $\Delta Z_{\text{therm}}$ debt (the restoring force does thermodynamic work against the asymmetry at every cycle). The minimum-$Z$ attractor is therefore the symmetric configuration. Symmetry is not a preference; it is the unique fixed point of sustained $A_0$ iteration.
+\item \textbf{$I_{\text{Sym}}$} follows from $\operatorname{argmin} Z$: asymmetry generates a permanent $\Delta Z_{\text{therm}}$ debt (the restoring force does thermodynamic work against the asymmetry at every cycle). The minimum-$Z$ attractor is therefore the symmetric configuration. Symmetry is not a preference; it is what the step returns under its own repetition.
 \end{itemize}
 \end{notebox}
 
@@ -2554,9 +2555,9 @@ scientific domains, perceptual modalities, and descriptive formalisms are differ
 interface ($\mathcal{O}$) through which the observer accesses it. Labels ---
 ``impedance,'' ``information,'' ``wave,'' ``entropy,'' ``social capital,''
 ``harmonic tension'' --- are coordinate names, not distinct phenomena. \smallskip
-Formally: let $\phi_X : \mathcal{M} \to \mathcal{D}_X$ be the projection of the
-manifold $\mathcal{M}$ into domain $\mathcal{D}_X$. Each $\phi_X$ is determined by
-the observer's interface resolution $r(\mathcal{O}_X)$ and dimensionality. The
+Formally: let $\phi_X$ be the reading of the transition in domain $\mathcal{D}_X$ (not
+a projection of a manifold held behind it). Each $\phi_X$ is a reading at a scale and
+dimensionality. The
 $A_0$ invariant is \textbf{coordinate-free}: it is preserved under all $\phi_X$.
 \end{axiombox} This is the direct joint consequence of three already-established results:
 \begin{itemize} 
@@ -2898,11 +2899,11 @@ probabilistic theory satisfying five operational axioms: local tomography,
 purification, continuity, simplicity, and reversibility. None of these axioms
 presupposes a specific ontology. The decisive bridge is
 \textbf{purification}: every mixed state is the marginal of a pure state of a
-larger system. This is a direct structural consequence of the Observer
-Containment Lemma (no self-cover): any observer's
-incomplete description of $\mathcal{F}$ is a marginal of the full pure state of
-$\mathcal{F}$. OC $\Rightarrow$ purification $\Rightarrow$ QM axioms (Hardy /
-Masanes--M\"{u}ller). The derivation is \textbf{interpretation-neutral}: it does not require
+larger system. Read without completeness, purification is a property of description: any
+registration can be extended by a further registration in which it reads as pure. It
+does not say that a full pure state of a whole exists (that would be completeness,
+excluded by the Observer Containment Lemma). Purification as extendability
+$\Rightarrow$ QM axioms (Hardy / Masanes--M\"{u}ller). The derivation is \textbf{interpretation-neutral}: it does not require
 Copenhagen, Everett, or pilot-wave ontology. The specific claim that
 $Z_{\text{hidden}}$ constitutes the sub-resolution degrees of freedom is an
 additional ontological commitment (Reduction~3), which carries its own badge
@@ -2913,17 +2914,15 @@ amplitudes sum over all possible paths, with paths near the stationary-phase tra
 contributing constructively and all others cancelling via destructive interference. This is
 structurally isomorphic to $A_0$: the ``paths that survive'' are those where impedance
 vectors constructively reinforce, and the resultant trajectory is the minimum-impedance
-path. Superposition is the process of computing the full impedance landscape
-($Z_{\text{hidden}}$) before the $A_0$ transaction executes. \textit{Mathematical note.} The path integral reduces to the principle of least action
+path. Superposition is a property of writing the step in a basis --- with labels --- not a
+landscape computed before the transition. \textit{Mathematical note.} The path integral reduces to the principle of least action
 (and thus to $A_0$) precisely through the stationary-phase approximation. This means $A_0$
 is the classical limit of the quantum amplitude structure --- a structural derivation, not
-an analogy. \textbf{Regarding Bell's theorem.} Bell's theorem disproves \textit{locally realistic}
-hidden variable theories --- those where hidden variables are spatially local (respecting
-the 3D-space container). This framework's Reduction~3 asserts that 3D-space is a perceptual
-interface artifact. The hidden variables ($Z_{\text{hidden}}$) are topologically local, not
-spatially local. Bell's theorem therefore does not apply to this framework's architecture.
-This is not a refutation of Bell --- it is a precise specification of which class of hidden
-variable theories the framework belongs to (non-locally realistic, as in pilot wave theory). \medskip
+an analogy. \textbf{Regarding Bell's theorem.} Bell's theorem excludes local hidden variables, and
+this framework has none: $Z_{\text{hidden}}$ is not a set of hidden variables of any kind
+(local, topological or non-local) but the part of the step that does not return as a
+label. There are no separate pieces carrying values whose correlations would need
+explaining (N\_NoSeparatePieces); Bell tests register exactly this. \medskip
 \textbf{Entanglement as topological adjacency.}
 \statusbadge{\badgeDemonstrated{}} The standard framing of quantum entanglement --- two particles separated by a large
 spatial distance yet correlated instantaneously --- is a BPI artefact.
@@ -2931,8 +2930,8 @@ In the impedance manifold, ``distance'' between two subsystems is not spatial se
 but the integral of impedance along the minimum-resistance path between them:
 \[ d_Z(A, B) \;=\; \min_{\gamma:\,A \to B} \int_\gamma Z\, d\ell.
 \]
-Spatial distance $|r_A - r_B|$ is the observer's projection of $d_Z(A,B)$ onto the
-3D interface. Where impedance gradients are uniform, the two measures correlate.
+Spatial distance $|r_A - r_B|$ is $d_Z(A,B)$ read in the coordinates of space --- the
+transition read as resistance, not a projection onto an interface. Where impedance gradients are uniform, the two measures correlate.
 Where $Z = 0$, they decouple entirely. For two entangled subsystems $A$ and $B$:
 \[ Z_{\mathrm{between}}(A, B) \;\approx\; 0 \quad\Longrightarrow\quad d_Z(A, B) \;\approx\; 0,
 \]
@@ -3024,7 +3023,7 @@ the Born rule by assuming the initial particle distribution is $|\psi|^2$ (quant
 equilibrium hypothesis). This is an additional assumption not derived from first
 principles. The $A_0$ derivation above requires no such assumption: the Born rule
 follows from Observer Containment ($Z_{\text{hidden}} > 0$), the complex structure
-of the $Z$-gradient (phase inaccessible), and the additivity of orthogonal impedance
+of the step (the phase does not return as a label), and the additivity of orthogonal impedance
 directions (Gleason conditions). Quantum equilibrium is bypassed entirely. \begin{notebox}
 \textbf{Status update.} The Born rule is \badgeDemonstrated{} within
 this framework (conditional on Reduction~3, as are all quantum claims).
@@ -3104,8 +3103,8 @@ $(S_t, \text{measure-spin-z})$ has a definite $Z$-value --- but this is a
 property of the transition event, not of the electron in isolation. This is precisely the distinction that KS permits: \textbf{contextual} value
 assignments are not ruled out. The $Z$-manifold is contextual by the definition
 of $A_0$ as a two-argument function. \subsection*{Connection to Observer Containment} The OC Lemma (no self-cover) provides the physical reason:
-an observer with incomplete access to $\mathcal{F}$ cannot simultaneously hold
-all measurement contexts open. Each actual measurement collapses to a specific
+no registration covers itself, so no single registration holds all measurement
+contexts at once. Each actual measurement collapses to a specific
 $A_0$-transition in a specific context. The contextuality of quantum mechanics
 is therefore not a mysterious feature requiring special explanation --- it is
 the direct operational signature of embedded observers with $Z_{\text{hidden}} > 0$. %────────────────────────────────────────────────────────────────────────────
@@ -3275,30 +3274,19 @@ core): all three presuppose the observer can stand outside the system
 being described. The Observer Containment Lemma (DEMONSTRATED) forbids
 this. No identification step remains: ``the measurement problem is a
 BPI artefact'' is a structural conclusion, not an empirical claim. \textit{The non-dual topology of process.} There are no objects --- only processes of
-transitions. The manifold $\mathcal{F}$ is a single non-dual process. What we call
-``the observer'' ($\mathcal{O}$) is a stable high-density $Z_{\text{struct}}$ pattern
-within $\mathcal{F}$ --- a persistent topology of continuous telemetry integration.
-What we call ``the observed particle'' is another region of $\mathcal{F}$'s process
-topology. Neither is an independent object. Both are the manifold. \textit{What ``superposition'' actually is.} The state $|\psi\rangle$ is not a
+transitions. There is one transition. What we call ``the observer'' ($\mathcal{O}$) is a step that
+keeps re-registering itself; what we call ``the observed particle'' is a step too.
+Neither is a region of a container, and neither is an independent object. \textit{What ``superposition'' actually is.} The state $|\psi\rangle$ is not a
 physical condition in which a particle ``exists in multiple places simultaneously.''
-It is the $Z$-gradient landscape description from the perspective of an observer region
-that has not yet established an irreversible $Z$-coupling with the relevant degree of
-freedom. Multiple transition paths have comparably low $Z$; their phase structures
-(living in $Z_{\text{hidden}}$) interfere within the manifold's own topology. This
-interference is real at the topology level --- it determines the final impedance
-landscape --- but it is not observable as ``a superposition'' by any embedded region. \textit{What ``measurement'' actually is.} Measurement is the manifold establishing
-a $Z$-coupling between two of its own regions:
-\begin{enumerate} 
-\item Before coupling: the observer region and the particle region are at $d_Z > 0$ relative to the relevant degree of freedom. The phase $\phi_i$ is in the observer's $Z_{\text{hidden}}$. 
-\item Coupling: the observer region establishes an irreversible $Z$-coupling. Landauer debt is generated. The $A_0$ transaction executes. 
-\item After coupling: the phase is consumed in the irreversible transaction. One outcome is registered as a $Z_{\text{struct}}$ record in the observer region.
-\end{enumerate}
-There is no ``collapse'' --- the phase structure was never a classical property; it was
-the manifold's internal $Z_{\text{hidden}}$ geometry that became accessible only via
-the irreversible transaction. \textit{Why there is no ``observer effect.''} The observer does not \textit{cause}
-the collapse by ``looking.'' The observer region IS part of the manifold. The
-``measurement'' IS the manifold executing an internal $A_0$ transaction between two
-of its regions. There is no external agent, no privileged moment of observation, no
+It is the step written in a basis, with labels. Multiple transition paths have comparably low $Z$; their phase structures
+do not return as labels; they register only in label-independent combinations
+(interference). There is no superposition held somewhere and hidden from a region. \textit{What ``measurement'' actually is.} Measurement is registration: the step,
+many-to-one, paying (Landauer). The labels are erased into one outcome; what was erased
+does not return; the outcome holds as long as the step re-registers it. There is no
+``before'' in which a phase sat in a region waiting, and no two regions coupling.
+There is no ``collapse'' --- the phase was never a property held somewhere; it is the
+part of the step that does not return as a label. \textit{Why there is no ``observer effect.''} The observer does not \textit{cause}
+the collapse by ``looking.'' The ``measurement'' IS the step registering itself; there are no two regions. There is no external agent, no privileged moment of observation, no
 mysterious jump from quantum to classical. There is only the manifold's continuous
 process differentiating itself --- one region generating an irreversible $Z_{\text{struct}}$
 record of a local transition. \textit{The double-slit pattern.} Interference persists when no irreversible
@@ -3324,7 +3312,7 @@ single process in $L(3,1)$, read by a BPI at three distinct scale regimes. \begi
 \midrule
 $r \ll r_0$ (sub-resolution) & ``Wave'' --- interference, superposition & The three $\mathbb{Z}_3$ winding sectors are not yet resolved. Phase differences among sectors survive in $Z_{\text{hidden}}$ and interfere in the manifold's internal topology. The observer receives no which-sector information. \\
 $r \approx r_0$ (at-boundary) & ``Measurement'' --- single outcome & Registration at the BPI boundary: the step is registered irreversibly, generating Landauer debt. No outcome is selected from a list; the registration is the step itself. This is not a physical collapse --- it is the manifold's internal process recording an irreversible local transition. \\
-$r \gg r_0$ (super-resolution) & ``Particle'' --- localised, definite properties & The registered step appears as $Z_{\text{struct}}$ in the observer region; what is not registered is $Z_{\text{hidden}}$. The sectors are not places the particle occupied before; the particle appears point-like because registration resolves one winding of the step. \\
+$r \gg r_0$ (super-resolution) & ``Particle'' --- localised, definite properties & The registered step holds as $Z_{\text{struct}}$; what does not return as a label is $Z_{\text{hidden}}$. The sectors are not places the particle occupied before; the particle appears point-like because registration resolves one winding of the step. \\
 \bottomrule
 \end{tabular}
 \end{center} \medskip
@@ -4323,8 +4311,8 @@ Spirals & Underestimates: $|G|=1$ suggests no order & $M_{A_0}$ captures continu
 \end{tabular}
 \end{center} \subsection*{Epistemic Note: Human Ratings as Coordinate Expression} Human aesthetic ratings are \emph{not} an independent gold standard against
 which the formula is tested.
-They are the BPI projection of the manifold through the human neural
-substrate --- one coordinate expression of the same $A_0$ process.
+They are the same $A_0$ process read in the human neural substrate --- a reading,
+not a projection of a manifold.
 The correlation $r = 0.698$ is therefore a \textbf{coordinate theorem}:
 two projections of the same manifold (MDL metric and neural response) agree
 because they are both expressions of the same underlying topology.
@@ -5241,8 +5229,8 @@ $\Delta\lambda \sim \hbar/r_0$ (set by the geometry of the manifold).
 A BPI at resolution $r$ can distinguish eigenvalues separated by $\geq \hbar/r$.
 For $r < r_0$: complementary observables are the two $d_s=2$ coordinates,
 and their joint resolution is bounded by $\Delta\lambda \sim \hbar/r_0$.
-Uncertainty is the BPI's finite resolving power on $L(3,1)$, not an ontological
-feature of nature. \medskip
+Uncertainty is not a finite resolving power of an observer: it is the non-commutation
+of two readings ($[x,p] = i\hbar$), the phase of the step. \medskip
 \textit{4.\ Entanglement non-locality.}
 Two sub-systems at spatial distance $d \gg r_0$ may have $d_Z \approx 0$
 (topological adjacency in $Z$-distance).
@@ -6381,7 +6369,7 @@ not the underlying topology. They are falsifiable only by: (a)~direct empirical 
 resolution $r \to 1$ (i.e., measurement of $Z_{\text{hidden}}$ variables directly), or
 (b)~demonstration of internal structural contradiction within the axiomatic system
 itself --- specifically, a proof that $Z_{\text{hidden}} = 0$ is consistent with
-$\mathcal{O} \subsetneq \mathcal{F}$, which would refute the Observer Containment Lemma,
+a registration (a step that moves), which would refute the Observer Containment Lemma,
 or (c)~construction of two physically distinct processes that evolve identically under
 all conditions with no divergence --- refuting the Process Non-Duplicability corollary
 (Reduction~4, Corollary 2). \section{The Complete Falsification Structure} \subsection*{Why this meta-framework exists: the one-sentence answer} The $A_0$ meta-framework exists to \textbf{unify cross-domain computation under a
@@ -7494,9 +7482,8 @@ sequence with high autocorrelation is like the circle: its pattern is
 identifiable from few observations. $Z_{\rm struct}$ decreases precisely
 because the pattern has become simpler to describe.
 
-$Z_{\rm hidden}$, by contrast, is what the observer cannot access in principle
-even with arbitrarily large samples: the unobserved state variables that
-generate the transition pattern. Rising autocorrelation does not indicate
+$Z_{\rm hidden}$, by contrast, is the part of the step that does not return as a
+label --- not unobserved state variables generating the pattern. Rising autocorrelation does not indicate
 rising $Z_{\rm hidden}$. It indicates that the transitions have become
 \emph{constrained} --- which is caused by a change in the unobserved state,
 not an increase in its complexity.
@@ -7778,7 +7765,7 @@ topological description. \begin{itemize}
 
 \item \textbf{Bell's theorem}: constrains spatially-local descriptions. In the topological frame, locality is measured by $d_Z$, not spatial distance.
  Bell's result is evidence that the spatial coordinate system is insufficient for a complete description 
---- which is what Reduction~1 asserts. Bell's theorem does not constrain topologically-local hidden variables ($Z_{\text{hidden}}$). 
+--- which is what Reduction~1 asserts. $Z_{\text{hidden}}$ is not a hidden variable of any kind. 
 
 \item \textbf{Second law of thermodynamics}: $Z_{\text{therm}}$ accumulates monotonically.
  This is already a topological claim embedded in classical statistical mechanics; the framework provides the structural reason for it (Landauer's principle as a topological necessity of irreversible transitions). 
@@ -8045,7 +8032,7 @@ counter-example: all paths contribute with complex weights, and $A_0$ emerges as
 zero-noise, zero-$\hbar$ residue. This is the precise sense in which
 Section~\ref{sec:iso-pi} of the main text is \badgeConditional{}: the quantum-to-$A_0$
 direction requires either $\hbar \to 0$ (classical limit) or $Z_{\text{hidden}} \to 0$
-(full-resolution description, structurally inaccessible to any embedded observer). \subsection*{Scope boundary} The isomorphism is exact in the classical limit. In the full quantum regime the
+(a complete registration, which does not exist). \subsection*{Scope boundary} The isomorphism is exact in the classical limit. In the full quantum regime the
 correspondence is a homomorphism: the quantum path integral \emph{contains} $A_0$ as its
 classical residue but is not reducible to it without either $\hbar \to 0$ or
 $Z_{\text{hidden}} \to 0$ --- the latter being the limit of complete observer resolution,
@@ -8993,11 +8980,9 @@ deterministic: there is one transition, the unique minimum-$Z$ successor. This f
 observer cannot identify which successor state has minimum $Z$. Marginalising over
 hidden $Z$-configurations compatible with the observer's accessible information
 yields a Boltzmann distribution over \textit{accessible} impedances $Z_{ij}$. \begin{notebox}
-\textbf{Implication.} Quantum randomness is not a property of the manifold. It is a
-property of the epistemic position of any embedded observer. The underlying $A_0$
-transitions are deterministic; the observer's description of them is probabilistic.
-The two are not in contradiction --- they describe the same object from different
-vantage points.
+\textbf{Implication.} Quantum probability is neither a property of a completed manifold
+nor of an observer's position: it is the step read with its label removed. There is no
+deterministic layer underneath and no vantage point above.
 \end{notebox} \subsection*{Formula 2 --- Graph Laplacian and the Quantum Hamiltonian} The $Z$-weighted graph Laplacian
 \[ \mathcal{L}_{ij} = \delta_{ij} - P(i \to j)
 \]
@@ -9006,10 +8991,9 @@ encodes all transitions of the manifold. The observer's accessible sub-Laplacian
 \]
 By the Belkin--Niyogi--Coifman--Lafon spectral convergence theorem
 (subject to the Poisson-distribution condition on transitions), $\mathcal{L}_{\text{obs}}$
-converges to the Laplace--Beltrami operator $\Delta_{LB}$ on the observer's accessible
-submanifold as node density increases. \textbf{This is the quantum Hamiltonian.} The operator $\hat{H}$ in the Schr\"odinger
-equation is the graph Laplacian of accessible $A_0$ transitions projected onto the
-observer's coordinate system. Not an analogy: a structural identity. \begin{notebox}
+converges to the Laplace--Beltrami operator $\Delta_{LB}$ as node density increases. \textbf{This is the quantum Hamiltonian.} The operator $\hat{H}$ in the Schr\"odinger
+equation is the graph Laplacian of $A_0$ transitions read in the coordinates of the
+registration. Not an analogy: a structural identity. \begin{notebox}
 \textbf{Closed step} (see \S\ref{sec:ergodicity}).
 The Poisson-distribution condition follows from the ergodicity of the Reality
 Protocol: a stationary Markov chain with uniform distribution over vertex-transitive
@@ -9054,7 +9038,8 @@ thermodynamic condition (in natural units $\hbar = k_B = c = 1$)
 \]
 is not an additional postulate. It is the Landauer principle applied to horizon
 crossings: each irreversible transition that crosses the boundary (increasing
-$Z_{\text{hidden}}$) erases information and generates thermal debt $Z_{\text{therm}}$.
+$Z_{\text{hidden}}$) erases information, and the erasure is the thermal debt
+$Z_{\text{therm}}$ --- one many-to-one step read twice, not a cause and an effect.
 The rate constant $\kappa$ is the ``surface gravity'' analogue --- the rate at which
 $Z_{\text{hidden}}$ grows near the horizon. By Jacobson's theorem (1995): any spacetime whose thermodynamics satisfies this
 condition for all local Rindler horizons must obey
@@ -9545,7 +9530,7 @@ to a distinct \emph{epistemic category} for any embedded observer. \begin{itemiz
 \item $Z_{\text{struct}}$: information accessible \emph{now} (current state of the system). 
 \item $Z_{\text{therm}}$: information accessible \emph{in the past} (accumulated irreversible cost; always $> 0$ after the first transition by $I_{\text{Null}}$). 
 \item $Z_{\text{hidden}}$: information \emph{permanently inaccessible} (the observer's own computational substrate; always $> 0$ by the Observer Containment Lemma).
-\end{itemize} \emph{These three categories cannot be merged.}
+\end{itemize} \textit{Note:} ``now'', ``past'' and ``inaccessible'' are categories in an outer time and for an observer; read inside, $Z_{\text{therm}}$ and $Z_{\text{hidden}}$ are one (paid is what does not return). The earlier argument follows: \emph{these three categories cannot be merged.}
 $Z_{\text{struct}}$ and $Z_{\text{therm}}$ differ in time orientation
 (present vs.\ past). $Z_{\text{therm}}$ and $Z_{\text{hidden}}$ differ
 in computability (one is recoverable in principle; the other is not by
@@ -9776,7 +9761,7 @@ They are the \textbf{same decomposition} seen from two descriptions: \begin{cent
 \midrule
 \textsc{before} & $Z_{\text{struct}}$ & accessible structural information \\
 \textsc{during} & $Z_{\text{therm}}$ & irreversible cost of the transition \\
-\textsc{after} & $Z_{\text{hidden}}$ & accumulated, now inaccessible to observer \\
+\textsc{after} & $Z_{\text{hidden}}$ & what does not return as a label (paid) \\
 \bottomrule
 \end{tabular}
 \end{center} \textit{Consequence.}

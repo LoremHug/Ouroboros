@@ -605,10 +605,10 @@ A’ = admissibility filter (I_Bound × I_Sym × I_Null × I_Quant constraints)
 If A’ = ∅: immediate EOS / Silence (valid absorbing state)
 
 BPI (Biological/Bounded Perceptual Interface)
-Any observer subsystem O ⊊ F. Not a conscious agent — a compression operator
-mapping the full Z-manifold onto a finite navigational interface.
+A registration that does not cover itself (no self-cover). Not a conscious agent, not a
+subsystem of a whole, not a map from a full manifold onto an interface (there is none).
 "Resolution" names the scale at which a registration reads; not a ratio K(O)/K(F) (no K(F)).
-r → 0: quantum regime; r → 1: classical limit (structurally inaccessible)
+small scale: labels do not close (quantum reading); large scale: labels close (classical reading); no complete registration exists
 
 r₀ (decoherence boundary)
 r₀ = √(ℏ²/mk_BT) [thermal de Broglie length]
