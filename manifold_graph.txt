@@ -602,7 +602,7 @@ Born rule P(i) = |⟨i|ψ⟩|² is the normalisation of Z_hidden
 A₀ = argmin_{a ∈ A’(S_t)} Z(S_t, a)
 The transition of least total impedance from accessible actions A’
 A’ = admissibility filter (I_Bound × I_Sym × I_Null × I_Quant constraints)
-If A’ = ∅: immediate EOS / Silence (valid absorbing state)
+If A’ = ∅: the thread closes (EOS / Silence) — itself a registered, paid step; not a state with no successor (that would be completeness)
 
 BPI (registration at biological scale; historically "biological perceptual interface")
 A registration that does not cover itself (no self-cover). Not a conscious agent, not a

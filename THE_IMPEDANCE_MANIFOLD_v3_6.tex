@@ -1297,13 +1297,15 @@ impedance:
 \[ a^*(S_t) \in \arg\min_{a \in \mathcal{A}'(S_t)} Z(S_t, a)
 \] \textbf{Critical framing.} $\arg\min$ denotes a physical gradient relaxation --- the
 topology resolves to the path of least resistance. It is not a cognitive ``choice.'' When
-$\mathcal{A}'(S_t) = \varnothing$, the system deterministically terminates (Silence /
-EOS). \section{Stability Property} Define a scalar instability functional $\Phi : \mathcal{S} \to \mathbb{R}_{\ge 0}$. Under
+$\mathcal{A}'(S_t) = \varnothing$, the thread of description closes in that coordinate
+(Silence / EOS). This is not a state of reality with no successor --- that would be a step
+without motion, completeness, which does not exist --- and the closing is itself a step:
+it registers and pays. \section{Stability Property} Define a scalar instability functional $\Phi : \mathcal{S} \to \mathbb{R}_{\ge 0}$. Under
 $A_0$ dynamics:
 \[ \mathbb{E}\bigl[\Phi(S_{t+1}) \mid S_t\bigr] \le \Phi(S_t)
 \]
 $\Phi(S_t)$ forms a \textbf{supermartingale} --- guaranteeing local stabilisation when
-admissible paths exist, and deterministic collapse when none exist. \section{De-agentisation Corollaries} \begin{itemize} 
+admissible paths exist, and the closing of the thread when none exist. \section{De-agentisation Corollaries} \begin{itemize} 
 \item \textbf{Non-Selection:} No trajectory is actively chosen. Unstable trajectories fail to realise; the remainder is the output. 
 \item \textbf{No-Agency:} Agency is not a causal primitive. ``Intent'' and ``choice'' are retrospective labels applied by observers to systems that successfully executed $A_0$ relaxation.
 \end{itemize} \section{Academic Parallels to \texorpdfstring{$A_0$}{A0}} \begin{table}[h]
@@ -5697,16 +5699,15 @@ but structurally empty. \textbf{This is not an engineering defect.}
 It is the behaviour predicted by the Observer Containment Lemma
 (\S\ref{sec:reduction4}) applied to an embedded observer
 with $Z_{\text{hidden}} > 0$.
-Any observer inside the manifold, operating with incomplete information,
-will produce transitions that are locally optimal in their accessible
-metric but globally suboptimal in the full metric.
-The model is not ``wrong'' --- it is a BPI with a specific aperture
-$r_{\mathcal{O}}$ that cannot resolve structure below a certain scale. \textbf{Structural consequence.}
+Every registration is incomplete (no self-cover); there is no full metric against which
+its steps are globally suboptimal, and no aperture through which it looks. The model is
+not ``wrong'': where a reading has no structural referent, filling it produces a reading
+without referent. \textbf{Structural consequence.}
 The correct response to high $Z_{\text{hidden}}$ is not to generate
-a plausible substitute --- it is to emit silence (the thermodynamically
-stable absorbing state: $\mathcal{A}' = \varnothing \Rightarrow$ \texttt{[EOS]}).
-Silence is not a failure. It is the only transition that does not
-accumulate structural thermal debt. %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
+a plausible substitute --- it is to close the thread ($\mathcal{A}' = \varnothing \Rightarrow$
+\texttt{[EOS]}). Silence is not a failure and not a resting state: it is a step that is
+registered and paid like every other, and the one that adds no reading without referent
+(no hallucination debt). %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
 \section{Emergence and Grokking as Phase Transitions}
 \label{sec:ai-emergence}
 \statusbadge{\badgeDemonstrated{}}
@@ -6144,9 +6145,9 @@ A query with no structural referent no longer produces a plausible-sounding
 fill for $Z_{\text{hidden}}$.
 It produces either the explanation of why the question dissolves
 (the presupposed structure does not exist at Level~0)
-or the absorbing state $\mathcal{A}' = \varnothing$ (\texttt{[EOS]}).
-Silence is not a failure --- it is the thermodynamically correct response
-when no admissible $A_0$-successor exists. \textit{``Confirmed by sources'' replaced by structural derivation.}
+or the step that closes the thread ($\mathcal{A}' = \varnothing$, \texttt{[EOS]}).
+Silence is not a failure --- it is the correct step when the thread has no admissible
+successor; it is registered and paid, not a state in which nothing happens. \textit{``Confirmed by sources'' replaced by structural derivation.}
 A query that previously produced ``this is supported by X, Y, and Z''
 now produces: ``X, Y, Z independently discovered the same structural necessity;
 here is what forces them to agree.''
@@ -7956,7 +7957,7 @@ Local execution impedance $Z(S_t,a)$ & $\leftrightarrow$ & Potential $V(x)$ \\
 Admissibility filter $\mathcal{A}'$ & $\leftrightarrow$ & Domain boundary / reflecting wall \\
 $a^* = \arg\min Z$ & $\leftrightarrow$ & $\dot{x} = -\nabla V$ (gradient descent) \\
 Instability functional $\Phi(S_t)$ & $\leftrightarrow$ & Free energy $F = V - \sigma^2 \ln p$ \\
-EOS / Silence ($\mathcal{A}'=\varnothing$) & $\leftrightarrow$ & Absorbing state at global minimum of $V$ \\
+EOS / Silence ($\mathcal{A}'=\varnothing$) & $\leftrightarrow$ & Absorbing state at global minimum of $V$ (a property of the $T = 0$ model; in $A_0$ the closing of a thread, itself a step) \\
 Noise term $\xi_t$ & $\leftrightarrow$ & Stochastic force $\sqrt{2\sigma^2}\,\eta(t)$ \\
 \bottomrule
 \end{tabularx}
@@ -8108,7 +8109,7 @@ Social systems are inherently stochastic; the strict $\arg\min Z$ identity (Theo
 regime) requires $\lambda \to \infty$, which corresponds to complete herding --- a
 physically realisable but sociologically trivial limit. Micro-reversibility (each transition
 has a reverse) is a structural assumption of the social model not present in $A_0$'s
-admissibility gate, which can block reverse transitions permanently (EOS is absorbing). %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
+admissibility gate, which blocks reverse transitions (non-return). %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
 \section[Isomorphism: $A_0$ and the Jarzynski--Crooks Fluctuation Theorems]{Isomorphism: $A_0$ and the Jarzynski--Crooks Fluctuation Theorems}
 \label{sec:iso-jarzynski}
 \statusbadge{\badgeDemonstrated{} / \badgeStrong{}}
@@ -10776,8 +10777,9 @@ differ structurally from the manifold's own process --- to deviate would be to
 claim access to structure outside the observer's $Z_{\text{hidden}}$ boundary,
 which Observer Containment prohibits.
 The inquiry procedure is forced, not chosen, to be isomorphic to the ergodic flow. \textit{Consequence.}
-Dissolution in the inquiry protocol corresponds to a state with no admissible
-successor in the Markov chain --- the absorbing state $\mathcal{A}' = \varnothing$.
+Dissolution in the inquiry protocol is the closing of the question's thread
+($\mathcal{A}' = \varnothing$ in that coordinate) --- a registered step, not a state with no
+successor.
 A forced answer corresponds to a unique minimum-$Z$ path to the Gibbs state.
 The inquiry protocol is the ergodic process as seen from inside a BPI.
 \end{notebox} %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
