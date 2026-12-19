@@ -604,7 +604,7 @@ The transition of least total impedance from accessible actions A’
 A’ = admissibility filter (I_Bound × I_Sym × I_Null × I_Quant constraints)
 If A’ = ∅: immediate EOS / Silence (valid absorbing state)
 
-BPI (Biological/Bounded Perceptual Interface)
+BPI (registration at biological scale; historically "biological perceptual interface")
 A registration that does not cover itself (no self-cover). Not a conscious agent, not a
 subsystem of a whole, not a map from a full manifold onto an interface (there is none).
 "Resolution" names the scale at which a registration reads; not a ratio K(O)/K(F) (no K(F)).
@@ -2411,7 +2411,7 @@ NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: non-return and a unique st
 
 [N182] (Path Integral)
 Status: DEMONSTRATED | A=3 
-CLAIM: The $A_0$ path of least resistance and the Feynman path integral are isomorphic. The isomorphism is exact in the classical limit ($\hbar \to 0$). In the full quantum regime, $A_0$ is the classical residue; the reduction requires either $\hbar \to 0$ or $Z_{hidden} \to 0$ (full observer resolution, which is structurally inaccessible to any finite BPI).
+CLAIM: The $A_0$ path of least resistance and the Feynman path integral are isomorphic. The isomorphism is exact in the classical limit ($\hbar \to 0$). In the full quantum regime, $A_0$ is the classical residue; the reduction requires either $\hbar \to 0$ or $Z_{hidden} \to 0$ (full scale of the reading, which is structurally inaccessible to any finite BPI).
 NOT: see chapter context.
 
 COGNITIVE SYSTEMS, NEUROSCIENCE AND CONSCIOUSNESS
