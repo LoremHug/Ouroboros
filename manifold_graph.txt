@@ -2885,7 +2885,7 @@ CLAIM: The following are identical coordinate expressions of $A_0 = \text{argmin
 - Hamilton-Jacobi Equation (generating-function space)
 - Pontryagin Maximum Principle (optimal control space)
 - Bellman Equation (discrete dynamic programming)
-- Heisenberg Uncertainty ($[x,p]=i\hbar$: two readings of one step do not close together, the step comes whole; $Z_{hidden}>0$ — no complete value behind the registration)
+- Heisenberg Uncertainty ($[x,p]=i\hbar$: non-return and wholeness in phase space — a registration is a step that does not return, so the two orders of registering differ by one whole step; the step is not made of a position and a momentum; $Z_{hidden}>0$ — no complete value behind the registration)
 - Le Chatelier’s Principle (holding read near a closure — not a return to a fixed point)
  WHY DEMONSTRATED (upgraded via N_InversiveTheory): conservation law = stable structure = A₀ invariant. N_InversiveTheory (DEMONSTRATED): any stable structure cannot be not-A₀. Noether symmetry = topological invariance of the Z-functional under the symmetry group. Conservation law = the A₀-invariant that persists across transitions. No identification step remains — stable structure IS A₀ coordinate by definition of stability.
 NOT: these are analogies $\cdot$ they require supplementary domain-specific identification steps (Class B).
