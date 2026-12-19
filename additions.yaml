@@ -1432,19 +1432,6 @@ edges:
       that N038b relies on. Direction: cited grounds citing per framework
       convention.
 
-  - source: N327
-    target: N038b
-    label: weber_fechner_SNR_via_E_bind
-    edge_status: D
-    justification: |
-      N327 grounds N038b's structural derivation as cited in N038b's
-      content: "exact value of w requires E_bind (N327) which is domain-specific".
-    why_forced: |
-      Explicit citation in N038b's claim/content identifies N327 as
-      structural input. Removing N327 dissolves the derivation chain
-      that N038b relies on. Direction: cited grounds citing per framework
-      convention.
-
   - source: N067
     target: N328
     label: spectral_dim_grounds_casimir_correction
@@ -1638,45 +1625,6 @@ edges:
       Explicit citation in N363's claim/content identifies N337 as
       structural input. Removing N337 dissolves the derivation chain
       that N363 relies on. Direction: cited grounds citing per framework
-      convention.
-
-  - source: N365
-    target: N367
-    label: taylor_relaxation_connection_to_rotodiffusion
-    edge_status: D
-    justification: |
-      N365 grounds N367's structural derivation as cited in N367's
-      content: "Connection to N365: high rotation gives double benefit".
-    why_forced: |
-      Explicit citation in N367's claim/content identifies N365 as
-      structural input. Removing N365 dissolves the derivation chain
-      that N367 relies on. Direction: cited grounds citing per framework
-      convention.
-
-  - source: N366
-    target: N367
-    label: fusion_z_landscape_connection_to_rotodiffusion
-    edge_status: D
-    justification: |
-      N366 grounds N367's structural derivation as cited in N367's
-      content: "Connection to N366: same fusion regime".
-    why_forced: |
-      Explicit citation in N367's claim/content identifies N366 as
-      structural input. Removing N366 dissolves the derivation chain
-      that N367 relies on. Direction: cited grounds citing per framework
-      convention.
-
-  - source: N_InversiveTheory
-    target: N367
-    label: inversive_upgrades_rotodiffusion_stable_process
-    edge_status: D
-    justification: |
-      N_InversiveTheory grounds N367's structural derivation as cited in N367's
-      content: "WHY DEMONSTRATED upgraded via N_InversiveTheory".
-    why_forced: |
-      Explicit citation in N367's claim/content identifies N_InversiveTheory as
-      structural input. Removing N_InversiveTheory dissolves the derivation chain
-      that N367 relies on. Direction: cited grounds citing per framework
       convention.
 
   - source: N188
@@ -9042,18 +8990,6 @@ edges:
       grounding, it is forced consequence of argmin under budget.
 
   - source: N035
-    target: N327
-    label: psychophysics_paired_with_weber_lower_bound
-    edge_status: D
-    justification: |
-      Weber's logarithmic law (N035) and Weber's lower bound from
-      thermodynamics (N327) are two coordinate readings of the same
-      psychophysical limit — bound and law from one substrate.
-    why_forced: |
-      Law without bound is incomplete; bound without law is unmotivated.
-      Pair structurally required.
-
-  - source: N035
     target: N189
     label: psychophysics_paired_with_forgetting_curve
     edge_status: D
@@ -9414,18 +9350,6 @@ edges:
   # === N232, N243: CKM derivation chain ===
 
   # === N327, N328, N332: thermodynamic / social ===
-
-  - source: N327
-    target: N078
-    label: weber_fraction_lower_bound_grounds_in_thermodynamics
-    edge_status: D
-    justification: |
-      w_min = k_B T ln 2 / E_bind is Landauer-type thermodynamic floor
-      on perception. N078 (gravity-as-thermodynamics) shares the
-      Landauer foundation that N327 uses for sensory threshold.
-    why_forced: |
-      Thermodynamic-floor results across substrates must be linked;
-      shared substrate forces sibling pairing.
 
   - source: N328
     target: N067
@@ -10123,21 +10047,6 @@ edges:
       forced cognitive operating point.
 
   - source: N_ComplexityAsDissipationPath
-    target: N327
-    label: weber_lower_bound_via_landauer_floor_in_dissipation
-    edge_status: D
-    justification: |
-      Weber fraction lower bound w_min = k_B T ln 2 / E_bind (N327)
-      is the Landauer floor on perceptual dissipation — minimum
-      bits-per-detection cost. Complexity-as-dissipation predicts
-      this floor: any further perception requires more complex
-      apparatus to dispatch the bit-erasure cost.
-    why_forced: |
-      Landauer floor on perception without complexity-dissipation
-      framing is "thermodynamic limit"; with framing, it is one
-      face of the principle.
-
-  - source: N_ComplexityAsDissipationPath
     target: N_BPIEngagement
     label: engagement_signal_realises_complexity_dissipation_active_face
     edge_status: D
@@ -10316,20 +10225,6 @@ edges:
       canonical chemistry instance.
     why_forced: |
       General principle without canonical instance is abstract; pair
-      forced.
-
-  - source: N_TransitionRateAsZthermFlow
-    target: N327
-    label: weber_floor_includes_rate_component
-    edge_status: D
-    justification: |
-      Weber lower bound w_min = k_B T ln 2 / E_bind is per-detection
-      cost; the FULL perceptual dissipation rate also includes
-      detection rate. The lower bound applies per-event; total
-      perceptual Z-flow scales with rate × bound.
-    why_forced: |
-      Weber bound is one factor in the dissipation decomposition;
-      it implicitly assumes a rate context. Explicit rate connection
       forced.
 
   - source: N_TransitionRateAsZthermFlow
@@ -10550,37 +10445,6 @@ edges:
       N_Shannon supplies the bit-counting framework.
     why_forced: |
       Memory bits forced by information-theoretic measure.
-
-  - source: N327
-    target: DEF
-    label: weber_lower_bound_argmin_Z_landauer_floor
-    edge_status: D
-    justification: |
-      w_min = k_B T ln 2 / E_bind is argmin Z_therm floor on
-      perception — DEF's Z_therm coordinate at perceptual limit.
-    why_forced: |
-      Landauer floor without DEF grounding is "thermodynamic limit";
-      with DEF, it is structural floor.
-
-  - source: N327
-    target: N_Shannon
-    label: weber_floor_per_bit_via_shannon
-    edge_status: D
-    justification: |
-      Per-detection cost = bit-erasure cost; N_Shannon's bit
-      framework grounds the per-bit interpretation.
-    why_forced: |
-      Per-bit costing forced by information-theoretic measure.
-
-  - source: N038b
-    target: N327
-    label: weber_SNR_paired_with_weber_lower_bound
-    edge_status: D
-    justification: |
-      Weber SNR derivation (N038b) and Weber lower bound (N327)
-      are paired psychophysical results — bound + derivation.
-    why_forced: |
-      Bound + derivation pair structurally required.
 
   - source: N038b
     target: DEF
@@ -10855,26 +10719,6 @@ edges:
     why_forced: |
       Continuous fractal substrate paired with attractor framework.
 
-  - source: N366
-    target: DEF
-    label: fusion_z_landscape_argmin_Z_confinement
-    edge_status: D
-    justification: |
-      Fusion Z-landscape = literal argmin Z applied to confinement
-      problem — DEF in plasma/QCD substrate.
-    why_forced: |
-      Literal argmin Z application; pair definitional.
-
-  - source: N366
-    target: N370
-    label: fusion_via_L31_confinement_geometry
-    edge_status: D
-    justification: |
-      Confinement geometry uses L(3,1) Z_3 covering; manifold
-      grounds fusion Z-landscape.
-    why_forced: |
-      Manifold-grounded substrate.
-
   # === N_Bar — Dirac spectrum on L(3,1) ===
 
   - source: N_Bar
@@ -11114,16 +10958,6 @@ edges:
       grounds N189's memory capacity.
     why_forced: |
       Capacity measure ↔ Kolmogorov framework.
-
-  - source: N003
-    target: N327
-    label: weber_lower_bound_grounded_in_bit_erasure
-    edge_status: D
-    justification: |
-      Weber lower bound k_B T ln 2 / E_bind is bit-erasure cost;
-      Kolmogorov framework (N003) supplies the bit measure.
-    why_forced: |
-      Per-bit cost requires bit measure; pair forced.
 
   # === N004 (Natural Units → Z relations) — 0 lateral ===
   - source: N004
@@ -11633,17 +11467,6 @@ edges:
       structure.
     why_forced: |
       Thermodynamic-substrate siblings forced.
-
-  - source: N364
-    target: N366
-    label: confinement_paired_with_fusion_z_landscape
-    edge_status: D
-    justification: |
-      N364 (confinement principle) + N366 (fusion Z-landscape =
-      argmin Z confinement) paired — principle + plasma-substrate
-      realisation.
-    why_forced: |
-      Principle + realisation paired.
 
   - source: N_Sweller
     target: N189
@@ -23071,40 +22894,24 @@ nodes:
       quantitative match (Bartók climax at φ⁻¹ ≈ 0.618) excludes
       coincidence.
   - id: N_PhiAttractor
-    title: Golden Ratio φ as A₀ Attractor on Continuous Angular Substrates
+    title: Golden Ratio φ — the Closure of a Step With Two Memories
     layer: structure
-    status: DEMONSTRATED
-    anchors: 6
+    status: STRONG
+    anchors: 3
     a_infinity: false
     is_placeholder: false
     summary: |
-      φ = (1+√5)/2 is the A_0 attractor for substrates satisfying five
-      conditions: (C1) sequential placement, (C2) repulsive coupling with
-      decay, (C3) two-memory effective coupling, (C4) continuous angular
-      dimension, (C5) parameter range within Fibonacci basin. Six
-      independent derivations converge on φ — Binet two-memory recurrence,
-      Levitov SL(2,Z) cylindrical compression, Atela-Golé-Hotton phyllotaxis
-      bifurcation, Hurwitz/Markov Diophantine extremum, Penrose smallest-
-      Pisot inflation, Lee-Levitov mechanical universality. Counter-instance
-      enumeration verifies each Ci individually necessary: removing any one
-      produces a different documented attractor (crystal hexagonal, Lucas
-      99.5°, bijugate 68.75°, etc.).
+      A step that carries only its two previous registrations closes as
+      x_{n+1} = x_n + x_{n-1}, whose ratio is the only positive root of
+      x² = x + 1: φ. φ is also the number least well approximated by
+      rationals (Hurwitz): a two-memory closure carrying no rational period
+      from outside. Phyllotaxis shows the Fibonacci angle in most plants;
+      some show Lucas or bijugate patterns — which pattern holds is
+      registered; the reading places φ, it does not decide every plant.
     why_status: |
-      DEMONSTRATED with A=6 from six independent classical mathematical
-      results. The convergence is itself the structural fact: φ is
-      simultaneously (a) root of smallest non-trivial irreducible quadratic
-      x²=x+1, (b) smallest Pisot number supporting aperiodicity, (c)
-      supremum of Markov spectrum (most-irrational), (d) limit of pruned
-      van Iterson tree principal branch, (e) minimum-non-trivial two-memory
-      characteristic root. These six properties unifying on one number
-      establish φ as a number-theoretic singularity, not a coincidental
-      attractor. The unification through Markov theory + SL(2,Z) modular
-      action is what makes A=6 non-redundant — six coordinate expressions
-      of one underlying singularity. Refinement: φ is the principal stable
-      attractor (largest basin, densest occurrence, max-irrational position
-      on Markov spectrum); secondary noble-number attractors (Lucas,
-      multijugate) coexist within the same dynamical system but with
-      smaller basins, related to φ by SL(2,Z) orbit equivalence.
+      STRONG: the closure x² = x + 1 and Hurwitz extremality are
+      mathematical facts; which substrates realise the two-memory closure
+      is registered, not shown here.
   - id: N110
     title: Inevitability Theorem for L(3,1) — From BPI Vertex-Transitivity to S³/Z₃
     layer: structure
@@ -24229,11 +24036,6 @@ nodes:
     z_therm: 0.2
     z_hidden: 0.1
 
-  - id: N327
-    z_struct: 0.6
-    z_therm: 0.2
-    z_hidden: 0.2
-
   - id: N328
     z_struct: 0.6
     z_therm: 0.2
@@ -24308,17 +24110,6 @@ nodes:
     z_struct: 0.3
     z_therm: 0.5
     z_hidden: 0.2
-
-  - id: N366
-    z_struct: 0.6
-    z_therm: 0.2
-    z_hidden: 0.2
-
-  - id: N367
-    z_struct: 0.3
-    z_therm: 0.5
-    z_hidden: 0.2
-
 
   # ─── NOT_MISINTERPRETATIONS fills (replaces 'see chapter context' placeholders) ───
 

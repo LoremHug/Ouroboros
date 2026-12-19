@@ -436,7 +436,7 @@ OPEN (structural, not computational):
  No open structural step remains. A registration and its reading are not two things to identify; computations are the work of physics.
  Einstein closure at the minimal loop; higher orders a question of size (none registered)  [STRONG, not open]
  Qualia mapping: neural data → closes N188  [EMPIRICAL GAP]
- Applications: experimental validation → closes N366-N367  [EMPIRICAL GAP]
+ Applications: plasma readings (Taylor relaxation, N365)
  Values in units go through anchors; dimensionless registered values are readings, not open tasks.
 
 FOR THE AI AGENT:
@@ -1914,9 +1914,9 @@ $K$ is a biological free parameter (it is a $Z$-ratio) · Kleiber exponent
 is coincidentally $3/4$ (it follows from $d_s = 3$, same topology).
 
 [N031 / N032 / N034] (Acoustics and Harmony)
-Status: DEMONSTRATED | A=3
-CLAIM: Musical Harmony as $A_0$ Topology of Acoustic Space. Berezovsky (2019) independently derived tuning structures by minimising free energy $F = D - TS$ (dissonance and entropy). In $A_0$ formalism, $D$ corresponds to $Z_{acoustic}$ (transition cost) and $S$ maps to the number of accessible configurations. The critical temperature of the first ordering phase transition is $T_{c1} = 0.011$, functioning as the topological attractor of the acoustic manifold for harmonic timbre ($k_0 = 12$).
-NOT: see chapter context
+Status: STRONG | A=3
+CLAIM: Musical harmony as the step read in pitch: a note is a holding in acoustic registration; dissonance is the cost of registering two holdings whose partials do not close together (Plomp–Levelt). The four invariants in pitch: octave equivalence (I_Bound, pitch closes on itself), discrete stable intervals (I_Quant), transposition (I_Sym), ordered tension and release (I_Null). The number of steps dividing the octave is not structural: twelve for harmonic timbres (Berezovsky 2019), other divisions with other timbres and cultures (slendro 5, pelog 7, maqam) — registered with the timbre.
+NOT: 12 as a structural number · an attractor of an acoustic manifold
 
 [N035 / N039 / N041] (Psychophysics)
 Status: DEMONSTRATED | A=3
@@ -2087,32 +2087,9 @@ are empirically documented; $A_0$ provides the forcing mechanism, not post-hoc d
 
 
 [N334 / N335] (Game Theory — Nash Boundary Error)
-Status: DEMONSTRATED | A=4
-CLAIM:
-THEOREM 1 (N334, DEMONSTRATED): Nash equilibrium = A₀ local Z minimisation.
-Proof: define Zᵢ(s) = −uᵢ(s). Then Nash's definition
- uᵢ(sᵢ*, s₋ᵢ*) ≥ uᵢ(sᵢ, s₋ᵢ*) for all sᵢ
-becomes Zᵢ(sᵢ*, s₋ᵢ*) ≤ Zᵢ(sᵢ, s₋ᵢ*) — a local Z minimum with boundary
-= {player i's strategy space}, holding s₋ᵢ* fixed. No identification step:
-substitution only. □
-
-THEOREM 2 (N334, DEMONSTRATED — welfare economics):
-s* is Pareto optimal ⟺ ∃ weights wᵢ > 0 s.t. s* minimises Σᵢ wᵢ Zᵢ(s).
-(The Pareto frontier = all weighted-sum Z minima. Equal weights give the
-social welfare maximum, which is a unique point on the frontier.)
-
-STRUCTURAL COROLLARY (N334, DEMONSTRATED for symmetric games):
-The Nash–Pareto gap (price of anarchy) = Z_hidden from misdrawn Z-boundary.
-Prisoner's dilemma: Z_hidden = SW_max − Nash_SW = 2R − 2P > 0 (where R=reward, P=punishment).
-Axelrod (1984): 63 tournaments confirm cooperative equilibrium when boundary
-includes repeated interactions, i.e., when Z_boundary is redrawn to include
-Z_interaction. DEMONSTRATED: the RP gate identifies this as structurally necessary.
-
-Note: 'Pareto = global Z minimum' is IMPRECISE.
-Correct: SW maximum = argmin Σ Zᵢ; Pareto frontier = level curves of weighted Σ wᵢZᵢ.
-NOT: this reduces economics to physics · Nash is irrational (it is structurally
-rational with a restricted boundary) · the Pareto correction requires external intervention
-(expanding the Z-boundary achieves it endogenously through repeated interaction).
+Status: STRONG | A=4
+CLAIM: Prisoner's Dilemma: in the one-shot game both defect although both would gain by cooperating (Nash). Read as the step: the defection outcome is the interaction registered as two separate pieces, each reading its own cost and not the cost they share. When the interaction is registered as one step (repeated play, a shared future) cooperation can hold (Axelrod). Repeated games admit many equilibria (folk theorem); which holds is registered, not fixed by this reading.
+NOT: A₀ selects the cooperative state · convergence to a global minimum
 
 [N335] (Price Equilibrium as A₀ Transaction Topology)
 Status: DEMONSTRATED | A=5
@@ -2880,19 +2857,11 @@ Status: DEMONSTRATED | A=3
 CLAIM: The lepton-quark phase gap in $D_F$ equals the Chern-Simons invariant $CS(m=2) = 1/3$. The quark mass parameter $K_{quark} \neq 2/3$ is structurally expected because the $M_3(\mathbb{C})$ sector breaks $\mathbb{Z}_3$ eigenvalue symmetry via off-diagonal CKM mixing. The apparent sign discrepancy for $\eta(L(3,1))$ is closed: Bär (1996) uses standard orientation ($+4/9$), while APS (1975) uses boundary orientation ($-2/9$). The absolute magnitude $|\eta| = 2/9$ remains physically invariant in all conventions.
 NOT: $K_{quark} = 2/3$ $\cdot$ sign convention affects physical predictions.
 
-[N327] (Weber Fraction Lower Bound)
-Status: DEMONSTRATED | A=3 
-CLAIM: The minimum detectable Weber fraction is bounded below by thermodynamics:
-$w_{min} = k_B T \ln 2 / E_{bind}$
-where $E_{bind}$ is the binding energy of the sensory molecule. For olfactory receptors at $T=310$ K, $E_{bind} \approx 0.5$ eV gives $w_{min} \approx 8%$. This is a hard lower bound from Landauer erasure — no sensory system can discriminate stimuli below this threshold without violating the second law. Independent derivation from $A_0$ SNR structure: optimal BPI compression at bounded $Z_{therm}$ budget gives $p(I) \propto 1/I$ with threshold $w_{min} = Z_{therm}/Z_{signal}$.
-NOT: $w_{min}$ is a free parameter · this is merely an order-of-magnitude estimate (it is a structural lower bound).
-
 [N038b] (Weber Fraction SNR Derivation)
 Status: DEMONSTRATED | A=4
-CLAIM: The Weber fraction $w = \Delta I / I$ emerges from $A_0$ SNR structure. The BPI operates as a compressor with thermodynamic budget $Z_{therm} = k_B T \ln 2$ per erasure event. Optimal signal extraction under this budget gives: $w = Z_{therm} / (Z_{signal}) = k_B T \ln 2 / E_{bind}$. The logarithmic law $S = k \log I$ (Weber-Fechner, N035) is the macro-scale consequence; the fraction $w$ is the micro-scale quantisation. Together they form a complete A₀ theory of psychophysics.
-REMAINING (sub-claims open): the FORM w = ΔI/I = const is forced (from logarithmic A₀ compression via Shore-Johnson); the exact VALUE of w requires knowing E_bind (N327) which is domain-specific (olfactory: ~8%, visual: ~2%). The form is DEMONSTRATED but the value is STRONG (Class B identification of E_bind).
-
-NOT: this is an analogy · SNR derivation requires additional assumptions (it requires only $A_0$ and Landauer).
+CLAIM: Weber–Fechner as the measure without an outside unit. The only measure invariant under rescaling is $dx/x$; a registration whose cost does not depend on an outside unit encodes intensity as $S = k\log(I/I_0)$ with constant just-noticeable fraction $\Delta I/I = w$. The value of $w$ for a modality is registered, not fixed here. Where a unit enters (noise floor at low light), the law bends there (square-root law) — not a counter-example but where a unit enters.
+WHY DEMONSTRATED: an alternative would need a scale-free registration with a measure other than $dx/x$; any other measure changes under rescaling, i.e. carries a unit — a comparison with something outside the registration.
+NOT: BPI optimising under a budget · numerical $w$ values derived
 
 [N328] (Casimir A₀ Correction)
 Status: DEMONSTRATED | A=3
@@ -3148,41 +3117,9 @@ the modular Hamiltonian IS $Z_{\text{therm}}$ (it identifies it, Class B).
 
 [N363] (Zipf's Law — $A_0$ Power Law Forced by Logarithmic BPI)
 Status: DEMONSTRATED | A=3
-CLAIM: Zipf's empirical law $P(\mathrm{rank}\; k) \propto k^{-\alpha}$ with $\alpha = 1$ is
-forced by three DEMONSTRATED results: logarithmic BPI encoding (N038b), Shore-Johnson MaxEnt
-(N150), and the spectral dimension transition at $r_0$ (N067).
-
-\textbf{Derivation.} N038b (DEMONSTRATED): BPI encodes stimuli on a logarithmic scale,
-$\mathrm{d}S \propto \mathrm{d}I/I$, so the natural measure for rank is $\mathrm{d}(\ln k)$.
-MaxEnt (N150, Shore-Johnson, DEMONSTRATED) on this logarithmic prior assigns equal probability
-per unit $\ln k$:
-\[
- \frac{\mathrm{d}P}{\mathrm{d}(\ln k)} = \mathrm{const}
- \;\Longrightarrow\;
- P(k)\,\mathrm{d}k = \frac{\mathrm{const}}{k}\,\mathrm{d}k
- \;\Longrightarrow\; P(k) \propto \frac{1}{k}.
-\]
-This is Zipf $\alpha = 1$ exactly, as a direct consequence of N038b + N150.
-
-\textbf{Scale boundary.} N067 (DEMONSTRATED) locates the transition at $d_s = 3$ ($r = r_0$),
-the scale at which BPI operates at its compression limit. At $d_s \neq 3$ the logarithmic
-measure is deformed and $\alpha$ deviates from 1 — consistent with empirical observations
-in non-equilibrium or finite-sample distributions.
-
-\textbf{Connection to N337--N339.} Scale-free networks give $\alpha = 3$ (Barabási-Albert:
-structural growth). Zipf $\alpha = 1$ = maximum entropy at the compression limit; $\alpha = 3$
-= structural growth attractor. Both are $A_0$ fixed points at different operating regimes.
-
-WHY DEMONSTRATED: Every step is from DEMONSTRATED nodes (N038b, N150, N067) or from arithmetic
-($\mathrm{d}(\ln k) = \mathrm{d}k/k$). The identification of BPI logarithmic encoding with the
-rank measure is Class A: N038b states BPI perceives stimuli logarithmically, and rank is a stimulus.
-
-NOT: Zipf is always exactly $\alpha=1$ in empirical data (finite samples and domain constraints
-shift $\alpha$; $A_0$ predicts $\alpha = 1$ at the ideal BPI compression limit) $\cdot$
-this requires $d_s = 3$ (it requires logarithmic BPI, which holds for any $d_s$ near $r_0$;
-the $d_s = 3$ condition sharpens the location of the compression limit) $\cdot$
-this is only a structural analogy (every step is a direct logical consequence, not an analogy).
-
+CLAIM: Zipf's law ($P(r) \propto 1/r$) is the measure without an outside unit read on ranks: ranked registrations whose cost goes as $\ln r$ have frequency $\propto 1/r$. Weber–Fechner, Benford and Zipf are one measure ($dx/x$) read three times. Where a scale enters (finite vocabulary, small corpora) the exponent drifts — where a unit enters.
+WHY DEMONSTRATED: any other measure on ranks carries a unit from outside the registration.
+NOT: an attractor among growth regimes · a free exponent
 
 [N364] (Confinement as $A_0$ BPI Constraint)
 Status: DEMONSTRATED | A=5
@@ -3212,51 +3149,9 @@ N_ZGaugeDecomposition --> N364 : Z_hidden_sector_forces_confinement [D]
 
 [N365] (Taylor Relaxation = $A_0$ argmin $Z_{\text{struct}}$)
 Status: DEMONSTRATED | A=4
-CLAIM: Taylor relaxation (Taylor 1974) is the literal $A_0$ principle applied to magnetised plasma:
-\[
- \text{argmin} \int B^2 \, dV \quad \text{subject to} \quad K = \int \mathbf{A} \cdot \mathbf{B} \, dV = \text{const}
-\]
-This is $\text{argmin}\, Z_{\text{struct}}$ subject to magnetic helicity $K$ (topological invariant). The force-free Beltrami state $\nabla \times \mathbf{B} = \lambda \mathbf{B}$ is the unique solution. Plasma relaxes to this state spontaneously — it is a natural attractor, not an imposed condition. Confirmed in: reversed-field pinch (RFP), spheromak, and any device where plasma reaches force-free equilibrium. Taylor 1974 proved this from energy minimisation; $A_0$ identifies $Z_{\text{struct}} = \int B^2 dV / (2\mu_0)$ as the relevant impedance.
- Direct edge: Taylor relaxation IS argmin Z_struct. No intermediary.
-
-WHY DEMONSTRATED: The identification $Z_{\text{struct}} = \text{magnetic energy}$ and $\text{argmin} Z_{\text{struct}} = \text{Taylor state}$ is Class A (forced by definition). There is no identification step — it is the same equation.
-
-NOT: Taylor states are the only plasma equilibria (higher-energy states exist but are unstable) · helicity $K$ is always conserved exactly (resistivity slowly dissipates $K$, but much slower than energy) · this applies only to closed systems (open systems have boundary helicity injection, same principle holds).
-
-[N366] (Fusion Z-landscape: Confinement as argmin $Z$)
-Status: DEMONSTRATED | A=3
-CLAIM: The tokamak confinement problem can be reformulated as an $A_0$ optimisation. Define:
-\begin{align*}
- Z_{\text{struct}} &= \int B^2 dV / (2\mu_0 P_{\text{fusion}}) \quad (\text{magnetic energy per fusion power})\\
- Z_{\text{therm}} &= E_{\text{thermal}} / \tau_E \quad (\text{thermal energy loss rate})\\
- Z_{\text{hidden}} &= \chi_{\text{turb}} \int n |\nabla T|^2 dV \quad (\text{turbulent transport; } the Registration Lemma)
-\end{align*}
-The optimal operating point for fusion is $\text{argmin} Z = \text{argmin}(Z_{\text{struct}} + Z_{\text{therm}} + 1.5 Z_{\text{hidden}})$.
-
-Applied to 7 real devices (ITER design, JET DT 2022, DIII-D H-mode, DIII-D high-$\beta_P$ 2024, ASDEX H-mode, EAST 400s, W7-X): the DIII-D high-$\beta_P$ regime (Ding et al., Nature 629, 555, 2024) has the smallest $Z_{\text{total}} = 1.64$ vs ITER $Z = 6.56$ ($4\times$ larger). The gradient $\nabla Z$ points toward higher $q_{95}$ and $\beta_N$ in all reference configurations — exactly the DIII-D 2024 parameters.
-
-$Z_{\text{hidden}}$ threshold: QuaLiKiz/QLKNN (van de Plassche et al.\ 2020) establishes a sharp critical gradient at $R/L_{T_i} \approx 3.1$: below this, $\chi_e \approx 0$ ($Z_{\text{hidden}} = 0$); above, turbulent transport activates. This threshold is an $A_0$ phase boundary.
-
-H-mode transition ($L \to H$) is an $A_0$ transition between two local $Z$-minima, triggered when $Z_{\text{therm}}$ crosses a threshold that deforms the $Z$-landscape and opens a new deeper minimum (ETB = edge transport barrier).
-
-WHY NOT DEMONSTRATED: The Z-functional weights $\{\alpha, \beta, \gamma\}$ are structurally motivated but not derived from first principles. Full derivation requires coupling to Taylor (N365) and QLKNN turbulent transport data. The phase-boundary identification is Class B.
-
-NOT: this is standard Lawson criterion (it is a reformulation of it in Z-language that reveals the landscape structure) · Z-landscape is single-valued in q, $\beta_N$ (it has multiple local minima corresponding to L-mode, H-mode, AT-mode) · DIII-D 2024 is the global minimum (it may not be — the optimisation at physical bounds gives $q_{95} \to 8$-$9$, not verified experimentally).
-
-[N367] (Rotodiffusion as $A_0$ Self-Cleaning Mechanism)
-Status: DEMONSTRATED | A=4
-CLAIM: Rotodiffusion — the off-diagonal coupling between rotation gradient and impurity transport — is a specific $A_0$ self-organisation mechanism. When the normalised toroidal rotation gradient $u' = -(R^2/v_{th_i}) d\omega/dr$ is large, the impurity density gradient $R/L_{nB} < 0$ (hollow profile): impurities are expelled from the plasma core.
-
-Evidence: Casson et al.\ (Nucl. Fusion, 2015): 29 AUG H-mode discharges, GKW gyrokinetic code, quantitative agreement with measured boron profiles. The anti-correlation between $u'$ and $R/L_{nB}$ is the strongest correlation in the database. At $u' = 3.42$: $R/L_{nB} = -0.23$ (hollow) vs $u' = 0.27$: $R/L_{nB} = +0.64$ (peaked).
-
-$A_0$ interpretation: Rotodiffusion minimises $Z_{\text{hidden}}$(impurities) by reducing the concentration of impurities (which dilute fuel and increase radiation) in the core. The plasma spontaneously chooses the low-impurity state when the rotation gradient is large — this is $A_0$ at the impurity transport level.
-
-Connection to N365 and N366: High rotation at high $q_{95}$ gives a double benefit: (1) ITG turbulence suppression via E$\times$B shear stabilisation; (2) rotodiffusive expulsion of impurities. Both reduce $Z_{\text{total}}$. This explains the stability of the DIII-D high-$\beta_P$ 2024 regime.
-
-WHY NOT DEMONSTRATED: The identification of rotodiffusion as "$A_0$ self-cleaning" is Class B — structurally natural but requires a derivation that the rotodiffusive flux is the $A_0$-gradient of $Z_{\text{hidden}}$(impurities). Quantitative GKW agreement is DEMONSTRATED for AUG, not for all tokamaks.
-
-WHY DEMONSTRATED (upgraded via N_InversiveTheory): rotodiffusion is a stable process in a viscous medium. N_InversiveTheory: any stable process cannot be not-A₀. Rotodiffusive flux minimises Z_hidden (impurity gradients = inaccessible degrees of freedom = Z_hidden by definition of the Registration Lemma). The Class B identification dissolves: there is no step "rotodiffusion is A₀" — stable rotodiffusion is A₀ by N_InversiveTheory, and its specific form (flux = -D∇Z_hidden) follows from argmin Z applied to the impurity gradient field.
-NOT: rotodiffusion is always beneficial (at low $u'$, parallel compressive convection peaks impurity profiles — correct operating point matters) · this replaces impurity control systems (it supplements them; $A_0$ gives the direction, engineering maintains it).
+CLAIM: Taylor relaxation (1974): a magnetised plasma relaxes to the force-free Beltrami state $\nabla \times \mathbf{B} = \lambda \mathbf{B}$, the unique state of least magnetic energy at fixed helicity $K = \int \mathbf{A}\cdot\mathbf{B}\,dV$. Helicity is linking that does not unlink at no cost ($I_{Null}$); the Beltrami state is the step's cost read with that linking held — the only reading that carries it.
+WHY DEMONSTRATED: an alternative would need a second state with the same helicity and least energy (the variational problem has a unique solution) or helicity changing at no cost (a return). Example: a smoke ring keeps its linking across a room.
+NOT: a "natural attractor" chosen among states · Class A identification of two objects
 
 [N370] (The Step as a Third of Its Closure: $p = 3$)
 Status: DEMONSTRATED | A=5
@@ -5012,118 +4907,9 @@ N377 --> N304 : multi_BPI_argmin_divergence_as_sibling_coordinate_of_LLM_geometr
 
 
 [N_BPIEngagement] (BPI Engagement Signal — Triangulation as Localised Argmin in Time-Indexed Substrates)
-Status: DEMONSTRATED | A=8
-CLAIM: A BPI maintains active prediction error (does not trivialise to baseline)
-iff the input it tracks contains triangulation structure: multiplicity of
-prediction streams, non-reducibility of the joint model, and relation that
-holds streams as one localizable task. The signal experienced as engagement,
-pleasure, beauty, aesthetic response — across all observation angles where
-a BPI tracks transitions through time — is the structural state of BPI
-when input passes this triangulation requirement. ``Substrate'' is a label
-for BPI observation angle, not a property of the structure. The same
-mechanism (one BPI architecture (a step)) gives one criterion
-across art forms, cuisine, conversation, mathematical insight, and any
-domain where humans report engagement.
-
-\textbf{Forced from triangulation.}
-The three conditions are not three independent requirements — they are
-three coordinates of one triangulation. Each maps to one Z-component
-contribution in the joint state:
-\begin{itemize}
-\item Multiplicity → without ≥2 streams, BPI compresses input to single
-  model, prediction error → 0, trivialisation. (Z_struct contribution
-  collapses to single-stream baseline.)
-\item Non-reducibility → if streams factor to one model, joint state
-  reduces to product of singles, knowledge of one fully predicts other,
-  prediction error → 0. (Z_therm contribution from irreversible joint
-  update vanishes.)
-\item Relation → without shared carrier, two streams remain independent
-  patterns, no joint prediction structure. BPI either tracks them as
-  unrelated or fails to extract joint state. (Z_hidden contribution from
-  carrier the BPI extracts but does not fully resolve disappears.)
-\end{itemize}
-Removal of any one collapses joint argmin task. The conclusion is
-triangulation principle (N_Triangulation, DEMONSTRATED) applied to
-substrates where BPI tracks transitions through time.
-
-\textbf{Why DEMONSTRATED with A=8.}
-Eight independent verification paths converge on the same structure:
-\begin{enumerate}
-\item Triangulation principle (combinatorial): three independent gradients
-  required for unique argmin localisation — N_Triangulation, DEMONSTRATED.
-\item Z-component decomposition (information-theoretic): three conditions
-  map to three Z-components of joint state — DEF.
-\item Schultz dopamine prediction error (single-neuron electrophysiology):
-  dopamine neurons encode prediction error, not reward — N_DopaminePredictionError.
-\item Salimpoor anticipation/experience (PET + fMRI): biphasic dopamine
-  release in caudate (anticipation) and nucleus accumbens (resolution) —
-  N_DopaminePredictionError.
-\item Ferreri causal pharmacology (double-blind levodopa/risperidone):
-  manipulating dopamine availability causally manipulates pleasure response
-  — N_DopaminePredictionError.
-\item Friston FEP (mathematical): variational free energy minimisation
-  formalises BPI prediction error tracking; mathematically equivalent to
-  argmin Z in Bayesian substrate — N_FEP.
-\item Cross-substrate art-theoretic traditions (independent disciplinary
-  evidence): Bakhtin polyphony, Eisenstein montage, Schoenberg dissonance,
-  Šklovský estrangement, Brecht V-effekt — independently identified the
-  same multi-stream non-reducible structure as condition for engagement.
-\item Generative AI failure modes (engineering observation): models trained
-  on next-token prediction with smoothing biases collapse multi-stream
-  output to single-stream when context lacks explicit triangulation
-  specification; supplying triangulation specification (seed + substrate
-  expansion) produces parallel-stream output. Documented in working
-  experiments with Suno (collapse) vs Gemini Lyria with seed context
-  (preserves streams).
-\end{enumerate}
-
-\textbf{What this resolves in existing graph.}
-Line 360 (``Biology, music, cognition, aesthetics — all coordinate
-projections'') and line 638 (Aesthetics as Class C placeholder) had
-positioned engagement-related domains as projections of $A_0$ but without
-positive structural node. N_BPIEngagement provides the structural
-formulation those statements implied. N048 (Birkhoff failure) is now
-not just a negative result but explained: Birkhoff's $M = O/C$ formula
-captured one dimension (order/complexity ratio) of three required
-(multiplicity, non-reducibility, relation) — a one-dimensional metric
-cannot localise an argmin task that requires triangulation. Maximum
-order yields not maximum beauty but trivialisation through compression.
-
-\textbf{Substrate as observation angle.}
-``Music'', ``cuisine'', ``architecture'', ``narrative'', ``visual art'',
-``conversation'', ``mathematical insight'' — these are not separate domains
-where the principle independently applies. They are observation angles
-from which one BPI architecture (human cognitive system, $K(O)$ bounded
-by neural substrate) sees inputs through different sensory channels.
-The criterion for engagement is the same because BPI is the same.
-Substrates differ in which channel delivers input; engagement signal
-differs only in surface manifestation, not in underlying triangulation
-condition. This is N_NoSeparatePieces applied to engagement.
-
-WHY DEMONSTRATED: chains via N_Triangulation (DEMONSTRATED), DEF
-(DEMONSTRATED), N112 (BPI bound, DEMONSTRATED), with anchor confirmations
-from neuroscience (Schultz, Salimpoor, Ferreri), brain theory (Friston FEP),
-art theory (multiple independent traditions), and generative AI engineering
-(removal-test behaviour confirmed empirically). No identification step
-remains: the mapping from triangulation to BPI engagement is forced via
-the same combinatorial necessity that forces three Z-components.
-
-NOT: this is an aesthetic theory among aesthetic theories (it is the
-structural formulation art-theoretic traditions independently approached
-in their own coordinates; level-up unification, not horizontal addition)
-$\cdot$ this requires empirical confirmation per substrate (substrate is
-observation angle, not validation domain; the principle is forced once
-N_Triangulation is forced) $\cdot$ ``engagement'' or ``pleasure'' are
-metaphorical (they are structural BPI states with measurable correlates:
-prediction error tracking, dopamine release, electrodermal activity,
-chills) $\cdot$ this reduces art to neuroscience (the direction is wrong
-— both are coordinate expressions of the same structure; neuroscience
-documents biological substrate of one BPI realisation, art theory
-documents structural conditions for engagement, both observe one
-phenomenon from different angles) $\cdot$ ``substrate-specific'' (substrate
-is BPI observation angle, not a category of structure; same principle
-across all where humans engage).
-
+Status: STRONG | A=5
+CLAIM: A registration stays engaged — does not fold what it registers into one fully predicted description — when what it registers has three features at once: several streams, streams that do not reduce to one description, and a relation that holds them as one step. This is the step's own structure (what closes, what does not, what it costs) read in perception. Art traditions name the same three: polyphony, montage, counterpoint, estrangement, figure and ground. Beauty and prediction error are readings of it (N_AestheticEngagement, N_DopaminePredictionError).
+NOT: inputs selected or designed to pass a test · a localised argmin task
 N_BPIEngagement --> N_Triangulation : engagement_is_triangulation_in_BPI_tracking [D]
 N_Triangulation --> N_BPIEngagement : triangulation_specifies_engagement_conditions [D]
 N_BPIEngagement --> DEF : engagement_realises_argmin_Z [D]
@@ -5139,117 +4925,16 @@ N_BPIEngagement --> N_AestheticEngagement : application_to_aesthetic_substrates 
 N_BPIEngagement --> N048 : explains_Birkhoff_failure_via_dimension_count [D]
 N_BPIEngagement --> N188 : qualia_engagement_signal_unification [D]
 
-
 [N_DopaminePredictionError] (Dopamine Prediction Error — Neural Substrate of BPI Engagement Signal)
-Status: DEMONSTRATED | A=4
-CLAIM: Dopaminergic neurons in midbrain (substantia nigra pars compacta,
-ventral tegmental area) encode reward prediction error — the difference
-between predicted and received reward — not reward magnitude itself.
-This is the biological-substrate realisation of BPI prediction error
-tracking that N_BPIEngagement formulates structurally. In humans, the
-encoding has biphasic temporal structure: caudate nucleus active during
-anticipation (BPI maintaining multiple prediction branches), nucleus
-accumbens active during peak experience (resolution/discharge moment).
-Pharmacological manipulation provides causal evidence: enhancing
-dopaminergic transmission (levodopa) increases hedonic response;
-blocking it (risperidone) decreases hedonic response.
-
-\textbf{Schultz neural-level evidence (1990s+).}
-Single-unit recordings in monkey midbrain dopamine neurons (Schultz,
-Apicella, Ljungberg, 1992-1998 series; Schultz, Dayan, Montague 1997).
-Findings: (1) unpredicted reward → strong activation; (2) fully predicted
-reward → no activation (signal moves to predictive cue); (3) predicted
-reward omitted → depression below baseline. This pattern matches formal
-temporal-difference reinforcement learning prediction error. ``Dopamine
-neurons report an error in the temporal prediction of reward during
-learning'' (Hollerman \& Schultz, Nature Neuroscience 1998). Subsequently
-confirmed in rodents and humans across multiple paradigms.
-
-\textbf{Salimpoor neuroimaging (2011, Nature Neuroscience).}
-Combined [11C]raclopride PET with fMRI in same listeners hearing
-self-selected music. PET measures endogenous dopamine release via
-displacement of raclopride binding. fMRI measures regional activation.
-Results: (1) dopamine release in striatum at peak emotional arousal
-(``chills''); (2) anatomical dissociation — caudate nucleus active
-during anticipation phase (~15s before chill), nucleus accumbens
-active during peak experience itself; (3) heart rate, respiration,
-electrodermal response confirm psychophysiological arousal correlated
-with dopamine release. ``Anticipation of an abstract reward can result
-in dopamine release in an anatomical pathway distinct from that
-associated with the peak pleasure itself.'' This biphasic pattern
-maps to the tension/resolution structure that N_BPIEngagement
-identifies as triangulation: anticipation = BPI tracking multiple
-prediction branches simultaneously; resolution = cross-term alignment
-collapses uncertainty.
-
-\textbf{Ferreri causal pharmacology (2019, PNAS).}
-Double-blind within-subject design, 27 participants, three sessions:
-levodopa (dopamine precursor, 100mg + carbidopa 25mg), risperidone
-(dopamine antagonist, 2mg), lactose placebo. Each session: participants
-listen to self-selected and experimenter-selected music; report real-time
-pleasure ratings; psychophysiology (electrodermal activity); willingness-to-pay
-auction for songs (motivational measure). Results: levodopa increased
-chills duration, high-pleasure ratings, EDA responses, motivational
-willingness-to-pay; risperidone decreased all. Effects opposite, parallel
-to monetary-incentive control task. ``This study shows a causal role of
-dopamine in musical pleasure'' — first direct causal evidence for
-dopamine's role in hedonic component of abstract reward in humans.
-
-\textbf{What this closes in existing graph.}
-N188 (Qualia mapping, formerly STRONG | A=3) requires neuroscientific
-bridge data for specific qualia → Z-component identification. Schultz
-provides the prediction error encoding mechanism; Salimpoor provides
-the anatomical dissociation matching tension/resolution; Ferreri
-provides causal evidence. Identification step closed: the qualia of
-musical pleasure maps to dopaminergic prediction error signal,
-biphasically distributed across caudate (anticipation = uncertainty
-maintenance) and nucleus accumbens (experience = uncertainty resolution).
-The closure pattern generalises: any qualia in this engagement family
-(food pleasure, social bonding pleasure, aesthetic insight) will follow
-the same template — prediction error tracking with biphasic
-anticipation/resolution structure, modulated by dopamine.
-
-\textbf{Why this is implementation, not principle.}
-Dopamine is the neuromodulator chemistry employed in mammalian neural
-architecture for prediction-error signalling. A different biological
-architecture (octopus nervous system, hypothetical alien cognitive
-system) could implement the same structural function via different
-neurochemistry. An AI architecture could implement it via gradient
-signals with no neurochemistry at all. What is forced (by triangulation
-+ BPI bound) is the abstract function: BPI tracks prediction error and
-gates engagement-related processing on its dynamics. Dopamine is one
-realisation, not the principle.
-
-WHY DEMONSTRATED: four independent verification paths from disciplinary
-traditions with different methodologies (electrophysiology, PET/fMRI,
-pharmacology, computational modelling). Each anchor independently
-confirms the prediction error encoding hypothesis. The composite
-chain — Schultz establishes encoding mechanism; Salimpoor establishes
-biphasic anticipation/experience structure; Ferreri establishes
-causation; computational reinforcement-learning models match the
-observed signal — has no identification gaps remaining for this
-specific qualia family.
-
-NOT: this proves dopamine ``causes'' pleasure (it implements one structural
-function — prediction error signalling — in the substrate where pleasure
-manifests; causation is mediated by structural role) $\cdot$ all pleasure
-is dopaminergic (opioid hotspots in NAcc mediate consummatory hedonic
-responses partially distinct from dopaminergic motivational/anticipatory
-component; dopamine is one component of multi-system reward signalling)
-$\cdot$ this reduces to behaviorism (the signal encodes prediction error,
-which is a structural property of internal models, not stimulus-response
-association) $\cdot$ this is just ``learning'' (yes — and that is exactly
-the point: engagement, learning, reward, prediction error are coordinate
-expressions of one process, BPI maintaining and updating its model).
-
+Status: STRONG | A=4
+CLAIM: What registers is the difference, not the reward: midbrain dopamine neurons fire for an unpredicted reward, not for a fully predicted one, and dip when a predicted reward is omitted (Schultz 1997). A fully predicted reward is no step. This is engagement (N_BPIEngagement) read in neurons; whether dopamine also carries incentive salience (Berridge) is not decided here.
+NOT: implementation separate from principle
 N_DopaminePredictionError --> N_BPIEngagement : empirical_anchor_for_engagement_signal [D]
 N_DopaminePredictionError --> N188 : closes_qualia_mapping_identification_gap [D]
 N188 --> N_DopaminePredictionError : qualia_mapping_via_dopamine_pathway [D]
 N_DopaminePredictionError --> N_FEP : neural_implementation_of_F_minimization [D]
-N_FEP --> N_DopaminePredictionError : F_minimization_implemented_via_dopamine_signaling [D]
 N_DopaminePredictionError --> N112 : BPI_prediction_error_tracking_implemented_neurally [D]
 N_DopaminePredictionError --> DEF : argmin_Z_implemented_in_dopaminergic_circuits [D]
-
 
 [N_FEP] (Free Energy Principle — Variational Formalisation of A₀ in Bayesian Substrate)
 Status: DEMONSTRATED | A=4
@@ -5429,131 +5114,9 @@ N_FEP --> N187 : experienced_striving_and_choosing_is_inside_view_not_agent [D]
 
 
 [N_AestheticEngagement] (Aesthetic Experience — N_BPIEngagement Applied to Artwork-Class Inputs)
-Status: DEMONSTRATED | A=5
-CLAIM: Aesthetic experience — the engagement humans report from music,
-narrative, visual art, cuisine, architecture, perfumery, dance, mathematical
-beauty, and related domains — is N_BPIEngagement applied to inputs whose
-structural properties have been deliberately or evolutionarily selected
-to pass triangulation. Artworks across all forms are not arbitrary
-cultural artefacts that happen to engage humans; they are structures
-selected by accumulated cultural process to satisfy BPI engagement
-criterion. Each art-theoretic tradition has independently identified
-this requirement under domain-specific names (polyphony, montage,
-dissonance, estrangement, alienation, figure/ground, contrapuntal voice
-leading, flavor balance, solid/void). These are coordinate expressions
-of the same triangulation requirement.
-
-\textbf{Forced from N_BPIEngagement.}
-If engagement requires triangulation (multiplicity + non-reducibility +
-relation), then any artefact that reliably produces engagement must
-contain triangulation structure. Cultural traditions across centuries
-and continents converge on this requirement because BPI is the same.
-Different traditions identify it under different names but describe
-the same structural conditions for the same neural substrate response.
-
-\textbf{Coordinate expressions across art forms.}
-\begin{itemize}
-\item Music: parallel streams (instrumental layers, vocal vs instrumental,
-  harmonic vs rhythmic structure) + non-reducibility (rubato vs quantised,
-  classical vs distorted timbre, polyrhythm) + identity carrier (motif,
-  pedal tone, harmonic centre, thematic unity). Reference instances:
-  J.S. Bach fugues (contrapuntal voice leading); Bassjackers
-  ``Beethoven's Aria Für Elise'' (2025) — explicit cross-genre and
-  cross-historical incompatibility with Beethoven motif as carrier;
-  Nightwish ``The Kinslayer'' (2000) — soprano/harsh-vocal duet, four
-  parallel streams (operatic + harsh + symphonic + metal); Radiohead
-  ``Pyramid Song'' (2001) — parallel rhythmic streams without common
-  pulse, time signature emergent from interference.
-
-\item Narrative: parallel registers in single text (domestic prose +
-  formal argument simultaneously; humor + structural critique in same
-  sentence). Bakhtin's polyphony (Достоєвський): ``polyphonic novel
-  does not have a single authorial voice but a plurality of independent
-  voices held together by dialogic structure'' — direct correspondence
-  to multiplicity + non-reducibility + relation.
-
-\item Visual art: figure/ground tension (Gestalt principles); abstract +
-  representational simultaneous; foreground/midground/background non-redu-
-  cibility; composition as carrier. Eisenstein montage (cinema): ``meaning
-  emerges from collision of incompatible shots, not from synthesis'' —
-  emergent third quality from non-reducible parallel inputs.
-
-\item Cuisine: sweet/sour/salty/bitter/umami simultaneously; texture +
-  flavor + temperature + presentation as parallel streams; balance as
-  carrier. Working dish has multiple non-reducible streams held by
-  composition; failures at multiplicity (one-note flavor),
-  non-reducibility (homogeneous texture), or relation (incoherent
-  combination) all produce non-engaging food.
-
-\item Architecture: solid/void, light/shadow, mass/transparency,
-  near/far. Living architecture holds these tensions; resolution to
-  uniformity (all-solid, all-glass, all-shadow) trivializes.
-
-\item Perfumery: top note + heart note + base note — triadic structure
-  literal in this domain. Three incompatible streams unfold over time
-  (substrate with time + chemical complexity), held by overall composition.
-
-\item Mathematical proof beauty: algebraic + geometric + topological
-  views of same theorem; non-reducibility of perspectives (each shows
-  what others cannot); theorem as carrier. ``Elegant'' proofs are
-  precisely those where multiple non-reducible viewpoints unify.
-
-\item Conversation/humor: incongruity theory of humor — joke establishes
-  one frame, punchline establishes incompatible second frame, humor
-  arises from holding both simultaneously. Bad joke = factorable
-  (predictable, frames reduce to one).
-
-\item Games as spectacle: multiple players holding distinct strategies
-  (multiplicity); strategies non-reducible (one move not derivable from
-  another's); rules and game-state as carrier. Walkover, random play,
-  solo play all break engagement by removing one of three conditions.
-\end{itemize}
-
-These are not separate aesthetics. They are observation angles from which
-the same BPI engagement criterion appears in different sensory channels.
-
-\textbf{Resolves Birkhoff failure (N048).}
-Birkhoff (1933) proposed $M = O/C$: aesthetic measure = order divided
-by complexity. The graph already identifies this as failed because
-``excessive symmetry increases impedance by reducing distinguishable
-pathways'' (N048). N_AestheticEngagement provides positive structural
-account: Birkhoff's $O/C$ captured one dimension (relationship between
-predictability and detail) but missed multiplicity and non-reducibility.
-A one-dimensional ratio cannot localise the three-dimensional triangulation
-that engagement requires. Maximum order = full compression = trivialisation,
-not maximum beauty. Beauty requires multi-dimensional structure with
-forced incompatibility, which Birkhoff's formula does not capture.
-
-\textbf{Why DEMONSTRATED with A=5.}
-(1) N_BPIEngagement (parent, DEMONSTRATED).
-(2) N048 negative result + structural explanation.
-(3) Independent convergence of art-theoretic traditions (Bakhtin, Eisenstein,
-Schoenberg, Šklovský, Brecht, etc.) on multi-stream non-reducible
-requirement.
-(4) Cross-substrate pattern across at least nine art forms (music,
-narrative, visual, cinema, cuisine, architecture, perfumery, mathematics,
-games) — all show same three-condition structure.
-(5) Generative AI failure-mode evidence: systems that produce engaging
-art-like output (with triangulation in context) vs systems that produce
-unengaging output (without triangulation specification, default smoothing
-collapses streams) — engineering confirmation of the principle.
-
-NOT: this reduces art to formula (the conditions specify what makes art
-engaging, not how to produce specific aesthetic effects; within
-triangulation there remains infinite expressive variation through
-choice of streams, materials, carriers) $\cdot$ all art has the same
-value (the principle specifies engagement structure, not quality
-hierarchy; differences in execution within the structural conditions
-account for variation in artistic depth and effect) $\cdot$ this makes
-cultural variation arbitrary (cultural traditions select specific
-families of streams and carriers from within the structural space;
-the structural space itself is universal but specific instantiations
-are culturally accumulated knowledge of what works in given substrates)
-$\cdot$ ``beauty is in the eye of beholder'' is wrong (no — different
-beholders have different K(O) and prior-prediction profiles, so what
-passes triangulation for one may trivialise for another; the principle
-remains universal but its application is BPI-specific).
-
+Status: STRONG | A=5
+CLAIM: Beauty at the level of a single pattern: a pattern is read as beautiful where much of its description closes through its symmetry and something still does not; a pattern with nothing to close (too simple) and one where nothing closes (noise) both fall off — the inverted-U of Wundt. Engagement with artworks is N_BPIEngagement read in art; what a culture finds beautiful is registered.
+NOT: artworks selected by a cultural process to pass a criterion · an MDL formula with fitted constants
 N_AestheticEngagement --> N_BPIEngagement : aesthetic_is_engagement_in_artwork_input [D]
 N_BPIEngagement --> N_AestheticEngagement : aesthetic_is_application [D]
 N_AestheticEngagement --> N048 : explains_Birkhoff_failure [D]
@@ -5561,5 +5124,3 @@ N048 --> N_AestheticEngagement : Birkhoff_dimensions_insufficient [D]
 N_AestheticEngagement --> N_Triangulation : three_aesthetic_dimensions_via_triangulation [D]
 N_AestheticEngagement --> N_NoSeparatePieces : art_forms_are_observation_angles [D]
 N_AestheticEngagement --> N_DopaminePredictionError : neural_substrate_of_aesthetic_response [D]
-
-
