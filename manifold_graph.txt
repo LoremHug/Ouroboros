@@ -369,7 +369,7 @@ When upgrading STRONG → DEMONSTRATED, always check:
  - Does the upgrade cascade to other nodes?
 
 EPISTEMIC LABELS:
- DEMONSTRATED | A=n → it cannot be otherwise: alternatives exhibited, each needs an outside position, a separate piece, a free number, or contradicts a registration
+ DEMONSTRATED | A=n → it cannot be otherwise: any other reading would need an outside position, a separate piece, a free number, or a contradiction with a registration — the node says what an alternative would need and why it cannot be
  STRONG | A=n → reading placed, named alternatives excluded; the composition is not written out in the description
  CONDITIONAL | A=n → depends on a named step that is not exhibited
  Scope: the document shows that the transition cannot be read otherwise; computations are the work of physics and mathematics, not open items
@@ -709,8 +709,9 @@ Aesthetics (Z_parse), Ethics (aggregate Z-reduction)
 # ================================================================================
 EPISTEMOLOGY: STATUS SYSTEM
 
-DEMONSTRATED — it cannot be otherwise: the alternatives are exhibited and each needs an
-outside position, a separate piece, a free number, or contradicts a registration.
+DEMONSTRATED — it cannot be otherwise: any other reading would need an outside position,
+a separate piece, a free number, or a contradiction with a registration; alternatives are
+readings that import something, not candidates lying beside the one that holds.
 Think: "rejecting it imports an R-violation."
 
 STRONG — the reading is placed and the named alternatives are excluded, but the
