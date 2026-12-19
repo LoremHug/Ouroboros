@@ -545,7 +545,7 @@ and the readings that get taken for things.
 \item \textbf{The $A_0$ Invariant} --- the step read formally: its writing in control-theory
 coordinates, and its readings in established formalisms (least action, Langevin, path
 integral, FEP, Jarzynski, KMS).
-\item \textbf{Topological Geometry} --- the four structural invariants.
+\item \textbf{The Four Invariants} --- four readings of the one step.
 \item \textbf{Cross-Domain Isomorphisms} --- coordinate freedom and the correspondences
 in logic, thermodynamics, biology, cognition and the natural sciences.
 \item \textbf{Domain Deconstructions} --- quantum mechanics, biology, psychology,
@@ -1184,9 +1184,9 @@ The BPI's form is not a reflection of the manifold's invariants; it is the same
 transition at this scale, and so it reads:
 \begin{itemize}[noitemsep, topsep=2pt] 
 \item Scale invariance ($A_0$ as RG fixed point) $\to$ logarithmic encoding (Weber--Fechner, \S\ref{sec:weber-fechner}). 
-\item $I_{\text{Quant}}$ (discrete stable states) $\to$ categorical perception, discrete lexicons, note systems. 
-\item $I_{\text{Sym}}$ (inversion symmetry) $\to$ symmetric perceptual structures, bilateral body plans. 
-\item $I_{\text{Bound}}$ (closed topology) $\to$ cyclic readings: circadian rhythms, narrative arcs, tonal octave equivalence.
+\item $I_{\text{Quant}}$ (the step is whole) $\to$ categorical perception, discrete lexicons, note systems. 
+\item $I_{\text{Sym}}$ (the same step wherever it is read) $\to$ perceptual constancy: what is recognised is recognised wherever it is met. 
+\item $I_{\text{Bound}}$ (what closes is bounded) $\to$ cyclic readings: circadian rhythms, narrative arcs, tonal octave equivalence.
 \end{itemize}
 These are not independent evolutionary adaptations.
 They are a single fact: the BPI is the one transition holding at biological scale. \medskip
@@ -2609,73 +2609,69 @@ definition; no mapping is chosen.}
 
 
 % ══════════════════════════════════════════════════════════════════════════════
-\part[Topological Geometry]{Topological Geometry --- The Four Structural Invariants}
+\part[The Four Invariants]{The Four Invariants --- Readings of the One Step}
 \label{part:topo-geometry}
 
-\chapter{The Geometry of Stable Structures} While $A_0$ dictates the transition rule, the following invariants describe the specific
-geometric shapes through which stable impedance configurations emerge. They are introduced
-here because Part~V (Cross-Domain Isomorphisms) and Part~VI (Domain Deconstructions)
-reference them as validity criteria; the reader needs them defined before those references. \begin{notebox}
-\textbf{The four invariants are attractor theorems, not postulates.}
-\badgeStrong{} Each invariant is a theorem about what configurations survive $A_0$-minimisation on a
-dissipative graph. They are not axioms appended to the framework; they are derived from
-$A_0 = \operatorname{argmin} Z$ together with Landauer's principle: \begin{itemize} 
+\chapter{What the Step Is in Four Readings}
+\label{ch:four-invariants}
+Parts~V and~VI use four invariants as criteria: a reading of a domain holds only if it carries
+all four. They are set out here. They are not conditions laid on the step from outside, not
+properties of shapes that emerge, and not theorems about configurations that survive a
+selection. They are four readings of one step: the step that does not return and is one step.
 
-\item \textbf{$I_{\text{Bound}}$} follows from Lyapunov stability theory applied to dissipative systems: an unbounded dissipative system has no stable attractors (energy drains without bound). $A_0$ selects attractors; therefore any $A_0$-stable configuration must be bounded. Unbounded configurations are not forbidden by decree --- they simply never appear as $\operatorname{argmin} Z$ outputs. 
+\begin{notebox}
+\textbf{The four invariants.} \badgeDemonstrated{}
+\begin{description}[leftmargin=1em, itemsep=3pt]
+\item[$I_{\text{Null}}$ --- the step does not return.] There is no reverse at zero cost
+  (``null return''). Read in time: the arrow and its one dimension; in logic: inference has a
+  direction; in information: $D_{\mathrm{KL}}$ is asymmetric; in probability: conditioning does
+  not invert (\S\ref{sec:a0-direction}).\\
+  \emph{Not} a still centre, a node at rest or a state of zero motion: rest registers nothing.
+\item[$I_{\text{Quant}}$ --- the step is whole.] What closes, closes whole: $\oint p\,dq = nh$,
+  angular momentum in units of $\hbar$, flux in quanta.\\
+  \emph{Not} integer modes that survive while fractional ones are rejected: there are no
+  fractional candidates. Charge in thirds is not a fractional step; it is the step's share of
+  its closure ($\sigma^3 = 1$).
+\item[$I_{\text{Bound}}$ --- what closes is bounded.] What closes, closes as a finite loop (charge
+  as the phase around a closed 1-chain), and no registration contains itself whole (Lawvere,
+  G\"odel; the Bekenstein bound read at a boundary).\\
+  \emph{Not} a wall around a system, a container, or a limit set from outside: the boundary is
+  the closure itself, and a loop has no outside.
+\item[$I_{\text{Sym}}$ --- the step is the same wherever it is read.] No reading is privileged:
+  vertex-transitivity of the transition graph, Lorentz invariance, label independence. The
+  orientation of the step is part of what is the same everywhere.\\
+  \emph{Not} mirror symmetry --- $L(3,1)$ is chiral and the step is not its own inverse --- and
+  not an even distribution of load.
+\end{description}
+\end{notebox}
 
-\item \textbf{$I_{\text{Quant}}$} follows from $A_0 +$ Landauer: a non-integer mode generates destructive self-interference, increasing the cycle's $Z_{\text{therm}}$ relative to an integer mode of the same amplitude. Since $A_0$ selects the minimum-$Z$ path, non-integer modes are rejected. The Bohr--Sommerfeld quantisation condition $\oint p\,dq = nh$ is the canonical expression of the same selection rule. 
-
-\item \textbf{$I_{\text{Null}}$} follows from $A_0 +$ Landauer: nodal configurations (zero kinetic energy) minimise $Z_{\text{therm}}$ --- no motion means no Landauer erasure cost per cycle. $A_0$ collapses iteratively toward nodal accumulation points. Anti-nodal activity is transient; nodal structure is what holds --- the step re-registering itself, not a state where motion stops. 
-
-\item \textbf{$I_{\text{Sym}}$} follows from $\operatorname{argmin} Z$: asymmetry generates a permanent $\Delta Z_{\text{therm}}$ debt (the restoring force does thermodynamic work against the asymmetry at every cycle). The minimum-$Z$ attractor is therefore the symmetric configuration. Symmetry is not a preference; it is what the step returns under its own repetition.
+\begin{notebox}
+\textbf{Why four --- could it be otherwise?} \badgeDemonstrated{}
+The four are not four independent conditions; they are what it is for the step to be one step
+that does not return. An alternative would need one of them to fail, or a fifth to be added.
+It cannot be:
+\begin{itemize}[noitemsep, topsep=2pt]
+\item without $I_{\text{Null}}$ the step returns, and a step that returns registers nothing;
+\item without $I_{\text{Quant}}$ the step divides, and its parts are several steps --- separate
+  pieces;
+\item without $I_{\text{Bound}}$ the closure never closes, so there is no label and no
+  registration; or a registration contains itself whole, which is completeness;
+\item without $I_{\text{Sym}}$ the step differs somewhere, so there are two steps; or one reading
+  is privileged, which is an outside position;
+\item a fifth independent invariant would be a condition the step does not already carry --- a
+  second step.
 \end{itemize}
 \end{notebox}
 
 \begin{notebox}
-\textbf{Landauer's principle is internal, not an additional input.}
-\badgeDemonstrated{} Each invariant derivation above cites ``Landauer's principle'' as an intermediate
-step. This may suggest the four invariants depend on an external physical law
-(Landauer 1961) borrowed from thermodynamics. They do not. \textit{What Landauer's principle states:} erasing one bit of information costs at
-least $k_B T \ln 2$ of thermodynamic work. \textit{What $Z_{\text{therm}}$ is by structural definition:} the irreversible
-thermodynamic cost of an $A_0$-transition --- the Landauer cost of the
-information erasure that the transition performs. Landauer's principle is not a physical law imported into the framework.
-It is the \textbf{external name} that thermodynamics gives to $Z_{\text{therm}}$.
-When the derivations say ``by Landauer's principle,'' the structurally precise
-statement is: ``by the definition of $Z_{\text{therm}}$ as the irreversible
-erasure cost of an $A_0$-transition.'' \textit{Consequence.}
-The four invariants are derived from $A_0$ alone:
-$I_{\text{Bound}},\, I_{\text{Quant}},\, I_{\text{Null}},\, I_{\text{Sym}}$
-are theorems about what configurations survive $A_0$-minimisation on a
-dissipative graph, where ``dissipative'' means $Z_{\text{therm}} \geq 0$
-(the irreversible cost is non-negative by definition of cost).
-No external principle is required. The agreement with Landauer (1961) is not a confirmation that an external law
-holds in this framework.
-It is a confirmation that Landauer identified, from thermodynamic reasoning,
-the same structural quantity that $A_0$ generates from the inside.
-Two independent routes to $Z_{\text{therm}}$ --- from without (Landauer)
-and from within ($A_0$) --- converge on the same object.
-The shared ground is $Z_{\text{therm}}$ itself.
-\end{notebox} \medskip
-\textbf{$I_{\text{Bound}}$ --- Boundary Reflection.}
-A wave cannot become a structure without a reflective boundary. Infinite freedom $=$
-entropy (dissipation). Structure requires containment. Operationally: any stable process
-requires a hard-stop definition (scope, budget, deadline, constraint). Without a defined
-boundary, resonance is impossible. \medskip
-\textbf{$I_{\text{Quant}}$ --- Resonant Quantisation.}
-Stable states exist only at integer resonant frequencies (modes). Fractional states ---
-half-commitments, vague intentions, partial implementations --- are destructive interference
-patterns. They self-annihilate. The operational consequence: a system is either fully in a
-state or not. ``Trying'' is a fractional state (0.5) that generates only heat. \medskip
-\textbf{$I_{\text{Null}}$ --- Nodal Accumulation.}
-Structure accumulates in zones of zero kinetic energy (nodes), not at zones of maximum
-activity (antinodes). The invariant core of any system is its still centre. Complexity
-anchored on the variables (market fluctuations, emotional states) will continuously require
-active correction. \medskip
-\textbf{$I_{\text{Sym}}$ --- Energetic Symmetry.}
-Symmetry is the geometric expression of equipotential distribution. Asymmetric load
-distributions generate a potential difference $\Delta U$, producing a restoring force that
-continuously taxes the system's energy budget. Every load vector requires a counter-vector
-or a structural support; uncompensated asymmetry is a perpetual energy drain. % ══════════════════════════════════════════════════════════════════════════════
+\textbf{Landauer's principle is the cost reading, not an input.} \badgeDemonstrated{}
+The invariants are often stated ``by Landauer's principle''. This imports no external law.
+Landauer's principle (erasing one bit costs at least $k_BT\ln 2$) is the name thermodynamics
+gives to what a step pays: a registration is a step, and a step pays. $Z_{\text{therm}} \geq 0$
+is not borrowed; it is the step read as cost. Landauer found it from thermodynamics; the
+agreement is one reading found twice, not two routes --- from inside and from outside ---
+converging on an object.
+\end{notebox} % ══════════════════════════════════════════════════════════════════════════════
 
 
 % ══════════════════════════════════════════════════════════════════════════════
@@ -3127,8 +3123,8 @@ the framework --- it is a measured psychoacoustic quantity. \subsection*{Four In
 \midrule
 $I_{\text{Bound}}$ & Octave equivalence $x \sim x+1$: ring topology of pitch space \\
 $I_{\text{Quant}}$ & $Z_{\text{acoustic}}$ has isolated minima: stable states only at discrete intervals \\
-$I_{\text{Sym}}$ & $Z_{\text{acoustic}}(\Delta x) = Z_{\text{acoustic}}(-\Delta x)$: consonance is direction-independent \\
-$I_{\text{Null}}$ & Nodal accumulation at zero-crossing boundaries of the dissonance curve \\
+$I_{\text{Sym}}$ & Transposition invariance: an interval is the same interval wherever it is played \\
+$I_{\text{Null}}$ & Direction: a resolution is not undone at no cost; tension and release are ordered \\
 \bottomrule
 \end{tabular}
 \end{center} \subsection*{Numerical Result: Why 12 Tones per Octave} The Fourier decomposition of $Z_{\text{acoustic}}(\Delta x)$ over one octave
@@ -4553,8 +4549,8 @@ The same correspondence chain applies as for social thermodynamics:
 \begin{itemize} 
 \item $I_{\mathrm{Quant}}$: the 12-fold division of the octave is not a cultural convention but the \emph{thermodynamically stable ordered phase} emerging from $\arg\min D$.
  The result is reproduced quantitatively and matches both Western and non-Western tuning systems depending on timbre parameters. 
-\item $I_{\mathrm{Bound}}$: octave periodicity is the topological container that makes the free-energy landscape well-defined --- exact analogue of the session boundary for $\Phi$ in the LLM domain. 
-\item $I_{\mathrm{Sym}}$: the continuous translational symmetry of the disordered phase breaks spontaneously at $T_{c1}$, choosing a root pitch by symmetry breaking --- the same mechanism by which any reference frame is established.
+\item $I_{\mathrm{Bound}}$: octave periodicity is the closure of pitch space --- pitch closes on itself; it is not a container around a landscape. 
+\item $I_{\mathrm{Sym}}$: transposition invariance --- no pitch is privileged; a key is a registration that holds, not a root chosen from outside.
 \end{itemize} \textbf{Harmonic entropy as $Z_{\mathrm{hidden}}$.}
 Erlich's harmonic entropy $H_{\mathrm{harm}}$ measures the observer's uncertainty about
 which harmonic ratio a perceived interval represents.
@@ -5234,8 +5230,8 @@ low-$Z$ configurations propagate. The BPI that emerges from this process is not 
 among many --- it is the $A_0$-attractor in the space of parsers
 compatible with the manifold's topology.
 Its specific features (logarithmic sensory encoding, categorical
-perception, cyclic temporal structures, bilateral symmetry) are
-direct expressions of the manifold's invariants
+perception, cyclic temporal structures, perceptual constancy) are
+direct expressions of the four invariants
 ($I_{\text{Bound}}$, $I_{\text{Quant}}$, $I_{\text{Sym}}$,
 $I_{\text{Null}}$) in biological substrate
 (holding thesis, \S\ref{sec:bpi-origin}). \medskip
@@ -5833,7 +5829,7 @@ F = \mathbb{E}_q[\ln q(x) - \ln p(x,o)] = \text{complexity} - \text{accuracy}.
 Each term maps to one of the $Z$-components established earlier:
 \begin{itemize}
 \item $D_{KL}$ corresponds to the $Z$-transition cost at the BPI
-boundary (asymmetric, identified earlier with $I_{\text{Null}}$).
+boundary (asymmetric: $I_{\text{Null}}$, the step does not return).
 \item $-\ln p(o)$ is surprise --- Shannon information content; in
 expectation, $\mathbb{E}[-\ln p] = H = Z_{\text{struct}}$ (the Shannon
 isomorphism established in the information-theory chapter).
@@ -7608,8 +7604,9 @@ cost. The three-component split is an artifact of the observer interface
 \badgeDemonstrated The four invariants jointly impose a simplicial chain complex
 \[ 0 \;\to\; C_3 \xrightarrow{\partial_3} C_2 \xrightarrow{\partial_2} C_1 \xrightarrow{\partial_1} C_0 \;\to\; 0
 \]
-with $\partial^2 = 0$ ($I_{\text{Null}}$), all three boundary operators
-non-trivial, and the complex closed ($I_{\text{Bound}}$).
+with $\partial^2 = 0$ (a boundary has no boundary of its own), all three boundary operators
+non-trivial, oriented ($I_{\text{Null}}$: the step does not return), and the complex closed
+($I_{\text{Bound}}$).
 This is the definition of a closed oriented triangulated 3-manifold.
 \end{axiombox} \begin{axiombox}
 \textbf{Lemma 2 --- The fundamental group is finite (it carries order-3 torsion).}
@@ -7721,7 +7718,7 @@ as a parallel description; the forcing of $p = 3$ is Step~(3e) of
 Theorem~\ref{thm:L31-inevitable}. In the earlier formulation each component corresponds
 to a distinct \emph{epistemic category} for any embedded observer. \begin{itemize} 
 \item $Z_{\text{struct}}$: information accessible \emph{now} (current state of the system). 
-\item $Z_{\text{therm}}$: information accessible \emph{in the past} (accumulated irreversible cost; always $> 0$ after the first transition by $I_{\text{Null}}$). 
+\item $Z_{\text{therm}}$: information accessible \emph{in the past} (what was paid; $> 0$ for any registration by $I_{\text{Null}}$). 
 \item $Z_{\text{hidden}}$: information \emph{permanently inaccessible} (the observer's own computational substrate; always $> 0$ by the Registration Lemma).
 \end{itemize} \textit{Note:} ``now'', ``past'' and ``inaccessible'' are categories in an outer time and for an observer; read inside, $Z_{\text{therm}}$ and $Z_{\text{hidden}}$ are one (paid is what does not return). The earlier argument follows: \emph{these three categories cannot be merged.}
 $Z_{\text{struct}}$ and $Z_{\text{therm}}$ differ in time orientation
@@ -8191,8 +8188,8 @@ returns to the base state. There is no topological slot for a distinct
 fourth configuration. A fourth generation would be the same as the first. \subsection*{Confinement Criterion as Homological Axiom} In Quantum Chromodynamics (QCD), quark confinement~--- the impossibility
 of observing an isolated quark~--- is established through non-perturbative
 Lattice QCD calculations. It is a dynamical result, not an axiom. In the $A_0$ framework, the confinement \emph{criterion} (colour-neutral
-composites only) is a direct consequence of $I_{\text{Null}}$:
-$\partial^2 = 0$ means any observable configuration must be a cycle in the
+composites only) is a direct consequence of closure ($I_{\text{Bound}}$):
+$\partial^2 = 0$ means any registered configuration must be a cycle in the
 chain complex, and by the $\mathbb{Z}_3$-sector structure, its total
 $\mathbb{Z}_3$-charge must be zero (``white''). A lone quark carries
 non-zero $\mathbb{Z}_3$-charge; it cannot be a cycle; it is topologically
@@ -8281,7 +8278,7 @@ of the one non-return: \begin{center}
 \textbf{Invariant} & \textbf{The non-return stated as} & \textbf{Gauge group} \\
 \midrule
 $I_{\text{Bound}}$: closed 1-chains & the phase around the loop (charge as holonomy) & $U(1)$ \\
-$I_{\text{Sym}}$: orientation & the step is not its own inverse: acts on one chirality & $SU(2)$ \\
+$I_{\text{Sym}}$ with $I_{\text{Null}}$ & the same step everywhere, with one orientation: the step is not its own inverse and acts on one chirality & $SU(2)$ \\
 $I_{\text{Null}}$ + $\mathbb{Z}_3$ & three is the structure of the step: only closed loops register at finite cost & $SU(3)$ \\
 \bottomrule
 \end{tabular}
@@ -9111,7 +9108,7 @@ This phase can appear \emph{only if there are at least three generations}: with 
 generations, the CKM matrix can always be made real by rephasing the quark fields.
 The empirical CP-violating phase is $\delta_{\text{CKM}} \approx 69^\circ$. \textbf{Structural chain.}
 \begin{enumerate} 
-\item $I_{\text{Sym}}$ (vertex-transitivity of the transition graph) $\Rightarrow$ $\mathbb{Z}_3$ is the minimal acting group (Lemma~5). 
+\item $I_{\text{Sym}}$ (vertex-transitivity of the transition graph) with Step~(3e) $\Rightarrow$ $\mathbb{Z}_3$ is the group of the step (Lemma~5). 
 \item $\mathbb{Z}_3$ deck structure of $L(3,1)$ $\Rightarrow$ exactly three $\mathbb{Z}_3$-winding sectors $\Rightarrow$ exactly three generations. 
 \item Three generations $+$ Kobayashi--Maskawa $\Rightarrow$ a rephasing-invariant CP phase is \emph{admitted} (KM gives possibility, not necessity). Necessity comes from the single Yukawa vertex: charge and generation are one $\mathbb{Z}_3$ cycle --- an independent generation factor would be a coordinate taking no part in the registration --- so $V \neq \mathbf{1}$, $J \neq 0$ are forced (\S\ref{sec:strong-cp}, \textit{No independent cycle}). 
 \item The phases of the $D_Z$ off-diagonal blocks and $\delta_{\text{lepton}}$ are readings of one direction of the step. 
@@ -11816,12 +11813,12 @@ No item in this document is a disguised choice labelled as forced. \medskip
 \end{enumerate}
 \end{notebox} The $A_0$ framework is \textbf{not a closed, self-sealing system}. The following criteria
 represent domain-specific conditions under which the theory is falsified. Each domain has
-its own criterion with a pre-specified measurement scale ($I_{\text{Bound}}$ must be fixed
-\textbf{before} the test, not adjusted post-hoc). \textbf{Critical rule.} The category ``perceptual interface artifact'' cannot be used as a
+its own criterion with a pre-specified scale at which the test closes (the closure,
+$I_{\text{Bound}}$, is drawn \textbf{before} the test, not moved post-hoc). \textbf{Critical rule.} The category ``perceptual interface artifact'' cannot be used as a
 universal shield against empirical data. If a well-constructed experiment produces results
-inconsistent with $A_0$ within the pre-specified $I_{\text{Bound}}$, the theory is
-falsified for that domain. Expanding the measurement scale after observing a deficit is a
-violation of $I_{\text{Bound}}$ and automatically validates the falsification. \medskip
+inconsistent with $A_0$ within the pre-specified closure, the theory is
+falsified for that domain. Moving the closure after observing a deficit reads a different
+registration and automatically validates the falsification. \medskip
 \textbf{Vector 1 --- True Teleology (Locality Violation).}
 \textit{Condition:} A system executes a macroscopic transition into state $S_{\text{final}}$
 requiring passage through intermediate states with objectively higher $Z$, without
@@ -11836,27 +11833,27 @@ or greater quantity of entropy to the external environment. \medskip
 generates ideological conflict indefinitely without exponential increase in energy
 expenditure and without subsequent structural decay. \medskip
 \textbf{Vector 4 --- Neurobiology.}
-\textit{Pre-specified} $I_{\text{Bound}}$: single neural circuit or local cortical region.
+\textit{Pre-specified closure} ($I_{\text{Bound}}$): single neural circuit or local cortical region.
 \textit{Condition:} A neural circuit stably maintains a high-energy activation state that
 refuses to relax, without continuous external energy supply to that specific circuit. \medskip
 \textbf{Vector 5 --- Evolutionary Biology.}
-\textit{Pre-specified} $I_{\text{Bound}}$: individual organism's metabolic system over its
+\textit{Pre-specified closure} ($I_{\text{Bound}}$): individual organism's metabolic system over its
 full lifecycle.
 \textit{Condition:} A fixed topological basin (organism) stably maintains a high-impedance
 structural configuration that (a)~is NOT compensated by equivalent energy inflow at the
 organism scale, and (b)~does NOT produce a macroscopic thermodynamic discharge within the
 organism's lifecycle.
 \textit{Rule:} Any reference to ``advantage for the population'' to justify a local energy
-deficit is a violation of $I_{\text{Bound}}$ and automatically validates the falsification. \medskip
+deficit moves the closure and automatically validates the falsification. \medskip
 \textbf{Vector 6 --- AI and Formal Reasoning.} \badgeOpen{}
 \textit{Condition:} A stochastic model (LLM) systematically generates structurally coherent
 zero-shot solutions to formal reasoning tasks without passing through a local entropy
-minimum in latent space. \section{Open Empirical Test --- The Peacock Tail Stress Case} \textit{$I_{\text{Bound}}$ fixed at:} individual organism's metabolic system (birth to
+minimum in latent space. \section{Open Empirical Test --- The Peacock Tail Stress Case} \textit{Closure ($I_{\text{Bound}}$) fixed at:} individual organism's metabolic system (birth to
 death). \textit{Classification:} The peacock's tail is a \textbf{surplus structure} (not a
 topological key). A topological key is categorically necessary for a transaction
 ($Z_{\text{struct}} \to \infty$ without it). The peacock tail increases the probability of
 mating among competitors --- it is a competitive optimiser, not a categorical gate.
-Competition is a population-level metric, which lies outside the pre-fixed $I_{\text{Bound}}$. \textit{$A_0$ prediction.} The theory survives this case if and only if:
+Competition is a population-level metric, which lies outside the pre-fixed closure. \textit{$A_0$ prediction.} The theory survives this case if and only if:
 \begin{enumerate} 
 \item The metabolic cost of tail construction and maintenance is fully covered by the individual organism's capacity to capture kinetic energy (caloric surplus) at the organism scale. 
 \item The neuro-hormonal discharge during mating constitutes a measurable local entropy minimum of sufficient depth to thermodynamically account for the accumulated metabolic investment within the lifecycle of that organism.

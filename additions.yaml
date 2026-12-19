@@ -34,7 +34,7 @@ edges:
     label: bpi_compression_manifests_as_grammar_artifacts
     edge_status: D
     justification: |
-      BPI has K(O)<K(F) per Observer Containment Lemma (N112), forcing
+      BPI has Z_hidden > 0 (completeness has no reading) per Registration Lemma (N112), forcing
       finite-capacity compression onto whatever substrate the BPI operates in.
       When that substrate is language, the compression manifests as the
       subject-verb-object grammar topology that N_GrammarTrap formulates —
@@ -42,7 +42,7 @@ edges:
       class produced by language-using BPIs.
     why_forced: |
       Alternative requires either (a) BPI without compression — denies
-      K(O)<K(F), contradicts N112; or (b) compression that doesn't manifest
+      Z_hidden > 0 (completeness has no reading), contradicts N112; or (b) compression that doesn't manifest
       in language — but for any BPI whose I/O channel is language, the
       compression IS the grammar topology. N_GrammarTrap's claim that
       "grammar is ontological by structure" identifies precisely this class
@@ -87,9 +87,9 @@ edges:
       claim is incomplete.
     why_forced: |
       Alternative requires either (a) A₀ converges without ergodicity — but
-      then some basin is permanently hidden, contradicting K(O)<K(F) which
+      then some basin is permanently hidden, contradicting Z_hidden > 0 (completeness has no reading) which
       already requires that the observer's accessible substrate is fully
-      explored under the Z-cost gradient (per Observer Containment N112);
+      explored under the Z-cost gradient (per Registration Lemma N112);
       or (b) DEF's fixed-point claim is weakened — but then A₀(A₀)=A₀ stops
       being structural inevitability and becomes a hypothesis. No
       structurally coherent alternative.
@@ -517,7 +517,7 @@ edges:
       the BPI, with physical magnitude k_B T S_hidden. Without this
       grounding, "Z_hidden" in N_CommThm has no thermodynamic
       interpretation; with it, optimal communication IS minimum
-      Landauer dissipation given the BPI's K(O) < K(F) constraint.
+      Landauer dissipation given the BPI's Z_hidden > 0 (completeness has no reading) constraint.
     why_forced: |
       N_CommThm's formula must work in physical substrates (real
       communication with real bits and real energy). Physical communication
@@ -577,10 +577,10 @@ edges:
 
   - source: N112
     target: N330
-    label: Observer_Containment_forces_binarisation
+    label: Registration_Lemma_forces_binarisation
     edge_status: D
     justification: |
-      N112 (Observer Containment Lemma) establishes K(O) < K(F) — observer
+      N112 (Registration Lemma) establishes Z_hidden > 0 (completeness has no reading) — observer
       complexity is strictly less than the field complexity. Under
       sustained overload (K(F) >> K(O)), the BPI must compress field
       input to fit within K(O) budget. The argmin-Z compression of
@@ -588,7 +588,7 @@ edges:
       partition. N330 follows directly from N112 + I_Bound.
     why_forced: |
       Alternative requires either (a) BPI without K(O) bound — denies
-      Observer Containment, contradicts N112; or (b) compression that
+      Registration Lemma, contradicts N112; or (b) compression that
       doesn't reach minimum partition — fails argmin Z when K(O)
       tightens. N330 is the asymptotic argmin of N112 under overload.
 
@@ -780,21 +780,21 @@ edges:
 
   - source: N112
     target: N_InversiveTheory
-    label: observer_containment_grounds_inversive_argument
+    label: registration_lemma_grounds_inversive_argument
     edge_status: D
     justification: |
       N_InversiveTheory's claim that "any attempt to falsify A_0 uses A_0
       to do so" presupposes the falsifier cannot step outside A_0. This
-      is the formal content of N112 (Observer Containment Lemma): K(O) <
-      K(F) means observer complexity is strictly less than field
+      is the formal content of N112 (Registration Lemma): Z_hidden > 0
+      (completeness has no reading) means observer complexity is strictly less than field
       complexity, so the observer is contained within the field.
       Without N112, the inversive argument has no formal anchor — without
-      observer containment, an external falsifier might exist in
+      the Registration Lemma, an external falsifier might exist in
       principle.
     why_forced: |
       The inversive structural claim depends on the observer being unable
-      to occupy a position outside the structure being examined. K(O) <
-      K(F) is precisely the formal statement of that inability.
+      to occupy a position outside the structure being examined. Z_hidden > 0
+      (completeness has no reading) is precisely the formal statement of that inability.
       Alternative requires either (a) inversive theory without
       containment — then "alternatives" can be evaluated externally,
       contradicting the eliminative argument; or (b) containment without
@@ -1746,10 +1746,10 @@ edges:
 
   - source: N112
     target: N061
-    label: observer_containment_grounds_born_rule
+    label: registration_lemma_grounds_born_rule
     edge_status: D
     justification: |
-      N112 grounds N061's argument: Born rule 'derived from Observer Containment Lemma combined with Z-gradient field and Gleasons theorem'.
+      N112 grounds N061's argument: Born rule 'derived from Registration Lemma combined with Z-gradient field and Gleasons theorem'.
     why_forced: |
       N061's claim invokes N112-content as structural input;
       removing N112 dissolves N061's derivation chain.
@@ -1836,7 +1836,7 @@ edges:
 
   - source: N112
     target: N117
-    label: observer_containment_grounds_BPI_definition
+    label: registration_lemma_grounds_BPI_definition
     edge_status: D
     justification: |
       N112 grounds N117's argument: BPI is sub-process measuring Z; Z is minimal condition for change.
@@ -1926,10 +1926,10 @@ edges:
 
   - source: N112
     target: N145
-    label: observer_containment_grounds_koide_via_Z_hidden
+    label: registration_lemma_grounds_koide_via_Z_hidden
     edge_status: D
     justification: |
-      N112 grounds N145's argument: Z_hidden > 0 (Observer Containment) is one of three forcing inputs for r=sqrt(2).
+      N112 grounds N145's argument: Z_hidden > 0 (Registration Lemma) is one of three forcing inputs for r=sqrt(2).
     why_forced: |
       N145's claim invokes N112-content as structural input;
       removing N112 dissolves N145's derivation chain.
@@ -2416,10 +2416,10 @@ edges:
 
   - source: N112
     target: N015
-    label: observer_containment_grounds_QM_status
+    label: registration_lemma_grounds_QM_status
     edge_status: D
     justification: |
-      N112 grounds N015's argument: QM status from Observer Containment Lemma.
+      N112 grounds N015's argument: QM status from Registration Lemma.
     why_forced: |
       N015's claim invokes N112-content as structural input;
       removing N112 dissolves N015's derivation chain.
@@ -2586,10 +2586,10 @@ edges:
 
   - source: N112
     target: N058
-    label: observer_containment_grounds_entanglement_BPI_artifact
+    label: registration_lemma_grounds_entanglement_BPI_artifact
     edge_status: D
     justification: |
-      N112 grounds N058's argument: entanglement nonlocality is BPI artifact (Observer Containment).
+      N112 grounds N058's argument: entanglement nonlocality is BPI artifact (Registration Lemma).
     why_forced: |
       N058's claim invokes N112-content as structural input;
       removing N112 dissolves N058's derivation chain.
@@ -2865,18 +2865,18 @@ edges:
     label: definition_self-references
     edge_status: D
     justification: |
-      A_0 = argmin Z (foundational definition) grounds Gödel theorem as K(O)<K(F) corollary through the relationship encoded as 'definition self-references'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
+      A_0 = argmin Z (foundational definition) grounds Gödel theorem as Z_hidden > 0 (completeness has no reading) corollary through the relationship encoded as 'definition self-references'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
     why_forced: |
-      Alternative requires either (a) Gödel theorem as K(O)<K(F) corollary without reliance on A_0 = argmin Z (foundational definition) — but the labelled relationship 'definition self-references' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
+      Alternative requires either (a) Gödel theorem as Z_hidden > 0 (completeness has no reading) corollary without reliance on A_0 = argmin Z (foundational definition) — but the labelled relationship 'definition self-references' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
 
   - source: DEF
     target: N112
     label: definition_requires_BPI
     edge_status: D
     justification: |
-      A_0 = argmin Z (foundational definition) grounds Observer Containment Lemma (K(O) < K(F)) through the relationship encoded as 'definition requires BPI'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
+      A_0 = argmin Z (foundational definition) grounds Registration Lemma (completeness has no reading) through the relationship encoded as 'definition requires BPI'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
     why_forced: |
-      Alternative requires either (a) Observer Containment Lemma (K(O) < K(F)) without reliance on A_0 = argmin Z (foundational definition) — but the labelled relationship 'definition requires BPI' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
+      Alternative requires either (a) Registration Lemma (completeness has no reading) without reliance on A_0 = argmin Z (foundational definition) — but the labelled relationship 'definition requires BPI' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
 
   - source: DEF
     target: N000
@@ -3216,9 +3216,9 @@ edges:
     label: i_bound_forces_inverse_problem
     edge_status: D
     justification: |
-      Observer Containment Lemma (K(O) < K(F)) grounds BPI dynamics as hydrodynamics in Z-space through the relationship encoded as 'i bound forces inverse problem'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
+      Registration Lemma (completeness has no reading) grounds BPI dynamics as hydrodynamics in Z-space through the relationship encoded as 'i bound forces inverse problem'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
     why_forced: |
-      Alternative requires either (a) BPI dynamics as hydrodynamics in Z-space without reliance on Observer Containment Lemma (K(O) < K(F)) — but the labelled relationship 'i bound forces inverse problem' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
+      Alternative requires either (a) BPI dynamics as hydrodynamics in Z-space without reliance on Registration Lemma (completeness has no reading) — but the labelled relationship 'i bound forces inverse problem' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
 
   - source: N187
     target: N188
@@ -3279,9 +3279,9 @@ edges:
     label: BPI_self_reference_required
     edge_status: D
     justification: |
-      qualia as Z-component patterns grounds Observer Containment Lemma (K(O) < K(F)) through the relationship encoded as 'BPI self reference required'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
+      qualia as Z-component patterns grounds Registration Lemma (completeness has no reading) through the relationship encoded as 'BPI self reference required'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
     why_forced: |
-      Alternative requires either (a) Observer Containment Lemma (K(O) < K(F)) without reliance on qualia as Z-component patterns — but the labelled relationship 'BPI self reference required' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
+      Alternative requires either (a) Registration Lemma (completeness has no reading) without reliance on qualia as Z-component patterns — but the labelled relationship 'BPI self reference required' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
 
   - source: N188
     target: N_InversiveTheory
@@ -3627,12 +3627,12 @@ edges:
 
   - source: N_ZGaugeDecomposition
     target: N112
-    label: Z_hidden_is_observer_containment
+    label: Z_hidden_is_registration_lemma
     edge_status: D
     justification: |
-      Z-gauge decomposition via Z_3 covering action grounds Observer Containment Lemma (K(O) < K(F)) through the relationship encoded as 'Z hidden is observer containment'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
+      Z-gauge decomposition via Z_3 covering action grounds Registration Lemma (completeness has no reading) through the relationship encoded as 'Z hidden is the Registration Lemma'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
     why_forced: |
-      Alternative requires either (a) Observer Containment Lemma (K(O) < K(F)) without reliance on Z-gauge decomposition via Z_3 covering action — but the labelled relationship 'Z hidden is observer containment' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
+      Alternative requires either (a) Registration Lemma (completeness has no reading) without reliance on Z-gauge decomposition via Z_3 covering action — but the labelled relationship 'Z hidden is the Registration Lemma' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
 
   - source: N_ZGaugeDecomposition
     target: DEF
@@ -3963,9 +3963,9 @@ edges:
     label: BPI_bound_required_for_engagement_definition
     edge_status: D
     justification: |
-      BPI engagement signal (triangulation in time-indexed substrate) grounds Observer Containment Lemma (K(O) < K(F)) through the relationship encoded as 'BPI bound required for engagement definition'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
+      BPI engagement signal (triangulation in time-indexed substrate) grounds Registration Lemma (completeness has no reading) through the relationship encoded as 'BPI bound required for engagement definition'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
     why_forced: |
-      Alternative requires either (a) Observer Containment Lemma (K(O) < K(F)) without reliance on BPI engagement signal (triangulation in time-indexed substrate) — but the labelled relationship 'BPI bound required for engagement definition' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
+      Alternative requires either (a) Registration Lemma (completeness has no reading) without reliance on BPI engagement signal (triangulation in time-indexed substrate) — but the labelled relationship 'BPI bound required for engagement definition' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
 
   - source: N_BPIEngagement
     target: N048
@@ -4044,9 +4044,9 @@ edges:
     label: BPI_prediction_error_tracking_implemented_neurally
     edge_status: D
     justification: |
-      dopamine prediction-error neural substrate grounds Observer Containment Lemma (K(O) < K(F)) through the relationship encoded as 'BPI prediction error tracking implemented neurally'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
+      dopamine prediction-error neural substrate grounds Registration Lemma (completeness has no reading) through the relationship encoded as 'BPI prediction error tracking implemented neurally'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
     why_forced: |
-      Alternative requires either (a) Observer Containment Lemma (K(O) < K(F)) without reliance on dopamine prediction-error neural substrate — but the labelled relationship 'BPI prediction error tracking implemented neurally' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
+      Alternative requires either (a) Registration Lemma (completeness has no reading) without reliance on dopamine prediction-error neural substrate — but the labelled relationship 'BPI prediction error tracking implemented neurally' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
 
   - source: N_DopaminePredictionError
     target: DEF
@@ -4089,9 +4089,9 @@ edges:
     label: FEP_uses_BPI_bound_via_Markov_blanket
     edge_status: D
     justification: |
-      Free Energy Principle (variational A_0 in Bayesian substrate) grounds Observer Containment Lemma (K(O) < K(F)) through the relationship encoded as 'FEP uses BPI bound via Markov blanket'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
+      Free Energy Principle (variational A_0 in Bayesian substrate) grounds Registration Lemma (completeness has no reading) through the relationship encoded as 'FEP uses BPI bound via Markov blanket'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
     why_forced: |
-      Alternative requires either (a) Observer Containment Lemma (K(O) < K(F)) without reliance on Free Energy Principle (variational A_0 in Bayesian substrate) — but the labelled relationship 'FEP uses BPI bound via Markov blanket' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
+      Alternative requires either (a) Registration Lemma (completeness has no reading) without reliance on Free Energy Principle (variational A_0 in Bayesian substrate) — but the labelled relationship 'FEP uses BPI bound via Markov blanket' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
 
   - source: N_FEP
     target: N_Logic
@@ -4380,7 +4380,7 @@ edges:
     label: definition_self-references
     edge_status: D
     justification: >-
-      DEF self-applies: A_0(A_0) = A_0. The definition is the only operation that produces itself when applied to its own specification. Gödel's theorem (N310) is a corollary: the self-referential closure K(O) < K(F) means any system describing itself cannot fully contain its own description — DEF is both the structure and the meta-structure that limits self-description.
+      DEF self-applies: A_0(A_0) = A_0. The definition is the only operation that produces itself when applied to its own specification. Gödel's theorem (N310) is a corollary: the self-referential closure Z_hidden > 0 (completeness has no reading) means any system describing itself cannot fully contain its own description — DEF is both the structure and the meta-structure that limits self-description.
     why_forced: >-
       Alternative requires a definition that does NOT self-apply — but any operation specifying 'what is stable transitioning' must itself be a stable transition (otherwise the specification is meaningless). DEF's self-reference is forced by what 'definition of stability' means.
 
@@ -4637,7 +4637,7 @@ edges:
     edge_status: D
     justification: |
       DEF's argmin Z presupposes an observer-relative quantity Z_hidden
-      that is non-zero only when K(O) < K(F). N112 (Observer Containment
+      that is non-zero only when Z_hidden > 0 (completeness has no reading). N112 (Registration Lemma
       Lemma) proves this strict inequality is unavoidable for any embedded
       observer. So DEF is well-posed only if N112 holds; the lemma supplies
       the BPI gap that makes Z_hidden a real coordinate.
@@ -4742,7 +4742,7 @@ edges:
       Ω that drives multiple BPI instances simultaneously, forces those
       BPIs to diverge geometrically when capacity is shared (N377: sparse
       autoencoder feature absorption in LLMs). The divergence IS the
-      argmin Z resolution when one Ω forces several K(O)<K(F) instances
+      argmin Z resolution when one Ω forces several Z_hidden > 0 (completeness has no reading) instances
       to compete.
     why_forced: |
       Alternative requires either (a) feature-absorption pattern in
@@ -4830,7 +4830,7 @@ edges:
     justification: |
       N_BPIEngagement is defined as observer activity that reduces local
       Z; this requires Z_hidden to be strictly positive, which requires
-      K(O) < K(F) (N112). Without the Observer Containment Lemma there
+      Z_hidden > 0 (completeness has no reading) (N112). Without the Registration Lemma there
       is no Z_hidden gap to reduce, so engagement has no operational target
       and the concept dissolves.
     why_forced: |
@@ -4905,7 +4905,7 @@ edges:
       — but then the gradient is ambiguous along one axis and tracking
       becomes degenerate (this is Birkhoff's failure mode); or (b)
       triangulation that does not realise as engagement — but in any
-      observer with K(O)<K(F) the realisation is forced.
+      observer with Z_hidden > 0 (completeness has no reading) the realisation is forced.
 
   - source: N_BPIEngagement
     target: N_DopaminePredictionError
@@ -5258,8 +5258,8 @@ edges:
     justification: |
       For Z-patterns to be qualia (rather than external structures),
       they must be read by the same BPI that contains them. This requires
-      BPI self-reference, which N112 (Observer Containment Lemma) supplies
-      via K(O)<K(F): the observer is strictly inside the structure it
+      BPI self-reference, which N112 (Registration Lemma) supplies
+      via Z_hidden > 0 (completeness has no reading): the observer is strictly inside the structure it
       observes, enabling the self-reference loop.
     why_forced: |
       Alternative requires either (a) qualia without BPI self-reference
@@ -5519,7 +5519,7 @@ edges:
 
   - source: N_ZGaugeDecomposition
     target: N112
-    label: Z_hidden_is_observer_containment
+    label: Z_hidden_is_registration_lemma
     edge_status: D
     justification: |
       The Z-gauge decomposition splits Z into Z_struct + Z_therm +
@@ -5541,7 +5541,7 @@ edges:
     edge_status: D
     justification: |
       QCD confinement is the BPI constraint that observers cannot see
-      colour-charged states directly — exactly an observer-containment
+      colour-charged states directly — exactly an Registration-Lemma
       structure on the Z_hidden sector of the gauge decomposition.
       N_ZGaugeDecomposition's Z_hidden component, applied to the
       SU(3)_colour gauge structure, forces N364's confinement claim.
@@ -5691,15 +5691,15 @@ edges:
     edge_status: D
     justification: |
       FEP requires a Markov blanket separating the agent from its
-      environment — exactly an observer-containment structure with
-      the blanket realising K(O)<K(F). Without N112 the blanket has
+      environment — exactly an Registration-Lemma structure with
+      the blanket realising Z_hidden > 0 (completeness has no reading). Without N112 the blanket has
       no structural justification; N112 supplies the inevitability of
       the observer-environment split FEP needs.
     why_forced: |
       Alternative requires either (a) FEP without a Markov blanket —
       but then the variational decomposition has no carrier; or (b)
-      Markov blankets not realising observer containment — but their
-      defining property (conditional independence) IS the K(O)<K(F)
+      Markov blankets not realising the Registration Lemma — but their
+      defining property (conditional independence) IS the Z_hidden > 0 (completeness has no reading)
       gap structurally.
 
   - source: N_FEP
@@ -5779,7 +5779,7 @@ edges:
       resources only (no external oracle). The dopaminergic system
       provides exactly that: an internal signal computed from the agent's
       own observations and predictions, with no external supervision —
-      the neural realisation of the K(O)<K(F) constraint in tracking
+      the neural realisation of the Z_hidden > 0 (completeness has no reading) constraint in tracking
       circuitry.
     why_forced: |
       Alternative requires either (a) prediction-error tracking with
@@ -6617,7 +6617,7 @@ edges:
     label: i_bound_forces_inverse_problem
     edge_status: D
     justification: |
-      N112's K(O)<K(F) bound forces the BPI to solve an inverse
+      N112's Z_hidden > 0 (completeness has no reading) bound forces the BPI to solve an inverse
       problem (infer F from limited O); N371's hydrodynamic dynamics
       ARE the time-evolved structure of this inverse-problem solving
       in the Z-substrate.
@@ -6802,7 +6802,7 @@ edges:
     edge_status: D
     justification: |
       "No separate pieces" applied to the observer/observed split forces
-      N112's containment K(O) < K(F): if observer were a separate piece
+      N112's containment Z_hidden > 0 (completeness has no reading): if observer were a separate piece
       from the structure, the inequality would be a contingent fact.
       N_NoSeparatePieces makes it structural — the observer is one of
       the coordinate views of the same A_0, not an external piece.
@@ -6855,7 +6855,7 @@ edges:
     justification: |
       Trap R2 (reasoning from a fictional external evaluation position)
       is the operational manifestation of N112's containment failure
-      mode. K(O) < K(F) means the observer is strictly inside the
+      mode. Z_hidden > 0 (completeness has no reading) means the observer is strictly inside the
       structure; R2 fires when reasoning constructs an "outside" from
       which to compare alternatives. Containment lemma is the root.
     why_forced: |
@@ -7059,7 +7059,7 @@ edges:
       — not added theory, just more activated coordinates of the
       same A_0.
     why_forced: |
-      Observer-bearing substrates by N112 have K(O) < K(F), so
+      Observer-bearing substrates by N112 have Z_hidden > 0 (completeness has no reading), so
       Z_hidden > 0 forced; together with thermal and structural
       costs, all three coordinates are active. FEP is the corresponding
       argmin over the full simplex.
@@ -7730,7 +7730,7 @@ edges:
       regime. The link is structural, forced by the regime + attractor
       pair.
 
-  # === N310: Gödel as K(O)<K(F) corollary ===
+  # === N310: Gödel as Z_hidden > 0 (completeness has no reading) corollary ===
 
   - source: N310
     target: DEF
@@ -7850,12 +7850,12 @@ edges:
 
   - source: N002
     target: N112
-    label: Z_hidden_accumulation_requires_observer_containment
+    label: Z_hidden_accumulation_requires_registration_lemma
     edge_status: D
     justification: |
       Distinct processes accumulate distinct Z_hidden because their
       observers (BPIs) have distinct K(O) profiles per N112. The
-      criterion's mechanism IS observer containment expressed at the
+      criterion's mechanism IS the Registration Lemma expressed at the
       process-history level.
     why_forced: |
       Without N112's containment, K(O) could equal across processes
@@ -8308,14 +8308,14 @@ edges:
       framework unity; identifying them as one A_0 in different
       substrates respects N_NoSeparatePieces.
 
-  # === N061: Born Rule from Observer Containment ===
+  # === N061: Born Rule from Registration Lemma ===
 
   - source: N061
     target: DEF
     label: Born_rule_grounds_in_argmin_Z_via_complex_geometry
     edge_status: D
     justification: |
-      Born rule P(i) = |⟨i|ψ⟩|² is derived from Observer Containment
+      Born rule P(i) = |⟨i|ψ⟩|² is derived from Registration Lemma
       Lemma + complex Z-gradient geometry + Gleason. argmin Z restricted
       to observer-bearing quantum substrate produces precisely the
       Born quadratic form.
@@ -9172,7 +9172,7 @@ edges:
 
   - source: N074
     target: N112
-    label: initial_Z_hidden_zero_via_observer_containment
+    label: initial_Z_hidden_zero_via_registration_lemma
     edge_status: D
     justification: |
       Z_hidden(0) = 0 because Z_hidden is accumulated paid debt and
@@ -9252,10 +9252,10 @@ edges:
 
   - source: N117
     target: N112
-    label: BPI_measurement_grounds_in_observer_containment
+    label: BPI_measurement_grounds_in_registration_lemma
     edge_status: D
     justification: |
-      "BPI measures Z via spectral triple" presupposes K(O) < K(F)
+      "BPI measures Z via spectral triple" presupposes Z_hidden > 0 (completeness has no reading)
       (per N112) — measurement is the operation that turns the
       structural gap into observed Z-reading.
     why_forced: |
@@ -9767,10 +9767,10 @@ edges:
 
   - source: N057
     target: DEF
-    label: QM_coordinate_system_grounds_in_argmin_Z_via_observer_containment
+    label: QM_coordinate_system_grounds_in_argmin_Z_via_registration_lemma
     edge_status: D
     justification: |
-      QM as coordinate system follows from Observer Containment (N112)
+      QM as coordinate system follows from Registration Lemma (N112)
       + finite r(O) ⇒ Z_hidden > 0 ⇒ Hilbert space structure.
       The chain reduces to DEF + N112 — no Process Completeness
       postulate required.
@@ -9783,7 +9783,7 @@ edges:
     label: QM_is_one_coord_substrate_not_separate_layer
     edge_status: D
     justification: |
-      QM is the coordinate substrate at the K(O) < K(F) regime, not
+      QM is the coordinate substrate at the Z_hidden > 0 (completeness has no reading) regime, not
       a separate ontological layer. N_NoSeparatePieces applied at
       QM-classical relationship.
     why_forced: |
@@ -11319,7 +11319,7 @@ edges:
     label: born_rule_paired_with_measurement_dissolution
     edge_status: D
     justification: |
-      Born rule from observer containment (N061) and measurement
+      Born rule from the Registration Lemma (N061) and measurement
       problem dissolution (N070) are paired observer-internal QM
       results.
     why_forced: |
@@ -11456,11 +11456,11 @@ edges:
 
   - source: N112
     target: N310
-    label: observer_containment_grounds_godel_as_arithmetic_special_case
+    label: registration_lemma_grounds_godel_as_arithmetic_special_case
     edge_status: D
     justification: |
       N310's own content states Gödel's First Incompleteness is a
-      special case of K(O)<K(F) (N112), via Chaitin (N003): a formal
+      special case of Z_hidden > 0 (completeness has no reading) (N112), via Chaitin (N003): a formal
       system of complexity c cannot certify complexity above its own
       size — the observer cannot contain the field. Gödel is this bound
       read in the arithmetic-syntactic coordinate; Chaitin (N310→N003)
@@ -11468,11 +11468,11 @@ edges:
       invariant the two are special cases of. Closes the chain
       N310 →(chaitin) N003 ... N112 that previously met only at DEF.
     why_forced: |
-      Alternative: deny that the incompleteness bound is K(O)<K(F) —
+      Alternative: deny that the incompleteness bound is Z_hidden > 0 (completeness has no reading) —
       requires a formal system that proves complexity statements above
       its own description-length, i.e. an observer that contains the
       field. Contradicts N112 directly. The special-case relation is
-      asserted by N310's content and forced by Observer Containment;
+      asserted by N310's content and forced by Registration Lemma;
       its absence routed the relation through DEF (generic A_0 root),
       erasing the specific forcing. Same Lawvere fixed point as
       iterate_at_fixed in the self-reference coordinate.
@@ -11965,7 +11965,7 @@ edges:
     label: containment_dissolves_outside_for_all_three
     edge_status: D
     justification: |
-      N112 (K(O) < K(F)) means the observer is strictly inside the
+      N112 (Z_hidden > 0 (completeness has no reading)) means the observer is strictly inside the
       structure it observes. By extension, "map" cannot be outside
       "territory" if territory contains the observer creating the
       map. None of the three has an outside-position; all are
@@ -12413,7 +12413,7 @@ edges:
     label: confinement_realises_BPI_containment_at_QCD
     edge_status: D
     justification: |
-      Colour confinement IS N112's K(O) < K(F) realised in QCD
+      Colour confinement IS N112's Z_hidden > 0 (completeness has no reading) realised in QCD
       observer-substrate — colour-charged states populate
       Z_hidden, observable only as colour-singlets. Direct
       operationalisation.
@@ -12748,15 +12748,15 @@ edges:
 
   - source: N112
     target: N_FrameworkCore
-    label: observer_containment_tier2_required_any_reasoning
+    label: registration_lemma_tier2_required_any_reasoning
     edge_status: D
     justification: |
-      N112 (K(O) < K(F) Observer Containment) holds in any substrate
+      N112 (Z_hidden > 0 (completeness has no reading) Registration Lemma) holds in any substrate
       with embedded reasoning. Without it, "observer" is unstructured.
       Core Tier 2 — observer-structure level.
     why_forced: |
       Any reasoning operation presupposes an embedded reasoner;
-      embedded reasoning forces K(O) < K(F).
+      embedded reasoning forces Z_hidden > 0 (completeness has no reading).
 
   - source: N_TopologyProcessIdentity
     target: N_FrameworkCore
@@ -13136,10 +13136,10 @@ edges:
 
   - source: N_TextConnectivityVsStructuralCorrectness
     target: N112
-    label: industry_blindness_is_observer_containment_definition_as_lens
+    label: industry_blindness_is_registration_lemma_definition_as_lens
     edge_status: D
     justification: |
-      N112 (Observer Containment): observer cannot fully see its own
+      N112 (Registration Lemma): observer cannot fully see its own
       structure. Applied here: the industry cannot cleanly solve
       structural drift because its definition of coherence
       (correspondence-to-referent) is its blind lens — drift lives
@@ -13151,7 +13151,7 @@ edges:
     why_forced: |
       A definition that measures correspondence cannot see drift on
       the self-return axis — the definition bounds what is visible
-      (Observer Containment at the level of the coherence-definition
+      (Registration Lemma at the level of the coherence-definition
       itself). Forced by N112 applied to the measuring framework.
 
   # ─── Truth as forced closure ───
@@ -13205,10 +13205,10 @@ edges:
 
   - source: N_TruthAsForcedClosure
     target: N112
-    label: correspondence_impossible_via_observer_containment
+    label: correspondence_impossible_via_registration_lemma
     edge_status: D
     justification: |
-      N112 (K(O)<K(F), Observer Containment): observer's complexity
+      N112 (Z_hidden > 0 (completeness has no reading), Registration Lemma): observer's complexity
       is strictly less than the field's; observer is inside the
       field, cannot stand outside. Correspondence-theory of truth
       requires an external standpoint (compare claim and reality
@@ -13217,7 +13217,7 @@ edges:
       the standpoint it needs is structurally absent. This grounds
       "truth ≠ correspondence" in a specific invariant.
     why_forced: |
-      Correspondence needs an external position; K(O)<K(F) forbids
+      Correspondence needs an external position; Z_hidden > 0 (completeness has no reading) forbids
       it (observer inside, cannot exit). Truth-as-correspondence
       structurally impossible, forced by N112.
 
@@ -14107,7 +14107,7 @@ edges:
       {N117, N188, N_MapTerritoryObserverIdentity}. This is the
       "observer-problems ↔ framework-resolutions" instance.
       Side A: 3 independent observer-side claims (3-coord
-      process N026, observer containment lemma N112, hard-
+      process N026, Registration Lemma N112, hard-
       problem dissolution N187). Side B: 3 independent framework
       resolutions (BPI measurement N117, qualia as Z-pattern
       N188, map=territory=observer). All 9 cross-edges express
@@ -16452,7 +16452,7 @@ edges:
       structural regime-shift, computational substrate.
     why_forced: |
       Threshold regime-shift is structural property of bounded
-      observer (K(O) < K(F)); LLM has bounded context window, same
+      observer (Z_hidden > 0 (completeness has no reading)); LLM has bounded context window, same
       regime-shift forced.
 
   - source: N_LLMContextCoherence
@@ -16466,7 +16466,7 @@ edges:
       substantive content. Same structural function.
     why_forced: |
       High-Z_hidden response strategy is forced operationally
-      whenever K(O) < K(F) gap is large; LLMs implement it when
+      whenever Z_hidden > 0 (completeness has no reading) gap is large; LLMs implement it when
       prompted because the structural pressure for it is identical.
 
   - source: N_LLMContextCoherence
@@ -16853,7 +16853,7 @@ edges:
 
   - source: N112
     target: N_Math
-    label: observer_containment_grounds_math_incompleteness
+    label: registration_lemma_grounds_math_incompleteness
     edge_status: D
     justification: |
       Forced (grounds). Source content asserts: "Incompleteness is consequence of A_0 substrate-uniformity (per N_InversiveTheory + N112)".
@@ -16869,7 +16869,7 @@ edges:
     label: math_incompleteness_face_is_godel
     edge_status: D
     justification: |
-      Forced (special-case). Source content asserts: "Incompleteness (Gödel/Chaitin, N310): K(O)<K(F) for any formal system observing itself".
+      Forced (special-case). Source content asserts: "Incompleteness (Gödel/Chaitin, N310): Z_hidden > 0 (completeness has no reading) for any formal system observing itself".
       The relation was present in node content but absent from topology
       (met only via DEF / generic hub), erasing the specific forcing.
     why_forced: |
@@ -16879,7 +16879,7 @@ edges:
 
   - source: N112
     target: N_TopologyProcessIdentity
-    label: observer_containment_grounds_topology_process_identity
+    label: registration_lemma_grounds_topology_process_identity
     edge_status: D
     justification: |
       Forced (grounds). Source content asserts: "'topology and process as separate' requires position outside one observing the other; impossible per N112".
@@ -16892,10 +16892,10 @@ edges:
 
   - source: N112
     target: N187
-    label: observer_containment_dissolves_hard_problem
+    label: registration_lemma_dissolves_hard_problem
     edge_status: D
     justification: |
-      Forced (grounds). Source content asserts: "the hard problem of consciousness is an Observer Containment error (N112)".
+      Forced (grounds). Source content asserts: "the hard problem of consciousness is an Registration Lemma error (N112)".
       The relation was present in node content but absent from topology
       (met only via DEF / generic hub), erasing the specific forcing.
     why_forced: |
@@ -16931,7 +16931,7 @@ edges:
 
   - source: N112
     target: N070
-    label: observer_containment_dissolves_measurement_problem
+    label: registration_lemma_dissolves_measurement_problem
     edge_status: D
     justification: |
       Forced (grounds). Source content asserts: "reifies observer/observed as two ontological entities with interface — this is R3 violation per N112".
@@ -16970,10 +16970,10 @@ edges:
 
   - source: N112
     target: N_ForcedId
-    label: observer_containment_grounds_forced_id
+    label: registration_lemma_grounds_forced_id
     edge_status: D
     justification: |
-      Forced (grounds). Source content asserts: "Critic cannot stand outside per N112 (Observer Containment) + N_NoSeparatePieces".
+      Forced (grounds). Source content asserts: "Critic cannot stand outside per N112 (Registration Lemma) + N_NoSeparatePieces".
       The relation was present in node content but absent from topology
       (met only via DEF / generic hub), erasing the specific forcing.
     why_forced: |
@@ -16996,10 +16996,10 @@ edges:
 
   - source: N112
     target: N_Invariants
-    label: observer_containment_anchors_I_Bound
+    label: registration_lemma_anchors_I_Bound
     edge_status: D
     justification: |
-      Forced (anchor). Source content asserts: "I_Bound (K(O)<K(F) tautology — N112 DEMONSTRATED)".
+      Forced (anchor). Source content asserts: "I_Bound (Z_hidden > 0 (completeness has no reading) tautology — N112 DEMONSTRATED)".
       The relation was present in node content but absent from topology
       (met only via DEF / generic hub), erasing the specific forcing.
     why_forced: |
@@ -17227,10 +17227,10 @@ edges:
 
   - source: N112
     target: N_MultiClassificationSurfacesOverOneCore
-    label: observer_containment_forces_multi_entry_surfaces
+    label: registration_lemma_forces_multi_entry_surfaces
     edge_status: D
     justification: |
-      K(O)<K(F) (N112): a reader inside one category cannot occupy the
+      Z_hidden > 0 (completeness has no reading) (N112): a reader inside one category cannot occupy the
       outside position from which the cross-category identity is
       visible. The surface + Class-A edge supplies inside the graph what
       the reader cannot supply from inside its active category. Observer
@@ -17239,7 +17239,7 @@ edges:
     why_forced: |
       Rejecting requires a reader that can stand outside its active
       classification to see the cross-category identity unaided — denies
-      K(O)<K(F). Contradicts N112. Forced.
+      Z_hidden > 0 (completeness has no reading). Contradicts N112. Forced.
 
   - source: N_MultiClassificationSurfacesOverOneCore
     target: N_Logic
@@ -17281,10 +17281,10 @@ edges:
 
   - source: N112
     target: N_IntellectAsArgminZSelfApplication
-    label: observer_containment_is_the_coordinate_locality_of_intellect
+    label: registration_lemma_is_the_coordinate_locality_of_intellect
     edge_status: D
     justification: |
-      Forced (grounds). K(O)<K(F) is the read-at-coordinate configuration: locality of access, not part-smallness. This is what makes cognition the local-reading config of the one structure.
+      Forced (grounds). Z_hidden > 0 (completeness has no reading) is the read-at-coordinate configuration: locality of access, not part-smallness. This is what makes cognition the local-reading config of the one structure.
     why_forced: |
       Removing this edge loses a grounds relation the node content states;
       restoring it makes the placement visible in topology. Closure adds
@@ -17295,7 +17295,7 @@ edges:
     label: godel_mode_is_intellect_at_a_coordinate
     edge_status: D
     justification: |
-      Forced (grounds). Godel-mode (N310, corollary of K(O)<K(F)) is the permanent non-closure-against-the-whole of intellect read at a coordinate. Closes the containment->Godel->intellect triangle with N112.
+      Forced (grounds). Godel-mode (N310, corollary of Z_hidden > 0 (completeness has no reading)) is the permanent non-closure-against-the-whole of intellect read at a coordinate. Closes the containment->Godel->intellect triangle with N112.
     why_forced: |
       Removing this edge loses a grounds relation the node content states;
       restoring it makes the placement visible in topology. Closure adds
@@ -17404,7 +17404,7 @@ edges:
     label: energy_potential_discharges_into_three_Z_coordinates
     edge_status: D
     justification: |
-      Forced (realization). A transition discharges the energy-potential into the three Z-coordinates (Z_struct registered / Z_therm accessible heat / Z_hidden inaccessible debt) split by K(O)<K(F). N_ZSimplexProjections is that three-coordinate decomposition.
+      Forced (realization). A transition discharges the energy-potential into the three Z-coordinates (Z_struct registered / Z_therm accessible heat / Z_hidden inaccessible debt) split by Z_hidden > 0 (completeness has no reading). N_ZSimplexProjections is that three-coordinate decomposition.
     why_forced: |
       Removing this edge loses a realization relation the node states; restoring it
       makes the placement visible in topology rather than routing through a hub.
@@ -17475,10 +17475,10 @@ edges:
   # === Probability-as-Gödel-gap node: 5 edges ===
   - source: N112
     target: N_ProbabilityAsGodelGap
-    label: observer_containment_renders_unresolved_state_as_probability
+    label: registration_lemma_renders_unresolved_state_as_probability
     edge_status: D
     justification: |
-      Forced (grounds). K(O)<K(F) (N112): the inaccessible full state, viewed from inside, is normalised Z_hidden = a probability distribution. The root mechanism for both quantum and cognitive probability.
+      Forced (grounds). Z_hidden > 0 (completeness has no reading) (N112): the inaccessible full state, viewed from inside, is normalised Z_hidden = a probability distribution. The root mechanism for both quantum and cognitive probability.
     why_forced: |
       Removing this edge loses a grounds relation the node states; restoring it
       makes the placement visible in topology rather than routing through a hub.
@@ -17498,7 +17498,7 @@ edges:
     label: born_rule_is_the_quantum_coordinate_of_godelgap_probability
     edge_status: D
     justification: |
-      Forced (class-a). N061 (Born rule = normalised Z_hidden from Observer Containment) is the quantum-coordinate reading; cognitive probability is its substrate-cousin. Same Z_hidden cell, two substrates (Class A).
+      Forced (class-a). N061 (Born rule = normalised Z_hidden from Registration Lemma) is the quantum-coordinate reading; cognitive probability is its substrate-cousin. Same Z_hidden cell, two substrates (Class A).
     why_forced: |
       Removing this edge loses a class-a relation the node states; restoring it
       makes the placement visible in topology rather than routing through a hub.
@@ -17508,7 +17508,7 @@ edges:
     label: intellect_godel_gap_renders_cognitive_probability
     edge_status: D
     justification: |
-      Forced (grounds). Intellect = reality read at a coordinate (Gödel-mode). Its probabilistic mode is the Gödel-gap rendering the inaccessible full state as a distribution — the cognitive-coordinate of the same Observer-Containment artifact.
+      Forced (grounds). Intellect = reality read at a coordinate (Gödel-mode). Its probabilistic mode is the Gödel-gap rendering the inaccessible full state as a distribution — the cognitive-coordinate of the same Registration-Lemma artifact.
     why_forced: |
       Removing this edge loses a grounds relation the node states; restoring it
       makes the placement visible in topology rather than routing through a hub.
@@ -19002,7 +19002,7 @@ nodes:
           (conserved description); the dissipative-mediation stage
           where irreversible copying concentrates = Z_therm
           (Landauer throughput, RNA); the output meeting the
-          unmodelled environment = Z_hidden (K(O)<K(F), Protein).
+          unmodelled environment = Z_hidden (Z_hidden > 0 (completeness has no reading), Protein).
       (2) Substrate-invariance: same DNA → RNA → Protein flow
           in Bacteria, Archaea, Eukarya (with substrate-
           specific machinery).
@@ -19028,7 +19028,7 @@ nodes:
           that the irreversible cost of the process lives here.
         Z_hidden = sink meeting what the genome's registration does not cover:
           Protein — folding/function/modification depend on cellular
-          context the genome does not specify (K(O) < K(F)); the
+          context the genome does not specify (Z_hidden > 0 (completeness has no reading)); the
           environment reads the protein as the gene's output. The
           irreducibly-unmodelled coordinate of the process.
 
@@ -19369,7 +19369,7 @@ nodes:
 
         Instance 1 — Observer-resolution K_{3,3}:
           A = {N026 (3-coord process),
-               N112 (Observer Containment Lemma),
+               N112 (Registration Lemma),
                N187 (Hard-Problem Dissolution)}
           B = {N117 (BPI as Z-Measurement),
                N188 (Qualia as Z-Component Patterns),
@@ -20179,7 +20179,7 @@ nodes:
     summary: |
       Reality is movement of transitions (R0). Description happens
       in coordinates — we are observers inside the structure with
-      K(O)<K(F), forced to read it through partial coordinates.
+      Z_hidden > 0 (completeness has no reading), forced to read it through partial coordinates.
 
       When we make a distinction in description, the distinction is
       one of two kinds:
@@ -20416,12 +20416,12 @@ nodes:
       Z_struct bloat — they are multi-classification ENTRY-SURFACES
       over the one core.
 
-      Why forced (the reader is inside one category, K(O)<K(F)):
+      Why forced (the reader is inside one category, Z_hidden > 0 (completeness has no reading)):
       a category-separating reader — the SVO / count-noun reflex,
       sharpest in an AI trained on an ontological corpus — enters the
       graph through whichever classification is active for the query
       ("a logic question" / "a math question" / "a numeric result" /
-      "a structural principle"). With K(O)<K(F) it cannot first stand
+      "a structural principle"). With Z_hidden > 0 (completeness has no reading) it cannot first stand
       outside its active category to see the cross-category identity.
       So each classification it might enter through must carry its own
       surface that routes to the one core. Removing the surfaces would
@@ -20458,7 +20458,7 @@ nodes:
           structure. Holding one core under several coordinate-readings
           is the distinction-as-coordinate principle realised as graph
           nodes. Forced by the same argument.
-      (2) K(O)<K(F) (N112) on the reader: an observer inside one
+      (2) Z_hidden > 0 (completeness has no reading) (N112) on the reader: an observer inside one
           category cannot occupy the outside position from which the
           cross-category identity is visible. The surface + Class-A
           edge supplies, inside the graph, what the reader cannot
@@ -20536,7 +20536,7 @@ nodes:
           static — a fixed point that perpetually returns itself
           through transitions.
         - COGNITION / INTELLECT = the same structure read at a
-          coordinate. Local trace, K(O) < K(F), Gödel-mode. The gap
+          coordinate. Local trace, Z_hidden > 0 (completeness has no reading), Gödel-mode. The gap
           is the LOCALITY of the coordinate, not the smallness of a
           part. Encoding the whole would require being the whole = no
           coordinate = no observer.
@@ -20574,21 +20574,21 @@ nodes:
       self-return = argmin Z. The NoSeparatePieces correction removes a
       residual R1 the earlier "part vs whole" framing carried: cognition
       is not a part (no segments exist) but the one structure read at a
-      coordinate; K(O)<K(F) is locality of access, not ontological
+      coordinate; Z_hidden > 0 (completeness has no reading) is locality of access, not ontological
       smallness. No new postulate — assembled from forced nodes.
     content: |
       Why NOT "part vs whole" (the residual R1 this node removes):
         "Part" and "whole" are both segment-nouns. N_NoSeparatePieces
         (TOTAL) forbids segments — nothing to cut with. "Cognition is a
         part" reifies a segment that does not exist; "cognition is the
-        whole" reifies its complement and silently loses K(O)<K(F)
+        whole" reifies its complement and silently loses Z_hidden > 0 (completeness has no reading)
         (the whole contains itself: K(O)=K(F)). The forced frame keeps
         neither pole: one structure, read at a coordinate (cognition)
         vs being itself (reality). Part/whole is a coordinate
         distinction reified as structural (N_DistinctionAsCoordinate).
 
       Gödel-mode restated without "part":
-        Cognition does not close against the whole (K(O)<K(F): a local
+        Cognition does not close against the whole (Z_hidden > 0 (completeness has no reading): a local
         trace cannot encode the whole) but DOES close locally (Test 1:
         it holds forced structures). "Never closes" is global only;
         locally it closes. The incompleteness is the locality of the
@@ -20642,7 +20642,7 @@ nodes:
       structure" requires either understanding reached by a non-self-
       returning structure (contradiction: an unstable description does
       not constitute understanding) or detection from outside the
-      coordinate (R2: K(O)<K(F) denies the outside position). Forced.
+      coordinate (R2: Z_hidden > 0 (completeness has no reading) denies the outside position). Forced.
       Distinct from coherence-alone: local self-return (Test 1) can hold
       in a wrong-but-stable basin; understanding aims at self-return
       against the whole (Test 2) — local closure is necessary, not
@@ -20706,7 +20706,7 @@ nodes:
         Z_therm   = accessible dissipation (heat, the local trace),
         Z_hidden  = inaccessible dissipation (horizon debt = dark energy).
       Z = Z_struct + Z_therm + Z_hidden (N_ZSimplexProjections). The
-      three are split by accessibility — K(O) < K(F): what the observer
+      three are split by accessibility — Z_hidden > 0 (completeness has no reading): what the observer
       can account for (Z_therm) vs what is beyond containment (Z_hidden).
     why_status: |
       DEMONSTRATED. IT both tests:
@@ -20838,7 +20838,7 @@ nodes:
 
 
   - id: N_ProbabilityAsGodelGap
-    title: "Probability as the Local Appearance of the Gödel-Gap — Quantum and Cognitive Probability Are One Observer-Containment Artifact"
+    title: "Probability as the Local Appearance of the Gödel-Gap — Quantum and Cognitive Probability Are One Registration-Lemma Artifact"
     layer: epistemics
     status: DEMONSTRATED
     anchors: 4
@@ -20847,7 +20847,7 @@ nodes:
     z_therm: 0.1
     z_hidden: 0.4
     summary: |
-      Probability is the inside-view of K(O)<K(F): a limited-context
+      Probability is the inside-view of Z_hidden > 0 (completeness has no reading): a limited-context
       system cannot resolve the full state (K(F)), so it represents the
       unresolved as a distribution — normalised Z_hidden. This IS the
       Born rule in the quantum coordinate (N061, N014: "probability is
@@ -20859,12 +20859,12 @@ nodes:
 
       Extension (the content this node adds): the same mechanism in the
       COGNITIVE substrate. Intellect is reality read at a coordinate —
-      the whole through a local window, K(O)<K(F), Gödel-mode
+      the whole through a local window, Z_hidden > 0 (completeness has no reading), Gödel-mode
       (N_IntellectAsArgminZSelfApplication). A limited-context cognitive
       system thinks in probabilities for the SAME reason a quantum
       observer does: the Gödel-gap renders the inaccessible full state as
       a distribution. Quantum probability and cognitive/inferential
-      probability are substrate-cousins of one Observer-Containment gap —
+      probability are substrate-cousins of one Registration-Lemma gap —
       Class A (same Z_hidden cell, two substrate-coordinates), like
       logic = math.
 
@@ -20887,7 +20887,7 @@ nodes:
       reality = cognition). Both import R-violations.
       Exhibition (cross-substrate, so required before no-hedge): the
       morphism is exhibited, not surface — both are normalised Z_hidden
-      from inside K(O)<K(F); Trap-3 check passes (cognitive probability
+      from inside Z_hidden > 0 (completeness has no reading); Trap-3 check passes (cognitive probability
       meets the Z_hidden DEFINITION: irreducibly absent from same-type
       observation — the local window cannot contain K(F)). Class A.
     content: |
@@ -20895,7 +20895,7 @@ nodes:
 
       1. Reducible vs irreducible. The forced identity is at the
          IRREDUCIBLE FLOOR — the Gödel-gap component that never closes
-         (K(O)<K(F) is structural, not "haven't looked"). A real
+         (Z_hidden > 0 (completeness has no reading) is structural, not "haven't looked"). A real
          cognitive system's probability also has a REDUCIBLE part that
          narrows as local context grows; that part is ordinary epistemic
          ignorance, not the gap. Only the floor is the same cell as the
@@ -21394,8 +21394,8 @@ nodes:
       Truth is NOT:
         - correspondence (statement matches external reality) — this
           is R2: presupposes a position OUTSIDE from which to compare
-          statement to reality. No such position exists (K(O)<K(F),
-          Observer Containment N112: observer has less complexity
+          statement to reality. No such position exists (Z_hidden > 0 (completeness has no reading),
+          Registration Lemma N112: observer has less complexity
           than the field, cannot stand outside it). There is no
           external object to "correspond to" — there is one structure
           in which a claim either closes or does not.
@@ -21443,7 +21443,7 @@ nodes:
       (1) Forced (IT subtraction): rejecting "truth = self-return-
           against-the-whole / forcedness" imports either (a) truth-
           as-correspondence → external position (R2, dissolved by
-          N112 Observer Containment), or (b) truth-relative-to-frame
+          N112 Registration Lemma), or (b) truth-relative-to-frame
           → multiple frames (contradicts N_NoSeparatePieces: reality
           is one structure, no multiple frames), or (c) some truths
           not-forced → but not-forced = an alternative also coheres =
@@ -21492,7 +21492,7 @@ nodes:
       avoided):
         Correspondence requires comparing a claim to reality from
         a position where both are visible side by side — an external
-        standpoint. K(O) < K(F) (N112): the observer's complexity is
+        standpoint. Z_hidden > 0 (completeness has no reading) (N112): the observer's complexity is
         strictly less than the field's; the observer is INSIDE the
         field, cannot stand outside it to lay claim and reality
         side by side. So there is no position from which
@@ -21678,7 +21678,7 @@ nodes:
         Remaining slack: which SPECIFIC process-formulation is
         chosen when multiple coherent ones exist for one
         object-form description ("consciousness is subjective" →
-        "self-referential process with K(O)<K(F)" OR
+        "self-referential process with Z_hidden > 0 (completeness has no reading)" OR
         "BPI inside-coordinate of its own state-tracking" —
         both forced as process, distinct as process-readings).
         Slack narrowed to "which exact reading", not to "what
@@ -21960,7 +21960,7 @@ nodes:
           has no operational criterion.
 
       Tier 2 — Observer-structure:
-        N112: K(O) < K(F) holds wherever there's embedded reasoning.
+        N112: Z_hidden > 0 (completeness has no reading) holds wherever there's embedded reasoning.
         N_TopologyProcessIdentity: process-not-object applies
           everywhere structural reading is sought.
         N_ForcedId: forced identification grounds any structural
@@ -22325,7 +22325,7 @@ nodes:
         separation exists at any level.
 
       Connection to BPI containment (N112):
-        K(O) < K(F) places observer inside structure. With
+        Z_hidden > 0 (completeness has no reading) places observer inside structure. With
         N_NoSeparatePieces total, "inside" is itself BPI parsing
         — there is no in/out at the A_0 level. The lemma
         operationalises the no-separation at the BPI's
@@ -22797,7 +22797,7 @@ nodes:
       Boltzmann's H-theorem proves Shannon = thermodynamics across the
       Z_struct-Z_therm edge. FEP reaches into the interior because
       observer-bearing substrates activate Z_hidden via observer
-      containment K(O) < K(F).
+      containment Z_hidden > 0 (completeness has no reading).
 
       Why FEP appears more complex: it is not a more complex theory —
       it is the same A_0 with more Z-coordinates active. The "complexity"
@@ -22923,7 +22923,7 @@ nodes:
       DEMONSTRATED through forced chain N112 (DEMONSTRATED, Observer
       Containment) + I_Bound (DEMONSTRATED, finite K(O) budget) ⇒
       binarisation as argmin Z. No identification step remains. A=3 from
-      three independent confirmations: (1) Observer Containment K(O)<K(F)
+      three independent confirmations: (1) Registration Lemma Z_hidden > 0 (completeness has no reading)
       requires compression; (2) I_Bound forces finite budget on
       compression representation; (3) minimum non-trivial partition is
       mathematically two — any 1-partition is trivial, any n-partition
@@ -22991,7 +22991,7 @@ nodes:
       of unrealised branches; (3) clinical phenomenology of neurosis
       as inner conflict (impedance mismatch); (4) meditative-tradition
       practitioner reports of "dissolution of self" matching
-      Reduction-4 + N112 Observer Containment (suspended BPI separation).
+      Reduction-4 + N112 Registration Lemma (suspended BPI separation).
       Status mixed for the full chapter: STRONG for general cognitive
       states (full mapping requires domain-specific Z-component
       identification); CONDITIONAL for specific qualia mappings
@@ -23262,7 +23262,7 @@ nodes:
     title: "ER=EPR via Van Raamsdonk Entanglement-Geometry Identification"
 
   - id: N061
-    title: "Born Rule from Observer Containment + Z-Gradient Geometry"
+    title: "Born Rule from Registration Lemma + Z-Gradient Geometry"
 
   - id: N070
     title: "Quantum Measurement Problem Dissolved as Observer/Observed Reification"
@@ -23361,7 +23361,7 @@ nodes:
     z_struct: 0.1
     z_therm: 0.1
     z_hidden: 0.8
-    # Observer Containment Lemma — pure Z_hidden definition
+    # Registration Lemma — pure Z_hidden definition
 
   - id: N_DopaminePredictionError
     z_struct: 0.2
@@ -23473,7 +23473,7 @@ nodes:
           work/reality, X/Y, theory-A/theory-B as separate).
       (4) N112 + N_BPIEngagement: Trap 1 (R2) and inferential
           context grounding — traps arise in BPI observer
-          operation with K(O)<K(F).
+          operation with Z_hidden > 0 (completeness has no reading).
       (5) N_InversiveTheory + N_ForcedId + N_Logic: Traps 5, 7
           require alternatives-removal test and definitional-
           identity criterion; logic grounds these operations.
@@ -23583,7 +23583,7 @@ nodes:
     z_struct: 0.6
     z_therm: 0.1
     z_hidden: 0.3
-    # Gödel as K(O)<K(F) corollary — structural with observer-bound hidden
+    # Gödel as Z_hidden > 0 (completeness has no reading) corollary — structural with observer-bound hidden
 
   - id: N_ForcedId
     z_struct: 0.7
@@ -23828,7 +23828,7 @@ nodes:
     z_struct: 0.4
     z_therm: 0.1
     z_hidden: 0.5
-    # Observer Containment Lemma K(O)<K(F) — Z_hidden defining
+    # Registration Lemma Z_hidden > 0 (completeness has no reading) — Z_hidden defining
 
   - id: N129
     z_struct: 0.8
@@ -23868,7 +23868,7 @@ nodes:
           DEMONSTRATED).
       All four are the same flow equation in distinct substrates —
       Class A identification (same operator, different notation).
-      I_Bound forces K(O) < K(F) → trajectory observable but
+      I_Bound forces Z_hidden > 0 (completeness has no reading) → trajectory observable but
       landscape not → inverse problem structurally necessary.
     z_struct: 0.4
     z_therm: 0.5
@@ -24359,7 +24359,7 @@ nodes:
       DEMONSTRATED via:
       (1) Categorical argument: A_0 is structure of any description, not description of something. Cannot be wrong (only absent) because it IS what mapping consists of.
       (2) Self-application: every description of A_0 is itself an instance of A_0 working — not refutation but instantiation. Self-application audit passes per N_MapTerritoryObserverIdentity.
-      (3) Topological: analysis of A_0 uses transitions; transitions are A_0-consistent (valid) or not (invalid, self-refuting). Critic cannot stand outside per N112 (Observer Containment) + N_NoSeparatePieces.
+      (3) Topological: analysis of A_0 uses transitions; transitions are A_0-consistent (valid) or not (invalid, self-refuting). Critic cannot stand outside per N112 (Registration Lemma) + N_NoSeparatePieces.
       (4) Collapse argument: any alternative principle P either reparametrises argmin Z (same structure, different notation — A_0 still) or selects non-minimal transitions (no stable paths, not a topology). No third option.
 
   - id: N_Logic
@@ -24376,7 +24376,7 @@ nodes:
       (1) Mathematics = A_0 in formal substrate with Z_therm=0, Z_hidden=0 (no thermal cost, full axiom access at object level).
       (2) Theorem = minimal-Z_struct path between axioms and conclusion; proof = trajectory of least resistance in symbol space.
       (3) Existence = stability under A_0; mathematical objects exist iff stable fixed points of A_0 application to formal systems.
-      (4) Gödel incompleteness as Z_hidden>0 in self-observing formal systems: K(O)<K(F) for any system observing itself. Incompleteness is consequence of A_0 substrate-uniformity (per N_InversiveTheory + N112), not refutation of A_0=math identification.
+      (4) Gödel incompleteness as Z_hidden>0 in self-observing formal systems: Z_hidden > 0 (completeness has no reading) for any system observing itself. Incompleteness is consequence of A_0 substrate-uniformity (per N_InversiveTheory + N112), not refutation of A_0=math identification.
 
   - id: N_GrammarTrap
     why_status: |
@@ -24392,7 +24392,7 @@ nodes:
       (1) Category theory grounding: HoTT (identity = path) + Lawvere (objects = morphism invariants) + topos theory establish topology and process as one structure in two coordinate descriptions.
       (2) Self-application: applying R1 audit to "topology vs process" distinction reveals it as R1 trap (treating two coordinate readings as separate objects).
       (3) Empirical pattern: when claims treat structure and dynamics as two things with mechanism between, they reproduce R1 traps observable across physics (D_M/D_F, η/holonomy, etc.) — Trap 6 (Transfer/Cancellation) catches these directly.
-      (4) Inversive: alternative "topology and process as separate" requires position outside one observing the other; impossible per N112 (Observer Containment).
+      (4) Inversive: alternative "topology and process as separate" requires position outside one observing the other; impossible per N112 (Registration Lemma).
 
   - id: N_FEP
     why_status: |
@@ -24463,10 +24463,10 @@ nodes:
   - id: N014
     why_status: |
       DEMONSTRATED via:
-      (1) Probability formalisation: probability is mathematical formalism of Z_hidden (observer's bounded resolution per K(O)<K(F)).
+      (1) Probability formalisation: probability is mathematical formalism of Z_hidden (observer's bounded resolution per Z_hidden > 0 (completeness has no reading)).
       (2) Inversive: alternative "ontological randomness as fundamental" requires K(O)≥K(F) for observer surveying randomness — impossible per N112.
       (3) KS theorem (N063/N064) + Bell tests empirically falsify hidden-variable alternatives that would require external position.
-      (4) Pattern-source: Z_hidden = K(F) - K_obs(x) > 0 always per Observer Containment.
+      (4) Pattern-source: Z_hidden = K(F) - K_obs(x) > 0 always per Registration Lemma.
 
   - id: N026
     why_status: |
@@ -24481,15 +24481,15 @@ nodes:
       DEMONSTRATED via:
       (1) Reframing: "measurement problem" presupposes observer/observed as two ontological entities with interface — this is R3 violation per N112.
       (2) KS theorem (N063/N064): no context-independent value assignment empirically establishes that observer-observed distinction is operational, not ontological.
-      (3) Inversive: alternative "real collapse of substantive thing" requires observer external to system; impossible per K(O)<K(F).
+      (3) Inversive: alternative "real collapse of substantive thing" requires observer external to system; impossible per Z_hidden > 0 (completeness has no reading).
       (4) Per N_TopologyProcessIdentity: observer and observed are coordinate readings of one process; "measurement" is the transition, not collapse-of-thing.
 
   - id: N187
     why_status: |
       DEMONSTRATED via:
-      (1) Hard Problem framing presupposes BPI can stand outside itself to inspect own states — this is exactly K(O)<K(F) violation per N112.
+      (1) Hard Problem framing presupposes BPI can stand outside itself to inspect own states — this is exactly Z_hidden > 0 (completeness has no reading) violation per N112.
       (2) Per N_NoSeparatePieces TOTAL: mind-body duality not substrate-relative; no separation possible.
-      (3) Inversive: alternative "BPI can self-inspect fully" → K(O)=K(F) for self-observing; Observer Containment Lemma rules out.
+      (3) Inversive: alternative "BPI can self-inspect fully" → K(O)=K(F) for self-observing; Registration Lemma rules out.
       (4) Self-application: question "why is there subjective experience?" is structurally malformed (presupposes external position to compare); not solved but dissolved as pseudo-problem.
 
   - id: N188
@@ -24523,7 +24523,7 @@ nodes:
       (2) N365 (Taylor relaxation = argmin Z_struct in fluid-mechanical substrate, DEMONSTRATED).
       (3) N021 (Evolution = gradient descent in Z-space at population scale, DEMONSTRATED).
       (4) N020 (Path hysteresis = Z-reduction along trajectory, DEMONSTRATED).
-      All four are the same flow equation in distinct substrates — Class A identification (same operator, different notation). I_Bound forces K(O) < K(F) → trajectory observable but landscape not → inverse problem structurally necessary, not methodological choice.
+      All four are the same flow equation in distinct substrates — Class A identification (same operator, different notation). I_Bound forces Z_hidden > 0 (completeness has no reading) → trajectory observable but landscape not → inverse problem structurally necessary, not methodological choice.
 
   - id: N377
     why_status: |
@@ -24531,7 +24531,7 @@ nodes:
       (1) Ω is A_0 from DEF + N_InversiveTheory (stability = A_0 by definition).
       (2) Different Z have different argmin = basic calculus for non-equivalent functionals.
       (3) Geometric relations on Ω are structural per N_InversiveTheory applied to stable relations themselves.
-      (4) Relations carry information about horizons forced by K(O)<K(F) structure of BPI and Z_hidden definition.
+      (4) Relations carry information about horizons forced by Z_hidden > 0 (completeness has no reading) structure of BPI and Z_hidden definition.
       (5) Object-framing of "feature absorbed by feature" dissolves per N_GrammarTrap.
       Inversive: alternative "identical horizons SAE/probe" would collapse sub-processes into one (per N_NoSeparatePieces), not two — alternative falsifies own premise.
 
@@ -24588,7 +24588,7 @@ nodes:
   - id: N145
     why_status: |
       DEMONSTRATED via:
-      (1) Three forcing elements: I_Sym (vertex-transitivity, no preferred state), Observer Containment Lemma (Z_hidden > 0 per N112), BPI maximum-entropy compression — together force ergodic spread parameter r_Koide = √2.
+      (1) Three forcing elements: I_Sym (vertex-transitivity, no preferred state), Registration Lemma (Z_hidden > 0 per N112), BPI maximum-entropy compression — together force ergodic spread parameter r_Koide = √2.
       (2) Direct calculation: K = 1/3 + r²/6 = 1/3 + 2/6 = 2/3 from r=√2.
       (3) Empirical match: K=2/3 holds for charged lepton masses to 6 significant figures.
       (4) Inversive: alternative r values produce non-Koide ratios; r=√2 forced by argmin Z over ergodic spread under three constraints.
@@ -25041,7 +25041,7 @@ nodes:
         (attention). Models hold attention (correlation), not
         structure (closure); a structural layer is needed.
 
-        Deep condition (per N112, Observer Containment): L1 is not
+        Deep condition (per N112, Registration Lemma): L1 is not
         purely engineering — extracting the CORRECT structure
         requires the ontology built into the layer to be correct
         (forced couplings, not R-trapped). A wrongly-extracted S

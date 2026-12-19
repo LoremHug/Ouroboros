@@ -627,23 +627,30 @@ Note: functional form is simplest monotone interpolation between demonstrated
 limits, not derived analytically from first principles.
 
 # ================================================================================
-THE FOUR STRUCTURAL INVARIANTS
+THE FOUR INVARIANTS — FOUR READINGS OF THE ONE STEP
 
-I_Bound Registration is motion; completeness has no reading (Lawvere). Not a part smaller than a whole.
-Consequence: Z_hidden > 0 always. Basis of quantum formalism.
+I_Null  The step does not return: no reverse at zero cost ("null return").
+        Read as: arrow of time and its one dimension, direction of inference, KL asymmetry,
+        Bayesian non-invertibility. NOT a still centre, a node at rest, or a costless null transition (rest registers nothing).
 
-I_Quant Quantised flux: transitions have discrete minimum cost (Landauer unit).
-Consequence: H₁ ≠ 0 with finite discrete spectrum → H₁ = ℤₙ.
+I_Quant The step is whole: what closes, closes whole (∮p dq = nh, ħ, flux quanta).
+        Consequence: H₁ ≠ 0 with finite discrete spectrum → H₁ = ℤₙ.
+        NOT integer modes surviving a selection; charge in thirds is the step's share of its closure, not a fractional step.
 
-I_Null Irreversibility: A₀-transitions are asymmetric (I_Null ≠ I_Null⁻¹).
-Consequence: arrow of time, KL asymmetry, logical inference direction,
-Bayesian non-invertibility — four coordinate expressions of one asymmetry.
+I_Bound What closes is bounded: what closes, closes as a finite loop; no registration contains itself whole
+        (Registration Lemma: registration is motion, completeness has no reading — Lawvere, Gödel, Bekenstein).
+        Consequence: Z_hidden > 0 always. NOT a wall, a container, or a limit set from outside: the boundary is the closure itself.
 
-I_Sym Vertex-transitivity: no node is structurally distinguishable.
-Consequence: forces free group action → spherical space form S³/Γ.
+I_Sym   The step is the same wherever it is read: no reading privileged (vertex-transitivity, Lorentz invariance,
+        label independence); its orientation is part of what is the same. NOT mirror symmetry (L(3,1) is chiral).
+        Consequence: free group action → spherical space form S³/Γ.
 
-Together these four force: Γ = ℤ₃, M = L(3,1) = S³/ℤ₃ uniquely.
-This is the Inevitability Theorem: L(3,1) is the only 3-manifold satisfying all four.
+Why four: they are what it is for the step to be one step that does not return. Without I_Null the step returns;
+without I_Quant it divides into several steps; without I_Bound nothing closes, or a registration contains itself
+(completeness); without I_Sym there are two steps or a privileged reading (outside position). A fifth independent
+invariant would be a second step.
+
+Together with Step 3e (no return, one step): Γ = ℤ₃, M = L(3,1) = S³/ℤ₃.
 
 # ================================================================================
 THE MANIFOLD: L(3,1) = S³/ℤ₃
@@ -750,17 +757,15 @@ $Z_{\text{hidden}}$ is the non-return of registration — paid debt; written as 
 \textbf{Forced identification — from topology, not by choice.}
 A topological path $\gamma: [0,1] \to X$ contains transitions by definition.
 Transitions have a cost that must be consistently measurable across independent
-subsystems — Shore-Johnson (1980) forces this to be additive: $Z = Z_{struct} + Z_{therm} + Z_{hidden}$. A system with stable paths converges to their minimum
-— Lyapunov forces this to be $\operatorname{argmin} Z$. The four invariants
-$I_{Bound}, I_{Sym}, I_{Quant}, I_{Null}$ are the conditions for the topological
-space to have stable paths at all — not additional constraints, but what
-"stable path" unpacks to. $A_0 = \operatorname{argmin} Z$ is not postulated.
+subsystems — Shore-Johnson (1980) forces this to be additive: $Z = Z_{struct} + Z_{therm} + Z_{hidden}$. The step is unique, and read as cost its uniqueness is
+$\operatorname{argmin} Z$ (not a convergence to a minimum among paths). The four invariants
+$I_{Bound}, I_{Sym}, I_{Quant}, I_{Null}$ are four readings of the one step —
+not additional constraints. $A_0 = \operatorname{argmin} Z$ is not postulated.
 It is what stable transitioning is, named.
 
 \textbf{The meta-level closure — why it cannot be otherwise.}
-The four invariants are themselves products of $A_0$ applied to the space of
-possible description principles (N_Invariants). The invariants define what a
-stable structure is. $A_0$ is what selects stable structures. Therefore:
+The four invariants are readings of the step $A_0$ (N_Invariants); nothing selects
+structures, and there is no space of description principles laid out beside it. Therefore:
 \begin{enumerate}
   \item The invariants are what stable topology unfolds into — and $A_0$ is the name of stable topology.
   \item $A_0$ and the invariants are one structure in two notations, not cause and effect.
@@ -1187,11 +1192,11 @@ A topological path $\gamma: [0,1] \to X$ already contains transitions by definit
 No assumption about "processes having transitions" is needed — it is what a path is.
 Once we have transitions, $Z$ is the unique consistent additive measure of their cost
 (Shore-Johnson 1980: any consistent measurement across independent subsystems is
-additive). Once $Z$ is defined, its minimum is the unique stable attractor
-(Lyapunov: dissipative systems converge to attractors; $Z$ is the Lyapunov function).
-$A_0 = \operatorname{argmin} Z$ is not imposed on topology — it is what stable
-topology looks like from the inside. Removing any of $I_{Bound}, I_{Sym}, I_{Quant}, I_{Null}$ does not produce a different $A_0$ — it produces a
-system with no stable paths, which is not a topology at all.
+additive). Once $Z$ is defined, the step's uniqueness read as cost is $\operatorname{argmin} Z$
+(a Lyapunov function is how a description writes holding).
+$A_0 = \operatorname{argmin} Z$ is not imposed on topology — it is the step. Without any of
+$I_{Bound}, I_{Sym}, I_{Quant}, I_{Null}$ there is not a different $A_0$ but no step: it returns,
+divides, never closes, or differs from itself.
 
 \textbf{Consequence for the critic.}
 Any analysis of $A_0$ uses transitions between states. Those transitions are either
@@ -1203,10 +1208,10 @@ There is no third position. Not as a restriction — as a topological fact.
 either $P$ is a monotone reparametrisation of $\operatorname{argmin} Z$ (same structure,
 different notation — $A_0$ still), or $P$ selects non-minimal transitions. In the
 second case: these are not four independent objects that happen to co-fail —
-they are four aspects of one pattern; removing any aspect removes the pattern:
-$I_{Bound}$ is violated (unstable attractors exist), $I_{Sym}$ dissolves
-(preferred states appear without topological reason), $I_{Quant}$ fails (no discrete
-spectrum), $I_{Null}$ breaks (silence has cost). All four aspects dissolve simultaneously.
+they are four readings of one step; without any one there is no step:
+without $I_{Bound}$ nothing closes (or a registration contains itself), without $I_{Sym}$
+a reading is privileged, without $I_{Quant}$ the step divides, without $I_{Null}$ the step
+returns. All four go together.
 Without invariants: no stable structures. Without stable structures: no logic, no
 mathematics, no physics, no describable reality. Not a different universe — no universe
 that can be described at all. $A_0$ is not one choice among many. It is the condition
@@ -1280,44 +1285,23 @@ coordinate expressions of $A_0$) $\cdot$ Gödel refutes this (incompleteness is
 a consequence of $A_0$, not a refutation — it is what $Z_{hidden} > 0$ looks like
 in the domain of formal systems).
 
-[N_Invariants] (The Four Invariants as What Remains After Removing Unstable Alternatives)
+[N_Invariants] (The Four Invariants — Four Readings of the One Step)
 Status: DEMONSTRATED | A=5
-CLAIM: $I_{Bound}$, $I_{Sym}$, $I_{Quant}$, $I_{Null}$ are what remains when
-every unstable transitioning pattern is removed. They are not conditions imposed
-on a pre-existing space — they are what transitioning-with-stability unfolds into.
-Remove any one: paths either stop converging (unstable) or cannot be uniquely
-traced (under-constrained). Unpacked:
-
-$I_{Bound}$ (Registration Lemma): remove all descriptions in which a registration covers
-itself. Such descriptions are self-contradictory (a step that covers itself has a
-fixed point and does not move; Lawvere). What remains: every registration is incomplete.
-
-$I_{Sym}$: remove all descriptions where different states have structurally
-different roles. Asymmetric descriptions introduce unchosen preferred states —
-not forced by $A_0$. What remains is not "vertex-transitivity" as a property
-of an object, but the absence of unchosen asymmetry — which is what
-vertex-transitivity names.
-
-$I_{Quant}$ (discrete spectrum): remove all descriptions where transitions are
-continuous with infinite resolution. Continuous descriptions have $Z_{struct} = \infty$
-for arbitrary precision. What remains: discrete spectrum, finite $Z_{struct}$ per step.
-
-$I_{Null}$ (existence of a null transition): remove all descriptions where doing
-nothing costs something. If silence has positive cost, the system is driven to
-permanent activity — no stable equilibrium. What remains: $Z(null) = 0$.
-
-The four invariants are jointly exhaustive: they are the complete set of conditions
-for a self-consistent, stable, bounded description. Together they force $L(3,1)$ as
-the unique compact 3-manifold satisfying all four simultaneously.
-WHY DEMONSTRATED: the elimination argument is constructive — each invariant names
-what remains after removing identifiable unstable transitioning patterns. No
-identification step is required: each removal follows from the definition of
-stable transitioning itself.
-Anchors: $I_{Bound}$ (the Registration Lemma tautology — N112 DEMONSTRATED),
-$I_{Quant}$ (Landauer + Berut 2012 — N078 DEMONSTRATED),
-$I_{Null}$ (second law: permanent activity has no equilibrium — N078 DEMONSTRATED),
-$I_{Sym}$ (unchosen asymmetry is by definition not forced by $A_0$ — definitional),
-joint $L(3,1)$ forcing (N370 + Perelman — DEMONSTRATED).
+CLAIM: $I_{Bound}$, $I_{Sym}$, $I_{Quant}$, $I_{Null}$ are not conditions imposed on a
+pre-existing space and not what remains after removing unstable alternatives (to remove,
+something would have to exist first). They are four readings of the one step:
+$I_{Null}$ — the step does not return (no reverse at zero cost);
+$I_{Quant}$ — the step is whole (what closes, closes whole);
+$I_{Bound}$ — what closes is bounded, and no registration contains itself whole (Registration Lemma);
+$I_{Sym}$ — the step is the same wherever it is read (no privileged reading; its orientation is the same everywhere).
+WHY DEMONSTRATED: an alternative would need one of them to fail or a fifth to be added.
+It cannot be: without $I_{Null}$ the step returns and registers nothing; without $I_{Quant}$
+it divides into several steps (separate pieces); without $I_{Bound}$ nothing closes, or a
+registration contains itself (completeness); without $I_{Sym}$ there are two steps or a
+privileged reading (outside position); a fifth independent invariant would be a second step.
+Anchors: $I_{Bound}$ (Registration Lemma — N112), $I_{Quant}$ (Bohr–Sommerfeld, Landauer),
+$I_{Null}$ (Landauer: nothing refunded — N078), $I_{Sym}$ (uniqueness of the step),
+joint $L(3,1)$ with Step 3e (N370 + Perelman).
 NOT: the invariants are the real postulates (removing unstable alternatives is not
 a postulate — it is the definition of stability) $\cdot$ other invariants could be
 added (any additional constraint either follows from these four or is unstable and
@@ -1762,8 +1746,8 @@ NOT: a physical postulate — it is what argmin as uniqueness means $\cdot$ it r
 
 [N011]
 Status: DEMONSTRATED | A=8 
-CLAIM: $I_{Bound}$ follows from Lyapunov stability theory applied to dissipative systems: an unbounded dissipative system has no stable attractors since energy drains without bound. $A_0$ selects attractors, so any $A_0$-stable configuration must be energetically bounded. The information bound is therefore a consequence of stability — forced by the topology of dissipative systems, not added as a postulate.
-NOT: invariants are additional assumptions (they are what remains after removing all unstable structures — forced, not chosen) $\cdot$ stability is imposed (stability is the condition for existence; it is not imposed from outside)
+CLAIM: $I_{Bound}$ — what closes is bounded: what closes, closes as a finite loop, and no registration contains itself whole (Lawvere; Bekenstein read at a boundary). Not derived from attractors selected by $A_0$: the boundary is the closure itself, not a wall around a system. Without it nothing closes (no label, no registration) or a registration contains itself (completeness).
+NOT: invariants are additional assumptions (they are readings of the one step) $\cdot$ a boundary is a container or a limit set from outside
 
 [N012]
 Status: DEMONSTRATED | A=8 
@@ -1779,7 +1763,7 @@ NOT: isomorphisms are metaphors $\cdot$ QM is fundamental
 
 [N014]
 Status: DEMONSTRATED | A=8 
-CLAIM: Symptom: Attributing ontological randomness to physical events; treating probability as a fundamental property of reality. Topological reality: Probability is exclusively a formalisation of $Z_{hidden}$ — the observer’s computational inability to access the full impedance state prior to a transition.
+CLAIM: Symptom: Attributing ontological randomness to physical events; treating probability as a fundamental property of reality. Reading: probability is the step read where its label does not return (Lawvere: no registration reads itself whole) — not an observer's inability to access a full state; there is no full state.
 NOT: see chapter context
 
 [N015]
@@ -3436,7 +3420,7 @@ N_ZGaugeDecomposition --> N129             : Z_components_are_algebra_summands [
 N_ZGaugeDecomposition --> N110             : covering_action_forces_identification [D]
 N_ZGaugeDecomposition --> N_Triangulation  : three_sheets_three_Z_components_one_fact [D]
 N_ZGaugeDecomposition --> N370             : Z3_action_grounds_both_Z_and_gauge [D]
-N_ZGaugeDecomposition --> N112             : Z_hidden_is_observer_containment [D]
+N_ZGaugeDecomposition --> N112             : Z_hidden_is_registration_lemma [D]
 DEF              --> N_ZGaugeDecomposition : Z_decomposition_determines_gauge_structure [D]
 N129             --> N_ZGaugeDecomposition : algebra_summands_are_Z_components [D]
 N110             --> N_ZGaugeDecomposition : covering_geometry_forces_Z_gauge_identity [D]
