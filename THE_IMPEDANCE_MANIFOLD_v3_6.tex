@@ -1292,6 +1292,62 @@ could become static; there is no external push either. % ═══════�
 \chapter{Formal Definition}
 \label{ch:formal-definition}
 
+\begin{tcolorbox}[breakable, colback=bgNote, colframe=colorStrong!50, boxrule=0.5pt, arc=4pt, left=8pt, right=8pt, top=6pt, bottom=6pt]
+\textbf{Reading this part from the classical frame.}
+The classical frame describes change with a state space, a time parameter, a law that moves
+states, noise, and a principle that picks the realised path (least action, minimum free
+energy). This part uses the same formulas. What changes is what the symbols are taken to be:
+not things the change happens in, but coordinates in which the one step is written. No formula
+is altered and no prediction changes.
+
+\smallskip
+\begin{center}\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{L{3.0cm} L{4.6cm} L{5.0cm}}
+\toprule
+\textbf{Classical frame} & \textbf{Read here as} & \textbf{Why not the classical reading} \\
+\midrule
+State space, states $S_t$ & coordinates of what is registered & a container needs a position outside it \\
+Time $t$ & the step not returning, read as an order & a clock beside the step would need something to compare it from \\
+Law, dynamics $\tau$ & the step itself, written down & a law laid on states splits form from content \\
+Noise $\xi$ & what the description does not resolve & an input from outside needs an outside source \\
+Least action, $\arg\min$ & the uniqueness of the step, read as cost & choosing among candidates needs a chooser \\
+Probability & the step read where its label does not return & a fraction of all paths needs a total --- completeness \\
+Equilibrium, attractor & holding: a pattern whose registration of itself is the step & rest registers nothing \\
+Uncertainty $\Delta x\,\Delta p$ & the order of registration matters by one whole step & a hidden exact value would be completeness \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\smallskip
+\textbf{Words used in this part.}
+\begin{itemize}[noitemsep, topsep=2pt, leftmargin=1.2em]
+\item \emph{Step} --- the transition that does not return; it is unique.
+\item \emph{Registration} --- a step as it records; a registration and what it registers are one.
+\item \emph{Reading} --- the step as it registers in a given description (as cost, as label, as
+  direction); not a view on it from outside.
+\item \emph{Closes, label} --- the part of the step that comes back to itself (charge in thirds,
+  $\mathrm{CS} = 1/3$). \emph{Direction} --- the part that does not ($\eta = -2/9$).
+\item \emph{Holding} --- a pattern whose registration of itself is the step (an organism, a
+  stable structure).
+\item \emph{Cost $Z$} --- what a step pays, in bits or in joules ($k_BT\ln 2$ per bit,
+  Landauer); called ``impedance'' for historical reasons, not electrical impedance.
+  $Z_{\text{struct}}$ is what closes, read as description length; $Z_{\text{therm}} =
+  Z_{\text{hidden}}$ is what does not return --- what was paid.
+\item \emph{$I_{\text{Bound}}, I_{\text{Quant}}, I_{\text{Null}}, I_{\text{Sym}}$} --- four
+  readings of the step: what closes is bounded, the step is whole, the step does not return,
+  the step is the same wherever it is read (Part~IV).
+\item \emph{$r_0$} --- the scale at which the quantum and the classical readings meet.
+\end{itemize}
+\smallskip
+\textbf{One example: the path of light.}
+Classically (Fermat), light ``tries'' paths and ``chooses'' the fastest. Quantum physics already
+says otherwise: every path contributes an amplitude, and the classical path is where the phases
+close (stationary phase); the rest cancel. Read here: there is one step. The other paths are not
+candidates that lost; they are the description's alternatives, and the classical path is where
+the labels close. Everything in this part is this example, written in other formalisms.
+\end{tcolorbox}
+
 \begin{tcolorbox}[breakable, colback=bgEpistemic, colframe=colorStrong!40, boxrule=0.5pt, arc=3pt, left=8pt, right=8pt, top=6pt, bottom=6pt]
 \textbf{What this chapter is.} $A_0$ is the step --- the transition that does not return
 and cannot be otherwise. It is not an operator acting on states. Below it is written in the
@@ -1317,8 +1373,9 @@ Read as the step:
   ($\mathrm{IsArgminZ} = \mathrm{IsStep} = \mathrm{IsUniqueSolution}$): the one that cannot
   be otherwise, not the least among candidates. It is not a ``choice'', and not a relaxation
   of something placed on a landscape.
-\item \emph{No noise term.} Earlier versions wrote $S_{t+1} = \tau(S_t, a_t, \xi_t)$ with a
-  stochastic disturbance $\xi_t$. Nothing is added from outside (Reduction~3): where a
+\item \emph{No noise term.} One could write $S_{t+1} = \tau(S_t, a_t, \xi_t)$ with a
+  stochastic disturbance $\xi_t$; that would import an input from outside, and nothing is added
+  from outside (Reduction~3). Where a
   description does not resolve the step, it writes the unresolved part as noise. That is the
   Lawvere reading of the step (no registration reads itself whole), not an input.
 \end{itemize}
@@ -1338,7 +1395,8 @@ This is not a gate that removes candidates before an optimisation runs, and ther
 infinite cost but a reading with nothing to register, and there are no thresholds
 ($H_{\text{crit}}$, $T_{\text{crit}}$) to set: the conditions are the step.
 When the description finds $\mathcal{A}'(S_t) = \varnothing$, the thread of description
-closes in that coordinate (Silence / EOS). This is not a state of reality with no successor
+closes in that coordinate (the description stops; in a language model this is the
+end-of-sequence token). This is not a state of reality with no successor
 --- that would be a step without motion, completeness, which has no reading --- and the
 closing is itself a step: it registers and pays.
 
@@ -1376,27 +1434,11 @@ Evolutionary biology & Fitness landscape & Holding; fitness is its retrospective
 \end{tabularx}
 \caption{Structural correspondences between $A_0$ and established scientific concepts.}
 \end{table} \section{Z as Unified Information Measure --- The Wheeler Identity} \begin{notebox}
-\textbf{Structural claim.} This section asserts that impedance $Z$ and information
-(in the Shannon and Kolmogorov senses) are the \textit{same physical quantity} expressed
-in different notation systems. This is not an analogy. Earlier formulations described this as a \textbf{coordinate tautology} within the
-framework's axiomatics. The claim is stronger: $Z \equiv K(x)$ is an
-\textbf{external theorem} derivable from results already established in mathematics
-and physics, without requiring the $A_0$ axiomatics as a premise. \textbf{Levin--Zurek theorem (external derivation).}
-Levin's Coding Theorem (1974) establishes that the universal prior $\mathbf{m}(x)$
-(the semi-measure generated by all programs on a universal Turing machine) satisfies
-\[ -\log_2 \mathbf{m}(x) \;=\; K(x) + O(1),
-\]
-where $K(x)$ is Kolmogorov complexity. At thermodynamic equilibrium, the Gibbs
-distribution is exactly $p(x) \propto e^{-\beta E(x)}$; the negative log-probability
-is $\beta E(x)$. Levin's result identifies the minimum-description-length distribution
-\emph{with} the thermodynamic equilibrium distribution --- they are the same object. Zurek (1989) made this identification explicit in physical terms: the algorithmic
-randomness of a microstate (its Kolmogorov complexity) and its physical entropy
-(Boltzmann $k_B \ln W$) are the same quantity. The entropy of a macrostate is the
-average Kolmogorov complexity of its microstates. Together: $Z_{\text{struct}} = K(x)$ is not a definitional choice within $A_0$. It
-is the content of Levin (1974) and Zurek (1989), which show that the minimum
-transition cost and the minimum description length are the same mathematical object.
-The framework \textit{re-discovers} this identity from structural first principles;
-external mathematics confirms it independently.
+\textbf{Structural claim.} Cost $Z$ and information (in the Shannon and Kolmogorov senses)
+are one reading: what it costs to distinguish. This is not an analogy. The section is named
+after Wheeler's ``It from Bit''; the identity is this document's reading, and it agrees with
+results established outside it --- Levin (1974), Zurek (1989), Landauer (1961) --- set out in
+the subsections below.
 \end{notebox} \medskip
 Wheeler's principle ``\textit{It from Bit}'' (1989) states that every physical entity
 derives its existence from information-theoretic distinctions --- binary answers to
@@ -1447,15 +1489,14 @@ The chain $Z_{\text{struct}} = K(x)$ (Zurek) $= -\log_2 \mathbf{m}(x)$ (Levin) $
 -\log_2 p_{\text{eq}}(x)$ (Boltzmann) is not a framework-internal definition. It is a
 theorem connecting three independently developed mathematical objects. The Wheeler
 Identity $Z \equiv I$ is the physical expression of this theorem: impedance \emph{is}
-algorithmic information density, and this is provable from outside the $A_0$ axiomatics.
+algorithmic information density, and this follows from results established outside this document.
 
 \textbf{Why DEMONSTRATED.} The chain
 $Z_{\text{struct}} = K(x) = -\log_2 \mathbf{m}(x) = -\log_2 p_{\text{eq}}(x)$
 consists entirely of independently proven mathematical theorems (Levin
 1974; Zurek 1989; Boltzmann distribution). No identification step
 remains: the Wheeler Identity is the synthesis of three rigorously
-established results, not a Class~B match between framework-internal and
-external concepts. The Shannon entropy isomorphism $H(X) \equiv
+established results, not a match between two separately defined concepts. The Shannon entropy isomorphism $H(X) \equiv
 Z_{\text{struct}}$ at the ensemble level (Shannon 1948 + Kolmogorov--Shannon
 connection 1965) provides the fourth independent derivation route.
 
@@ -1516,7 +1557,7 @@ They assert that each one, in its respective domain, is the correct
 formalisation of the one step, read as what it costs. Each is a \textbf{reading of the
 step}, not an instrument applied from a position: \begin{itemize} 
 \item Surprisal $-\log_2 P(a \mid S_t)$ measures $Z$ in the probability reading: the registration with its label removed, not an average over hidden configurations. 
-\item Kolmogorov complexity $K(x)$ measures $Z$ as the shortest description, without distributional assumptions. It is uncomputable because complete self-description has no reading where there is motion (Lawvere; Chaitin) --- not because an oracle position exists that an observer cannot reach. The incomputability is the formal expression of $Z_{\text{hidden}} > 0$, not a defect in the identity. 
+\item Kolmogorov complexity $K(x)$ measures $Z$ as the shortest description, without distributional assumptions; why it is uncomputable is set out in the next box. 
 \item Landauer cost $k_BT\ln 2 \cdot \Delta K$ measures $Z$ from the thermodynamic record: the cost of the irreversible transitions that have already occurred, read after the fact in physical units. It is the empirical trace of $Z_{\text{therm}}$.
 \end{itemize} The unification claim is not ``these formulas are numerically equal'' but
 ``these formulas are readings of one step --- the cost of a distinction --- at different
@@ -1605,6 +1646,7 @@ step would sit. A system driven ``uphill'' by an external source is the same ste
 resolution that left the source out; read with it, nothing is uphill. What we call stable
 structures are steps that hold, not survivors of a filter.
 \end{notebox} \subsection*{The Arrow of Time as Landauer Directionality}
+\label{sec:arrow-of-time}
 \statusbadge{\badgeDemonstrated{}} The Schrödinger equation is time-symmetric: $|\psi(t)\rangle$ evolves equally
 forward and backward. Yet physical time has a definite direction. This is the
 \textit{arrow-of-time problem}, standardly handled by appeal to the Second Law or
@@ -1636,7 +1678,7 @@ dynamics.
 \begin{notebox}
 \textbf{Epistemic structure of the arrow-of-time argument.} The argument has two steps. \begin{enumerate} 
 
-\item \textbf{No identification.} Time is the transition not returning, so ``forward in time'' and the direction of non-decreasing $Z_{\text{hidden}}$ are not two things to be identified. Earlier framings treated this as an identification step (Class~B). Inversive-method principle resolves the residual: any stable structural relation between coordinate readings of one process cannot be not-$A_0$. The two ``directions'' are not separate objects requiring a bridging mechanism --- they are one dynamics in two coordinate languages, and stability of that correspondence is what makes both legitimate readings of the same underlying process. No identification step remains.
+\item \textbf{No identification.} Time is the transition not returning, so ``forward in time'' and the direction of non-decreasing $Z_{\text{hidden}}$ are not two things to be identified. The two ``directions'' are not separate objects requiring a bridging mechanism --- they are one dynamics in two coordinate languages, and stability of that correspondence is what makes both legitimate readings of the same underlying process. No identification step remains.
 
 \item \textbf{Consequence.} Since time is the non-return itself, Landauer's principle (\badgeDemonstrated{}) immediately implies the monotonicity $d Z_{\text{hidden}}/dt \geq 0$.
 The arrow of time is a consequence of the Landauer identity --- not a separate postulate.
@@ -1682,10 +1724,10 @@ closes, what does not close, and what that costs.
 \bottomrule
 \end{tabular}
 \end{center}
-Earlier versions wrote $Z = \min_a[\alpha H + \beta K + \gamma\,k_BT\ln 2\,\Delta S]$ with
-domain-specific weights $\alpha, \beta, \gamma$ and called $A_0$ the saddle point among
-candidate paths. Weights that vary by domain are free numbers, and candidate paths are a
-shelf beside the step; both are withdrawn. In natural units the readings share one unit
+One could write $Z = \min_a[\alpha H + \beta K + \gamma\,k_BT\ln 2\,\Delta S]$ with
+domain-specific weights $\alpha, \beta, \gamma$ and call $A_0$ the saddle point among
+candidate paths. That would import free numbers (weights that vary by domain) and a shelf of
+candidates beside the step. In natural units the readings share one unit
 ($k_BT$), and there is nothing to weight: they are one cost. In the physical decomposition
 $\mathcal{R} \leftrightarrow Z_{\text{struct}}$ and
 $\mathcal{U}, \mathcal{T} \leftrightarrow Z_{\text{hidden}} = Z_{\text{therm}}$.
@@ -1755,74 +1797,13 @@ agreement is not resonance between two things; it is one transition read twice. 
 A description that reads its own construction with the same readings is not circular: it is
 a step among the steps. This is not evidence that it matches a reality outside it --- there is
 no outside position from which such a match could be checked --- it is what a registration
-that cannot be otherwise looks like. \begin{notebox}[title={\badgeDem{}: Mathematics as $A_0$ language --- three structural consequences}]
-\label{sec:n301-math-language} The resolution of Wigner's puzzle above is a structural claim.
-Makes it precise by identifying three coordinate expressions of $A_0 = \operatorname{argmin} Z$: \medskip
-\textbf{(1) Logic = the step read as inference.}
-Classical logic is not an independent abstract structure.
-It is the algebra of distinguishable transitions for a registration (a step):
-\begin{itemize} 
-\item \emph{Modus ponens}: the step that cannot be otherwise from its premises. 
-\item \emph{Excluded middle}: a registration is a step; an undecided registration is not a third value, it is no registration. 
-\item \emph{Non-contradiction}: a single transition cannot simultaneously have $Z>0$ and $Z=0$.
-\end{itemize}
-Logical systems incompatible with $L(3,1)$ topology have no BPI that can realise them.
-\medskip
-\textbf{(2) Fixed-point methods.}
-The \textbf{Banach fixed-point theorem} writes the step's self-return ($A_0(A_0) = A_0$) as the
-limit of an iteration in a metric description. An algorithm that converges is a step that
-holds; one that diverges is a description in which nothing closes ($I_{\text{Bound}}$ not met).
-\medskip
-\textbf{(3) Information invariants = $Z$-coordinates.}
-Already \badgeDem{} (INV\_shannon, INV\_fisher, INV\_kl):
-$H = Z_{\text{struct}}$, Fisher $I = Z$-curvature, $D_{\mathrm{KL}} = Z$-distance.
-These are not analogies: they are readings of the same $Z$-gradient in different measurement spaces. \medskip
-\noindent\textbf{Synthesis (Wigner resolved).}
-Mathematics is effective in physics not by coincidence but by necessity:
-there is exactly one step that neither returns nor needs a choice --- $L(3,1)$ ---
-and any language adequate for describing distinguishable change must be adequate for
-describing physics. \medskip
-\noindent\textbf{Status: \badgeStr{}.}
-The three consequences above are structural identifications.
-For \badgeDem{}: requires an explicit proof that the set of distinguishable $A_0$-transitions
-is isomorphic to classical first-order logic as a formal system.
-This is a concrete proof-theoretic task, not a philosophical one. \medskip\hrule\medskip \noindent\textbf{\badgeStr{}: Kolmogorov axioms read in $A_0$ --- probability is the step with its label removed.} \medskip
-\noindent\textbf{Reading.}
-Probability is not a fraction of hidden paths counted against a total: a total of all paths
-would be completeness, which has no reading. It is the step read where its label does not
-return (Lawvere: no registration reads itself whole). The three axioms are readings of the
-step: \begin{itemize} 
-\item \textbf{K1} ($P\geq0$): cost is non-negative; nothing is refunded (Registration Lemma). 
-\item \textbf{K2} ($P(\Omega)=1$): the step is whole --- its closure is one ($\sigma^3 = 1$), not a sum over a container of outcomes. 
-\item \textbf{K3} (additivity): readings that do not share a step do not share a cost.
-\end{itemize} \noindent\textbf{Quantum reading.}
-Gleason's theorem and the Born rule $P(i)=|\langle i|\psi\rangle|^2$ are the same reading in
-Hilbert-space coordinates: the phase is the step's non-return, and $|\psi|^2$ is the step
-registered with its label removed --- not a regime in which something ``has not yet''
-separated. \medskip
-\noindent\textbf{Synthesis.}
-Frequentist, Bayesian and quantum probability are coordinate systems for one reading: the step
-where its label does not return. \medskip
-\noindent\textbf{Status: \badgeStr{}.}
-K1 and K2 are readings placed; for K3 the composition (that readings without a shared step add)
-is not written out.
-\end{notebox} \begin{notebox}[title={\badgeStr{}: DLA $= A_0$ in $r < r_0$ --- structural reading, not analogy}]
-\label{sec:n303-dla} Diffusion-limited aggregation (DLA) is the step read at $r < r_0$: \begin{center}
-\begin{tabular}{p{5.5cm} p{7cm}}
-\textbf{DLA} & \textbf{$A_0$ ($r < r_0$)} \\
-\hline
-$\nabla^2\varphi = 0$ (diffusion equation) & the step, read as harmonic cost \\
-Irreversible sticking & $I_{\text{Null}}$: the step does not return \\
-Branch screening & what has closed shapes what can close \\
-Stochasticity & the step where the description does not resolve it \\
-\end{tabular}
-\end{center} \noindent\textbf{Stochasticity.}
-DLA is not random because of a ``true randomness'' added to it: it is the step where the
-description does not resolve it --- the same reading as quantum probability. Lightning,
-vascular networks and crystal dendrites are the same reading in different substrates. \medskip
-\noindent\textbf{Status: \badgeStr{}.} The reading (Laplace / non-return / screening) is placed;
-no fractal dimension is computed here.
-\end{notebox} \begin{notebox}[title={\badgeDem{}: Uniqueness of the $A_0$ argmin}]
+that cannot be otherwise looks like. \section{Uniqueness and the Fixed Point}
+\label{sec:a0-uniqueness}
+The step is unique, and it returns itself as non-return. The boxes below say what this is in the
+formalisms that write uniqueness (optimisation, fixed-point theorems) and why it cannot be
+otherwise.
+
+\begin{notebox}[title={\badgeDem{}: Uniqueness of the $A_0$ argmin}]
 \textbf{Claim.}
 The step is unique by what it is, not by an optimisation result:
 $\mathrm{IsArgminZ} = \mathrm{IsStep} = \mathrm{IsUniqueSolution}$ holds by definition in the
@@ -1835,7 +1816,46 @@ Uniqueness is not a property of one functional chosen among others, and it is no
 eliminating degenerate candidates. \medskip
 \noindent\textbf{Could it be otherwise?} An alternative would need two steps, or a step with a choice between inequivalent continuations. It cannot be: two steps are separate pieces, and a choice needs a chooser --- an outside position or a free number. \medskip
 \noindent\textbf{Status: \badgeDem{}.}
-\end{notebox} %
+\end{notebox}
+\begin{notebox}[title={\badgeDem{}: $A_0$ written as a contraction --- Banach FPT}]
+\textbf{Claim.}
+In a metric description of configurations, the step's self-return ($A_0(A_0) = A_0$) can be
+written as the unique fixed point of a contraction $T$. The fixed point is not a state at which
+motion stops (a step with a fixed point does not move and registers nothing; Lawvere,
+Landauer); it is the step returning itself under self-application --- the non-return that
+returns as non-return. The Banach theorem is a coordinate expression of the uniqueness the
+kernel holds by definition. \medskip
+\noindent\textbf{NOT.}
+Read as an iteration $T^n(\psi_0) \to \psi^*$ from an arbitrary initial state to a ground
+state, the theorem would import two things. An initial state is a beginning in an outer time, and a ground state is
+rest; neither is in the step. Iteration is how a description reaches the fixed point it writes,
+not how the step happens. \medskip
+\noindent\textbf{Could it be otherwise?} An alternative would need a fixed point that is a state at rest, or several fixed points. It cannot be: a state at rest registers nothing (Lawvere, Landauer), and several fixed points would need a choice among them. \medskip
+\noindent\textbf{Status: \badgeDem{}.}
+\end{notebox}
+\begin{notebox}[title={\badgeDem{}: Unique $A_0$ fixed point is $\mathbb{Z}_3$-symmetric}]
+\textbf{Claim.}
+The $A_0$ fixed point is unique and necessarily $\mathbb{Z}_3$-symmetric.
+Since $\mathbb{Z}_3$ is the closure of the one step (Step~(3e)), and $I_{\rm Sym}$
+requires vertex-transitivity, any fixed point of $A_0$ on a $\mathbb{Z}_3$-structured configuration space
+must be $\mathbb{Z}_3$-invariant.
+The Banach Fixed-Point Theorem guarantees existence and uniqueness;
+the fixed point carries the symmetry of the step, $\mathbb{Z}_3$. \medskip
+\noindent\textbf{Consequence.}
+There exists exactly one fixed point, and it is $\mathbb{Z}_3$-symmetric. This is a pure mathematical
+consequence --- no physical identification required. \medskip
+\noindent\textbf{NOT.}
+The fixed point is not a physical state at rest: it is the step returning itself (reading it as
+a vacuum state is withdrawn, below). Uniqueness $+$ $\mathbb{Z}_3$ closure $+$ vertex-transitivity
+$\to$ one $\mathbb{Z}_3$-invariant fixed point. \medskip
+\noindent\textbf{Could it be otherwise?} An alternative would need a fixed point that singles out one label. It cannot be: a privileged label would be a free number (which one), and the step is the same step wherever it is read ($I_{\rm Sym}$). \medskip
+\noindent\textbf{Status: \badgeDem{}.}
+\end{notebox}
+\begin{notebox}[title={Withdrawn: $A_0$ fixed point as the Standard Model vacuum}]
+A fixed point read as a ground state where motion stops is a resting state; it registers
+nothing. The fixed point is the step returning itself under self-application; ``vacuum'' is the
+step with no closure held on it (\S\ref{sec:strong-cp}).
+\end{notebox}
 \begin{notebox}
 \textbf{The mutual entailment structure of the core.}
 \badgeDemonstrated{}
@@ -1889,55 +1909,12 @@ this is not unfalsifiable (the mutual entailment is falsified by finding any ele
 that does not yield the others --- no such case has been found across all verified nodes).
 \end{notebox}
 
-\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
-\begin{notebox}[title={\badgeDem{}: $A_0$ written as a contraction --- Banach FPT}]
-\textbf{Claim.}
-In a metric description of configurations, the step's self-return ($A_0(A_0) = A_0$) can be
-written as the unique fixed point of a contraction $T$. The fixed point is not a state at which
-motion stops (a step with a fixed point does not move and registers nothing; Lawvere,
-Landauer); it is the step returning itself under self-application --- the non-return that
-returns as non-return. The Banach theorem is a coordinate expression of the uniqueness the
-kernel holds by definition. \medskip
-\noindent\textbf{NOT.}
-Earlier text read the theorem as an iteration $T^n(\psi_0) \to \psi^*$ from an arbitrary initial
-state to a ground state. An initial state is a beginning in an outer time, and a ground state is
-rest; neither is in the step. Iteration is how a description reaches the fixed point it writes,
-not how the step happens. \medskip
-\noindent\textbf{Could it be otherwise?} An alternative would need a fixed point that is a state at rest, or several fixed points. It cannot be: a state at rest registers nothing (Lawvere, Landauer), and several fixed points would need a choice among them. \medskip
-\noindent\textbf{Status: \badgeDem{}.}
-\end{notebox} \begin{notebox}[title={\badgeDem{}: Inference arrow $= I_{\rm Null}$ in logical space}]
-\textbf{Claim.}
-Every valid inference step $A \vdash B$ is an instance of $I_{\rm Null}$ applied in logical configuration space:
-$B$ is the step that cannot be otherwise from $A$.
-Modus ponens, universal instantiation, and cut are all $I_{\rm Null}$ readings.
-This makes logic a special case of $A_0$ dynamics, not an external foundation. \medskip
-\noindent\textbf{Scope.}
-Classical, intuitionistic, and modal logics are covered.
-Paraconsistent and relevance logics modify the topology of logical space; they do not violate $I_{\rm Null}$
-but change the description in which the step is written. \medskip
-\noindent\textbf{NOT.}
-Does not collapse logic into physics --- it identifies the shared variational structure. \medskip
-\medskip
-\noindent\textbf{Could it be otherwise?} An alternative would need $B$ to follow from $A$ without being forced by it, or inference to run both ways. It cannot be: a conclusion not forced by its premises adds a free choice, and inference that ran both ways would return. \medskip
-\noindent\textbf{Status: \badgeDem{}.}
-\end{notebox} \begin{notebox}[title={\badgeDem{}: Closed structure $= \mathbb{Z}_3$ ($\mathbb{Z}_2$ excluded by $\mathrm{CS}=1/2$)}]
-\textbf{Claim.}
-The label closes as $\mathrm{CS}=1/3$ (the linking form of $L(3,1)$, $\mathrm{lk}=1/3$), which needs $3 \mid n$.
-$\mathbb{Z}_2$ gives only $\mathrm{CS}\in\{0,\tfrac{1}{2}\}$, which is excluded by the quantisation constraint $I_{\rm Quant}$.
-Therefore $\mathbb{Z}_3$ is the closure consistent with all three invariants, and the colour
-charge group $SU(3)/\mathbb{Z}_3$ is not a modelling choice but a derived consequence. \medskip
-\noindent\textbf{Chain of derivation.}
-$I_{\rm Quant} \Rightarrow$ non-trivial flux $\Rightarrow$ $\mathrm{CS}\neq 0,\tfrac{1}{2}$
-$\Rightarrow$ $3 \mid n$ $\xrightarrow{\text{Step (3e)}}$ $n=3$. \medskip
-\noindent\textbf{NOT.}
-$\mathbb{Z}_6$, $\mathbb{Z}_9$,\dots\ also carry $\mathrm{CS}=1/3$; they are not excluded as larger, but
-because in $\mathbb{Z}_6$ a step returns (it contains an element of order $2$) and $\mathbb{Z}_9$ has three
-inequivalent steps, between which something would have to choose (Step~(3e) of
-Theorem~\ref{thm:L31-inevitable}). \medskip
-\medskip
-\noindent\textbf{Could it be otherwise?} An alternative would need another closure carrying the label. It cannot be: $\mathbb{Z}_2$ gives $\mathrm{CS} \in \{0, \tfrac12\}$ and does not carry the label $1/3$; larger $n$ with $3 \mid n$ contain a step that returns or several inequivalent steps. \medskip
-\noindent\textbf{Status: \badgeDem{}.}
-\end{notebox} \begin{notebox}[title={\badgeDem{}: Time is 1D $= I_{\rm Null}$ in topological space}]
+\section{Direction}
+\label{sec:a0-direction}
+The step does not return. Read in time, logic, information and probability, this is one direction
+(the arrow of time itself is read in \S\ref{sec:arrow-of-time}).
+
+\begin{notebox}[title={\badgeDem{}: Time is 1D $= I_{\rm Null}$ in topological space}]
 \textbf{Claim.}
 Time is the transition read as paid debt --- the order in which the debt is paid ---
 not an axis along which transitions are placed. Distance is the same transition read
@@ -1963,19 +1940,8 @@ Does not treat $t$ as a container in which transitions occur --- $t$ is the tran
 \medskip
 \noindent\textbf{Could it be otherwise?} An alternative would need a closed time or a second time direction. It cannot be: a closed time would return; a second direction would be a second orientation --- a second step --- or a choice between orientations. \medskip
 \noindent\textbf{Status: \badgeDem{}.}
-\end{notebox} \begin{notebox}[title={\badgeDem{}: G\"{o}del incompleteness as the Lawvere diagonal}]
-\textbf{Claim.}
-G\"odel's First Incompleteness Theorem is the Lawvere diagonal read in arithmetic: for a
-system that encodes its own sentences, complete self-encoding has no reading. It is not a gap between
-an observer's model and a ``full formal system'' or a ``universe'' of larger complexity
---- there is no such whole. Read in physics the same statement is: completeness has no
-reading where there is registration (Registration Lemma). G\"odelian incompleteness is not a defect but what
-registration is. \medskip
-\noindent\textbf{Evidence base.} Lawvere (1969) for the diagonal; Chaitin (1975, 1987) for
-the Kolmogorov reading. \medskip
-\noindent\textbf{Could it be otherwise?} An alternative would need a system that encodes itself completely. It cannot be: by the Lawvere diagonal such a system has a fixed point that does not move --- it registers nothing; complete self-encoding is completeness, which has no reading. \medskip
-\noindent\textbf{Status: \badgeDem{}} (kernel \texttt{self\_encoding\_bounded}).
-\end{notebox} \begin{notebox}[title={\badgeDem{}: $I_{\rm Null}$ = four coordinate expressions of one asymmetry principle}]
+\end{notebox}
+\begin{notebox}[title={\badgeDem{}: $I_{\rm Null}$ = four coordinate expressions of one asymmetry principle}]
 \textbf{Claim.}
 The irreversibility constraint $I_{\rm Null}$ is one principle expressed in four distinct configuration spaces,
 each already established independently:
@@ -1995,109 +1961,119 @@ was separate. They remain four descriptions; the direction they read is one. \me
 \noindent\textbf{Could it be otherwise?} An alternative would need one of the four to run both ways at no cost (time, inference, KL divergence, conditioning). It cannot be: running both ways at no cost is a return, and nothing returns. \medskip
 \noindent\textbf{Status: \badgeDem{}.}
 Four independent DEMONSTRATED sources converge on one asymmetry structure.
-\end{notebox} \begin{notebox}[title={\badgeDem{}: $q=3$ --- Type-A lateral map, two independent derivation paths}]
-\textbf{Claim.}
-Two completely independent DEMONSTRATED derivation chains both require $q=3$ as the unique positive
-integer solution: \medskip
-\noindent\textbf{Path A:}
-APS index theorem $+$ Boldt spectral geometry on $S^3/\mathbb{Z}_q$ gives
-$\mathrm{ind}(D^+) = \eta \Rightarrow (q-1)(q-2) = 2$, unique solution $q=3$. \medskip
-\noindent\textbf{Path B:}
-Homological constraint $\mathrm{lk}(L(q,1)) = 1/q$ $+$ $I_{\rm Quant}$ exclusion of $\mathrm{CS}\in\{0,\tfrac{1}{2}\}$
-$\Rightarrow$ $3 \mid q$; with Step~(3e) of Theorem~\ref{thm:L31-inevitable} (no return, one step) $q=3$. \medskip
-\noindent\textbf{Independence.}
-Path A uses the Dirac spectrum and APS $\eta$-invariant.
-Path B uses homology groups and Chern--Simons invariants.
-No intermediate result of one is used in the other.
-By Step~2.5 of the Inquiry Protocol: this is a Type-A convergence --- a new \badgeDem{} identity
-that $q=3$ is forced from two independent directions. \medskip
-\noindent\textbf{NOT.}
-The two paths share common ancestors (the four invariants $I_{\rm Bound},I_{\rm Sym},I_{\rm Null},I_{\rm Quant}$).
-Independence is in the derivation sequences, not the ultimate premises.
-This is sufficient for Type-A status by the protocol. \medskip
+\end{notebox}
+
+\section{Logic, Mathematics and Probability}
+\label{sec:a0-logic}
+Logic, mathematics and probability are not structures standing apart from the step: they are the
+step read as inference, as structure without thermal units, and where its label does not return.
+
+\begin{notebox}[title={\badgeDem{}: Mathematics as $A_0$ language --- three structural consequences}]
+\label{sec:n301-math-language} The resolution of Wigner's puzzle above is a structural claim.
+Makes it precise by identifying three coordinate expressions of $A_0 = \operatorname{argmin} Z$: \medskip
+\textbf{(1) Logic = the step read as inference.}
+Classical logic is not an independent abstract structure.
+It is the algebra of distinguishable transitions for a registration (a step):
+\begin{itemize} 
+\item \emph{Modus ponens}: the step that cannot be otherwise from its premises. 
+\item \emph{Excluded middle}: a registration is a step; an undecided registration is not a third value, it is no registration. 
+\item \emph{Non-contradiction}: a single transition cannot simultaneously have $Z>0$ and $Z=0$.
+\end{itemize}
+Logical systems incompatible with $L(3,1)$ topology have no BPI that can realise them.
 \medskip
-\noindent\textbf{Could it be otherwise?} An alternative would need another positive integer with $(q-1)(q-2) = 2$, or another closure carrying $\mathrm{CS}=1/3$ with one step. It cannot be: the equation has one positive root, and Step~(3e) excludes every other closure (a step that returns, or a choice). \medskip
-\noindent\textbf{Status: \badgeDem{}.}
-\end{notebox} %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
-
-\begin{notebox}[title={\badgeDem{}: $p = 3$ from the step as a third of its closure --- Path~C}]
+\textbf{(2) Fixed-point methods.}
+The \textbf{Banach fixed-point theorem} writes the step's self-return ($A_0(A_0) = A_0$) as the
+limit of an iteration in a metric description. An algorithm that converges is a step that
+holds; one that diverges is a description in which nothing closes ($I_{\text{Bound}}$ not met).
+\medskip
+\textbf{(3) Information invariants = $Z$-coordinates.}
+Already \badgeDem{} (INV\_shannon, INV\_fisher, INV\_kl):
+$H = Z_{\text{struct}}$, Fisher $I = Z$-curvature, $D_{\mathrm{KL}} = Z$-distance.
+These are not analogies: they are readings of the same $Z$-gradient in different measurement spaces. \medskip
+\noindent\textbf{Synthesis (Wigner resolved).}
+Mathematics is effective in physics not by coincidence but by necessity:
+there is exactly one step that neither returns nor needs a choice --- $L(3,1)$ ---
+and any language adequate for describing distinguishable change must be adequate for
+describing physics. \medskip
+\noindent\textbf{Status: \badgeStr{}.}
+The three consequences above are structural identifications.
+For \badgeDem{}: requires an explicit proof that the set of distinguishable $A_0$-transitions
+is isomorphic to classical first-order logic as a formal system.
+This is a concrete proof-theoretic task, not a philosophical one. \medskip\hrule\medskip \noindent\textbf{\badgeStr{}: Kolmogorov axioms read in $A_0$ --- probability is the step with its label removed.} \medskip
+\noindent\textbf{Reading.}
+Probability is not a fraction of hidden paths counted against a total: a total of all paths
+would be completeness, which has no reading. It is the step read where its label does not
+return (Lawvere: no registration reads itself whole). The three axioms are readings of the
+step: \begin{itemize} 
+\item \textbf{K1} ($P\geq0$): cost is non-negative; nothing is refunded (Registration Lemma). 
+\item \textbf{K2} ($P(\Omega)=1$): the step is whole --- its closure is one ($\sigma^3 = 1$), not a sum over a container of outcomes. 
+\item \textbf{K3} (additivity): readings that do not share a step do not share a cost.
+\end{itemize} \noindent\textbf{Quantum reading.}
+Gleason's theorem and the Born rule $P(i)=|\langle i|\psi\rangle|^2$ are the same reading in
+Hilbert-space coordinates: the phase is the step's non-return, and $|\psi|^2$ is the step
+registered with its label removed --- not a regime in which something ``has not yet''
+separated. \medskip
+\noindent\textbf{Synthesis.}
+Frequentist, Bayesian and quantum probability are coordinate systems for one reading: the step
+where its label does not return. \medskip
+\noindent\textbf{Status: \badgeStr{}.}
+K1 and K2 are readings placed; for K3 the composition (that readings without a shared step add)
+is not written out.
+\end{notebox}
+\begin{notebox}[title={\badgeDem{}: Inference arrow $= I_{\rm Null}$ in logical space}]
 \textbf{Claim.}
-Among all odd $p > 1$, only $p = 3$ makes the step a third of its own closure (the
-registered baryon is one closure written with three labels). This constitutes a third independent
-derivation path for the uniqueness of $L(3,1)$.
-
-\textbf{Setup.}
-For $L(p,1) = S^3/\mathbb{Z}_p$, sectors are labelled by representations
-$\rho_k$ of $\mathbb{Z}_p$ ($k = 0, \ldots, p-1$).
-Tensor product of representations: $\rho_j \otimes \rho_k = \rho_{j+k\bmod p}$.
-
-\textbf{Three-step closure.}
-A registered baryon is three quarks; for it to register, three steps must close:
-\[
-\rho_1 \otimes \rho_1 \otimes \rho_1 = \rho_{3 \bmod p}.
-\]
-For this to equal $\rho_0$ (the closed label): $3 \bmod p = 0$, i.e.\ $p \mid 3$.
-
-\textbf{Arithmetic conclusion.}
-The only divisors of 3 are 1 and 3. Among odd $p > 1$: unique solution $p = 3$.
-
-\textit{Explicit verification:}
-$p=3$: $\rho_1^{\otimes 3} = \rho_0$ \checkmark \quad
-$p=5$: $\rho_1^{\otimes 3} = \rho_3 \neq \rho_0$ \texttimes \quad
-$p=7$: $\rho_1^{\otimes 3} = \rho_3 \neq \rho_0$ \texttimes \quad
-All $p > 3$ odd: $3 \bmod p = 3 \neq 0$ \texttimes
-
-\textbf{Independence from Paths A and B.}
-Path A: Dirac spectrum (APS $\eta$-invariant).
-Path B: homology groups and Chern--Simons invariants.
-Path C: representation tensor products and arithmetic divisibility.
-No intermediate result of any path is used in the others.
-This constitutes a Type-A triple convergence. \medskip
-
-\textbf{Complete chain (all steps mathematical theorems or direct computation):}
-\begin{enumerate}[noitemsep, topsep=2pt]
-\item $A_0 = \operatorname{argmin} Z$ \quad [the step, read as cost]
-\item $Z_{\rm hidden} > 0 \Rightarrow \pi_1(M) \neq 0$ \quad [BPI]
-\item Fermions require unique spin structure $\Rightarrow p$ odd \quad [representation theory]
-\item $\tilde{M} = S^3$ unique \quad [Poincaré--Perelman]
-\item The step as a third of its closure: $\rho_1^{\otimes 3} = \rho_0 \Leftrightarrow 3 \mid p$ \quad [arithmetic]
-\item Only odd $p>1$ with $3\mid p$: $p = 3$. \qed
-\end{enumerate}
-
-\textbf{Note.}
-Closure is not conservation: the closure ($\sigma^3 = 1$) is contractible ($3 \equiv 0$),
-so closure gives no conserved baryon number (\S\ref{sec:two-z3}). The path uses the
-registered three-quark baryon as input; the internal route without it is Step~(3e) of
-Theorem~\ref{thm:L31-inevitable}. \medskip
-
+Every valid inference step $A \vdash B$ is an instance of $I_{\rm Null}$ applied in logical configuration space:
+$B$ is the step that cannot be otherwise from $A$.
+Modus ponens, universal instantiation, and cut are all $I_{\rm Null}$ readings.
+This makes logic a special case of $A_0$ dynamics, not an external foundation. \medskip
+\noindent\textbf{Scope.}
+Classical, intuitionistic, and modal logics are covered.
+Paraconsistent and relevance logics modify the topology of logical space; they do not violate $I_{\rm Null}$
+but change the description in which the step is written. \medskip
 \noindent\textbf{NOT.}
-Quarks carrying triality~1 is not an assumption: it follows from $\mathbb{Z}_3$
-sector labelling forced by $\pi_1(L(3,1))=\mathbb{Z}_3$, not an independent postulate. \medskip
-\noindent\textbf{Could it be otherwise?} An alternative would need $p \neq 3$ with $\rho_1^{\otimes 3} = \rho_0$. It cannot be: that requires $p \mid 3$; and a registered three-quark baryon that did not close would contradict a registration. \medskip
+Does not collapse logic into physics --- it identifies the shared variational structure. \medskip
+\medskip
+\noindent\textbf{Could it be otherwise?} An alternative would need $B$ to follow from $A$ without being forced by it, or inference to run both ways. It cannot be: a conclusion not forced by its premises adds a free choice, and inference that ran both ways would return. \medskip
 \noindent\textbf{Status: \badgeDem{}.}
 \end{notebox}
-\begin{notebox}[title={\badgeDem{}: Unique $A_0$ fixed point is $\mathbb{Z}_3$-symmetric}]
+\begin{notebox}[title={\badgeDem{}: G\"{o}del incompleteness as the Lawvere diagonal}]
 \textbf{Claim.}
-The $A_0$ fixed point is unique and necessarily $\mathbb{Z}_3$-symmetric.
-Since $\mathbb{Z}_3$ is the closure of the one step (Step~(3e)), and $I_{\rm Sym}$
-requires vertex-transitivity, any fixed point of $A_0$ on a $\mathbb{Z}_3$-structured configuration space
-must be $\mathbb{Z}_3$-invariant.
-The Banach Fixed-Point Theorem guarantees existence and uniqueness;
-the fixed point carries the symmetry of the step, $\mathbb{Z}_3$. \medskip
-\noindent\textbf{Consequence.}
-There exists exactly one fixed point, and it is $\mathbb{Z}_3$-symmetric. This is a pure mathematical
-consequence --- no physical identification required. \medskip
-\noindent\textbf{NOT.}
-The fixed point is not a physical state at rest: it is the step returning itself (reading it as
-a vacuum state is withdrawn, below). Uniqueness $+$ $\mathbb{Z}_3$ closure $+$ vertex-transitivity
-$\to$ one $\mathbb{Z}_3$-invariant fixed point. \medskip
-\noindent\textbf{Could it be otherwise?} An alternative would need a fixed point that singles out one label. It cannot be: a privileged label would be a free number (which one), and the step is the same step wherever it is read ($I_{\rm Sym}$). \medskip
-\noindent\textbf{Status: \badgeDem{}.}
-\end{notebox} \begin{notebox}[title={Withdrawn: $A_0$ fixed point as the Standard Model vacuum}]
-A fixed point read as a ground state where motion stops is a resting state; it registers
-nothing. The fixed point is the step returning itself under self-application; ``vacuum'' is the
-step with no closure held on it (\S\ref{sec:strong-cp}).
-\end{notebox} \begin{notebox}[title={\badgeDem{}: Noether theorem $=$ $A_0$-symmetry $\to$ conservation laws}]
+G\"odel's First Incompleteness Theorem is the Lawvere diagonal read in arithmetic: for a
+system that encodes its own sentences, complete self-encoding has no reading. It is not a gap between
+an observer's model and a ``full formal system'' or a ``universe'' of larger complexity
+--- there is no such whole. Read in physics the same statement is: completeness has no
+reading where there is registration (Registration Lemma). G\"odelian incompleteness is not a defect but what
+registration is. \medskip
+\noindent\textbf{Evidence base.} Lawvere (1969) for the diagonal; Chaitin (1975, 1987) for
+the Kolmogorov reading. \medskip
+\noindent\textbf{Could it be otherwise?} An alternative would need a system that encodes itself completely. It cannot be: by the Lawvere diagonal such a system has a fixed point that does not move --- it registers nothing; complete self-encoding is completeness, which has no reading. \medskip
+\noindent\textbf{Status: \badgeDem{}} (kernel \texttt{self\_encoding\_bounded}).
+\end{notebox}
+\begin{notebox}[title={\badgeStr{}: DLA $= A_0$ in $r < r_0$ --- structural reading, not analogy}]
+\label{sec:n303-dla} Diffusion-limited aggregation (DLA) is the step read at $r < r_0$: \begin{center}
+\begin{tabular}{p{5.5cm} p{7cm}}
+\textbf{DLA} & \textbf{$A_0$ ($r < r_0$)} \\
+\hline
+$\nabla^2\varphi = 0$ (diffusion equation) & the step, read as harmonic cost \\
+Irreversible sticking & $I_{\text{Null}}$: the step does not return \\
+Branch screening & what has closed shapes what can close \\
+Stochasticity & the step where the description does not resolve it \\
+\end{tabular}
+\end{center} \noindent\textbf{Stochasticity.}
+DLA is not random because of a ``true randomness'' added to it: it is the step where the
+description does not resolve it --- the same reading as quantum probability. Lightning,
+vascular networks and crystal dendrites are the same reading in different substrates. \medskip
+\noindent\textbf{Status: \badgeStr{}.} The reading (Laplace / non-return / screening) is placed;
+no fractal dimension is computed here.
+\end{notebox}
+
+\section{Classical Principles as the Step in Their Own Coordinates}
+\label{sec:a0-classical}
+Each principle below is a familiar law of physics or control. Each is read as the step written in
+that formalism's coordinates; the line ``Could it be otherwise?'' says what a different law would
+need and why it cannot be.
+
+\begin{notebox}[title={\badgeDem{}: Noether theorem $=$ $A_0$-symmetry $\to$ conservation laws}]
 \textbf{Claim.}
 Every $A_0$-symmetry (transformation leaving $\mathop{\rm argmin} Z$ invariant) generates a conserved charge
 via Noether's theorem, which establishes that the $A_0$ symmetry group $=$ all strictly monotone order-preserving maps of $Z$. Applied to the variational principle:
@@ -2113,7 +2089,8 @@ Does not cover CPT and discrete symmetries (require separate analysis). The clai
 $A_0$-symmetry $\to$ conservation, not $A_0$-symmetry $\to$ specific charge value. \medskip \medskip
 \noindent\textbf{Could it be otherwise?} An alternative would need a symmetry without a conserved quantity. It cannot be: then cost would appear or be refunded along the symmetry, and nothing is refunded. \medskip
 \noindent\textbf{Status: \badgeDem{}.}
-\end{notebox} \begin{notebox}[title={\badgeDem{}: Jaynes MaxEnt $=$ $A_0$ argmin in probabilistic configuration space}]
+\end{notebox}
+\begin{notebox}[title={\badgeDem{}: Jaynes MaxEnt $=$ $A_0$ argmin in probabilistic configuration space}]
 \textbf{Claim.}
 Jaynes maximum entropy principle ($\max H$ subject to constraints) is $A_0 = \mathop{\rm argmin} Z_{\rm struct}$
 in probabilistic configuration space. \medskip
@@ -2132,7 +2109,8 @@ operate in different configuration spaces. Does not cover non-equilibrium MaxEnt
 extension requires the full time-dependent $Z_{\rm therm}$ analysis. \medskip \medskip
 \noindent\textbf{Could it be otherwise?} An alternative would need an inference that puts in more than the constraints give. It cannot be: what is put in is a free number; Shore--Johnson show that any other procedure is inconsistent. \medskip
 \noindent\textbf{Status: \badgeDem{}.}
-\end{notebox} \begin{notebox}[title={\badgeDem{}: Hamilton principle $\delta S=0$ $=$ $A_0$ argmin in trajectory space}]
+\end{notebox}
+\begin{notebox}[title={\badgeDem{}: Hamilton principle $\delta S=0$ $=$ $A_0$ argmin in trajectory space}]
 \textbf{Claim.}
 The principle of stationary action $\delta S=0$ is $A_0 = \mathop{\rm argmin} Z_{\rm struct}$ where
 $Z_{\rm struct} = S$ (action). The structural hierarchy is forced:
@@ -2142,6 +2120,7 @@ A_0 \;\to\; \delta S=0 \;\to\; \text{Fermat (optics)} \;\to\; \text{Arrhenius (c
 \end{multline*}
 All are coordinate expressions of one variational principle. $I_{\rm Null}$ gives the direction:
 the sign convention of $\delta S=0$ for physical evolution. \medskip
+The equations and the reading of each symbol are in Reading~I (\S\ref{sec:iso-action}). \medskip
 \noindent\textbf{NOT.}
 The identification Fermat $=$ $A_0$ is \badgeStr{}, not \badgeDem{} --- it requires explicit proof that
 optical path length maps isomorphically to $Z_{\rm struct}$. The hierarchy chain itself is \badgeDem{};
@@ -2149,7 +2128,8 @@ the identification of each link is at \badgeStr{} unless separately verified. Ha
 coordinate-free statement; Lagrangian/Hamiltonian mechanics are coordinate expressions. \medskip \medskip
 \noindent\textbf{Could it be otherwise?} An alternative would need the realised path not to be singled out by the cost: a chooser among paths, several paths realised at once, or a law laid on a container. It cannot be: a chooser is an outside position, several realised paths are separate pieces, and a law laid on a container splits the form from what it governs. \medskip
 \noindent\textbf{Status: \badgeDem{}.}
-\end{notebox} \begin{notebox}[title={\badgeStr{}: Maupertuis principle $\delta\!\int p\cdot dq=0$ $=$ $A_0$ in geodesic configuration space}]
+\end{notebox}
+\begin{notebox}[title={\badgeStr{}: Maupertuis principle $\delta\!\int p\cdot dq=0$ $=$ $A_0$ in geodesic configuration space}]
 \textbf{Claim.}
 The Maupertuis principle $\delta\!\int p\cdot dq=0$ (at fixed energy $E$) is the geodesic coordinate
 expression of $A_0 = \mathop{\rm argmin} Z_{\rm struct}$ in configuration space without time
@@ -2166,7 +2146,8 @@ that the symplectic 1-form is isomorphic to $Z$ differential on the configuratio
 This does not replace the Hamiltonian formulation --- it is a specialisation (fixed $E$) that strips out the time parameter,
 making the geometric content of $A_0$ more transparent. \medskip \medskip
 \noindent\textbf{Status: \badgeStr{}.}
-\end{notebox} \begin{notebox}[title={\badgeDem{}: Hamilton--Jacobi equation $\partial S/\partial t + H(q,\partial S/\partial q)=0$ $=$ $A_0$ in generating-function space}]
+\end{notebox}
+\begin{notebox}[title={\badgeDem{}: Hamilton--Jacobi equation $\partial S/\partial t + H(q,\partial S/\partial q)=0$ $=$ $A_0$ in generating-function space}]
 \textbf{Claim.}
 The Hamilton--Jacobi (HJ) equation $\partial S/\partial t + H(q,\partial S/\partial q)=0$ is $A_0$
 expressed in generating-function space. $\delta S=0$ (Hamilton) $+$ canonical
@@ -2182,7 +2163,8 @@ $Z_{\rm hidden}\to 0$ would be a complete registration, which has no reading. Do
 the $L(3,1)$ geometry. \medskip \medskip
 \noindent\textbf{Could it be otherwise?} An alternative would need the real-$S$ (classical) form to be exact. It cannot be: that would be a complete registration ($Z_{\rm hidden} = 0$), which has no reading. \medskip
 \noindent\textbf{Status: \badgeDem{}.}
-\end{notebox} \begin{notebox}[title={\badgeDem{}: Pontryagin maximum principle $u^*(t) = \arg\max H$ $=$ $A_0$ in optimal control space}]
+\end{notebox}
+\begin{notebox}[title={\badgeDem{}: Pontryagin maximum principle $u^*(t) = \arg\max H$ $=$ $A_0$ in optimal control space}]
 \textbf{Claim.}
 The Pontryagin Maximum Principle (1956): $u^*(t) = \arg\max_u H(x,p,u)$ is $A_0 = \mathop{\rm argmin} Z_{\rm struct}$
 in the control-theoretic configuration space. The HJ equation $\partial S/\partial t + H^*=0$,
@@ -2202,7 +2184,8 @@ Does not derive specific reward functions or ML loss landscapes --- those requir
 $Z$ specification. Does not cover stochastic optimal control without It\^o calculus extension. \medskip \medskip
 \noindent\textbf{Could it be otherwise?} An alternative would need a rule other than the step written with the opposite sign of cost. It cannot be: as for Hamilton: another rule would need a chooser among controls or a free number. \medskip
 \noindent\textbf{Status: \badgeDem{}.}
-\end{notebox} \begin{notebox}[title={\badgeDem{}: Bellman equation $V = \min[L\Delta t + V']$ $=$ $A_0$ in discrete configuration space}]
+\end{notebox}
+\begin{notebox}[title={\badgeDem{}: Bellman equation $V = \min[L\Delta t + V']$ $=$ $A_0$ in discrete configuration space}]
 \textbf{Claim.}
 The Bellman optimality equation $V(x,t) = \min_u[L(x,u)\,\Delta t + V(x',t{+}\Delta t)]$ is the
 discrete-time coordinate expression of the Hamilton-Jacobi equation, obtained by finite-difference
@@ -2219,7 +2202,8 @@ Requires finite/countable state space for exact computation; in continuous space
 Discount factor $\gamma < 1$ encodes $I_{\rm Null}$ (finite horizon) but its exact value is substrate-dependent. \medskip \medskip
 \noindent\textbf{Could it be otherwise?} An alternative would need a recursion that is not the step on a grid. It cannot be: as for Hamilton: another rule would need a chooser among actions or a free number. \medskip
 \noindent\textbf{Status: \badgeDem{}.}
-\end{notebox} \begin{notebox}[title={\badgeDem{}: Heisenberg uncertainty $\Delta x\Delta p \geq \hbar/2$ $=$ $Z_{\rm hidden}>0$ in phase space}]
+\end{notebox}
+\begin{notebox}[title={\badgeDem{}: Heisenberg uncertainty $\Delta x\Delta p \geq \hbar/2$ $=$ $Z_{\rm hidden}>0$ in phase space}]
 \textbf{Claim.}
 The Heisenberg relation is non-return and wholeness written in phase-space coordinates,
 $[x,p] = i\hbar$. A registration is a step, and a step does not return: registering ``where''
@@ -2237,7 +2221,8 @@ $\hbar$ is a unit (anchor); the relation is structural and its scale is the anch
 computed here. \medskip
 \noindent\textbf{Could it be otherwise?} An alternative would need $[x,p] = 0$ or $\hbar = 0$. It cannot be: if the order of registration did not matter, registration would return; a step of zero size is no step. \medskip
 \noindent\textbf{Status: \badgeDem{}.}
-\end{notebox} \begin{notebox}[title={\badgeDem{}: Le Chatelier's principle $=$ holding read near a closure}]
+\end{notebox}
+\begin{notebox}[title={\badgeDem{}: Le Chatelier's principle $=$ holding read near a closure}]
 \textbf{Claim.}
 Le Chatelier's principle (a disturbed equilibrium responds against the disturbance) is holding
 read in chemical coordinates. A pattern holds when its registration of itself is the step; a
@@ -2253,7 +2238,9 @@ Not a contraction towards a fixed state $\psi^*$: that reading puts the system o
 gives it a resting point. \medskip
 \noindent\textbf{Could it be otherwise?} An alternative would need a pattern that holds while a disturbance grows unopposed in it. It cannot be: that is the pattern not holding --- the closing of a thread --- not another way of holding. \medskip
 \noindent\textbf{Status: \badgeDem{}.}
-\end{notebox} \section{Scale Invariance: $A_0$ as an RG Fixed Point}
+\end{notebox}
+
+\section{Scale Invariance: $A_0$ as an RG Fixed Point}
 \statusbadge{\badgeStrong{}} The self-referential closure of $A_0$ (previous section) has a structural corollary that
 addresses the question: \textit{why is the same topology found at every scale of
 description?} \subsection*{$A_0$ Contains No Intrinsic Scale} The three gradients that define $A_0$ --- $\mathcal{U}$ (uncertainty), $\mathcal{R}$
@@ -2357,7 +2344,7 @@ $a^* = \arg\min_{a \in \mathcal{A}'} Z(S_t,a)$ & $\leftrightarrow$ & Euler--Lagr
 Instability functional $\Phi(S_t)$ & $\leftrightarrow$ & Action along the trajectory $S[q]$ \\
 \bottomrule
 \end{tabularx}
-\end{table} \subsection*{Preserved structure} Both formalisms write the step as the unique path singled out by a scalar cost: in
+\end{table} \subsection*{Preserved structure} (The chain from least action to Fermat, Arrhenius and Jacobson is in \S\ref{sec:a0-classical}.) Both formalisms write the step as the unique path singled out by a scalar cost: in
 variational notation $\delta S = 0$, in decision notation $\arg\min$. Neither selects it from
 candidates; the varied paths are the description's alternatives. Formally, the discrete-time rule
 \[ a^*(S_t) \in \arg\min_{a \in \mathcal{A}'(S_t)} Z(S_t, a)
@@ -2441,7 +2428,7 @@ description passing from one to the other. \subsection*{Scope boundary} The corr
 with $\arg\min S$ is exact where the labels close in sum. In the full quantum reading the
 classical path is not the whole reading, and no limit makes the registration complete
 ($Z_{\text{hidden}} \to 0$ has no reading). %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
-\section[Correspondence: $A_0$ and Free Energy Principle]{Correspondence: $A_0$ and the Free Energy Principle (Friston) --- Isomorphism in Gradient-Descent Regime}
+\section[Reading IV: Free Energy Principle]{Reading IV: the Free Energy Principle (Friston), Gradient-Descent Regime}
 \label{sec:hom-fep} \subsection*{Domain equation} Active inference under the Free Energy Principle:
 \[ \dot{\mu} = -\kappa\, \nabla_\mu F[\mu, \phi],
 \]
@@ -2461,13 +2448,15 @@ functional. It weakens to a homomorphism for active inference under discrete Mar
 (where FEP uses softmax policies, introducing stochasticity that breaks the strict $\arg\min$
 identification --- but the underlying $A_0$ is still being executed in a different
 substrate, with thermalisation playing the role of the softmax temperature). %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
-\section{Terminology Correction for the Main Text} The following table specifies the precise term that should replace ``isomorphism'' wherever
-it appears in the body of this document, based on the formal analysis above. \begin{table}[h]
+\section{Classification of the Readings} The table says how much of each formalism's structure
+reads the step: \emph{isomorphism} --- all of it (the same step in other notation);
+\emph{homomorphism} --- part of it, in one direction; \emph{structural correspondence} --- a shared
+pattern without a formal map. \begin{table}[h]
 \centering
 \small
 \begin{tabularx}{\linewidth}{L{4cm} L{3cm} X}
 \toprule
-\textbf{Domain pair} & \textbf{Correct term} & \textbf{Justification} \\
+\textbf{Formalism} & \textbf{How much reads the step} & \textbf{Why} \\
 \midrule
 $A_0$ $\leftrightarrow$ Principle of Least Action (classical) & Isomorphism & Identical object, different notation \\
 $A_0$ $\leftrightarrow$ Langevin / FP at $T=0$ & Isomorphism & Euler discretisation identity \\
@@ -2482,11 +2471,11 @@ $A_0$ $\leftrightarrow$ Birkhoff aesthetic measure $M=O/C$ & Structural correspo
 $A_0$ $\leftrightarrow$ Gravity & Coordinate theorem (\badgeStr{}) & Curvature as the holonomy of comparison; Einstein closure = cost conservation (\S\ref{sec:gravity}) \\
 \bottomrule
 \end{tabularx}
-\caption{Precise correspondence terms replacing loose usage of ``isomorphism'' in the main text.
-Entries marked \emph{Homomorphism (via FP bridge)} share the Fokker--Planck structure with
-$A_0$; the isomorphism is exact only in the zero-temperature / zero-noise limit.}
+\caption{Classification of the readings. Entries marked \emph{Homomorphism} via the
+Fokker--Planck bridge read the step exactly only where the description resolves it fully
+(the zero-temperature limit).}
 \end{table} %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
-\section[Isomorphism: $A_0$ and the Jarzynski--Crooks Fluctuation Theorems]{Isomorphism: $A_0$ and the Jarzynski--Crooks Fluctuation Theorems}
+\section[Reading V: Jarzynski--Crooks]{Reading V: the Jarzynski--Crooks Fluctuation Theorems}
 \label{sec:iso-jarzynski}
 \statusbadge{\badgeDemonstrated{} / \badgeStrong{}}
 
@@ -2510,7 +2499,7 @@ The Crooks fluctuation theorem:
 \]
 where $P_F$ and $P_R$ are the work distributions in the forward and reverse processes.
 
-\subsection*{$A_0$ object mapping}
+\subsection*{How the symbols read the step}
 \begin{center}
 \renewcommand{\arraystretch}{1.4}
 \small
@@ -2527,7 +2516,7 @@ $P_F(W)/P_R(-W)$ & $e^{\Delta Z_{\rm hidden}/k_B}$ (forward/reverse $Z$-ratio) \
 \end{tabular}
 \end{center}
 
-\subsection*{Structural identification}
+\subsection*{Reading}
 The Jarzynski equality is the statement $Z_{\rm hidden} \geq 0$ for any non-equilibrium process,
 independently derived from statistical mechanics:
 \[
@@ -2535,15 +2524,14 @@ Z_{\rm therm}(\text{process}) \;=\; \Delta F + k_BT\,\ln\bigl\langle e^{-W/k_BT}
 \]
 The Crooks theorem is the forward/reverse $Z$-ratio at the fluctuation level.
 
-\textbf{Why this is a Class~A identification.}
+\textbf{Why no mapping is chosen.}
 Neither Jarzynski nor Crooks used the $Z$-framework; their results were derived independently
-from statistical mechanics and stochastic thermodynamics. The identification is Class~A:
-the Jarzynski equality IS the statement that irreversible processes generate non-negative
+from statistical mechanics and stochastic thermodynamics. The Jarzynski equality IS the statement that irreversible processes generate non-negative
 $Z_{\rm hidden}$, which is the $I_{\rm Null}$ constraint at the fluctuation level.
 The Crooks theorem IS the ratio of $Z_{\rm hidden}$ costs in the forward and reverse directions.
 No separate mapping choice is required --- these equations already contain the $Z$-structure.
 
-\statusbadge{\badgeDem{} for Jarzynski (Jarzynski 1997, Phys.\ Rev.\ Lett.; Class~A identification).
+\statusbadge{\badgeDem{} for Jarzynski (Jarzynski 1997, Phys.\ Rev.\ Lett.).
 \badgeStr{} for Crooks (requires explicit $Z_{\rm hidden}$ derivation of the fluctuation ratio).}
 
 \subsection*{Significance}
@@ -2557,7 +2545,7 @@ is forced, not chosen.
 
 
 %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
-\section[Isomorphism: $A_0$ and KMS States in QFT]{Isomorphism: $A_0$ and KMS States in Quantum Field Theory}
+\section[Reading VI: KMS States]{Reading VI: KMS States in Quantum Field Theory}
 \label{sec:iso-kms}
 \statusbadge{\badgeDemonstrated{}}
 
@@ -2576,7 +2564,7 @@ $A$, $B$:
 where $\sigma^t$ is the modular automorphism group.
 The modular Hamiltonian $H_{\rm mod} = -\ln\rho/\beta$ characterises the state.
 
-\subsection*{$A_0$ object mapping}
+\subsection*{How the symbols read the step}
 \begin{center}
 \renewcommand{\arraystretch}{1.4}
 \small
@@ -2592,10 +2580,10 @@ Modular Hamiltonian $H_{\rm mod}$ & $Z_{\rm therm}$ (same object, different nota
 \end{tabular}
 \end{center}
 
-\subsection*{Structural identification}
+\subsection*{Reading}
 The modular Hamiltonian is defined via the KMS condition (Haag--Hugenholtz--Winnink 1967):
 $H_{\rm mod} \equiv -\ln\rho/\beta$, which is identical to $Z_{\rm therm} = k_BTS$
-(Landauer principle) by definition. This is Class~A: $H_{\rm mod}$ and $Z_{\rm therm}$
+(Landauer principle) by definition: $H_{\rm mod}$ and $Z_{\rm therm}$
 name the same quantity in algebraic QFT and $Z$-topology coordinates respectively.
 The modular flow is time read from the state: the state's own non-return, not a parameter supplied
 from outside (Connes--Rovelli thermal time).
@@ -2613,7 +2601,7 @@ Hamiltonian.
 
 \statusbadge{\badgeDem{} --- Bisognano--Wichmann (1976) proves KMS at temperature $T_U = \kappa/2\pi$
 for the Rindler horizon. The modular Hamiltonian IS $Z_{\rm therm}$ by the Haag--Hugenholtz--Winnink
-definition. Class~A identification: no mapping choice required.}
+definition; no mapping is chosen.}
 
 %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
 
@@ -8763,6 +8751,107 @@ selection criteria applied to a list; they are readings of the one step.
 \begin{notebox}
 \textbf{What is not attempted.}
 Numerical mass values are registered, not derived; the argument does not depend on them.
+\end{notebox}
+
+\paragraph{Other routes to the same order.} The boxes below reach $p = 3$ through the label ($\mathrm{CS} = 1/3$), the Dirac spectrum, and the registered baryon. They are readings of the one step; Step~(3e) is the route that needs no registered input.
+
+\begin{notebox}[title={\badgeDem{}: Closed structure $= \mathbb{Z}_3$ ($\mathbb{Z}_2$ excluded by $\mathrm{CS}=1/2$)}]
+\textbf{Claim.}
+The label closes as $\mathrm{CS}=1/3$ (the linking form of $L(3,1)$, $\mathrm{lk}=1/3$), which needs $3 \mid n$.
+$\mathbb{Z}_2$ gives only $\mathrm{CS}\in\{0,\tfrac{1}{2}\}$, which is excluded by the quantisation constraint $I_{\rm Quant}$.
+Therefore $\mathbb{Z}_3$ is the closure consistent with all three invariants, and the colour
+charge group $SU(3)/\mathbb{Z}_3$ is not a modelling choice but a derived consequence. \medskip
+\noindent\textbf{Chain of derivation.}
+$I_{\rm Quant} \Rightarrow$ non-trivial flux $\Rightarrow$ $\mathrm{CS}\neq 0,\tfrac{1}{2}$
+$\Rightarrow$ $3 \mid n$ $\xrightarrow{\text{Step (3e)}}$ $n=3$. \medskip
+\noindent\textbf{NOT.}
+$\mathbb{Z}_6$, $\mathbb{Z}_9$,\dots\ also carry $\mathrm{CS}=1/3$; they are not excluded as larger, but
+because in $\mathbb{Z}_6$ a step returns (it contains an element of order $2$) and $\mathbb{Z}_9$ has three
+inequivalent steps, between which something would have to choose (Step~(3e) of
+Theorem~\ref{thm:L31-inevitable}). \medskip
+\medskip
+\noindent\textbf{Could it be otherwise?} An alternative would need another closure carrying the label. It cannot be: $\mathbb{Z}_2$ gives $\mathrm{CS} \in \{0, \tfrac12\}$ and does not carry the label $1/3$; larger $n$ with $3 \mid n$ contain a step that returns or several inequivalent steps. \medskip
+\noindent\textbf{Status: \badgeDem{}.}
+\end{notebox}
+\begin{notebox}[title={\badgeDem{}: $q=3$ --- Type-A lateral map, two independent derivation paths}]
+\textbf{Claim.}
+Two completely independent DEMONSTRATED derivation chains both require $q=3$ as the unique positive
+integer solution: \medskip
+\noindent\textbf{Path A:}
+APS index theorem $+$ Boldt spectral geometry on $S^3/\mathbb{Z}_q$ gives
+$\mathrm{ind}(D^+) = \eta \Rightarrow (q-1)(q-2) = 2$, unique solution $q=3$. \medskip
+\noindent\textbf{Path B:}
+Homological constraint $\mathrm{lk}(L(q,1)) = 1/q$ $+$ $I_{\rm Quant}$ exclusion of $\mathrm{CS}\in\{0,\tfrac{1}{2}\}$
+$\Rightarrow$ $3 \mid q$; with Step~(3e) of Theorem~\ref{thm:L31-inevitable} (no return, one step) $q=3$. \medskip
+\noindent\textbf{Independence.}
+Path A uses the Dirac spectrum and APS $\eta$-invariant.
+Path B uses homology groups and Chern--Simons invariants.
+No intermediate result of one is used in the other.
+By Step~2.5 of the Inquiry Protocol: this is a Type-A convergence --- a new \badgeDem{} identity
+that $q=3$ is forced from two independent directions. \medskip
+\noindent\textbf{NOT.}
+The two paths share common ancestors (the four invariants $I_{\rm Bound},I_{\rm Sym},I_{\rm Null},I_{\rm Quant}$).
+Independence is in the derivation sequences, not the ultimate premises.
+This is sufficient for Type-A status by the protocol. \medskip
+\medskip
+\noindent\textbf{Could it be otherwise?} An alternative would need another positive integer with $(q-1)(q-2) = 2$, or another closure carrying $\mathrm{CS}=1/3$ with one step. It cannot be: the equation has one positive root, and Step~(3e) excludes every other closure (a step that returns, or a choice). \medskip
+\noindent\textbf{Status: \badgeDem{}.}
+\end{notebox}
+\begin{notebox}[title={\badgeDem{}: $p = 3$ from the step as a third of its closure --- Path~C}]
+\textbf{Claim.}
+Among all odd $p > 1$, only $p = 3$ makes the step a third of its own closure (the
+registered baryon is one closure written with three labels). This constitutes a third independent
+derivation path for the uniqueness of $L(3,1)$.
+
+\textbf{Setup.}
+For $L(p,1) = S^3/\mathbb{Z}_p$, sectors are labelled by representations
+$\rho_k$ of $\mathbb{Z}_p$ ($k = 0, \ldots, p-1$).
+Tensor product of representations: $\rho_j \otimes \rho_k = \rho_{j+k\bmod p}$.
+
+\textbf{Three-step closure.}
+A registered baryon is three quarks; for it to register, three steps must close:
+\[
+\rho_1 \otimes \rho_1 \otimes \rho_1 = \rho_{3 \bmod p}.
+\]
+For this to equal $\rho_0$ (the closed label): $3 \bmod p = 0$, i.e.\ $p \mid 3$.
+
+\textbf{Arithmetic conclusion.}
+The only divisors of 3 are 1 and 3. Among odd $p > 1$: unique solution $p = 3$.
+
+\textit{Explicit verification:}
+$p=3$: $\rho_1^{\otimes 3} = \rho_0$ \checkmark \quad
+$p=5$: $\rho_1^{\otimes 3} = \rho_3 \neq \rho_0$ \texttimes \quad
+$p=7$: $\rho_1^{\otimes 3} = \rho_3 \neq \rho_0$ \texttimes \quad
+All $p > 3$ odd: $3 \bmod p = 3 \neq 0$ \texttimes
+
+\textbf{Independence from Paths A and B.}
+Path A: Dirac spectrum (APS $\eta$-invariant).
+Path B: homology groups and Chern--Simons invariants.
+Path C: representation tensor products and arithmetic divisibility.
+No intermediate result of any path is used in the others.
+This constitutes a Type-A triple convergence. \medskip
+
+\textbf{Complete chain (all steps mathematical theorems or direct computation):}
+\begin{enumerate}[noitemsep, topsep=2pt]
+\item $A_0 = \operatorname{argmin} Z$ \quad [the step, read as cost]
+\item $Z_{\rm hidden} > 0 \Rightarrow \pi_1(M) \neq 0$ \quad [BPI]
+\item Fermions require unique spin structure $\Rightarrow p$ odd \quad [representation theory]
+\item $\tilde{M} = S^3$ unique \quad [Poincaré--Perelman]
+\item The step as a third of its closure: $\rho_1^{\otimes 3} = \rho_0 \Leftrightarrow 3 \mid p$ \quad [arithmetic]
+\item Only odd $p>1$ with $3\mid p$: $p = 3$. \qed
+\end{enumerate}
+
+\textbf{Note.}
+Closure is not conservation: the closure ($\sigma^3 = 1$) is contractible ($3 \equiv 0$),
+so closure gives no conserved baryon number (\S\ref{sec:two-z3}). The path uses the
+registered three-quark baryon as input; the internal route without it is Step~(3e) of
+Theorem~\ref{thm:L31-inevitable}. \medskip
+
+\noindent\textbf{NOT.}
+Quarks carrying triality~1 is not an assumption: it follows from $\mathbb{Z}_3$
+sector labelling forced by $\pi_1(L(3,1))=\mathbb{Z}_3$, not an independent postulate. \medskip
+\noindent\textbf{Could it be otherwise?} An alternative would need $p \neq 3$ with $\rho_1^{\otimes 3} = \rho_0$. It cannot be: that requires $p \mid 3$; and a registered three-quark baryon that did not close would contradict a registration. \medskip
+\noindent\textbf{Status: \badgeDem{}.}
 \end{notebox}
 
 %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
