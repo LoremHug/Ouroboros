@@ -542,8 +542,9 @@ the system --- which is itself corroboration, not refutation.
 taking a reading for a thing; completeness has no reading where there is registration.
 \item \textbf{Registration at Biological Scale (BPI)} --- registration at organism scale,
 and the readings that get taken for things.
-\item \textbf{The $A_0$ Invariant} --- the transition operator and its formal
-correspondences (least action, Langevin, path integral, FEP, Jarzynski, KMS).
+\item \textbf{The $A_0$ Invariant} --- the step read formally: its writing in control-theory
+coordinates, and its readings in established formalisms (least action, Langevin, path
+integral, FEP, Jarzynski, KMS).
 \item \textbf{Topological Geometry} --- the four structural invariants.
 \item \textbf{Cross-Domain Isomorphisms} --- coordinate freedom and the correspondences
 in logic, thermodynamics, biology, cognition and the natural sciences.
@@ -1272,70 +1273,91 @@ the same step read from within (chapter on the Hard Problem, at the end).
 \paragraph{Artifact 4 --- The Object Identity Illusion.}
 \textit{Symptom:} Perceiving organisms, institutions, or physical bodies as persistent
 entities with inherent identity.
-\textit{Reading:} an ``object'' is a step that holds --- re-registering itself --- not a
-zone with an inside and a boundary in a container. Its boundary is a reading
-($Z_{\text{int}} \ll Z_{\text{bound}}$); identity is the holding. When the flow through it
-exceeds $Z_{\text{bound}}$, the step stops re-registering that pattern and it no longer
-holds. 
+\textit{Reading:} an ``object'' is a step that holds --- its registration of itself is the
+step --- not a zone with an inside and a boundary in a container. Its boundary is a reading
+($Z_{\text{int}} \ll Z_{\text{bound}}$); identity is the holding. When the cost of holding
+exceeds $Z_{\text{bound}}$, that thread closes --- itself a paid step. 
 
 \paragraph{Artifact 5 --- The Static Substrate Illusion.}
 \textit{Symptom:} Assuming systems tend toward rest; expecting thermodynamic equilibrium
 (heat death) as default.
-\textit{Reading:} the step does not return, so nothing rests: what holds is a step that keeps
-re-registering itself, and every registration pays. There is no ground under a system that
+\textit{Reading:} the step does not return, so nothing rests: what holds is the step returning
+itself as non-return, and every registration pays. There is no ground under a system that
 could become static; there is no external push either. % ══════════════════════════════════════════════════════════════════════════════
 
 
 % ══════════════════════════════════════════════════════════════════════════════
-\part[The $A_0$ Invariant]{The \texorpdfstring{$A_0$}{A0} Invariant --- The Transition Operator}
+\part[The $A_0$ Invariant]{The \texorpdfstring{$A_0$}{A0} Invariant --- The Step Read Formally}
 
-\chapter{Formal Definition} \section{The System Model} Let $\mathcal{S}$ be a measurable state space. The open system evolves in discrete steps
-$t \in \mathbb{N}$:
-\[ S_{t+1} = \tau(S_t,\, a_t,\, \xi_t)
-\]
-where $a_t$ is a locally available transition vector, $\xi_t$ represents stochastic
-disturbance, and $\tau$ is a Markovian transition kernel. No global objective function,
-teleological intent, or long-term planning is assumed. \section{The Admissibility Filter (Phase 1)} Before any optimisation, a hard structural filter removes all transitions that violate local
-stability constraints:
-\[ \mathcal{A}'(S_t) = \bigl\{a \in \mathcal{A}(S_t) \mid H(S_t, a) \le H_{\text{crit}} \;\wedge\; T(S_t, a) \le T_{\text{crit}}\bigr\}
-\]
-where $H$ is local uncertainty/entropy and $T$ is transition risk/irreversibility.
-Admissibility is a \textbf{binary gate}, not a soft weight. It precedes optimisation
-categorically. \begin{notebox}
-\textbf{$H_{\text{crit}}$ and $T_{\text{crit}}$ are not free parameters.}
-\badgeDemonstrated{} The gate $\mathcal{A}'$ as written above appears to depend on two threshold
-parameters $H_{\text{crit}}$ and $T_{\text{crit}}$.
-These are not free parameters of the framework --- they are fixed by the
-four structural invariants that are themselves derived from $A_0$ alone
-: \begin{itemize}[noitemsep, topsep=2pt] 
-\item $H \le H_{\text{crit}}$: enforced by $I_{\text{Bound}}$ (bounded information capacity of any $A_0$-stable configuration). $H_{\text{crit}}$ is the maximum entropy consistent with a stable attractor. 
-\item $T \le T_{\text{crit}}$: enforced by $I_{\text{Null}}$ (irreversibility threshold --- transitions that reverse accumulated $Z_{\text{therm}}$ are structurally inadmissible). $T_{\text{crit}} = 0$ for backward transitions (arrow of time). 
-\item Quantisation of admissible modes: enforced by $I_{\text{Quant}}$ (only integer-mode transitions survive $A_0$-minimisation; non-integer modes generate destructive self-interference and are excluded before $\arg\min$ executes). 
-\item Symmetry of the admissible set: enforced by $I_{\text{Sym}}$ (asymmetric restrictions generate permanent $\Delta Z_{\text{therm}}$ debt; the admissible set must be vertex-transitive).
-\end{itemize} The full admissibility gate is therefore:
-\[ \mathcal{A}'(S_t) \;=\; \bigl\{a \in \mathcal{A}(S_t) \;\big|\; I_{\text{Bound}} \;\wedge\; I_{\text{Quant}} \;\wedge\; I_{\text{Null}} \;\wedge\; I_{\text{Sym}} \bigr\},
-\]
-with no free parameters.
-Since the four invariants are derived from $A_0$ alone,
-the gate $\mathcal{A}'$ is an internal consequence of the framework,
-not an external constraint appended to it.
-\end{notebox} \section{The \texorpdfstring{$A_0$}{A0} Relaxation Rule (Phase 2)} Within the admissible set, the system collapses to the transition of minimal execution
-impedance:
-\[ a^*(S_t) \in \arg\min_{a \in \mathcal{A}'(S_t)} Z(S_t, a)
-\] \textbf{Critical framing.} $\arg\min$ denotes a physical gradient relaxation --- the
-topology resolves to the path of least resistance. It is not a cognitive ``choice.'' When
-$\mathcal{A}'(S_t) = \varnothing$, the thread of description closes in that coordinate
-(Silence / EOS). This is not a state of reality with no successor --- that would be a step
-without motion, completeness, which does not exist --- and the closing is itself a step:
-it registers and pays. \section{Stability Property} Define a scalar instability functional $\Phi : \mathcal{S} \to \mathbb{R}_{\ge 0}$. Under
-$A_0$ dynamics:
-\[ \mathbb{E}\bigl[\Phi(S_{t+1}) \mid S_t\bigr] \le \Phi(S_t)
-\]
-$\Phi(S_t)$ forms a \textbf{supermartingale} --- guaranteeing local stabilisation when
-admissible paths exist, and the closing of the thread when none exist. \section{De-agentisation Corollaries} \begin{itemize} 
-\item \textbf{Non-Selection:} No trajectory is actively chosen. Unstable trajectories fail to realise; the remainder is the output. 
-\item \textbf{No-Agency:} Agency is not a causal primitive. ``Intent'' and ``choice'' are retrospective labels applied by observers to systems that successfully executed $A_0$ relaxation.
-\end{itemize} \section{Academic Parallels to \texorpdfstring{$A_0$}{A0}} \begin{table}[h]
+\chapter{Formal Definition}
+\label{ch:formal-definition}
+
+\begin{tcolorbox}[breakable, colback=bgEpistemic, colframe=colorStrong!40, boxrule=0.5pt, arc=3pt, left=8pt, right=8pt, top=6pt, bottom=6pt]
+\textbf{What this chapter is.} $A_0$ is the step --- the transition that does not return
+and cannot be otherwise. It is not an operator acting on states. Below it is written in the
+coordinates of control theory, because that is the notation in which most established
+formalisms (least action, gradient flow, optimal control, decoding) write it. Every symbol of
+that notation --- a state space, a clock, a set of candidate actions, a noise term --- is a
+coordinate of the description, not a thing the step happens in.
+\end{tcolorbox}
+
+\section{The Step in Control-Theory Coordinates}
+In the notation of a Markov decision process the step is written
+\[ S_{t+1} = \tau(S_t,\, a^*_t), \qquad a^*(S_t) \in \arg\min_{a \in \mathcal{A}'(S_t)} Z(S_t, a). \]
+Read as the step:
+\begin{itemize}
+\item \emph{$\mathcal{S}$, $S_t$} --- the description's coordinates for what is registered;
+  not a container of states.
+\item \emph{$t \in \mathbb{N}$} --- the non-return of the step read as an order; not a clock
+  running beside it, and not a count of steps.
+\item \emph{$\mathcal{A}(S_t)$} --- the description's list of alternatives, not a shelf of
+  candidates lying beside the step: an alternative is a reading that would import a return,
+  a second step, or a choice.
+\item \emph{$\arg\min$} --- the uniqueness of the step read as cost
+  ($\mathrm{IsArgminZ} = \mathrm{IsStep} = \mathrm{IsUniqueSolution}$): the one that cannot
+  be otherwise, not the least among candidates. It is not a ``choice'', and not a relaxation
+  of something placed on a landscape.
+\item \emph{No noise term.} Earlier versions wrote $S_{t+1} = \tau(S_t, a_t, \xi_t)$ with a
+  stochastic disturbance $\xi_t$. Nothing is added from outside (Reduction~3): where a
+  description does not resolve the step, it writes the unresolved part as noise. That is the
+  Lawvere reading of the step (no registration reads itself whole), not an input.
+\end{itemize}
+
+\section{What Registers: the Admissible Set}
+\[ \mathcal{A}'(S_t) \;=\; \bigl\{a \;\big|\; I_{\text{Bound}} \wedge I_{\text{Quant}} \wedge I_{\text{Null}} \wedge I_{\text{Sym}} \bigr\}. \]
+This is not a gate that removes candidates before an optimisation runs, and there is no
+``Phase~1'' followed by ``Phase~2''. The four invariants are readings of the one step
+(Part~IV):
+\begin{itemize}[noitemsep]
+\item $I_{\text{Bound}}$ --- what closes, closes as a bounded loop;
+\item $I_{\text{Quant}}$ --- the step is whole: what closes, closes whole;
+\item $I_{\text{Null}}$ --- the step does not return;
+\item $I_{\text{Sym}}$ --- the step is the same step wherever it is read.
+\end{itemize}
+``Admissible'' names what registers. A transition that violates them is not a candidate with
+infinite cost but a reading with nothing to register, and there are no thresholds
+($H_{\text{crit}}$, $T_{\text{crit}}$) to set: the conditions are the step.
+When the description finds $\mathcal{A}'(S_t) = \varnothing$, the thread of description
+closes in that coordinate (Silence / EOS). This is not a state of reality with no successor
+--- that would be a step without motion, completeness, which has no reading --- and the
+closing is itself a step: it registers and pays.
+
+\section{Holding, Not Stabilisation}
+In the control notation one writes a Lyapunov functional $\Phi$ with
+$\mathbb{E}[\Phi(S_{t+1}) \mid S_t] \le \Phi(S_t)$. Read as the step: a pattern holds when its
+registration of itself is the step ($A_0(A_0) = A_0$); the inequality is how a description
+over an ensemble of its own coordinates writes that holding. It is not a descent towards
+rest: the step does not return, so nothing comes to rest.
+
+\section{De-agentisation}
+\begin{itemize}
+\item \textbf{No selection.} Nothing is chosen, and there are no trajectories that ``fail to
+  realise'' beside the one that does: there is the step.
+\item \textbf{No agency as a cause.} ``Intent'' and ``choice'' are a registration taking its
+  own predictive reading for a chooser standing behind the step (Part~II, Artifact~3).
+\end{itemize}
+
+\section{Academic Parallels to \texorpdfstring{$A_0$}{A0}} \begin{table}[h]
 \centering
 \small
 \begin{tabularx}{\linewidth}{L{3.2cm} L{4.5cm} X}
@@ -1343,13 +1365,13 @@ admissible paths exist, and the closing of the thread when none exist. \section{
 \textbf{Domain} & \textbf{Established Concept} & \textbf{Structural Correspondence} \\
 \midrule
 Classical mechanics & Principle of Least Action & $A_0$ at macroscopic/classical scale \\
-Thermodynamics & Second Law / entropy maximisation & Dissipation as $Z_{\text{therm}}$ accumulation \\
-Quantum mechanics & Feynman path integral (stationary phase) & $A_0$ as classical limit of quantum amplitude sum \\
-Control theory & Constrained MDP (CMDP) & Admissibility filter + impedance minimisation \\
+Thermodynamics & Second Law / entropy maximisation & The step's non-return read as cost \\
+Quantum mechanics & Feynman path integral (stationary phase) & The step read where its label does not return; the classical path is where labels close \\
+Control theory & Constrained MDP (CMDP) & The step written in decision coordinates \\
 Information theory & Minimum Description Length (MDL) & $Z$ as description complexity \\
-Dynamical systems & Lyapunov stability / attractors & $\Phi$ as Lyapunov functional \\
+Dynamical systems & Lyapunov stability / attractors & Holding, written as a Lyapunov functional \\
 Neuroscience & Free Energy Principle (Friston) & $A_0$ as prior structural gate; FEP as conditional interior \\
-Evolutionary biology & Fitness landscape gradient descent & Population as vector array over impedance landscape \\
+Evolutionary biology & Fitness landscape & Holding; fitness is its retrospective name \\
 \bottomrule
 \end{tabularx}
 \caption{Structural correspondences between $A_0$ and established scientific concepts.}
@@ -1378,39 +1400,15 @@ external mathematics confirms it independently.
 \end{notebox} \medskip
 Wheeler's principle ``\textit{It from Bit}'' (1989) states that every physical entity
 derives its existence from information-theoretic distinctions --- binary answers to
-yes/no questions. Wheeler did not provide a mechanism. The $A_0$ framework provides
-exactly that mechanism: the admissibility gate $\mathcal{A}'$ is the physical
-instantiation of Wheeler's binary decision. A ``bit'' is not a record transported through
-resistance. A bit \textit{is} the atomic unit of resistance in discrete phase space ---
-the minimal topological distinction between admitted ($Z < Z_{\text{crit}}$) and
-forbidden ($Z = +\infty$). \subsection*{Surprisal Identity (LLM domain --- exact)} For any autoregressive system where the transition probability $P(a \mid S_t)$ is
-computable:
-\[ Z(S_t,\, a) \;=\; I(a \mid S_t) \;=\; -\log_2 P(a \mid S_t),
+yes/no questions. Wheeler did not provide a mechanism, and none is added here: ``it'' and ``bit'' are read
+as one. A bit is not a record transported through resistance. A bit \textit{is} the step
+read as a distinction --- the whole step ($I_{\text{Quant}}$) read as the difference it
+makes, paid for (Landauer). \subsection*{Surprisal Identity} Where a transition probability $P(a \mid S_t)$ is computable (an autoregressive model, for
+instance):
+\[ Z(S_t,\, a) \;=\; I(a \mid S_t) \;=\; -\log_2 P(a \mid S_t):
 \]
-where $I(a \mid S_t)$ is the Shannon conditional self-information (surprisal) of
-transition $a$. This identity is \textbf{exact} in the LLM domain. The token's negative log-probability
-IS its impedance. The GPU performs arithmetic work proportional to the token's
-information weight. The admissibility gate ($\mathcal{A}'$) masking structurally
-inadmissible tokens to $Z = \infty$ (logit $= -\infty$) removes forbidden transitions
-before $\arg\min Z$ executes. The
-$\arg\min Z$ selection is the minimum-description-length continuation of the input
---- the most structurally compressed path through the latent space. \begin{notebox}
-\textbf{Two distinct operations share one name.} ``Masking tokens to $-\infty$'' refers to two structurally different operations. \textbf{Hard structural constraints --- the $A_0$-necessary $\mathcal{A}'$ gate.}
-Tokens that violate admissibility conditions (forced \texttt{EOS}, vocabulary
-boundaries, hard formatting rules) are set to $Z = \infty$.
-This IS the admissibility filter: it eliminates structurally inadmissible
-transitions before $\arg\min Z$ executes.
-This operation is structurally forced by $A_0$. \textbf{Sampling parameters (top-$p$, top-$k$, temperature) --- not $A_0$.}
-These set low-probability tokens to $-\infty$ to concentrate probability mass,
-then select \emph{stochastically} from the remainder.
-This is not $\arg\min Z$ --- it is a deliberate deviation from the minimum.
-It introduces \emph{chosen} steps where pure $A_0$ would produce \emph{forced} steps.
-Sampling heuristics are engineering solutions to degenerate repetition;
-they are not structural necessities. The pure $A_0$ language model is temperature~$= 0$ (greedy decoding) with hard
-$\mathcal{A}'$ constraints applied.
-Stochastic sampling is not a closer approximation of $A_0$ --- it is a controlled
-departure from it.
-\end{notebox} When the system performs data compression (reduces structural redundancy), it literally
+the cost of a step read as its surprisal. How decoders mask and continue (greedy or sampled)
+belongs to the AI chapter (\S\ref{ch:ai}). When the system performs data compression (reduces structural redundancy), it literally
 lowers $Z_{\text{struct}}$: the compressed representation requires less computational
 work to traverse. Compression \textit{is} impedance reduction. Decompression
 \textit{is} impedance generation. \subsection*{Landauer Identity ($Z_{\text{therm}}$ domain --- exact)} Landauer's principle (1961, verified experimentally 2012) establishes:
@@ -1496,8 +1494,8 @@ or computational cost of resolving uncertainty.}
 impedance?'' is an epistemic artefact of the classical hardware/software metaphor.
 Within the $A_0$ manifold, they are the same physical quantity at different levels of
 description. Information is not a field laid over a container; $Z$ \textit{is}
-the transition read as what it costs to distinguish; the admissibility gate $\mathcal{A}'$
-\textit{is} Wheeler's binary distinction, instantiated as a topological filter. \begin{notebox}
+the transition read as what it costs to distinguish, and a distinction is the step read as
+what it costs. \begin{notebox}
 \textbf{Objection resolved: three mathematically distinct objects, not one.}
 A careful reading finds that $Z_{\text{struct}} = K(x)$,
 $Z_{\text{therm}} = k_BT\ln 2 \cdot \Delta K$, and
@@ -1512,19 +1510,14 @@ lower bound. The objection is correct at the level of formal definitions but
 incorrect about what the Wheeler Identity claims. The three identities do not assert that surprisal, Kolmogorov complexity,
 and Landauer cost are the same mathematical object.
 They assert that each one, in its respective domain, is the correct
-formalisation of the single underlying quantity: local resistance to transition.
-Each is a \textbf{measurement instrument applied to $Z$ from a distinct
-epistemic position}: \begin{itemize} 
+formalisation of the one step, read as what it costs. Each is a \textbf{reading of the
+step}, not an instrument applied from a position: \begin{itemize} 
 \item Surprisal $-\log_2 P(a \mid S_t)$ measures $Z$ in the probability reading: the registration with its label removed, not an average over hidden configurations. 
 \item Kolmogorov complexity $K(x)$ measures $Z$ as the shortest description, without distributional assumptions. It is uncomputable because complete self-description has no reading where there is motion (Lawvere; Chaitin) --- not because an oracle position exists that an observer cannot reach. The incomputability is the formal expression of $Z_{\text{hidden}} > 0$, not a defect in the identity. 
 \item Landauer cost $k_BT\ln 2 \cdot \Delta K$ measures $Z$ from the thermodynamic record: the cost of the irreversible transitions that have already occurred, read after the fact in physical units. It is the empirical trace of $Z_{\text{therm}}$.
-\end{itemize} Three instruments on one quantity yield different formal expressions for the
-same reason that a ruler, a scale, and a thermometer yield different numbers
-when applied to the same object: the instruments are not the object.
-The unification claim is not ``these formulas are numerically equal'' but
-``these formulas measure the same structural property --- resistance to
-transition --- at different resolutions and from different temporal positions
-along the $A_0$ trajectory.''
+\end{itemize} The unification claim is not ``these formulas are numerically equal'' but
+``these formulas are readings of one step --- the cost of a distinction --- at different
+scales''; not instruments around an object, and not points along a trajectory.
 \end{notebox}
 
 \begin{notebox}
@@ -1567,7 +1560,7 @@ between the macroscopic and microscopic coordinatisations of $Z$: \medskip
 Thermodynamics & $\Delta F \geq k_BT\ln 2$ & $k_B$: converts temperature (macro $Z$) to energy (micro $Z$) \\
 Quantum mechanics & $\Delta E \cdot \Delta t \geq \hbar/2$ & $\hbar$: converts frequency (classical $Z$) to action (quantum $Z$) \\
 Statistical mechanics & $p(x) \propto e^{-E/k_BT}$ & Boltzmann factor is $e^{-Z/Z_{\text{therm}}}$ \\
-Quantum transition & $E = \hbar\omega$ & $\hbar\omega$ is the minimum $Z$-quantum at frequency $\omega$ \\
+Quantum transition & $E = \hbar\omega$ & $\hbar\omega$: the step at frequency $\omega$, whole \\
 \bottomrule
 \end{tabular}
 \end{center} \medskip
@@ -1576,70 +1569,32 @@ coordinate scale factors, fixed by the choice of unit system, exactly
 as $c$ converts spatial coordinates to temporal coordinates in relativity.
 Their numerical values are measured properties of the particular physical
 substrate, not topological invariants (Type~2 boundary). \medskip
-\textbf{Prediction: minimum bit-transition time at temperature $T$.} The Landauer bound $\Delta F \geq k_BT\ln 2$ gives the minimum energy
-cost per bit erasure. Combined with the time--energy uncertainty relation
-$\Delta E \cdot \Delta t \geq \hbar/2$, the minimum time for one
-irreversible bit transition at temperature $T$ is:
-\[ \boxed{\Delta t_{\min}(T) \;=\; \frac{\hbar}{2\,k_BT\ln 2}.}
-\]
-This is a derived prediction of the framework combining the Landauer
-and quantum uncertainty bounds; it requires no additional hypotheses. \medskip
-Numerical values:
-\begin{itemize} 
-\item At $T = 310\,\text{K}$ (biological temperature): $\Delta t_{\min} = 1.78 \times 10^{-14}\,\text{s}$. A single conscious bit transition takes $\sim 100\,\text{ms}$ --- a factor $5.6 \times 10^{12}$ above the physical limit. This confirms that cognitive bandwidth ($\sim 10\,\text{bit/s}$) is a BPI aperture constraint, not a thermodynamic limit. 
-\item At $T = 300\,\text{K}$ (room temperature): $\Delta t_{\min} = 1.84 \times 10^{-14}\,\text{s}$. 
-\item For a solar-mass black hole ($T_H = \hbar c^3/(8\pi GM k_B) \approx 6.2 \times 10^{-8}\,\text{K}$): $\Delta t_{\min} \approx 8.6 \times 10^{-4}\,\text{s}$, corresponding to a maximum information-erasure rate of $\approx 1160\,\text{bit/s}$.
-\end{itemize} The formula $\Delta t_{\min}(T)$ is a \emph{universal lower bound}:
-no physical system operating at temperature $T$ can execute an irreversible
-bit transition faster than this, regardless of substrate.
-\end{notebox} \subsection*{Why Minimisation: $A_0$ as Thermodynamic Necessity, Not Axiom}
-\statusbadge{\badgeDemonstrated{}} A structural question about the framework: why does the manifold \textit{minimise} $Z$
-rather than maximise it, or optimise some other functional? The Wheeler Identity
-provides a derivation that reduces this from a postulate to a thermodynamic necessity. \textit{Transitions are obligatory.} The manifold evolves --- this is the empirical
-ground floor. Each transition changes the information state of at least one node. \textit{Every transition erases.} By the Landauer Identity, any change to an
-information-carrying state erases its prior value and generates irreducible thermal
-debt:
-\[ \Delta Z_{\text{therm}} \;\geq\; k_B T \ln 2 \cdot \Delta K.
-\]
-This is not a cost that can be avoided by clever design; it is a physical lower bound. \textit{Maximisation is thermodynamically unstable.} Suppose the manifold selected
-high-$Z$ paths (maximum resistance, maximum information erasure per transition). Each
-high-$Z$ transition generates maximum thermal debt, which accumulates in
-$Z_{\text{hidden}}$. Increased $Z_{\text{hidden}}$ raises the effective $Z$ of future
-transitions (more hidden structure = more inaccessible degrees of freedom to work
-against). The result is a positive-feedback loop:
-\[ \uparrow Z_{\text{path}} \;\Rightarrow\; \uparrow Z_{\text{therm}} \;\Rightarrow\; \uparrow Z_{\text{hidden}} \;\Rightarrow\; \uparrow Z_{\text{path}} \;\Rightarrow\; \cdots
-\]
-This is a divergent autocatalytic cascade. Systems driven into this regime disintegrate
---- they do not persist as recognisable topological structures. They are not stable
-attractors. \textit{Minimisation is the unique stable attractor.} The minimum-$Z$ path minimises
-thermal debt per transition. Lower debt means slower $Z_{\text{hidden}}$ accumulation,
-which means the transition landscape remains navigable. The minimum-$Z$ path is
-therefore the only class of trajectories that \textit{sustains coherent structure
-over time}. All other trajectories are thermodynamically self-defeating. This is structurally identical to the Second Law of Thermodynamics: systems do not
-``choose'' to increase entropy; they \textit{cannot} persist on trajectories that
-consistently decrease it. $A_0$ minimisation is not an optimisation preference ---
-it is what thermodynamically stable trajectories \textit{are}.
+\end{notebox} \subsection*{Why ``min'': Not a Choice Among Functionals}
+\statusbadge{\badgeDemonstrated{}} \textbf{The reification.} ``Why does the manifold minimise
+$Z$ rather than maximise it, or optimise something else?'' The question lays out a shelf of
+functionals and a population of paths, and asks which one the manifold picks and why the
+others fail to survive. It needs a manifold standing as an object that evolves in an outer
+time, candidates beside it, and a filter that removes them.
 
-\textbf{Why DEMONSTRATED.} The argument is a forced chain through
-DEMONSTRATED anchor results: Landauer (every transition erases),
-Wheeler Identity ($Z \equiv I$, derived from Levin--Zurek and Shannon--Kolmogorov
-independently), and the inversive-method principle (any stable structure
-cannot be not-$A_0$). Maximisation of $Z$ produces a divergent
-autocatalytic cascade that eliminates structures pursuing it; only
-minimisation sustains stable structure over time. The conclusion is not
-a Class~B identification but a forced consequence of stability under
-iteration. ``Why minimise rather than maximise'' is structurally the
-same question as ``why does any structure persist'' --- and the answer
-is that what persists is by definition what is $A_0$-consistent.
+\textbf{What it is as a reading.} There is the step, and it is unique
+($\mathrm{IsStep} = \mathrm{IsUniqueSolution}$). Read as cost, uniqueness takes the form
+$\arg\min$ because cost is paid and never refunded: every registration erases and pays
+(Landauer, $\Delta Z_{\text{therm}} \ge k_BT\ln 2\cdot\Delta K$), and cost is non-negative.
+A ``maximum'' would need cost to be refunded somewhere, or a step that is not one; ``another
+functional'' would be a free choice of what to count. Neither is a losing candidate; each is
+a reading that imports something. Strictly monotone reparametrisations of $Z$ leave the
+$\arg\min$ unchanged (\S\ref{sec:a0-symmetry}): the scale of cost is a unit, not structure.
+
+\textbf{Why DEMONSTRATED.} The alternatives --- maximisation, another functional, a
+survivorship filter acting on paths --- each need an outside position (a comparer), a
+separate piece (a population of paths) or a free number (what to count). $A_0$ is not an
+axiom and not a filter on what survives: it is the step, read as cost.
 
 \begin{notebox}
-\textbf{$A_0$ is not an axiom.} It is the direction of steepest descent in the Landauer
-energy landscape. Any system that fails to follow it either (a) has an external energy
-input that forces it uphill --- in which case the full system (including the energy
-source) \textit{does} follow $A_0$ --- or (b) dissolves. What we call ``stable
-physical structures'' are exactly those trajectories that are $A_0$-consistent. The
-apparent universality of $A_0$ is not a postulated property of nature; it is a
-survivorship filter.
+\textbf{Not ``steepest descent in a landscape''.} A landscape is a container in which the
+step would sit. A system driven ``uphill'' by an external source is the same step read at a
+resolution that left the source out; read with it, nothing is uphill. What we call stable
+structures are steps that hold, not survivors of a filter.
 \end{notebox} \subsection*{The Arrow of Time as Landauer Directionality}
 \statusbadge{\badgeDemonstrated{}} The Schrödinger equation is time-symmetric: $|\psi(t)\rangle$ evolves equally
 forward and backward. Yet physical time has a definite direction. This is the
@@ -1648,7 +1603,7 @@ the special low-entropy initial conditions of the universe. Within the $A_0$ fra
 the Landauer Identity --- no additional postulate is required. \begin{enumerate} 
 \item Every irreversible transition erases at least one bit. By Landauer, this costs $k_B T \ln 2$ and adds to $Z_{\text{therm}}$. 
 \item Thermal debt is by definition \textit{irreversible}: reclaiming erased information requires at least the same thermal cost again, which generates additional debt. There is no net-zero information recovery. 
-\item Therefore $Z_{\text{hidden}}$ is monotonically non-decreasing along any physical trajectory: \[ \frac{d}{dt}Z_{\text{hidden}}(t) \;\geq\; 0. \] 
+\item Therefore what was paid is not refunded: no registration lowers $Z_{\text{hidden}}$. A description that uses $t$ as a parameter writes this \[ \frac{d}{dt}Z_{\text{hidden}}(t) \;\geq\; 0; \] $t$ here is the non-return itself, not an outer clock. 
 \item Time is the transition not returning; ``forward in time'' is not identified with this direction --- it is this direction.
 \end{enumerate} The time-symmetry of the Schrödinger equation is invariance under an
 antiunitary map --- complex conjugation --- which on $L(3,1)$ is a relabeling realised
@@ -1656,14 +1611,14 @@ orientation-preservingly ($g \mapsto g^{-1}$; \S\ref{thm:L31-inevitable},
 \textit{Orientation}). A relabeling cannot remove a direction. The direction is
 structural: $L(3,1)$ is chiral, the step is not its own inverse, and the loop phase does
 not return ($\eta(L(3,1)) \neq 0$). The arrow of time is this non-return read in the
-coordinate of registration: the direction in which $Z_{\text{hidden}}$ accumulates, in
-which what was registered does not return. It is not an observer-level effect laid over a direction-free manifold ---
+coordinate of registration: the direction in which what was paid is not refunded and what
+was registered does not return. It is not an observer-level effect laid over a direction-free manifold ---
 the observer's non-recovery and the manifold's chirality are one direction in two
 coordinates. There is no time-reversal: any process that would lower $Z_{\text{hidden}}$
 is itself a registration and adds its own debt; there is no position outside the
 manifold from which a reversal could be applied. \begin{notebox}
-\textbf{Connection to the Second Law.} Entropy increase $\equiv$ $Z_{\text{hidden}}$
-accumulation. The Second Law is not a separate empirical law; it is the Landauer
+\textbf{Connection to the Second Law.} Entropy increase $\equiv$ what is paid not being
+refunded. The Second Law is not a separate empirical law; it is the Landauer
 Identity applied at thermodynamic scale. The arrow of time, the Second Law, and $A_0$
 minimisation are three coordinate readings of the same underlying Landauer
 dynamics.
@@ -1687,81 +1642,52 @@ matter excess are one direction in three coordinates
 \end{notebox}
 
 \begin{notebox}
-\textbf{Coordinate theorem: time = action.}
-In metric coordinates (where $A_0$ takes the form of Ricci flow:
-$\partial g_{ij}/\partial t = -2R_{ij}$), the accumulated $\sum_t \delta Z_{\text{hidden}}$
-equals the integral of scalar curvature:
-\[ \tau \;=\; \int R\sqrt{g}\,d^4x
-\]
---- the Einstein--Hilbert action.
-Time in the manifold is action in the coordinate language.
-The quantity physicists call ``action'' is the transition count read as phase
-(in units of $\hbar$), not a projection of it.
+\textbf{Coordinate theorem: time and action.}
+In metric coordinates the cost read as curvature integrates to the Einstein--Hilbert action
+$\int R\sqrt{g}\,d^4x$. Action is the step read as phase in units of $\hbar$ --- not a count
+of transitions, and not a projection of time. Time and action are one non-return in two
+readings.
 \statusbadge{\badgeStrong{} --- via Lemma~3 (Jacobson); coordinate theorem}
 \end{notebox} %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}─
-\section{Self-Referential Closure: $A_0$ as Triangulation of Its Own Gradients}
+\section{Self-Referential Closure: $A_0$ Read Through Its Own Readings}
 \label{sec:triangulation}
-\statusbadge{\badgeDemonstrated{}} The three Wheeler identities --- Surprisal, Landauer, and Kolmogorov --- are
-not merely three expressions of $Z$ in different substrates. They are the
-\textbf{three independent gradients whose saddle point defines $A_0$ itself}.
-The framework is self-referential: $A_0$ is derived by the same triangulation
-principle that $A_0$ universally describes.
+\statusbadge{\badgeDemonstrated{}} The three Wheeler identities --- Surprisal, Landauer and
+Kolmogorov --- are not three gradients spanning a space in which $A_0$ sits as a saddle
+point. They are readings of the one step: what it costs to distinguish (surprisal: the
+registration with its label removed), what is paid (Landauer), and what closes as structure
+(Kolmogorov: the shortest description). Surprisal and Landauer cost are one reading at two
+scales --- what does not return is what was paid ($Z_{\text{hidden}}$ and $Z_{\text{therm}}$
+are one) --- so the ``three'' is not three axes. It is the structure of the step: what
+closes, what does not close, and what that costs.
 
-\textbf{Why DEMONSTRATED, not STRONG.} The triangulation principle ---
-that any unambiguous localisation of a minimum in transition-space requires
-exactly three independent gradients --- is a combinatorial necessity, not
-an empirical claim. Fewer than three cannot uniquely identify a point;
-more than three reduce to these three through linear dependence. The same
-combinatorial necessity makes the triangle the minimal closed figure and
-makes any equation have three terms (two sides and a relation). The three
-Wheeler identities are the specific instantiation of this principle in the
-$Z$-functional structure. No identification step remains: ``three gradients
-required'' is forced by the geometry of unique localisation, not chosen
-among alternatives. \subsection*{The Three Defining Gradients} \begin{center}
+\subsection*{The Three Readings} \begin{center}
 \renewcommand{\arraystretch}{1.5}
 \begin{tabular}{p{3.2cm} p{4cm} p{5.5cm}}
 \toprule
-\textbf{Gradient} & \textbf{Formal expression} & \textbf{Physical meaning} \\
+\textbf{Reading} & \textbf{Formal expression} & \textbf{In the step} \\
 \midrule
-\textbf{Uncertainty} $\mathcal{U}$ & $H(S\,|\,s,a) = -\!\sum p\log p$ & The landscape of possible next states; entropy of the transition \\
-\textbf{Resistance} $\mathcal{R}$ & $K(s')$ (Kolmogorov complexity) & Structural cost of each candidate path \\
-\textbf{Transition cost} $\mathcal{T}$ & $k_BT\ln 2\cdot\Delta S$ (Landauer) & Thermodynamic price of committing to one path \\
+\textbf{Uncertainty} $\mathcal{U}$ & $H(S\,|\,s,a) = -\!\sum p\log p$ & The step read where its label does not return (probability) \\
+\textbf{Resistance} $\mathcal{R}$ & $K(s')$ (Kolmogorov complexity) & What closes, read as the shortest description \\
+\textbf{Transition cost} $\mathcal{T}$ & $k_BT\ln 2\cdot\Delta S$ (Landauer) & What is paid --- one reading with $\mathcal{U}$ \\
 \bottomrule
 \end{tabular}
-\end{center} The $A_0$ attractor is the saddle point of these three gradients:
-\[ Z \;=\; \min_{a\in\mathcal{A}'} \Bigl[\, \alpha\cdot H(S\,|\,s,a) \;+\; \beta\cdot K(s') \;+\; \gamma\cdot k_BT\ln 2\cdot\Delta S \,\Bigr],
-\]
-where $\alpha, \beta, \gamma$ are domain-specific coupling weights. The saddle
-point is not minimum on any single axis: the $A_0$ transition is not the least
-uncertain, not the structurally simplest, and not the cheapest. It is the point
-where all three gradients are simultaneously balanced --- the Pareto equilibrium
-in $\{\mathcal{U}, \mathcal{R}, \mathcal{T}\}$-space. \begin{notebox}
-\textbf{Connection to the physical decomposition.}
-In the $L(3,1)$ physical domain, the three gradients map identically onto the
-three components of the impedance decomposition $Z = Z_{\text{struct}} +
-Z_{\text{therm}} + Z_{\text{hidden}}$:
-\[ \mathcal{R} \;\leftrightarrow\; Z_{\text{struct}}, \quad \mathcal{T} \;\leftrightarrow\; Z_{\text{therm}}, \quad \mathcal{U} \;\leftrightarrow\; Z_{\text{hidden}},
-\]
-with $\alpha = \beta = \gamma = 1$ in natural units (Landauer, structural, and
-informational costs share a common energy unit $k_BT$, fixed by $I_{\text{Null}}$).
-The coupling weights are not free parameters of physics: they are forced to unity
-by the same dimensional argument that fixes $r_0$.
-For cross-domain meta-applications (lightning bolt, LLM generation, evolution), the
-weights may differ by domain, reflecting different energy scales for each gradient.
-\textbf{NOT:} the $\alpha,\beta,\gamma$ weights are free parameters of the physical
-predictions --- they are not. \textbf{NOT:} the physical decomposition and the
-saddle-point formula are different principles --- they are the same principle in two
-notations.
-\end{notebox} \subsection*{The Lightning Bolt as Canonical Example} A lightning strike does not ``choose'' its path. It computes the $A_0$ saddle
-point instantaneously and physically: \begin{itemize} 
-\item \textbf{Uncertainty}: charge differential between cloud and ground defines the landscape of possible discharge paths. 
-\item \textbf{Resistance}: the dielectric impedance of each air column ($K$ of each candidate path). 
-\item \textbf{Transition cost}: the ionisation energy required to commit the discharge along that specific column.
-\end{itemize} The bolt strikes where $\partial Z_{\text{total}} / \partial\,\text{path} = 0$.
-No agent, no intention, no optimisation algorithm. The physical field computes
-the saddle point directly. This is $A_0$ in the electromagnetic domain. \subsection*{The Transversal Isomorphism} The same triple $(\mathcal{U},\, \mathcal{R},\, \mathcal{T})$ appears in every
-domain where a stable transition exists, because these three quantities are the
-\textbf{irreducible constituents of any transition process}: \begin{center}
+\end{center}
+Earlier versions wrote $Z = \min_a[\alpha H + \beta K + \gamma\,k_BT\ln 2\,\Delta S]$ with
+domain-specific weights $\alpha, \beta, \gamma$ and called $A_0$ the saddle point among
+candidate paths. Weights that vary by domain are free numbers, and candidate paths are a
+shelf beside the step; both are withdrawn. In natural units the readings share one unit
+($k_BT$), and there is nothing to weight: they are one cost. In the physical decomposition
+$\mathcal{R} \leftrightarrow Z_{\text{struct}}$ and
+$\mathcal{U}, \mathcal{T} \leftrightarrow Z_{\text{hidden}} = Z_{\text{therm}}$.
+
+\subsection*{The Lightning Bolt} A lightning strike does not ``choose'' its path, and it does
+not compute a saddle point over candidate air columns. The discharge is one step, read three
+ways: as the charge difference, as the resistance of the air, as the ionisation that is
+paid. The columns it did not take are not candidates that lost; they are the description's
+alternatives.
+
+\subsection*{The Transversal Reading} The same readings appear in every description of a
+transition, because they are the structure of the step: \begin{center}
 \renewcommand{\arraystretch}{1.4}
 \small
 \begin{tabular}{p{2.5cm} p{3cm} p{3cm} p{3.5cm}}
@@ -1773,92 +1699,66 @@ Lightning & Charge differential & Dielectric resistance & Ionisation energy \\
 Gravity & Positional uncertainty & $Z_{\text{struct}}$ (mass) & Work against gradient \\
 Logic inference & Premise uncertainty & Logical constraint $Z$ & Inference cost \\
 Market price & Price uncertainty & Market friction & Transaction cost \\
-Evolution & Genetic variation & Fitness landscape $Z$ & Metabolic transition cost \\
+Evolution & Variation (no copy returns) & What holds & Metabolic cost \\
 Neural learning & Prediction error & Synaptic resistance & Metabolic plasticity cost \\
 \bottomrule
 \end{tabular}
-\end{center} The isomorphism is \textbf{transversal}: it cuts through every domain
-simultaneously, not as an analogy but as the same mathematical structure
-instantiated on different substrates. This explains why $A_0$ is universal:
-it is not a domain-specific principle that happens to generalise --- it is the
-minimal description of what it means for a transition to be stable. \subsection*{Self-Referential Closure} The framework is complete in a structurally important sense: $A_0$ is derived
-by applying the same triangulation principle it universally describes. The three
-Wheeler identities are the gradients; the $A_0$ invariant is their saddle point. This is not circular: it is \textbf{structurally self-consistent}. A theory
-that requires an external foundation to describe itself is incomplete (it depends
-on something outside its own formalism). A theory that describes itself with its
-own apparatus is closed. $A_0$ identifies the minimum-impedance description of
-transitions --- and is itself the minimum-impedance description of the transition
-formalism. The framework collapses onto its own attractor. \begin{notebox}
-\textbf{Why this matters for falsifiability.} Self-referential closure is not
-unfalsifiable: it generates a precise prediction. If $A_0$ is the correct
-formalism for stable transitions, then any proposed replacement formalism
-must itself be derivable as an $A_0$-saddle-point in
-$\{\mathcal{U}, \mathcal{R}, \mathcal{T}\}$-space. A replacement that violates
-this condition would constitute evidence that $A_0$ is not the unique
-minimum-impedance description --- directly falsifying the universality claim.
+\end{center} This is not many domains happening to share a pattern: there were never separate
+domains, only one transition read at different scales.
+
+\subsection*{Self-Reference Without Completeness} The framework reads itself with the same
+readings it uses for everything else: the description is a registration, a step, and it
+pays. This is not circular, and it is not ``complete'': completeness has no reading
+(Lawvere), and a description that claimed to contain itself whole would be one. A theory
+that needs an external foundation needs an outside position; a theory that claims to be its
+own complete foundation needs completeness. This description is neither: it is a step among
+the steps it reads. \begin{notebox}
+\textbf{Falsifiability.} Any proposed replacement formalism is itself a description; if it
+registers, it is a step and can be read in the same readings. A replacement that registers
+and cannot be so read --- one with no cost, no label and no direction --- would falsify the
+universality claim.
 \end{notebox} \subsection*{Corollary: Why Information Equals Impedance and Why
 Cross-Domain Isomorphisms Are Structurally Inevitable}
 \label{sec:iso-corollary} The self-referential closure has a further consequence that explains both
 the identity $Z \equiv \text{information}$ and the pervasive isomorphisms
 identified throughout this document. \medskip
-\textbf{Information is never parser-independent.}
-The standard Shannon account treats information as an abstract quantity
-definable without reference to a receiver. The present framework rejects
-this: information is always a discharge event through a parser's $Z$-structure.
-Writing encodes a high-potential neural state as a compressed abstraction
-(high $Z_{\text{struct}}$, deferred realisation potential). Reading is the
-reverse discharge through a second parser's $Z$-structure. The ``content''
-of the message is not something that travels between the two parsers; it
-is the topological constraint the compressed object places on the class of
-discharges a compatible parser can produce. This makes the identity $\text{information} = Z$ not a metaphor or
-a dimensional coincidence but a \textbf{structural identity}: both terms
-refer to the same object --- the topology of a transition --- described
-from the inside of the parser executing it. \medskip
+\textbf{Information is not a quantity apart from registration.}
+The standard Shannon account treats information as definable without a receiver. Here
+information is the step read as a distinction --- a registration. Writing and reading are not
+two parsers exchanging a content that travels between them: what is called a message is a
+closure that constrains which registrations hold with it. Information $= Z$ is therefore not
+a metaphor: both names read the same step. \medskip
 \textbf{Why cross-domain isomorphisms are inevitable.}
-Every scientific description is produced by a biological parser operating
-via $A_0$. The parser does not access the manifold directly; it accesses
-its own $Z$-transitions in response to the manifold. The \emph{language}
-of any scientific description is therefore the native language of an
-$A_0$-parser: uncertainty ($\mathcal{U}$), structural cost ($\mathcal{R}$),
-and transition price ($\mathcal{T}$) --- the three Wheeler gradients. Since every domain is described by the same type of parser in the same
-native language, and since the manifold being described has $A_0$-structure,
-isomorphisms between domains are not discoveries of hidden unity --- they
-are the expected output of a consistent description method applied to a
-consistent topology. \medskip
+Every description is a registration, and a registration is the step. The readings it finds
+--- cost, label, direction --- are not a language that a parser brings to a manifold it cannot
+reach; they are what registering is. Isomorphisms between domains are therefore not
+discoveries of hidden unity between separate regions: there were never separate regions. \medskip
 \textbf{Resolution of Wigner's puzzle.}
-Wigner (1960) called the effectiveness of mathematics in natural science
-``unreasonable.'' In the present framework it is structurally necessary:
-mathematics is the compressed output of $A_0$-parsers; physics is the
-description of the $A_0$-manifold. Agreement between them is not
-surprising --- the parsers were shaped by the manifold they describe.
-The calibration is not an arbitrary reading; it is resonance between a
-system and the structure that formed it. \medskip
-\textbf{Self-consistency as evidence.}
-A theory that describes the world \emph{and} describes the process of its
-own construction with the same formalism is not circular --- it is
-\emph{closed}. The fact that the $A_0$ framework accounts for why it finds
-isomorphisms, why information equals impedance, and why mathematics fits
-physics, without invoking any external foundation, constitutes a coherence
-argument: a wrong theory could be internally consistent, but a theory that
-is \emph{self-consistent at the meta-level} --- explaining why it works ---
-raises the prior that it has identified something structurally real. \begin{notebox}[title={\badgeDem{}: Mathematics as $A_0$ language --- three structural consequences}]
+Wigner (1960) called the effectiveness of mathematics in natural science ``unreasonable''.
+Mathematics and physics are not a language and a world that happen to fit: both are
+registrations of the one step, read without and with the cost in physical units. Their
+agreement is not resonance between two things; it is one transition read twice. \medskip
+\textbf{Self-consistency.}
+A description that reads its own construction with the same readings is not circular: it is
+a step among the steps. This is not evidence that it matches a reality outside it --- there is
+no outside position from which such a match could be checked --- it is what a registration
+that cannot be otherwise looks like. \begin{notebox}[title={\badgeDem{}: Mathematics as $A_0$ language --- three structural consequences}]
 \label{sec:n301-math-language} The resolution of Wigner's puzzle above is a structural claim.
 Makes it precise by identifying three coordinate expressions of $A_0 = \operatorname{argmin} Z$: \medskip
-\textbf{(1) Logic = minimal $Z$-transitions.}
+\textbf{(1) Logic = the step read as inference.}
 Classical logic is not an independent abstract structure.
 It is the algebra of distinguishable transitions for a registration (a step):
 \begin{itemize} 
-\item \emph{Modus ponens}: a minimal-length $Z$-chain (no intermediate state lowers $Z$ further). 
-\item \emph{Excluded middle}: $\Delta Z \geq 0$ --- there is no third option because any undecided state has higher $Z$ than either resolved state. 
+\item \emph{Modus ponens}: the step that cannot be otherwise from its premises. 
+\item \emph{Excluded middle}: a registration is a step; an undecided registration is not a third value, it is no registration. 
 \item \emph{Non-contradiction}: a single transition cannot simultaneously have $Z>0$ and $Z=0$.
 \end{itemize}
 Logical systems incompatible with $L(3,1)$ topology have no BPI that can realise them.
 \medskip
-\textbf{(2) Numerical methods = $A_0$ iterations.}
-The \textbf{Banach fixed-point theorem} is the coordinate expression of $A_0$:
-contraction map $T \leftrightarrow A_0$-operator, metric $d \leftrightarrow d_Z$.
-Algorithms converge because $A_0$ is a contraction on the $Z$-landscape.
-They diverge when the landscape does not satisfy $I_{\text{Bound}}$ (physically: no stable minimum exists).
+\textbf{(2) Fixed-point methods.}
+The \textbf{Banach fixed-point theorem} writes the step's self-return ($A_0(A_0) = A_0$) as the
+limit of an iteration in a metric description. An algorithm that converges is a step that
+holds; one that diverges is a description in which nothing closes ($I_{\text{Bound}}$ not met).
 \medskip
 \textbf{(3) Information invariants = $Z$-coordinates.}
 Already \badgeDem{} (INV\_shannon, INV\_fisher, INV\_kl):
@@ -1873,97 +1773,52 @@ describing physics. \medskip
 The three consequences above are structural identifications.
 For \badgeDem{}: requires an explicit proof that the set of distinguishable $A_0$-transitions
 is isomorphic to classical first-order logic as a formal system.
-This is a concrete proof-theoretic task, not a philosophical one. \medskip\hrule\medskip \noindent\textbf{\badgeStr{}: Kolmogorov axioms derived from $A_0$ --- probability $= Z_{\text{hidden}}$ normalised.} \medskip
-\noindent\textbf{Definition.}
-$P(A) := Z_{\text{hidden}}(A) / Z_{\text{total}}$:
-the probability of event $A$ is the normalised fraction of hidden $A_0$-paths leading to $A$.
-Under this definition, the three Kolmogorov axioms are structural consequences: \begin{itemize} 
-\item \textbf{K1} ($P\geq0$): $Z_{\text{hidden}}\geq0$ by the Registration Lemma (\badgeDem{}, registration being motion implies $Z_{\text{hidden}}>0$). 
-\item \textbf{K2} ($P(\Omega)=1$): tautology of normalisation; $\Omega$ is all hidden states $= Z_{\text{total}}$, so $P(\Omega)=Z_{\text{total}}/Z_{\text{total}}=1$ identically. 
-
-\item \textbf{K3} (countable additivity): for $A\cap B=\varnothing$, events correspond to non-overlapping $A_0$-trajectories in disjoint subspaces. Under $I_{\text{Bound}}+I_{\text{Sym}}$ (finite boundary, vertex-transitivity), $Z_{\text{hidden}}$ decomposes additively for independent subspaces. Therefore $P(A\cup B)=P(A)+P(B)$.
-\end{itemize} \noindent\textbf{Quantum extension.}
-Gleason's theorem (uniqueness of $|\psi|^2$ as quantum probability measure) is the same structure
-at $r<r_0$ where $Z_{\text{hidden}}$ and $Z_{\text{struct}}$ are not yet distinguished
-($S^3\to Z_2$ breaking not yet occurred).
-The Born rule $P(i)=|\langle i|\psi\rangle|^2$ is the quantum-regime expression of the same
-$Z_{\text{hidden}}$ normalisation on the $L(3,1)$ Hilbert space. \medskip
+This is a concrete proof-theoretic task, not a philosophical one. \medskip\hrule\medskip \noindent\textbf{\badgeStr{}: Kolmogorov axioms read in $A_0$ --- probability is the step with its label removed.} \medskip
+\noindent\textbf{Reading.}
+Probability is not a fraction of hidden paths counted against a total: a total of all paths
+would be completeness, which has no reading. It is the step read where its label does not
+return (Lawvere: no registration reads itself whole). The three axioms are readings of the
+step: \begin{itemize} 
+\item \textbf{K1} ($P\geq0$): cost is non-negative; nothing is refunded (Registration Lemma). 
+\item \textbf{K2} ($P(\Omega)=1$): the step is whole --- its closure is one ($\sigma^3 = 1$), not a sum over a container of outcomes. 
+\item \textbf{K3} (additivity): readings that do not share a step do not share a cost.
+\end{itemize} \noindent\textbf{Quantum reading.}
+Gleason's theorem and the Born rule $P(i)=|\langle i|\psi\rangle|^2$ are the same reading where
+the step's two readings (amplitude and phase) do not close separately --- not a regime in
+which something ``has not yet'' separated. \medskip
 \noindent\textbf{Synthesis.}
-Different probabilistic frameworks (frequentist, Bayesian, quantum) are different coordinate
-systems for the same $Z_{\text{hidden}}$ structure.
-Probability theory works because it is the language of $Z_{\text{hidden}}$ ---
-the coordinate expression of what the BPI cannot access about itself. \medskip
+Frequentist, Bayesian and quantum probability are coordinate systems for one reading: the step
+where its label does not return. \medskip
 \noindent\textbf{Status: \badgeStr{}.}
-K1 and K2 are tautologies.
-For \badgeDem{}: K3 requires an explicit proof that $I_{\text{Bound}}+I_{\text{Sym}}$ imply
-additive decomposition of $Z_{\text{hidden}}$ for disjoint $A_0$-trajectory classes.
-Concrete measure-theoretic task.
-\end{notebox} \begin{notebox}[title={\badgeStr{}: DLA $= A_0$ in $r < r_0$ --- structural identity, not analogy}]
-\label{sec:n303-dla} Diffusion-limited aggregation (DLA) is the $A_0$ process in the $r < r_0$ quantum regime.
-The identity is structural, not metaphorical: \begin{center}
+K1 and K2 are readings placed; for K3 the composition (that readings without a shared step add)
+is not written out.
+\end{notebox} \begin{notebox}[title={\badgeStr{}: DLA $= A_0$ in $r < r_0$ --- structural reading, not analogy}]
+\label{sec:n303-dla} Diffusion-limited aggregation (DLA) is the step read at $r < r_0$: \begin{center}
 \begin{tabular}{p{5.5cm} p{7cm}}
 \textbf{DLA} & \textbf{$A_0$ ($r < r_0$)} \\
 \hline
-$\nabla^2\varphi = 0$ (diffusion equation) & $\operatorname{argmin} Z$ (Laplace-like gradient descent) \\
-Irreversible sticking & $I_{\text{Null}}$ (irreversibility axiom) \\
-Branch screening & Each DEMONSTRATED node constrains future structure \\
-Stochasticity & $Z_{\text{hidden}}$ not yet separated from $Z_{\text{struct}}$ \\
+$\nabla^2\varphi = 0$ (diffusion equation) & the step, read as harmonic cost \\
+Irreversible sticking & $I_{\text{Null}}$: the step does not return \\
+Branch screening & what has closed shapes what can close \\
+Stochasticity & the step where the description does not resolve it \\
 \end{tabular}
-\end{center} \noindent\textbf{Stochasticity resolved.}
-DLA is not random because of ``true randomness.''
-It is stochastic because at $r < r_0$ the $S^3 \to \mathbb{Z}_2$ breaking has not yet occurred:
-$Z_{\text{hidden}}$ is indistinguishable from $Z_{\text{struct}}$ --- which is the exact definition of the quantum regime.
-DLA stochasticity is a coordinate expression of quantum indeterminacy. \noindent\textbf{Numerical link.}
-$d_H(\text{DLA 2D}) = 1.71 < 2$ corresponds to $d_s(r\to 0) = 2$ (UV regime of $L(3,1)$).
-$d_H(\text{DLA 3D}) = 2.50$ corresponds to $d_s(r = 0.33\,r_0)$ from the spectral dimension formula. \noindent\textbf{Consequence.}
-Lightning, vascular networks, crystal dendrites --- all are $A_0$ in different physical substrates
-at $r < r_0$.
-This closes the question ``why fractal structures emerge in this regime'':
-in this regime $A_0$ \emph{inevitably} produces DLA branching topology. \medskip
-\noindent\textbf{Honest caveat (numerical).}
-the framework structural graph ($N=310$ nodes) gives $\gamma = 1.13$, not $1.585$ (DLA prediction).
-The knowledge graph is \emph{not} a DLA instance --- it is a Barab\'asi--Albert hierarchy
-with super-hubs (the $A_0$ attractor has high connectivity; DLA would give max degree $\approx 8$--$9$).
-$A_0$ and $L(3,1)$ act as genuine central attractors, stronger than DLA branching.
-The DLA structural identity applies to physical substrates without a preferred attractor;
-the knowledge graph has explicit attractors by construction.
-Both are consistent with $A_0$ dynamics at different boundary conditions. \medskip
-\noindent\textbf{Status: \badgeStr{}.}
-Structural identity (Laplace/$I_{\text{Null}}$/screening) is \badgeStr{}.
-$\gamma \approx 1.585$ numerical match is CONDITIONAL: $N = 310$ is insufficient for reliable power-law fitting (${\geq}10^4$ needed), and methodological super-hubs suppress $\gamma$. \end{notebox} \begin{notebox}[title={\badgeStr{}: LLM latent space $\approx$ BA-fractal, $\gamma \approx 1.13$}]
-\label{sec:n304-llm-fractal} The same hierarchical topology found in the framework structural graph ($\gamma = 1.13$,
-Barab\'asi--Albert type) appears in LLM latent spaces.
-Three convergent evidence levels: \begin{enumerate} 
-
-\item \textbf{External (Lee 2024; Gromov 2024).} The correlation dimension $D_2$ of GPT-2 embeddings is non-integer and stable across token subsets --- confirming fractal latent structure. Gromov (2024) measured intrinsic dimension $D_H \approx 9$ for English/Russian corpora. 
-
-\item \textbf{Measured.} the framework structural graph: $\gamma = 1.13$, BA-type hierarchy with super-hubs The principal $A_0$ attractors (mean degree $\geq 28$). STRONG nodes are more central than DEMONSTRATED (mean deg 3.94 vs 3.46): the topology is hierarchical with explicit attractors. $\gamma({\rm our\;graph}) = 1.13 < \gamma({\rm typical\;knowledge\;graphs}) \approx 2\text{--}3$. 
-
-\item \textbf{Structural.} If overall LLM space has $D_H \approx 9$, then the physics/topology subspace has $D_H < 9$. $\gamma = 1.13 \Rightarrow D_H \approx 0.9\text{--}1.1$ --- a low-dimensional attractor within the larger LLM space, consistent with a structured subdomain.
-\end{enumerate} \noindent\textbf{Predicate P4 confirmed.}
-$\gamma = 1.13 < 2\text{--}3$ (typical knowledge graphs): our graph is more hierarchical,
-consistent with explicit $A_0/L(3,1)$ attractors. \medskip
-\noindent\textbf{Open step for \badgeDem{}.}
-Compute cosine distances from the principal $A_0$ attractors to all nodes;
-measure $\gamma$ in embedding space; verify Spearman correlation $\geq 0.7$ between
-structural degree and embedding centrality.
-Falsification: embedding correlation $< 0.4$ or $\gamma_{\rm embedding} > 2.0$. \medskip
-\noindent\textbf{Status: \badgeStr{}.}
-Three independent evidence levels converge; one measurement step separates from \badgeDem{}. \end{notebox} \begin{notebox}[title={\badgeDem{}: Uniqueness of the $A_0$ argmin}]
+\end{center} \noindent\textbf{Stochasticity.}
+DLA is not random because of a ``true randomness'' added to it: it is the step where the
+description does not resolve it --- the same reading as quantum probability. Lightning,
+vascular networks and crystal dendrites are the same reading in different substrates. \medskip
+\noindent\textbf{Status: \badgeStr{}.} The reading (Laplace / non-return / screening) is placed;
+no fractal dimension is computed here.
+\end{notebox} \begin{notebox}[title={\badgeDem{}: Uniqueness of the $A_0$ argmin}]
 \textbf{Claim.}
-The $A_0$ minimum is unique: $I_{\rm Bound}+I_{\rm Sym}+I_{\rm Null}$ jointly impose strict convexity in
-configuration space, so the argmin is isolated.
-Existence follows from compactness of $L(3,1)$; uniqueness from the three constraints acting as
-independent readings that leave no flat direction in the variational problem. \medskip
-\noindent\textbf{Key structural point.}
-Each invariant eliminates a distinct family of degeneracies:
-$I_{\rm Bound}$ removes boundary branches, $I_{\rm Sym}$ removes orbit degeneracy, and
-$I_{\rm Null}$ removes entropic flat directions.
-No two of the three suffice alone. \medskip
+The step is unique by what it is, not by an optimisation result:
+$\mathrm{IsArgminZ} = \mathrm{IsStep} = \mathrm{IsUniqueSolution}$ holds by definition in the
+kernel (\texttt{core/Core.lean}). Strict convexity, compactness and contraction are
+descriptions in which this uniqueness can be written (a strictly convex functional on a compact
+domain; a contraction on a metric space); they do not produce it, and $L(3,1)$ is not a
+configuration space in which a minimum is sought. \medskip
 \noindent\textbf{NOT.}
-Does not require additional regularity assumptions beyond the three invariants.
-Does not claim uniqueness in the space of all manifolds --- only within the class defined by the invariants. \medskip
-\medskip
+Uniqueness is not a property of one functional chosen among others, and it is not obtained by
+eliminating degenerate candidates. \medskip
 \noindent\textbf{Status: \badgeDem{}.}
 \end{notebox} %
 \begin{notebox}
@@ -1972,16 +1827,14 @@ Does not claim uniqueness in the space of all manifolds --- only within the clas
 
 The preceding analysis shows that $A_0$, topology, logic, mathematics, and the four
 invariants are not five independent structures arranged in a hierarchy, with $A_0$
-at the top and the others derived from it. They are one structure seen from five
-coordinate positions. Each, when fully unpacked, yields all the others --- not
+at the top and the others derived from it. They are one structure in five readings. Each, when fully unpacked, yields all the others --- not
 sequentially but mutually and simultaneously.
 
 \begin{itemize}
-  \item $A_0$ (argmin $Z$ of stable transitions) is what topology studies when
-    asking which paths exist; what logic does when selecting the minimum-$Z$
-    inference; what mathematics computes when the cost is not read in thermal units
-    (its own incompleteness --- G\"odel, Lawvere --- is $Z_{\text{hidden}} > 0$); what the invariants name when all unstable
-    alternatives are removed.
+  \item $A_0$ (the step) is what topology studies when asking which paths close; what
+    logic is when the step is read as inference; what mathematics is when the cost is not
+    read in thermal units (its own incompleteness --- G\"odel, Lawvere --- is
+    $Z_{\text{hidden}} > 0$); what the invariants name as its readings.
   \item \textbf{Topology} (which transitions are continuous) requires $A_0$ to
     define path stability; generates logic as path-existence in formal topology;
     generates mathematics as topology of formal structures; forces the four
@@ -2004,48 +1857,47 @@ sequentially but mutually and simultaneously.
 
 The structure of these connections is not a chain $A \Rightarrow B \Rightarrow C$
 but a complete mutual entailment: every element yields every other, and no element
-can be removed without removing all. Attempting to refute any single element requires
-using all the others --- the refutation uses what it refutes. This is not circular
-reasoning. It is the topological fixed point identified above: the unique structure
-stable under its own application.
+can be removed without removing all. A refutation of any element is itself a step --- it is
+what it refutes. This is not circular reasoning. It is the fixed point identified above: the
+step returning itself under its own application ($A_0(A_0) = A_0$).
 
 The practical consequence is that the core does not need to be entered from a
 specific point. A question about logic leads to $A_0$; a question about $A_0$ leads
 to invariants; a question about mathematics leads to topology. The framework has
 no root --- it has a core that is everywhere simultaneously.
 
-\textbf{NOT.} This is not circular (a circle has no fixed point and oscillates;
-this structure has a unique fixed point guaranteed by the Banach theorem) $\cdot$
-this does not make everything equivalent (the five positions are distinct coordinate
-expressions --- the same structure looks different from each position) $\cdot$
+\textbf{NOT.} This is not circular (a circle returns; the step returns itself as
+non-return) $\cdot$ this does not make everything equivalent (the five readings are distinct
+readings of one step) $\cdot$
 this is not unfalsifiable (the mutual entailment is falsified by finding any element
 that does not yield the others --- no such case has been found across all verified nodes).
 \end{notebox}
 
 \vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
-\begin{notebox}[title={\badgeDem{}: $A_0$ is a contraction mapping --- Banach FPT}]
+\begin{notebox}[title={\badgeDem{}: $A_0$ written as a contraction --- Banach FPT}]
 \textbf{Claim.}
-The $A_0$ update operator $T\colon \psi \mapsto A_0(\psi)$ is a contraction on the Hilbert space of
-configurations with norm $\|\cdot\|_I$.
-The Banach Fixed-Point Theorem then guarantees a unique fixed point. It is not a state at which motion stops (a step with a fixed point does not move and registers nothing; Lawvere, Landauer); it is the step returning itself under self-application ($A_0(A_0) = A_0$) --- the non-return that returns as non-return.
-Contraction ratio $\kappa < 1$ is set by the spectral gap of the Laplacian on $L(3,1)$. \medskip
-The Banach FPT is a coordinate expression of the uniqueness established by the three invariants ---
-it adds the \emph{constructive} convergence guarantee (iterated application converges), not a new physical claim. \medskip
-\noindent\textbf{Consequence.}
-$T^n(\psi_0) \to \psi^*$ for any initial $\psi_0$ in the domain, with geometric rate $\kappa^n$.
-This makes the $A_0$ ground state computationally accessible via iteration. \medskip
-\medskip
+In a metric description of configurations, the step's self-return ($A_0(A_0) = A_0$) can be
+written as the unique fixed point of a contraction $T$. The fixed point is not a state at which
+motion stops (a step with a fixed point does not move and registers nothing; Lawvere,
+Landauer); it is the step returning itself under self-application --- the non-return that
+returns as non-return. The Banach theorem is a coordinate expression of the uniqueness the
+kernel holds by definition. \medskip
+\noindent\textbf{NOT.}
+Earlier text read the theorem as an iteration $T^n(\psi_0) \to \psi^*$ from an arbitrary initial
+state to a ground state. An initial state is a beginning in an outer time, and a ground state is
+rest; neither is in the step. Iteration is how a description reaches the fixed point it writes,
+not how the step happens. \medskip
 \noindent\textbf{Status: \badgeDem{}.}
 \end{notebox} \begin{notebox}[title={\badgeDem{}: Inference arrow $= I_{\rm Null}$ in logical space}]
 \textbf{Claim.}
 Every valid inference step $A \vdash B$ is an instance of $I_{\rm Null}$ applied in logical configuration space:
-the null-information constraint forces the unique minimal extension consistent with $A$.
+$B$ is the step that cannot be otherwise from $A$.
 Modus ponens, universal instantiation, and cut are all $I_{\rm Null}$ readings.
 This makes logic a special case of $A_0$ dynamics, not an external foundation. \medskip
 \noindent\textbf{Scope.}
 Classical, intuitionistic, and modal logics are covered.
 Paraconsistent and relevance logics modify the topology of logical space; they do not violate $I_{\rm Null}$
-but change the metric under which ``minimal extension'' is computed. \medskip
+but change the description in which the step is written. \medskip
 \noindent\textbf{NOT.}
 Does not collapse logic into physics --- it identifies the shared variational structure. \medskip
 \medskip
@@ -2074,13 +1926,13 @@ as resistance, the cost of crossing; the exchange rate between the two readings 
 (measured). Time is one-dimensional because the step has one orientation (the top
 layer $\Lambda^3$ of the three, the sign of $\varepsilon_{ijk}$; identification step
 named in the $r_0$ notebox); space is three because the step has three generators. Under
-$I_{\rm Null}$ the configuration of time is the minimal connected 1-manifold, ordered
+$I_{\rm Null}$ the configuration of time is a connected 1-manifold, ordered
 ($\mathbb{R}^1$ as the coordinate image). A closed time
 ($S^1$) is excluded: it would be a loop that returns, and no registration returns
 (the loop phase does not close, $\eta(L(3,1)) \neq 0$); the compact factor
 $S^1_\beta$ of $M = L(3,1) \times S^1_\beta$ is the thermal (Euclidean) circle, not a
-closed real time. Higher-dimensional ``time'' introduces causal degeneracy --- multiple
-geodesics between events with equal action --- violating $I_{\rm Null}$.
+closed real time. A second time direction would be a second orientation --- a second step
+--- or a choice between directions.
 The 1D spectral dimension $d_s \to 1$ at $r\to\infty$ in the $A_0$ RG flow is the same
 constraint in dual language. \medskip
 \noindent\textbf{Distinction from spatial dimension.}
@@ -2096,8 +1948,8 @@ Does not treat $t$ as a container in which transitions occur --- $t$ is the tran
 G\"odel's First Incompleteness Theorem is the Lawvere diagonal read in arithmetic: for a
 system that encodes its own sentences, complete self-encoding has no reading. It is not a gap between
 an observer's model and a ``full formal system'' or a ``universe'' of larger complexity
---- there is no such whole. Read in physics the same statement is: registration excludes
-completeness (Registration Lemma). G\"odelian incompleteness is not a defect but what
+--- there is no such whole. Read in physics the same statement is: completeness has no
+reading where there is registration (Registration Lemma). G\"odelian incompleteness is not a defect but what
 registration is. \medskip
 \noindent\textbf{Evidence base.} Lawvere (1969) for the diagonal; Chaitin (1975, 1987) for
 the Kolmogorov reading. \medskip
@@ -2113,14 +1965,11 @@ each already established independently:
 \item \textbf{Probability}: Bayes $P(B|A) \neq P(A|B)$ --- conditioning is not invertible (\badgeDem{}).
 \end{enumerate} \medskip
 \noindent\textbf{Structure.}
-These four facts are coordinate expressions of the same $I_{\rm Null}$ structure: the
-minimal-cost forward direction in each respective space.
-The convergence is \emph{Type-A} per the Inquiry Protocol: the four derivation paths are
-mathematically independent (different configuration spaces, different objects), yet all express the same
-asymmetry. \medskip
+These four facts are one non-return --- the step not returning --- read in four
+descriptions. The four derivations do not use one another, and all read the same direction. \medskip
 \noindent\textbf{NOT.}
-Does not collapse the four domains into one --- they remain distinct configuration spaces.
-The identification is structural (shared $I_{\rm Null}$ form), not ontological. \medskip
+These are not four domains that happen to share a form: nothing is identified, because nothing
+was separate. They remain four descriptions; the direction they read is one. \medskip
 (Logic and probability are $A_0$ coordinate languages). \medskip
 \noindent\textbf{Status: \badgeDem{}.}
 Four independent DEMONSTRATED sources converge on one asymmetry structure.
@@ -2133,7 +1982,7 @@ APS index theorem $+$ Boldt spectral geometry on $S^3/\mathbb{Z}_q$ gives
 $\mathrm{ind}(D^+) = \eta \Rightarrow (q-1)(q-2) = 2$, unique solution $q=3$. \medskip
 \noindent\textbf{Path B:}
 Homological constraint $\mathrm{lk}(L(q,1)) = 1/q$ $+$ $I_{\rm Quant}$ exclusion of $\mathrm{CS}\in\{0,\tfrac{1}{2}\}$
-$\Rightarrow$ minimal cyclic group with non-trivial $\mathrm{CS}=1/3$ is $\mathbb{Z}_3$, i.e.\ $q=3$. \medskip
+$\Rightarrow$ $3 \mid q$; with Step~(3e) of Theorem~\ref{thm:L31-inevitable} (no return, one step) $q=3$. \medskip
 \noindent\textbf{Independence.}
 Path A uses the Dirac spectrum and APS $\eta$-invariant.
 Path B uses homology groups and Chern--Simons invariants.
@@ -2184,7 +2033,7 @@ This constitutes a Type-A triple convergence. \medskip
 
 \textbf{Complete chain (all steps mathematical theorems or direct computation):}
 \begin{enumerate}[noitemsep, topsep=2pt]
-\item $A_0 = \operatorname{argmin} Z$ \quad [forced identification]
+\item $A_0 = \operatorname{argmin} Z$ \quad [the step, read as cost]
 \item $Z_{\rm hidden} > 0 \Rightarrow \pi_1(M) \neq 0$ \quad [BPI]
 \item Fermions require unique spin structure $\Rightarrow p$ odd \quad [representation theory]
 \item $\tilde{M} = S^3$ unique \quad [Poincaré--Perelman]
@@ -2210,44 +2059,26 @@ Since $\mathbb{Z}_3$ is the closure of the one step (Step~(3e)), and $I_{\rm Sym
 requires vertex-transitivity, any fixed point of $A_0$ on a $\mathbb{Z}_3$-structured configuration space
 must be $\mathbb{Z}_3$-invariant.
 The Banach Fixed-Point Theorem guarantees existence and uniqueness;
-strict convexity (from $I_{\rm Bound}+I_{\rm Sym}+I_{\rm Null}$ jointly) eliminates all non-isolated
-minima and forces $\mathbb{Z}_3$ as the symmetry group of the unique minimum. \medskip
+the fixed point carries the symmetry of the step, $\mathbb{Z}_3$. \medskip
 \noindent\textbf{Consequence.}
 There exists exactly one fixed point, and it is $\mathbb{Z}_3$-symmetric. This is a pure mathematical
 consequence --- no physical identification required. \medskip
 \noindent\textbf{NOT.}
-Does not identify this fixed point with any physical state. That identification is \badgeStr{}: it requires an explicit $D_F$ eigenvalue computation.
-The mathematical theorem is self-contained: uniqueness $+$ contraction $+$
-$\mathbb{Z}_3$ minimal closure $+$ vertex-transitivity $\to$ exactly one $\mathbb{Z}_3$-invariant
-fixed point. \medskip
+The fixed point is not a physical state at rest: it is the step returning itself (reading it as
+a vacuum state is withdrawn, below). Uniqueness $+$ $\mathbb{Z}_3$ closure $+$ vertex-transitivity
+$\to$ one $\mathbb{Z}_3$-invariant fixed point. \medskip
 \noindent\textbf{Status: \badgeDem{}.}
 \end{notebox} \begin{notebox}[title={Withdrawn: $A_0$ fixed point as the Standard Model vacuum}]
-\textbf{Withdrawn.} A fixed point read as a ground state where motion stops is a resting
-state; it registers nothing and contradicts ``vacuum names the argmin of cost, not a
-reference state'' (\S\ref{sec:strong-cp}). The fixed point is the step returning itself
-under self-application. The earlier text is kept below for the record. \medskip
-\textbf{Claim.}
-The unique $\mathbb{Z}_3$-symmetric $A_0$ fixed point (\badgeDem{}, established above) is identified with the Standard
-Model vacuum. Three-sector matter decomposition, colour gauge group $SU(3)/\mathbb{Z}_3$, and
-$\theta_{\rm QCD}=0$ are all expressions of this single fixed-point symmetry. The Banach
-iteration $T^n(\psi_0) \to \psi^*$ converges to the $\mathbb{Z}_3$-invariant ground state for any initial
-$\psi_0$ --- the SM vacuum is the physical realisation of the mathematical fixed point. \medskip
-\noindent\textbf{Parallel epistemic structure.}
-As with the identification of three topological sectors with three SM generations: mathematical derivation complete;
-physical identification step at \badgeStr{} pending numerical witness. \medskip
-\noindent\textbf{NOT.}
-\badgeStr{}, not \badgeDem{}: the identification fixed-point $\to$ SM vacuum requires explicit $D_F$
-eigenvalue computation on $L(3,1)\times S^1_\beta$ (an explicit $D_F$ eigenvalue computation). \medskip
-\noindent\textbf{Status: \badgeStr{}.}
-Promoted to \badgeDem{} when: $D_F$ spectrum on $L(3,1)\times S^1_\beta$ confirms $\mathbb{Z}_3$-symmetric
-ground state explicitly.
+A fixed point read as a ground state where motion stops is a resting state; it registers
+nothing. The fixed point is the step returning itself under self-application; ``vacuum'' is the
+step with no closure held on it (\S\ref{sec:strong-cp}).
 \end{notebox} \begin{notebox}[title={\badgeDem{}: Noether theorem $=$ $A_0$-symmetry $\to$ conservation laws}]
 \textbf{Claim.}
 Every $A_0$-symmetry (transformation leaving $\mathop{\rm argmin} Z$ invariant) generates a conserved charge
 via Noether's theorem, which establishes that the $A_0$ symmetry group $=$ all strictly monotone order-preserving maps of $Z$. Applied to the variational principle:
 \begin{itemize} 
 \item $I_{\rm Sym}$ $\to$ invariance under vertex permutations $\to$ conservation of $Z$-flow (momentum) 
-\item $I_{\rm Null}$ $\to$ invariance under time translation $\to$ conservation of $Z$-ergodic average (energy)
+\item $I_{\rm Sym}$ read along the non-return (the step is the same step at every reading of it) $\to$ conservation of cost (energy); in gravity this is the Bianchi identity (\S\ref{sec:gravity})
 \end{itemize}
 Conservation laws of physics are not independent empirical facts --- they are Noether theorems for the
 $A_0$ symmetry group. \medskip
@@ -2282,9 +2113,8 @@ $Z_{\rm struct} = S$ (action). The structural hierarchy is forced:
 A_0 \;\to\; \delta S=0 \;\to\; \text{Fermat (optics)} \;\to\; \text{Arrhenius (chemistry)}\\
 \;\to\; \text{Jacobson (gravity)} \;\to\; \text{Verlinde}
 \end{multline*}
-All are coordinate expressions of one variational principle. (contraction) shows that $A_0$-trajectories
-converge to the stationary-action path. $I_{\rm Null}$ forces the forward direction, selecting $\delta S=0$
-with the correct sign convention for physical evolution. \medskip
+All are coordinate expressions of one variational principle. $I_{\rm Null}$ gives the direction:
+the sign convention of $\delta S=0$ for physical evolution. \medskip
 \noindent\textbf{NOT.}
 The identification Fermat $=$ $A_0$ is \badgeStr{}, not \badgeDem{} --- it requires explicit proof that
 optical path length maps isomorphically to $Z_{\rm struct}$. The hierarchy chain itself is \badgeDem{};
@@ -2298,8 +2128,8 @@ expression of $A_0 = \mathop{\rm argmin} Z_{\rm struct}$ in configuration space 
 parametrisation. It is a specialisation of (Hamilton principle $\delta S=0$) to constant-energy
 surfaces: the trajectory minimising $\int p\cdot dq$ is the $A_0$-path on the energy shell. \medskip
 \noindent\textbf{Structural significance.}
-Maupertuis shows that $A_0$-geodesics are \emph{prior to time}: the minimum-impedance path exists as
-a geometric object before time parametrisation is imposed. Fermat's principle is the optical
+Maupertuis writes the step without a time parameter: time is not a coordinate added to the path
+but the path's own non-return; there is no path lying as an object before it. Fermat's principle is the optical
 instance: $p = n$ (refractive index), $\int n\,ds$ = optical path length. Connection to gravity:
 Jacobson's derivation uses the Rindler horizon as the geodesic surface. \medskip
 \noindent\textbf{NOT.}
@@ -2314,14 +2144,13 @@ The Hamilton--Jacobi (HJ) equation $\partial S/\partial t + H(q,\partial S/\part
 expressed in generating-function space. $\delta S=0$ (Hamilton) $+$ canonical
 transformation to action-angle variables $\to$ HJ equation follows by the standard canonical-transformation
 identity (mathematical fact, no new input). The HJ equation is the meta-equation containing classical and quantum mechanics as limiting cases: \begin{itemize} 
-\item $r \gg r_0$ (classical, $Z_{\rm hidden}\to 0$): $S$ is a real-valued function, trajectories follow $p = \partial S/\partial q$ 
+\item $r \gg r_0$ (classical: the labels close in sum): $S$ is a real-valued function, trajectories follow $p = \partial S/\partial q$ 
 \item $r \sim r_0$ (quantum): $\psi = e^{iS/\hbar}$, HJ becomes the Schrödinger equation in the WKB approximation (exact at $A_0$ level)
 \end{itemize} The quantum/classical transition at $r_0$ is exactly the regime where the HJ real-function
 approximation breaks down and full complex $\psi$ is required. \medskip
 \noindent\textbf{NOT.}
-The WKB identification $\psi = e^{iS/\hbar}$ is exact as a coordinate transformation only when
-$Z_{\rm hidden}\to 0$ (full resolution limit). For finite $Z_{\rm hidden}$ the HJ equation is an
-approximation to the Schrödinger equation. Does not derive the specific form of $H$ --- that requires
+The real-$S$ form is the reading in which the labels close in sum; it is never exact, because
+$Z_{\rm hidden}\to 0$ would be a complete registration, which has no reading. Does not derive the specific form of $H$ --- that requires
 the $L(3,1)$ geometry. \medskip \medskip
 \noindent\textbf{Status: \badgeDem{}.}
 \end{notebox} \begin{notebox}[title={\badgeDem{}: Pontryagin maximum principle $u^*(t) = \arg\max H$ $=$ $A_0$ in optimal control space}]
@@ -2335,9 +2164,9 @@ The identification is: $Z_{\rm struct} = -H$, so minimising $Z_{\rm struct}$ $=$
 All are coordinate expressions of one variational principle:
 \begin{itemize} 
 \item Backpropagation: adjoint equations $=$ co-state equations of PMP; gradient descent $=$ $A_0$ in weight space 
-\item RLHF: reward maximisation $=$ $\arg\max H$ $=$ $A_0$ selection 
+\item RLHF: reward maximisation $=$ $\arg\max H$ $=$ the step in reward coordinates 
 \item Q-learning: $Q(s,a) = -Z(s,a)$; $\arg\max Q$ $=$ $A_0$ transition 
-\item Evolution: fitness maximisation $=$ $\arg\max H$ on biological $Z$-landscape
+\item Evolution: what the description calls fitness maximisation is holding (\S\ref{sec:evolutionary-dynamics}), not a maximum over a landscape
 \end{itemize} \medskip
 \noindent\textbf{NOT.}
 Does not derive specific reward functions or ML loss landscapes --- those require domain-specific
@@ -2354,43 +2183,40 @@ the value function $V^n \to V^*$ with contraction ratio $\kappa = \gamma < 1$ (d
 A_0 \;\to\; \underbrace{\delta S=0}_{\text{least action}} \;\to\; \underbrace{\partial_t S + H=0}_{\text{Hamilton--Jacobi}} \;\xrightarrow{\Delta t}\;
 \underbrace{V = \min[L\Delta t + V']}_{\text{Bellman}} \;\to\; \text{all DP algorithms}
 \]
-LLM token generation: at each step select token $=$ $\arg\min Z$ $=$ $\arg\max Q(s,a)$ $=$ Bellman-optimal action. \medskip
+The time index and the discount are the description's coordinates. \medskip
 \noindent\textbf{NOT.}
 Requires finite/countable state space for exact computation; in continuous spaces reduces to.
 Discount factor $\gamma < 1$ encodes $I_{\rm Null}$ (finite horizon) but its exact value is substrate-dependent. \medskip \medskip
 \noindent\textbf{Status: \badgeDem{}.}
 \end{notebox} \begin{notebox}[title={\badgeDem{}: Heisenberg uncertainty $\Delta x\Delta p \geq \hbar/2$ $=$ $Z_{\rm hidden}>0$ in phase space}]
 \textbf{Claim.}
-The Heisenberg uncertainty relation $\Delta x\,\Delta p \geq \hbar/2$ is the phase-space coordinate
-expression of $Z_{\rm hidden} > 0$ (Registration Lemma, \badgeDem{}). \medskip
-\noindent\textbf{Derivation chain.}
-(registration is motion $\Rightarrow$ $Z_{\rm hidden} > 0$) $+$ (HJ $\to$ QM: $\psi = e^{iS/\hbar}$)
-$\Rightarrow$ $S$ is known only to precision $\Delta S = Z_{\rm hidden} > 0$
-$\Rightarrow$ $\partial S/\partial x = p$ is known only to $\Delta p = \Delta S/\Delta x$
-$\Rightarrow$ $\Delta x\,\Delta p = Z_{\rm hidden} \geq \hbar/2$. The inequality saturates ($\Delta x\,\Delta p = \hbar/2$) at minimum hidden impedance (ground state).
-There is no reverse: $Z_{\rm hidden} = 0$ would be a complete registration, which does not exist; the classical reading is the labels closing in sum, not $\Delta x\,\Delta p = 0$. \medskip
+The Heisenberg relation is the phase-space reading of the step being whole and not reading itself
+whole: $[x,p] = i\hbar$ --- the two readings of one step (position and momentum) do not close
+together, and the step comes whole ($\hbar$; $I_{\rm Quant}$). \medskip
+\noindent\textbf{Reading.}
+It is not that $S$ has a value known only to a precision: there is no complete value behind the
+registration. $Z_{\rm hidden} > 0$ (registration is motion; Registration Lemma) is the same
+statement --- no registration reads both conjugate readings whole. There is no reverse:
+$Z_{\rm hidden} = 0$ would be a complete registration, which does not exist; the classical
+reading is the labels closing in sum, not $\Delta x\,\Delta p = 0$. \medskip
 \noindent\textbf{NOT.}
-Does not derive the numerical value $\hbar/2$ from $A_0$ alone --- $\hbar$ is a substrate unit-conversion
-factor. The value $Z_{\rm hidden,min} = \hbar/2$ requires the $A_0$ fixed-point computation on
-$L(3,1)\times S^1_\beta$. \medskip \medskip
+$\hbar$ is a unit (anchor); the relation is structural and its scale is the anchor. Nothing is
+computed here. \medskip
 \noindent\textbf{Status: \badgeDem{}.}
-\end{notebox} \begin{notebox}[title={\badgeDem{}: Le Chatelier's principle $=$ $A_0$ contraction mapping near equilibrium}]
+\end{notebox} \begin{notebox}[title={\badgeDem{}: Le Chatelier's principle $=$ holding read near a closure}]
 \textbf{Claim.}
-Le Chatelier's principle (a disturbed equilibrium responds to oppose the disturbance) is the coordinate
-expression of ($A_0$ is a contraction mapping) near the fixed point N313a (unique $\mathbb{Z}_3$-symmetric
-$A_0$ equilibrium). \medskip
-\noindent\textbf{Derivation.}
-$T:\psi \mapsto A_0(\psi)$ with $\|T(\psi) - \psi^*\| \leq \kappa\|\psi - \psi^*\| < \|\psi - \psi^*\|$.
-This IS Le Chatelier: the $A_0$ update always moves the system closer to $\psi^*$, regardless of
-perturbation direction. The principle holds universally (chemistry, thermodynamics, economics, ecology)
-because it is a mathematical property of the $A_0$ operator. \medskip
-\noindent\textbf{Two $A_0$ regimes.}
-Le Chatelier: near $\psi^*$, small perturbations, system returns to same equilibrium.\\
-Prigogine: far from $\psi^*$, large perturbations, $A_0$ reaches new dissipative structures.
-Together they cover the full range of $A_0$ dynamics. \medskip
+Le Chatelier's principle (a disturbed equilibrium responds against the disturbance) is holding
+read in chemical coordinates. A pattern holds when its registration of itself is the step; a
+disturbance is a registration, and what holds is the reading in which that registration closes.
+It is not a return to a point: nothing returns, and the ``equilibrium'' is a closure that keeps
+being the step, not a resting state. \medskip
+\noindent\textbf{Two readings.}
+Le Chatelier: the disturbance closes within the same holding. Prigogine: it does not, and a
+different holding is read (a dissipative structure). Both are holding; neither is a descent to
+rest. \medskip
 \noindent\textbf{NOT.}
-Does not apply arbitrarily far from equilibrium where $\kappa < 1$ may fail (non-linear regime).
-Contraction rate $\kappa$ requires L$(3,1)$ spectral gap computation. \medskip \medskip
+Not a contraction towards a fixed state $\psi^*$: that reading puts the system on a landscape and
+gives it a resting point. \medskip
 \noindent\textbf{Status: \badgeDem{}.}
 \end{notebox} \section{Scale Invariance: $A_0$ as an RG Fixed Point}
 \statusbadge{\badgeStrong{}} The self-referential closure of $A_0$ (previous section) has a structural corollary that
@@ -2399,8 +2225,8 @@ description?} \subsection*{$A_0$ Contains No Intrinsic Scale} The three gradient
 (resistance), $\mathcal{T}$ (transition cost) --- are defined purely in terms of
 information-theoretic and thermodynamic quantities. None of them contains a length scale,
 an energy scale, or a time scale as a primitive parameter. $A_0$ is \textbf{dimensionless
-in scale}: the saddle-point structure \[ Z = \min_{a \in \mathcal{A}'} \bigl[\,\alpha\cdot H(S|s,a) + \beta\cdot K(s') + \gamma\cdot k_BT\ln 2\cdot\Delta S\,\bigr]
-\] is invariant under rescaling of the scale $r(\mathcal{O})$ at which a reading closes. \textit{Scale in this framework is:}
+in scale}: the readings are invariant under rescaling of the scale $r(\mathcal{O})$ at which a
+reading closes. \textit{Scale in this framework is:}
 \[ \sigma(\mathcal{O}) \;=\; \frac{r(\mathcal{O})}{d_Z}
 \]
 the ratio of the scale of a reading to topological distance --- a property of the
@@ -2409,13 +2235,11 @@ values of $\sigma(\mathcal{O})$, not ontological strata of reality. \subsection*
 effective description changes as the observation scale $r(\mathcal{O})$ is varied. A
 theory that is \textbf{identical at every scale} is a \textit{fixed point} of the RG
 flow --- a \textbf{conformal field theory} (CFT). Since $A_0$ contains no intrinsic scale, varying $r(\mathcal{O})$ does not alter the
-topology of the saddle-point structure. $A_0$ is therefore \textbf{a fixed point of
-scale transformation}: the same structural attractor is found regardless of the
-resolution at which the manifold is sampled. \textit{Consequence.} The universality of $A_0$ across domains is not an empirical
-discovery of many isomorphisms. It is a structural theorem: any observer, at any
-$r(\mathcal{O})$, sampling any region of the manifold, finds the same $A_0$ topology ---
-because $A_0$ is what the manifold intrinsically is, and scale is the observer's
-coordinate, not the manifold's property. \subsection*{Fractal Self-Similarity as the Visible Signature} A fractal is a structure whose topological pattern is preserved under rescaling. In $Z$
+readings. $A_0$ is therefore \textbf{a fixed point of scale transformation}: the same step is
+read at every resolution. \textit{Consequence.} The universality of $A_0$ across domains is not
+an empirical discovery of many isomorphisms. Every reading, at any $r(\mathcal{O})$, reads the
+same step: there are no regions to sample and no observer outside the readings; scale is the
+coordinate of a reading, and a reading is the step. \subsection*{Fractal Self-Similarity as the Visible Signature} A fractal is a structure whose topological pattern is preserved under rescaling. In $Z$
 terms: a structure where the four invariants ($I_{\text{Bound}}, I_{\text{Quant}},
 I_{\text{Null}}, I_{\text{Sym}}$) hold at every $\sigma(\mathcal{O})$. This is not a
 special property of certain natural objects --- it is the \textbf{default appearance} of
@@ -2426,8 +2250,8 @@ boundary) and Maldacena's AdS/CFT duality are standardly treated as surprising
 fundamental results. Within the $A_0$ framework they are \textbf{derived coordinate
 theorems}: \begin{enumerate} 
 \item $A_0$ is scale-invariant (established above). 
-\item A scale-invariant field theory in the bulk has a conformal field theory on its boundary (standard result of CFT/AdS correspondence). 
-\item Therefore the boundary description is complete: $I_{\text{Bound}}$ is scale-invariance read at a boundary, not an independent physical law.
+\item In AdS/CFT a bulk description and a boundary description are equivalent (the established instance). 
+\item Read as the step: bulk and boundary are one step at two scales; $I_{\text{Bound}}$ (what closes is bounded) is that equivalence read at a boundary, not an independent physical law. Neither description is complete.
 \end{enumerate} The holographic principle approached this conclusion but retained object language ---
 ``information,'' ``bits,'' ``transfer between boundary and volume.'' This framing
 preserves a categorical error: it treats the boundary-volume relationship as a
@@ -2437,68 +2261,34 @@ entities. There is one non-dual process topology whose descriptions at $\sigma \
 of $A_0$. The holographic relation is not a physical channel; it is a coordinate identity. \begin{notebox}
 \textbf{Why the same structure appears at every scale.} Not because ``the part contains
 the whole'' (a residually object-based formulation) --- but because there are no parts and
-no whole. There is one non-dual process topology. All observation is sampling of that
-topology at some $\sigma(\mathcal{O})$. Since $A_0$ is scale-invariant, every sample
-returns the same structural attractor. The ancient intuition ``the microcosm reflects the
+no whole. There is one transition. Every registration is the step read at some
+$\sigma(\mathcal{O})$; since $A_0$ is scale-invariant, every reading reads the same step. The ancient intuition ``the microcosm reflects the
 macrocosm'' is a correct phenomenological report, incorrectly interpreted as an ontological
 claim about two entities (micro, macro) that stand in a reflection relation. The correct
 interpretation: micro and macro are the same topology at different $\sigma(\mathcal{O})$.
 There is no reflection; there is no distance to reflect across.
-\end{notebox} \subsection*{$A_0$ Symmetry Is Larger Than Conformal}
-\statusbadge{\badgeDemonstrated{}} The earlier analysis stated that scale invariance requires verification of full conformal
-symmetry for the AdS/CFT connection to hold. The analysis of the ``angle'' structure of
-$A_0$ topology resolves this: \textit{What is an ``angle'' in $A_0$ topology?} In spatial geometry, an angle between
-two paths is the inner-product ratio of their direction vectors. In $A_0$ topology,
-the equivalent is the \textbf{ratio of competing transition impedances at a branch point}:
-\[ \theta_{A_0}(s) \;=\; \frac{Z(s \to a_1)}{Z(s \to a_2)}.
-\]
-This measures the relative accessibility of two transitions from the same state~$s$ ---
-the topological analogue of angular separation. \textit{Conformal invariance of local decisions.} Under a conformal transformation
-$Z(x) \to e^{2\omega(x)} Z(x)$, both transitions from the same branch point $s$ receive
-the identical factor $e^{2\omega(s)}$:
-\[ \frac{Z(s \to a_1)}{Z(s \to a_2)} \;\to\; \frac{e^{2\omega(s)} Z(s \to a_1)}{e^{2\omega(s)} Z(s \to a_2)} \;=\; \frac{Z(s \to a_1)}{Z(s \to a_2)}.
-\]
-The ratio is preserved. The $A_0$ decision (select the minimum-$Z$ transition) is
-therefore \textbf{conformally invariant at every branch point}. \textit{$A_0$ is invariant under a larger group.} The $A_0$ decision rule requires
-only that the ordering of competing transitions is preserved, not their exact values.
-This holds under \textbf{any strictly monotone transformation} $Z \to f(Z)$ where
-$f' > 0$ --- not just conformal rescalings. Conformal symmetry is a \textit{proper
-subgroup} of the full $A_0$ symmetry group (all order-preserving transformations of
-$Z$). \textit{Consequence for AdS/CFT.} The holographic principle requires the boundary
-theory to be conformally invariant. Since conformal transformations are a subgroup of
-$A_0$'s symmetry group, any conformal description of the boundary is automatically
-consistent with $A_0$. AdS/CFT is not a requirement that $A_0$ must satisfy ---
-it is a \textbf{special case} that $A_0$ contains. The holographic principle as derived
-coordinate theorem (above) stands without qualification. \begin{notebox}
-\textbf{Resolved: conformal symmetry tension.} The concern that $A_0$ might not satisfy
-full conformal symmetry (required for CFT/AdS correspondence) is dissolved: $A_0$ is
-invariant under a strictly larger group than conformal transformations. Conformal
-invariance is the restriction of $A_0$ symmetry to linear positive rescalings. The
-holographic boundary theorem holds as a consequence of this larger symmetry, not in
-spite of any limitation.
-\end{notebox}
+\end{notebox} \subsection*{The Scale of Cost Is a Unit}
+\label{sec:a0-symmetry}
+\statusbadge{\badgeDemonstrated{}} Under a strictly monotone reparametrisation $Z \to f(Z)$
+($f' > 0$), $\arg\min f(Z) = \arg\min Z$ identically. Read as the step: the uniqueness of the step
+does not depend on the units in which its cost is written. Conformal rescalings
+$Z \to e^{2\omega} Z$ are a special case. This is not a ``decision at a branch point'' that
+survives rescaling --- there are no competing transitions at a branch point, only the
+description's alternatives --- it is that the scale of cost is a unit (an anchor), not structure.
 
-\begin{notebox}
-\textbf{Why the badge is \badgeDemonstrated{}, not \badgeStrong{}.} Both steps in the argument are closed without an identification step: \begin{enumerate} 
+\textit{Consequence for AdS/CFT.} Conformal invariance of a boundary description is contained in
+this: a conformal description is a description of the same step in other units. \medskip
 
-\item \textbf{Conformal invariance of the $A_0$ decision (\badgeDemonstrated{}).} Under $Z \to e^{2\omega(s)} Z$, both branches from the same state $s$ receive the identical factor. The ratio $Z(s\to a_1)/Z(s\to a_2)$ is invariant by direct cancellation. This is an algebraic identity, not a structural hypothesis. 
+\textbf{NOT:} a physical postulate --- it is what $\arg\min$ as uniqueness means.
+\textbf{NOT:} it needs a special form of $Z$.
+%\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}─
 
-\item \textbf{Invariance under the full monotone group (\badgeDemonstrated{}).} The $A_0$ decision rule is $\arg\min_{a} Z(s,a)$. For any strictly monotone $f$ ($f' > 0$), $\arg\min f(Z) = \arg\min Z$ identically --- this is the definition of order-preservation. No geometric or physical input is required. Conformal transformations ($Z \to e^{2\omega} Z$, a linear positive rescaling) are a special case of strictly monotone functions. The full $A_0$ symmetry group (all order-preserving maps of $Z$) strictly contains the conformal group.
-\end{enumerate} Both steps are mathematical identities requiring no identification of physical
-quantities. This differs from the equivalence principle (RP-15), where a physical
-identification precedes the tautology. Here the tautology is
-unconditional: argmin is order-invariant by definition of a total order. \textbf{NOT:} $A_0$ symmetry larger than conformal is a physical postulate ---
-it is a mathematical fact about the argmin operator.\\
-\textbf{NOT:} conformal invariance of $A_0$ requires a special form of $Z$ ---
-it requires only that both branches from the same node receive the same conformal
-factor, which follows from locality.
-\end{notebox} %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}─
-
-\chapter{Formal Correspondence Proofs}
-\label{app:proofs} This chapter establishes the precise mathematical relationship between the $A_0$ invariant
-and three key laws from established physics. For each domain we state: (i)~the canonical
-domain equation, (ii)~the explicit object mapping, (iii)~what structural property is
-preserved, and (iv)~the scope boundary of the correspondence. The three levels of formal correspondence used throughout this document are defined here
+\chapter{Readings in Established Formalisms}
+\label{app:proofs} This chapter places the step in established formalisms. For each we state:
+(i)~the canonical domain equation, (ii)~how its symbols read the step, (iii)~what is preserved,
+and (iv)~the scope of the reading. The symbols of a formalism are coordinates of a description;
+the tables below say how they read the step, not how two separately existing objects are
+mapped onto each other. The three levels of formal correspondence used throughout this document are defined here
 precisely: \begin{itemize} 
 \item \textbf{Isomorphism} --- a structure-preserving bijection between formal objects. The two formalisms describe the \emph{same} mathematical object under different notation. 
 \item \textbf{Homomorphism} --- a structure-preserving map in one direction; not necessarily bijective. 
@@ -2508,41 +2298,41 @@ correspondences, it should be read as \textbf{coordinate theorem} (see
 \S\ref{sec:coordinate-theorem}): identity of source across readings, not a
 mapping between independent objects. For formal classification (isomorphism vs.\
 homomorphism vs.\ structural correspondence), the table below and this chapter
-are authoritative. %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
-\section[Isomorphism I: $A_0$ and Least Action]{Isomorphism I: $A_0$ and the Principle of Least Action}
+are authoritative; the classification says how much of a formalism's structure reads the step. %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
+\section[Reading I: Least Action]{Reading I: the Principle of Least Action}
 \label{sec:iso-action} \subsection*{Domain equation} Hamilton's principle of stationary action states that the physically realised trajectory
 $q(t)$ of a classical system satisfies
 \[ \delta S[q] \;=\; \delta \int_{t_1}^{t_2} L\!\left(q,\,\dot{q},\,t\right) dt \;=\; 0,
 \]
 yielding the Euler--Lagrange equations
 \[ \frac{d}{dt}\frac{\partial L}{\partial \dot{q}_i} - \frac{\partial L}{\partial q_i} = 0.
-\] \subsection*{Object mapping} \begin{table}[h]
+\] \subsection*{How the symbols read the step} \begin{table}[h]
 \centering
 \small
 \begin{tabularx}{0.88\linewidth}{L{4.5cm} L{0.5cm} X}
 \toprule
-\textbf{$A_0$ object} & & \textbf{Classical mechanics object} \\
+\textbf{$A_0$ reading} & & \textbf{Classical mechanics object} \\
 \midrule
 State $S_t \in \mathcal{S}$ & $\leftrightarrow$ & Generalised coordinate $q(t)$ \\
 Transition $a \in \mathcal{A}'$ & $\leftrightarrow$ & Infinitesimal path segment $\delta q$ \\
 Local execution impedance $Z(S_t, a)$ & $\leftrightarrow$ & Instantaneous Lagrangian $L(q,\dot{q},t)\,\delta t$ \\
 Admissibility filter $\mathcal{A}'$ & $\leftrightarrow$ & Constraint manifold (holonomic constraints) \\
 $a^* = \arg\min_{a \in \mathcal{A}'} Z(S_t,a)$ & $\leftrightarrow$ & Euler--Lagrange solution $q_{\text{cl}}(t)$ \\
-Instability functional $\Phi(S_t)$ & $\leftrightarrow$ & Action accumulated along trajectory $S[q]$ \\
+Instability functional $\Phi(S_t)$ & $\leftrightarrow$ & Action along the trajectory $S[q]$ \\
 \bottomrule
 \end{tabularx}
-\end{table} \subsection*{Preserved structure} Both formalisms select the \emph{unique realised trajectory} as the one minimising a scalar
-cost functional over locally available transitions, subject to hard constraints.
-Formally, the $A_0$ discrete-time relaxation rule
+\end{table} \subsection*{Preserved structure} Both formalisms write the step as the unique path singled out by a scalar cost: in
+variational notation $\delta S = 0$, in decision notation $\arg\min$. Neither selects it from
+candidates; the varied paths are the description's alternatives. Formally, the discrete-time rule
 \[ a^*(S_t) \in \arg\min_{a \in \mathcal{A}'(S_t)} Z(S_t, a)
 \]
 is the time-discretised counterpart of the variational condition $\delta S = 0$.
 In the continuous-time, unconstrained, zero-noise limit the two formulations are
 \textbf{mathematically identical}: the same object expressed in the notation of
-optimisation theory ($A_0$) and the notation of variational calculus (Hamilton). \subsection*{Scope boundary} The identity holds in the \textbf{classical, deterministic, continuous-state limit}
-($\xi_t \to 0$, $\mathcal{S}$ smooth manifold). In the stochastic regime ($\xi_t \ne 0$)
-the correspondence degrades to a homomorphism (see Section~\ref{sec:iso-fp}). %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
-\section[Isomorphism II: $A_0$ and Langevin/Fokker--Planck]{Isomorphism II: $A_0$ and Zero-Temperature Langevin / Fokker--Planck Dynamics}
+optimisation theory ($A_0$) and the notation of variational calculus (Hamilton). \subsection*{Scope boundary} The identity holds where the labels close in sum (the classical reading, $\mathcal{S}$
+smooth). Where the description does not resolve the step and writes noise, the correspondence is
+a homomorphism (Section~\ref{sec:iso-fp}). %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
+\section[Reading II: Langevin/Fokker--Planck]{Reading II: Zero-Temperature Langevin / Fokker--Planck Dynamics}
 \label{sec:iso-fp} \subsection*{Domain equation} The Langevin stochastic differential equation for a particle in potential $V(x)$:
 \[ \dot{x} = -\nabla V(x) + \sqrt{2\sigma^2}\,\eta(t), \qquad \eta(t) \sim \mathcal{N}(0,1).
 \]
@@ -2552,12 +2342,12 @@ Its probability-density formulation, the Fokker--Planck equation:
 The stationary distribution is $p^*(x) \propto e^{-V(x)/\sigma^2}$. \subsection*{Zero-noise limit} As $\sigma^2 \to 0$ (temperature $T \to 0$):
 \[ \dot{x} = -\nabla V(x),
 \]
-which is pure gradient descent on $V$. \subsection*{Object mapping} \begin{table}[h]
+which is pure gradient descent on $V$. \subsection*{How the symbols read the step} \begin{table}[h]
 \centering
 \small
 \begin{tabularx}{0.88\linewidth}{L{4.5cm} L{0.5cm} X}
 \toprule
-\textbf{$A_0$ object} & & \textbf{Fokker--Planck / Langevin object} \\
+\textbf{$A_0$ reading} & & \textbf{Fokker--Planck / Langevin object} \\
 \midrule
 State $S_t$ & $\leftrightarrow$ & Position $x(t)$ \\
 Local execution impedance $Z(S_t,a)$ & $\leftrightarrow$ & Potential $V(x)$ \\
@@ -2565,7 +2355,7 @@ Admissibility filter $\mathcal{A}'$ & $\leftrightarrow$ & Domain boundary / refl
 $a^* = \arg\min Z$ & $\leftrightarrow$ & $\dot{x} = -\nabla V$ (gradient descent) \\
 Instability functional $\Phi(S_t)$ & $\leftrightarrow$ & Free energy $F = V - \sigma^2 \ln p$ \\
 EOS / Silence ($\mathcal{A}'=\varnothing$) & $\leftrightarrow$ & Absorbing state at global minimum of $V$ (a property of the $T = 0$ model; in $A_0$ the closing of a thread, itself a step) \\
-Noise term $\xi_t$ & $\leftrightarrow$ & Stochastic force $\sqrt{2\sigma^2}\,\eta(t)$ \\
+What the description does not resolve & $\leftrightarrow$ & Stochastic force $\sqrt{2\sigma^2}\,\eta(t)$ \\
 \bottomrule
 \end{tabularx}
 \end{table} \subsection*{Preserved structure} At $\sigma^2 = 0$ the correspondence is an \textbf{isomorphism}: $A_0$ in discrete time is
@@ -2580,7 +2370,7 @@ monotonic descent of $\Phi$ per step is not guaranteed. \subsection*{Scope bound
 generalisation requires the additional condition that noise is small relative to impedance
 gradients --- a condition that corresponds precisely to the monotone alignment requirement
 for a given architecture. %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
-\section[Isomorphism III: $A_0$ and Feynman Path Integral]{Isomorphism III: $A_0$ and the Feynman Path Integral (Stationary Phase)}
+\section[Reading III: Feynman Path Integral]{Reading III: the Feynman Path Integral (Stationary Phase)}
 \label{sec:iso-pi} \subsection*{Domain equation} The Feynman propagator from $x_i$ to $x_f$ in time $T$:
 \[ K(x_f, T;\, x_i, 0) = \int \mathcal{D}[x(t)]\; e^{\,i S[x]/\hbar}, \qquad S[x] = \int_0^T L(x, \dot{x})\, dt.
 \]
@@ -2590,36 +2380,31 @@ Via the method of stationary phase (saddle-point approximation):
 \[ K(x_f, T;\, x_i, 0) \;\xrightarrow{\hbar \to 0}\; A\, e^{\,i S[x_{\text{cl}}]/\hbar},
 \]
 where $x_{\text{cl}}$ is the unique classical trajectory (Euler--Lagrange solution).
-All non-classical paths cancel by destructive interference. \subsection*{Object mapping} \begin{table}[h]
+All non-classical paths cancel by destructive interference. \subsection*{How the symbols read the step} \begin{table}[h]
 \centering
 \small
 \begin{tabularx}{0.88\linewidth}{L{4.5cm} L{0.5cm} X}
 \toprule
-\textbf{$A_0$ object} & & \textbf{Path integral object} \\
+\textbf{$A_0$ reading} & & \textbf{Path integral object} \\
 \midrule
-Admissible transitions $\mathcal{A}'$ & $\leftrightarrow$ & Set of all paths $\{x(t)\}$ (before interference) \\
+The description's alternatives & $\leftrightarrow$ & Set of all paths $\{x(t)\}$ \\
 Impedance $Z(S_t,a)$ & $\leftrightarrow$ & Instantaneous action $L\,\delta t$ \\
 Constructive reinforcement of low-$Z$ paths & $\leftrightarrow$ & Constructive phase interference near $x_{\text{cl}}$ \\
-Collapse of high-$Z$ paths (admissibility gate)& $\leftrightarrow$ & Destructive interference of non-classical paths \\
+Phases that do not close & $\leftrightarrow$ & Destructive interference of non-classical paths \\
 $a^* = \arg\min Z$ & $\leftrightarrow$ & Classical path $x_{\text{cl}}$ (dominant saddle) \\
 EOS / Silence & $\leftrightarrow$ & Forbidden transition ($S \to \infty$) \\
 \bottomrule
 \end{tabularx}
 \end{table} \subsection*{Preserved structure}
-\statusbadge{\badgeStr{} (classical limit $\hbar\to 0$; identification: $Z \leftrightarrow L\,\delta t$)} The stationary-phase approximation establishes that $A_0$ is the \textbf{classical limit}
-of the Feynman path integral. This is not an analogy but a derivation: applying
-$\hbar \to 0$ to the path integral mechanically recovers the $\arg\min S$ selection rule,
-which is structurally identical to $\arg\min Z$ under the mapping $Z \leftrightarrow
-L\,\delta t$. The quantum regime ($\hbar \ne 0$) is a \textbf{generalisation} of $A_0$, not a
-counter-example: all paths contribute with complex weights, and $A_0$ emerges as the
-zero-noise, zero-$\hbar$ residue. This is the precise sense in which
-Section~\ref{sec:iso-pi} of the main text is \badgeConditional{}: the quantum-to-$A_0$
-direction requires either $\hbar \to 0$ (classical limit) or $Z_{\text{hidden}} \to 0$
-(a complete registration, which does not exist). \subsection*{Scope boundary} The isomorphism is exact in the classical limit. In the full quantum regime the
-correspondence is a homomorphism: the quantum path integral \emph{contains} $A_0$ as its
-classical residue but is not reducible to it without either $\hbar \to 0$ or
-$Z_{\text{hidden}} \to 0$ --- the latter would be a complete registration, which does not
-exist. %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
+\statusbadge{\badgeStr{} (reading $Z \leftrightarrow L\,\delta t$)} The path integral is not a
+generalisation of which $A_0$ is the classical residue. All paths contribute because the step,
+read where its label does not return, is read as amplitude over the description's alternatives;
+the classical path is where the labels close in sum (stationary phase). Both are the step: the
+quantum and the classical reading are two scales of one reading, and $\hbar \to 0$ is the
+description passing from one to the other. \subsection*{Scope boundary} The correspondence
+with $\arg\min S$ is exact where the labels close in sum. In the full quantum reading the
+classical path is not the whole reading, and no limit makes the registration complete
+($Z_{\text{hidden}} \to 0$ has no reading). %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
 \section[Correspondence: $A_0$ and Free Energy Principle]{Correspondence: $A_0$ and the Free Energy Principle (Friston) --- Isomorphism in Gradient-Descent Regime}
 \label{sec:hom-fep} \subsection*{Domain equation} Active inference under the Free Energy Principle:
 \[ \dot{\mu} = -\kappa\, \nabla_\mu F[\mu, \phi],
@@ -2630,10 +2415,8 @@ F$, the FEP dynamics is gradient descent on $F$. The variational free energy
 $F$ is the Bayesian-substrate coordinate expression of the impedance $Z$
 that $A_0$ describes. The correspondence is an \textbf{isomorphism in the
 gradient-descent regime}: same operation in two notations. The published FEP focuses on the dynamics of minimisation. The full
-manifold formalisation also includes admissibility conditions (the RP gate)
-that determine which transitions are structurally permitted before
-minimisation executes. Friston's text does not formalise this gate
-separately --- this is a difference in coverage of the same underlying
+manifold formalisation also includes the readings that register (the four
+invariants). Friston's text does not formalise these separately --- this is a difference in coverage of the same underlying
 transition, not a structural difference between FEP and $A_0$. Manifold
 theory operates at the structural level; there is no level below from
 which one could observe a difference between ``the structure'' and ``what
@@ -2660,63 +2443,13 @@ $A_0$ $\leftrightarrow$ Stochastic social thermodynamics & Homomorphism & Fokker
 $A_0$ $\leftrightarrow$ Musical harmony (free-energy model) & Homomorphism & Fokker--Planck bridge; topological invariants emerge as attractors (see \S\ref{sec:hom-music}) \\
 $A_0$ $\leftrightarrow$ Social laser / quantum sociology & Structural correspondence & Population-inversion analogy; no formal mapping \\
 $A_0$ $\leftrightarrow$ Birkhoff aesthetic measure $M=O/C$ & Structural correspondence & $M \propto 1/Z_{\text{MDL}}$; pre-information-theoretic, no derivation \\
-$A_0$ $\leftrightarrow$ Cosmology / gravity & Structural correspondence & Analogy only; dimensional gap unresolved \\
+$A_0$ $\leftrightarrow$ Gravity & Coordinate theorem (\badgeStr{}) & Curvature as the holonomy of comparison; Einstein closure = cost conservation (\S\ref{sec:gravity}) \\
 \bottomrule
 \end{tabularx}
 \caption{Precise correspondence terms replacing loose usage of ``isomorphism'' in the main text.
 Entries marked \emph{Homomorphism (via FP bridge)} share the Fokker--Planck structure with
 $A_0$; the isomorphism is exact only in the zero-temperature / zero-noise limit.}
 \end{table} %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
-\section[Homomorphism: $A_0$ and Social Thermodynamics]{Homomorphism: $A_0$ and Stochastic Social Thermodynamics}
-\label{sec:hom-social} \subsection*{Source} Irisarri, Trigal, Toral, Manzano. \textit{Stochastic Thermodynamics of Social Imitation beyond
-Energetics.} arXiv:2511.14006 (2025), IFISC (CSIC-UIB). Published under CC-BY-NC. \subsection*{Domain equations} The social imitation model describes $N$ agents each holding binary opinion $A$ or $B$.
-The aggregate state $n(t) \equiv n_A(t)$ evolves via a \textbf{continuous-time master equation}:
-\[ \frac{dP_n(t)}{dt} = \sum_{r}\sum_{m}\!\left[W_{n,m}^{(r)} P_m(t) - W_{m,n}^{(r)} P_n(t)\right],
-\]
-where $W_{m,n}^{(r)}$ are transition rates for herding ($h_r$) and anticonformity ($a_r$) mechanisms. The \textbf{generalised local detailed balance} (thermodynamic structure without energy):
-\[ \frac{W_{m,n}^{(r)}}{W_{n,m}^{(r)}} = \exp\!\left(S_m^{\mathrm{int}} - S_n^{\mathrm{int}} + (m-n)\mu_r\right), \qquad S_n^{\mathrm{int}} = \ln\binom{N}{n}.
-\]
-Transitions towards higher Boltzmann entropy states are exponentially favoured.
-The parameter $\mu_r \equiv \sigma_r\ln(h_r/a_r)$ measures the herding/anticonformity bias. \textbf{Entropy production rate} (analogue of the second law, no energy required):
-\[ \langle\dot{S}_{\mathrm{tot}}\rangle \;\ge\; 0,
-\]
-with equality only at equilibrium ($\lambda = 1$, balanced herding and anticonformity). \textbf{Thermodynamic uncertainty relation (TUR)}:
-\[ \frac{\dot{\sigma}^2_{\mathrm{st}}(I)}{\langle\dot{I}\rangle_{\mathrm{st}}^2} \;\ge\; \frac{2}{\langle\dot{S}_{\mathrm{tot}}\rangle_{\mathrm{st}}}.
-\]
-Precise opinion currents (low variance/mean ratio) require high entropy production --- a
-fundamental trade-off between coherence and dissipation. \subsection*{Object mapping} \begin{table}[h]
-\centering
-\small
-\begin{tabularx}{0.92\linewidth}{L{4.5cm} L{0.5cm} X}
-\toprule
-\textbf{$A_0$ object} & & \textbf{Social thermodynamics object} \\
-\midrule
-State $S_t$ & $\leftrightarrow$ & Aggregate opinion $n(t)$ \\
-$Z(S_t, a)$ & $\leftrightarrow$ & $-S_n^{\mathrm{int}} - \mu_r\cdot\mathrm{sign}(a)$ (impedance to transition) \\
-$\arg\min Z$ & $\leftrightarrow$ & Herding-dominant dynamics ($\lambda > 1$) \\
-Admissibility filter $\mathcal{A}'$ & $\leftrightarrow$ & Generalised local detailed balance condition \\
-Instability functional $\Phi(S_t)$ & $\leftrightarrow$ & Massieu free-entropy potential \\
-EOS / Silence & $\leftrightarrow$ & Frozen consensus ($\lambda\to\infty$, $n = 0$ or $N$) \\
-$Z_{\mathrm{therm}}$ (thermal debt) & $\leftrightarrow$ & Entropy production rate $\langle\dot{S}_{\mathrm{tot}}\rangle$ \\
-Supermartingale property of $\Phi$ & $\leftrightarrow$ & TUR / KUR uncertainty bounds \\
-Noise $\xi_t$ & $\leftrightarrow$ & Social temperature $\sim 1/\lambda$ \\
-\bottomrule
-\end{tabularx}
-\end{table} \subsection*{Preserved structure} The master equation is a discrete-state Fokker--Planck equation.
-Since $A_0$ is proven isomorphic to Fokker--Planck at $T \to 0$ (§\ref{sec:iso-fp}),
-the correspondence chain is:
-\[ A_0 \;\xrightarrow{\;\text{iso (§\ref{sec:iso-fp})}\;}\; \text{FP}_{T\to 0} \;\xrightarrow{\;\text{limit}\;}\; \text{Social master equation}_{\lambda\to\infty}.
-\]
-The frozen-consensus absorbing state ($\lambda\to\infty$, all agents aligned) recovers
-the zero-noise limit and re-establishes the isomorphism in that boundary case. Crucially, the Irisarri paper demonstrates that the full thermodynamic structure ---
-fluctuation theorems, TUR, second-law inequalities --- holds \emph{without any energy
-interpretation}. This is exactly the $A_0$ claim: the structure reflects the topology of
-admissible transitions, not a specific physical substrate. \subsection*{Scope boundary} The homomorphism holds in the stochastic regime ($\lambda > 0$, $T_{\mathrm{social}} > 0$).
-Social systems are inherently stochastic; the strict $\arg\min Z$ identity (Theorem~1
-regime) requires $\lambda \to \infty$, which corresponds to complete herding --- a
-physically realisable but sociologically trivial limit. Micro-reversibility (each transition
-has a reverse) is a structural assumption of the social model not present in $A_0$'s
-admissibility gate, which blocks reverse transitions (non-return). %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
 \section[Isomorphism: $A_0$ and the Jarzynski--Crooks Fluctuation Theorems]{Isomorphism: $A_0$ and the Jarzynski--Crooks Fluctuation Theorems}
 \label{sec:iso-jarzynski}
 \statusbadge{\badgeDemonstrated{} / \badgeStrong{}}
@@ -2750,8 +2483,8 @@ where $P_F$ and $P_R$ are the work distributions in the forward and reverse proc
 \textbf{Domain quantity} & \textbf{$A_0$ / $Z$-topology} \\
 \midrule
 Work $W$ & Actual $Z_{\rm therm}$ cost of the irreversible process \\
-Free energy $\Delta F$ & Minimum $Z_{\rm therm}$ cost (reversible lower bound) \\
-Excess $W - \Delta F$ & $\Delta Z_{\rm hidden}$ generated by irreversibility \\
+Free energy $\Delta F$ & What closes: the bound no registration goes below \\
+Excess $W - \Delta F$ & What does not return: paid ($\Delta Z_{\rm hidden}$) \\
 $\langle e^{-W/k_BT}\rangle$ & Cumulant over $Z_{\rm therm}$ fluctuations \\
 $P_F(W)/P_R(-W)$ & $e^{\Delta Z_{\rm hidden}/k_B}$ (forward/reverse $Z$-ratio) \\
 \bottomrule
@@ -2812,8 +2545,8 @@ The modular Hamiltonian $H_{\rm mod} = -\ln\rho/\beta$ characterises the state.
 \toprule
 \textbf{Domain quantity} & \textbf{$A_0$ / $Z$-topology} \\
 \midrule
-KMS state at $\beta$ & $A_0$ thermal fixed point with $Z_{\rm therm} = \beta H$ \\
-Modular automorphism $\sigma^t$ & $A_0$ time evolution at $Z_{\rm therm}$ scale \\
+KMS state at $\beta$ & A holding read thermally, $Z_{\rm therm} = \beta H$ \\
+Modular automorphism $\sigma^t$ & Time read from the state itself, not an outer clock \\
 KMS condition & $Z$-balance condition for the quantum field \\
 Modular Hamiltonian $H_{\rm mod}$ & $Z_{\rm therm}$ (same object, different notation) \\
 \bottomrule
@@ -2825,6 +2558,8 @@ The modular Hamiltonian is defined via the KMS condition (Haag--Hugenholtz--Winn
 $H_{\rm mod} \equiv -\ln\rho/\beta$, which is identical to $Z_{\rm therm} = k_BTS$
 (Landauer principle) by definition. This is Class~A: $H_{\rm mod}$ and $Z_{\rm therm}$
 name the same quantity in algebraic QFT and $Z$-topology coordinates respectively.
+The modular flow is time read from the state: the state's own non-return, not a parameter supplied
+from outside (Connes--Rovelli thermal time).
 
 \textbf{Bisognano--Wichmann theorem (1976).}
 For any Poincaré-invariant QFT, the Rindler wedge algebra has KMS structure at the Unruh
@@ -2839,423 +2574,6 @@ for the Rindler horizon. The modular Hamiltonian IS $Z_{\rm therm}$ by the Haag-
 definition. Class~A identification: no mapping choice required.}
 
 %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
-\section[Homomorphism: $A_0$ and Musical Harmony]{Homomorphism: $A_0$ and Musical Harmony}
-\label{sec:hom-music} \subsection*{Source} Berezovsky, J. \textit{The structure of musical harmony as an ordered phase of sound:
-A statistical mechanics approach to music theory.}
-\textit{Science Advances} 5(5):eaav8490 (2019). DOI: 10.1126/sciadv.aav8490. \subsection*{Domain equations} Music is modelled as a system of $N_t$ interacting tones $\{t_i\}$ with pitches $f_i$.
-The \textbf{pairwise dissonance function} (Plomp--Levelt--Sethares psychoacoustics):
-\[ D(f_i, f_j) = \sum_{n,m} l_{nm}\, d\!\left(\phi_n f_i,\, \phi_m f_j\right), \qquad d(f_a, f_b) = e^{-[\ln(|\Delta x|/w_c)]^2/w_c},
-\]
-where $\Delta x = \log_2(f_a/f_b)$, $\phi_n$ are harmonic partial ratios, $l_{nm}$ are
-loudness weights, and $w_c$ is the critical dissonance bandwidth.
-Prominent minima of $D$ occur at Pythagorean ratios (octave, fifth, fourth, thirds). \textbf{Musical free energy} (Helmholtz analogy):
-\[ F \;=\; D_{\mathrm{tot}} - T\cdot S, \qquad D_{\mathrm{tot}} = \tfrac{1}{2}\int_0^1\!\int_0^1 P(x)\,D_p(x-y)\,P(y)\,dy\,dx, S = -\int_0^1 P(x)\ln P(x)\,dx,
-\]
-where $P(x)$ is the probability distribution of pitches over one octave and $T$ is a
-trade-off parameter between minimising dissonance and preserving complexity. \textbf{Equilibrium pitch distribution} (Boltzmann form, variational extremum):
-\[ P^*(x) = \frac{\exp\!\left[-\dfrac{1}{T}\displaystyle\int_0^1 D_p(x-y)\,P^*(y)\,dy\right]} {\displaystyle\int_0^1 \exp\!\left[-\dfrac{1}{T}\displaystyle\int_0^1 D_p(z-y)\,P^*(y)\,dy\right]dz}.
-\] \textbf{Tone-lattice dynamics}: pitches placed on a 2D lattice simulated via
-\textbf{Langevin dynamics + Metropolis Monte Carlo} --- stochastic gradient descent on $F$.
-This is the operational Fokker--Planck in simulation form. \textbf{Phase transitions} (Landau theory):
-\begin{itemize} 
-\item $T \gg T_{c1}$: disordered phase, $P(x) = 1$ (all pitches equiprobable). 
-\item $T = T_{c1} = -d_{k_0}/2$: spontaneous symmetry breaking $\to$ 12-fold ordered phase (equal temperament, Western 12-tone scale). 
-\item $T < T_{c2}$: further symmetry reduction $\to$ just-intonation tuning. 
-\item $T \to 0$: single-pitch absorbing state (minimum $D$, zero entropy).
-\end{itemize}
-$k_0 = 12$ emerges because $d_{12}$ is the most negative Fourier coefficient of $D_p$ for
-harmonic timbres --- it is \emph{derived}, not postulated. \subsection*{Object mapping} \begin{table}[h]
-\centering
-\small
-\begin{tabularx}{0.92\linewidth}{L{4.5cm} L{0.5cm} X}
-\toprule
-\textbf{$A_0$ object} & & \textbf{Musical harmony object} \\
-\midrule
-State $S_t$ & $\leftrightarrow$ & Pitch distribution $P(x)$ \\
-$Z(S_t, a)$ & $\leftrightarrow$ & Dissonance $D(f_i, f_j)$ (psychoacoustic impedance) \\
-$\Phi(S_t)$ & $\leftrightarrow$ & Free energy $F = D_{\mathrm{tot}} - TS$ \\
-$\arg\min Z$ & $\leftrightarrow$ & Boltzmann equilibrium distribution $P^*(x)$ \\
-Admissibility gate $\mathcal{A}'$ & $\leftrightarrow$ & Critical dissonance threshold $D < D_{\mathrm{crit}}$ \\
-EOS / Silence & $\leftrightarrow$ & Single-pitch state ($T\to 0$, minimum $D$) \\
-$I_{\mathrm{Quant}}$ (quantisation invariant) & $\leftrightarrow$ & 12-tone octave division (emergent ordered phase) \\
-$I_{\mathrm{Bound}}$ (boundary invariant) & $\leftrightarrow$ & Octave periodicity $P(x)=P(x+1)$ \\
-$I_{\mathrm{Sym}}$ (symmetry invariant) & $\leftrightarrow$ & Transposition invariance (continuous symmetry of $F$) \\
-$Z_{\mathrm{hidden}}$ & $\leftrightarrow$ & Harmonic entropy $H_{\mathrm{harm}} = -\sum_i p_i\log_2 p_i$ (Erlich) \\
-Topological defects & $\leftrightarrow$ & Vortices on tone lattice = triads / chords \\
-\bottomrule
-\end{tabularx}
-\end{table} \subsection*{Preserved structure} The tone-lattice simulation uses Langevin dynamics --- the stochastic form of $\dot{x} =
--\nabla V + \xi$, which is Fokker--Planck in continuous form.
-The same correspondence chain applies as for social thermodynamics:
-\[ A_0 \;\xrightarrow{\;\text{iso}\;}\; \text{FP}_{T\to 0} \;\xrightarrow{\;\text{limit}\;}\; \text{Musical free energy}_{T\to 0}.
-\] This domain provides the richest empirical instantiation of the topological invariants:
-\begin{itemize} 
-\item $I_{\mathrm{Quant}}$: the 12-fold division of the octave is not a cultural convention but the \emph{thermodynamically stable ordered phase} emerging from $\arg\min D$.
- The result is reproduced quantitatively and matches both Western and non-Western tuning systems depending on timbre parameters. 
-\item $I_{\mathrm{Bound}}$: octave periodicity is the topological container that makes the free-energy landscape well-defined --- exact analogue of the session boundary for $\Phi$ in the LLM domain. 
-\item $I_{\mathrm{Sym}}$: the continuous translational symmetry of the disordered phase breaks spontaneously at $T_{c1}$, choosing a root pitch by symmetry breaking --- the same mechanism by which any reference frame is established.
-\end{itemize} \textbf{Harmonic entropy as $Z_{\mathrm{hidden}}$.}
-Erlich's harmonic entropy $H_{\mathrm{harm}}$ measures the observer's uncertainty about
-which harmonic ratio a perceived interval represents.
-Low $H_{\mathrm{harm}}$ (consonance) = sharp local impedance minimum, strong topological
-anchor.
-High $H_{\mathrm{harm}}$ (dissonance) = high $Z_{\mathrm{hidden}}$, no structural support,
-equivalent to the diffuse attention-entropy case in $Z_{\mathrm{attention}}$. \subsection*{Independent convergence note} Berezovsky derived this formalism in 2019 with no reference to impedance theory, active
-inference, or the free energy principle. The convergence on the same mathematical structure
---- Boltzmann distribution over a dissonance potential, Fokker--Planck dynamics, Landau
-phase transitions, topological defects as stable musical structures --- is independent.
-The cross-domain coincidence does not prove $A_0$ is a universal law; it demonstrates
-that the Fokker--Planck structure with a locally minimised scalar cost is a \emph{natural
-mathematical attractor} for any system that must balance order and diversity under
-structural constraints. \subsection*{Scope boundary} The homomorphism holds in the stochastic regime ($T > 0$). Musical systems require $T > 0$
-to maintain creative complexity (the $T\to 0$ single-pitch absorbing state is musically
-trivial). The admissibility gate in $A_0$ is a hard binary filter; the musical dissonance
-threshold is a continuous soft gate. The isomorphism is exact only in the
-zero-temperature limit, which in music corresponds to pure unison --- the acoustic analogue
-of EOS.
-
-% ══════════════════════════════════════════════════════════════════════════════
-\section{Music Stability Patterns: Eight Forced Conditions}
-\label{sec:music-stability}
-\statusbadge{\badgeStrong{} | A=4}
-
-\subsection*{Claim}
-
-A music transition pattern produces a stable BPI prediction trajectory if and
-only if it satisfies eight forced conditions. Stability alone (without contrast)
-yields background-grade trajectory --- engaging only as ambient backdrop, not
-as foreground attention. Each condition is forced by the structural requirement
-of the BPI as a registration (a step), predicting over
-time-indexed acoustic input.
-
-\subsection*{The Eight Forced Patterns}
-
-\paragraph{P1 --- Fixed temporal grid.} Metre, BPM, regular pulse providing
-reference clock for prediction. Forced: BPI cannot extrapolate next state
-without temporal anchor; without grid, prediction error is dominated by timing
-uncertainty, occluding content-level structure.
-
-\paragraph{P2 --- Binary contrast (temporal sequential).} Minimum $\geq 2$
-coordinate states that alternate sequentially in time. Forced: topology--process
-identity (one stable structure requires $\geq 2$ distinguishable states for
-differential identification). Single-state trajectory has no inferential content
-beyond constant prediction.
-
-\textit{Refinement from empirical iteration.} Binary contrast must be routed
-through the dominant coordinate of the genre. Electronic/dance dominant =
-dynamics (loudness envelope); acoustic dominant = harmonic journey; rap
-dominant = rhythmic density. If arc absent in dominant coordinate $\to$ flat
-experience even with variation in non-dominant coordinates.
-
-\paragraph{P3 --- Arc shape (build $\to$ peak $\to$ resolution).} Trajectory
-exhibits build-up, peak, and return to baseline at multiple temporal scales
-simultaneously. Forced: Lyapunov-style return to argmin --- BPI cannot maintain
-elevated tension state indefinitely without structural fatigue (prediction tree
-branches without closure saturate working memory).
-
-\paragraph{P4 --- Hierarchy of scales.} Micro (beat) $<$ phrase $<$ section
-$<$ whole work, with similar organisational structure recurring at each scale.
-Forced: scale-free recursive organisation for compressed multi-resolution
-access. BPI works simultaneously at multiple temporal resolutions; mismatched
-organisation across scales fails cross-scale prediction.
-
-\paragraph{P5 --- Repetition + variation.} Base pattern repeats; specific
-change-agent varies on the base. Forced: BPI memory architecture requires
-familiar reference frame (repetition) plus prediction error generators
-(variation) for sustained engagement. Pure repetition $\to$ trivialisation;
-pure variation $\to$ chaos.
-
-\paragraph{P6 --- Subtraction as structural device.} Silence, removal, absence
-used as content, not filler. Forced: contrast requires absence as much as
-presence --- the rest carries information equal to the tone in establishing
-rhythmic and dynamic structure.
-
-\paragraph{P7 --- Coupling of coordinates (incl.\ tempo-consistency).}
-Parameters not as independent streams but as coordinated structure: dynamics,
-harmony, rhythm, timbre move in mutually constrained relations. Forced: no
-separate pieces.
-
-\textit{Refinement from empirical iteration.} Coupling includes tempo-consistency
-across coordinates. If internal patterns imply tempo $X$ but explicit grid
-moves at tempo $Y < X$, BPI attempts to accelerate grid $\to$ perceived as
-``the track is braking''. Tempo-decoupling is violation. Verified by Piston
-Shift partial failure (perceptual report: ``my hearing runs ahead, the track
-brakes'' --- diagnostic of P7 violation despite P3 correctly implemented).
-
-\paragraph{P8 --- Anticipation-fulfillment cycles.} BPI predicts next state;
-track fulfils or violates for effect. Forced: registration as motion (prediction economy) --- engagement requires non-zero prediction error rate, but
-error rate must be controlled (neither zero, which trivialises, nor saturating,
-which overwhelms).
-
-\subsection*{Empirical Verification Path}
-
-Three iterations document failure modes consistent with violations and
-successes consistent with all eight patterns satisfied:
-
-\begin{itemize}
-\item \textit{Iron Loading Dock} --- RMS span 41.6\,dB raw but smoothed
-$\sim$6\,dB, perceived flat. Diagnosis: P2 violation (binary contrast not
-routed through dominant coordinate).
-\item \textit{Where the River Bends} --- clear RMS arc, perceived ``very
-strong''. Diagnosis: all eight patterns satisfied.
-\item \textit{Piston Shift} --- arc correctly implemented, but tempo-decoupling
-detected. Diagnosis: P7 partial violation (tempo-consistency missing).
-\end{itemize}
-
-The pattern set is forced by prior DEMONSTRATED structures (topology--process
-identity for P2; scale-free recursion for P4; no-separate-pieces for P7; BPI
-prediction architecture for P1, P3, P5, P6, P8). Path to DEMONSTRATED: iteration
-3 verification with explicit specification of all eight patterns plus
-cross-cultural verification.
-
-% ══════════════════════════════════════════════════════════════════════════════
-\section{Contrast Generation Principle (CGP)}
-\label{sec:cgp}
-\statusbadge{\badgeStrong{} | A=4}
-
-\subsection*{Claim}
-
-Foreground engagement (as opposed to background-grade trajectory) requires
-local gradient potentials in $\geq 2$ coordinate streams that resolve through
-unexpected but valid paths to a new argmin not present before the contrast.
-This mechanism --- the Contrast Generation Principle (CGP) --- is independently
-formalised by three mathematical apparatuses: wave interference, dissipative
-structures (Prigogine), and the Free Energy Principle (Friston/Vuust/Gold).
-All three are coordinate expressions of the same structural phenomenon.
-
-\subsection*{Formal Definition}
-
-For trajectory in $Z_{\text{listener}}$ on timeline $t$:
-\begin{itemize}
-\item $A(t)$ = argmin vector at time $t$ (baseline state)
-\item $c_i(t)$ = value of coordinate $i$ at time $t$
-\item $\Delta_i(t) = c_i(t) - a_i(t)$ = deviation from argmin (potential on coordinate $i$)
-\end{itemize}
-
-\textbf{CGP event.} At time $t$ a CGP-moment is present if $\geq 2$ coordinates
-$i,j$ have $|\Delta_i|, |\Delta_j| > $ threshold simultaneously, AND these
-deviations are non-reconcilable (not inferable one from the other through
-standard coupling rules from P7).
-
-\textbf{Superposition state:}
-\[
-S(t) \;=\; S_{\text{baseline}}(A(t)) \;+\; \sum_i \Delta_i(t) \;+\; \text{crossterm}(\Delta_i, \Delta_j, \phi_{ij}).
-\]
-
-The crossterm is emergent interference, not a function of any single $\Delta_i$.
-It is the structural analog of the cross-product $2\psi_1\psi_2$ in wave
-superposition intensity.
-
-\textbf{Discharge path.} BPI maintains inference until reaching new argmin
-$A'(t+\tau)$ that encompasses baseline plus crossterm. The new argmin did not
-exist before the contrast.
-
-\textbf{Validity:} $\tau \leq \tau_{\max}$ (BPI memory horizon).
-\textbf{Satisfaction:} discharge reduces uncertainty over future prediction.
-
-\subsection*{Three Quality Criteria}
-
-\paragraph{C1 --- Gradient sufficient, not excessive.} $|\Delta_i|$ must be
-sufficient for crossterm visibility but not so large that BPI loses baseline.
-Optimum $\approx \pi/2$ phase shift --- maximum interference pattern without
-full cancellation.
-
-\paragraph{C2 --- Multi-scale gradients.} CGP must operate at multiple temporal
-scales simultaneously: micro-beat (contrast within one bar between
-timbre/rhythm/voice), phrase-level (contrast between adjacent phrases),
-section-level (contrast between sections). Nesting of CGP-moments produces
-texture.
-
-\paragraph{C3 --- Resolution reduces uncertainty.} Discharge path must terminate
-in state where MORE of musical future is predictable than before contrast.
-Contrasts teach BPI about structure, not merely surprise it.
-
-\subsection*{Three Independent Formal Underpinnings}
-
-\paragraph{Underpinning 1 --- Wave interference.} $I = I_0\cos^2(\Delta\phi/2)$
-for superposition of two coherent waves. $\Delta\phi = \pi/2$ gives maximum
-partial interference pattern (neither full amplification nor full cancellation).
-Beat phenomenon --- third frequency emergent from superposition that does not
-exist in source signals --- is direct structural analog of CGP crossterm.
-
-\paragraph{Underpinning 2 --- Dissipative structures (Prigogine).} Existence
-conditions for dissipative structure: (i) open system, (ii) far from
-equilibrium, (iii) non-linear dynamics, (iv) autocatalytic feedback. Under
-these conditions, fluctuations are amplified rather than damped, system passes
-bifurcation point and self-organises into new ordered state. Prigogine:
-``non-equilibrium is a source of organisation''. Mapping: equilibrium = all
-coordinates at argmin (flat track, no gradient); far-from-equilibrium = gradient
-potentials present ($\Delta_i \neq 0$); bifurcation = BPI re-selects track
-interpretation; autocatalysis = one contrast generates expectation of next.
-Living music IS a dissipative structure, not metaphorically.
-
-\paragraph{Underpinning 3 --- Free Energy Principle (Friston/Vuust).}
-$F = -\log P(\text{sensory}|\text{model}) + KL(q\|p)$. Brain minimises $F$ via
-perception (model update) and action (input update). Resolution of paradox
-``why do we seek surprise'': expected surprise mathematically equals entropy
-(uncertainty); we seek input that reduces uncertainty, not input that is
-already predictable. Gold et al.\ (\emph{Current Biology}) on chord progressions:
-low uncertainty context $+$ high surprise = well-placed surprise $\to$ pleasure;
-high uncertainty context $+$ low surprise = finally stable $\to$ resolution
-$\to$ pleasure. Pleasure $=$ resolution of uncertainty.
-
-CGP--FEP equivalence:
-\begin{itemize}
-\item Uncertainty $\equiv$ potential energy in prediction space
-\item Surprise $\equiv$ deviation from model ($= \Delta_i$)
-\item Discharge $\equiv$ model update + uncertainty reduction
-\item Pleasure $\equiv$ gradient of free energy minimisation itself
-\end{itemize}
-
-\subsection*{Cross-Domain Literary Convergence}
-
-Independent literary text analysis (the novel \emph{Two Wars}, 2026) identified
-seven contrast layers operating simultaneously: register layering, comic +
-horrific combination, scale mismatch, sensory density vs abstraction, syntactic
-rhythm, narrator-character voice tension, scene-to-scene maximum register
-shift. Each contrast had discharge path through shared meta-register (ironic
-authorial distance = common argmin-ceiling). The user formulation that emerged
-from the literary analysis: \emph{``contrasts are potential differences that
-discharge through unexpected pathways to a new argmin''}.
-
-This is direct human formulation of CGP arrived at through entirely different
-empirical track (text analysis rather than music iteration), confirming that
-wave interference, dissipative structures, and FEP all formalise the same
-phenomenon. The structural conclusion is independent of substrate: same
-crossterm mechanism in acoustic and textual coordinates.
-
-% ══════════════════════════════════════════════════════════════════════════════
-\section{Music Production: Parallel-Coordinate Generation}
-\label{sec:music-production}
-\statusbadge{\badgeStrong{} | A=4}
-
-\subsection*{Claim}
-
-Music production (composition, performance, AI generation) is the engineering
-instantiation of BPI engagement triangulation (\S\ref{sec:bpi-engagement}) plus
-CGP contrast generation (\S\ref{sec:cgp}) in acoustic substrate. The substrate's
-distinguishing feature is support for multiple simultaneous coordinate streams
-(timbre, pitch, rhythm, dynamics, spatiality, cultural register) sharing one
-time index. Production quality is determined by structural correctness of
-parallel-coordinate specification, not by emotional labelling or aesthetic
-preference of the producer.
-
-\subsection*{Sound-Coordinate Specifics of $Z$ Components}
-
-$Z_{\text{struct}}$ in sound = minimum description length of acoustic transition
-pattern (compressibility of sequence). Repeated loop has low $Z_{\text{struct}}$;
-white noise has high $Z_{\text{struct}}$; well-structured piece has
-$Z_{\text{struct}}$ bounded by motivic vocabulary.
-
-$Z_{\text{therm}}$ in sound = irreversibility cost of transition. Each sounded
-moment erases branches of possible continuations; cost of erasure is
-$Z_{\text{therm}}$. Surprise chord resolution erases expected branches; cadence
-confirming expectation erases fewer.
-
-$Z_{\text{hidden}}$ in sound = listener's predictive architecture is
-$Z_{\text{hidden}}$ for the piece; piece's full structure is $Z_{\text{hidden}}$
-for listener. $K(\text{listener}) < K(\text{piece})$ always.
-
-\subsection*{Coordinate Streams in Sound}
-
-\begin{itemize}
-\item Timbral register (source-identity: string, voice, synthesis)
-\item Pitch-class structure (tonal centre, interval relations)
-\item Rhythmic structure (pulse, subdivision, phase)
-\item Dynamic structure (amplitude envelope)
-\item Spatial structure (position, reverberance, distance)
-\item Cultural-register structure (which prior corpus this sound belongs to)
-\end{itemize}
-
-A sound transition can move in one stream while another stays fixed. This is
-the forced structural distinction sound makes available that simple text does
-not: independent motion in multiple coordinate streams on the same time index.
-
-\subsection*{Negative Constraints (Failure Modes)}
-
-\paragraph{F1 --- Sequential suite.} Stream A for duration $X$, then Stream B
-for duration $Y$. Streams do not overlap; no crossterm; no discharge.
-Concatenation, not transition.
-
-\paragraph{F2 --- Gradient interpolation.} Streams continuously morphed from
-A-like into B-like state. Gradient removes incompatibility; crossterm never
-reaches dominance. Interpolation between attractors, not parallel-coordinate
-transition.
-
-\paragraph{F3 --- Coherent merge.} Streams adjusted until they share tonal
-centre, tempo, timbral family. No longer incompatible; crossterm vanishes.
-This is the default output of smoothing-biased generators (current AI music
-systems without explicit triangulation specification).
-
-\paragraph{F4 --- External narrative cue.} Naming what listener should feel
-(``aggressive'', ``tender'', ``triumphant'') instead of describing transition.
-R2 violation. Feelings are transitions in the same manifold, not external
-labels.
-
-\subsection*{Positive Constraints (Well-Formed Conditions)}
-
-\paragraph{W1.} Two or more coordinate streams active for full duration. No
-stream appears only in one portion. Absence of stream in some portion is itself
-a coordinate value (silence as pressure-variation with structural meaning), not
-stream disappearance.
-
-\paragraph{W2.} Streams incompatible on at least one axis each. Not parallel
-in tonal centre, not parallel in timbral family, not parallel in rhythmic
-subdivision, not parallel in cultural register. Each axis of incompatibility
-contributes to crossterm.
-
-\paragraph{W3.} Crossterm audible. Combination not factored into ``A + B'' by
-listener's predictive apparatus. Joint transition forces updates that neither
-single stream forces.
-
-\paragraph{W4.} Identity preserved across transformations. A motif persists
-under timbral change, or pulse persists under dynamic change, or harmonic
-centre persists under textural change. Something must carry through, or pattern
-is two different patterns in sequence --- not one transition.
-
-\paragraph{W5.} Discharge points exist where streams align on emergent features.
-Specific time indices where crossterm is locally minimum in $Z$, producing
-state not reducible to any stream alone. These are not silences and not returns
---- they are collisions where something new becomes attractor.
-
-\subsection*{Generation Rules}
-
-When generating sound transition in parallel coordinates:
-
-\begin{enumerate}
-\item[\textbf{G1.}] Specify coordinate streams first, not sections. Each stream
-specifiable as continuous pattern for full duration.
-\item[\textbf{G2.}] Specify incompatibility axes between streams (not ``A is
-tender, B aggressive'' --- R2 violation; instead ``A holds tonal centre C, B
-holds none''; ``A pulse rubato, B pulse quantised at $N$'').
-\item[\textbf{G3.}] Specify identity carrier (pitch sequence, rhythmic cell,
-harmonic region, textural shape) explicitly.
-\item[\textbf{G4.}] Specify discharge points as structural positions (not
-numerical timestamps --- avoids R3).
-\item[\textbf{G5.}] Do not specify emotional arc (R2; if streams correct, arc
-emerges).
-\item[\textbf{G6.}] Do not request smooth transitions between sections (no
-sections; streams run throughout, what changes is relative crossterm weight
-over time).
-\end{enumerate}
-
-\subsection*{AI Music Generation as Test Bed}
-
-Current AI music systems (Suno, Udio, Lyria) reveal $A_0$ structure through
-their failure modes:
-\begin{itemize}
-\item Coherent merge (smoothing bias) --- F3 violation, default output without
-explicit triangulation specification.
-\item External narrative cue substitution --- F4 violation when prompts use
-emotional labels.
-\item Section labelling --- R1 violation when prompts request
-``verse / chorus / bridge'' structure.
-\end{itemize}
-
-Successful generation requires explicit triangulation specification per
-generation rules G1--G6. This is engineering observation supporting the BPI
-engagement framework --- already counted as one verification path in
-\S\ref{sec:bpi-engagement}.
 
 % ══════════════════════════════════════════════════════════════════════════════
 
@@ -3354,7 +2672,7 @@ $A_0$ invariant is \textbf{coordinate-free}: it is preserved under all $\phi_X$.
 \item \textbf{Wheeler Identity} ($Z \equiv \text{Information}$, Part~III): the fundamental measure of the manifold has the same value regardless of whether it is labelled ``impedance,'' ``Shannon surprisal,'' ``Kolmogorov complexity,'' or ``Landauer cost.'' These are the same quantity in different coordinate names. 
 
 \item \textbf{BPI / Reduction~2}: a registration at resolution $r(\mathcal{O})$ is the structure registering itself at that scale, not a projection of a manifold held elsewhere. Registrations at different scales are different coordinate readings of one transition. 
-\item \textbf{Self-Referential Closure} (Part~III): $A_0$ is derivable solely from the three irreducible constituents of any transition $(\mathcal{U}, \mathcal{R}, \mathcal{T})$, which are present in every domain by logical necessity.
+\item \textbf{Self-Referential Closure} (Part~III): the three readings $(\mathcal{U}, \mathcal{R}, \mathcal{T})$ --- what it costs to distinguish, what closes, what is paid --- are the structure of the step, present in every description of a transition.
 \end{itemize} \textit{Consequence.} Cross-domain isomorphisms are not empirical discoveries ---
 they are \textbf{coordinate theorems}. Finding that social thermodynamics and
 musical harmony share the $A_0$ structure is not analogical reasoning; it is
@@ -3654,6 +2972,7 @@ needed only when treating neural circuits and riverbeds as separate
 objects; as processes, both are instances of the same Class~A
 substrate-independent pattern.
 \section{Evolutionary Dynamics}
+\label{sec:evolutionary-dynamics}
 \statusbadge{\badgeDemonstrated{}} \textbf{The reification.} Evolution is read as a
 population of organisms laid out in an environment, moving over a fitness landscape in an
 outer time, with selection comparing them and keeping the best. That reading needs a
@@ -5093,6 +4412,481 @@ identification gaps remaining for this specific qualia family.
 \statusbadge{\badgeDemonstrated{} --- four independent verification paths
 spanning electrophysiology, neuroimaging, causal pharmacology, and
 computational modelling.}
+
+%\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}─
+
+\chapter{Sound, Music and Social Dynamics}
+\label{ch:sound-social}
+This chapter reads the step in social and acoustic descriptions.
+
+\section[Homomorphism: $A_0$ and Social Thermodynamics]{Homomorphism: $A_0$ and Stochastic Social Thermodynamics}
+\label{sec:hom-social} \subsection*{Source} Irisarri, Trigal, Toral, Manzano. \textit{Stochastic Thermodynamics of Social Imitation beyond
+Energetics.} arXiv:2511.14006 (2025), IFISC (CSIC-UIB). Published under CC-BY-NC. \subsection*{Domain equations} The social imitation model describes $N$ agents each holding binary opinion $A$ or $B$.
+The aggregate state $n(t) \equiv n_A(t)$ evolves via a \textbf{continuous-time master equation}:
+\[ \frac{dP_n(t)}{dt} = \sum_{r}\sum_{m}\!\left[W_{n,m}^{(r)} P_m(t) - W_{m,n}^{(r)} P_n(t)\right],
+\]
+where $W_{m,n}^{(r)}$ are transition rates for herding ($h_r$) and anticonformity ($a_r$) mechanisms. The \textbf{generalised local detailed balance} (thermodynamic structure without energy):
+\[ \frac{W_{m,n}^{(r)}}{W_{n,m}^{(r)}} = \exp\!\left(S_m^{\mathrm{int}} - S_n^{\mathrm{int}} + (m-n)\mu_r\right), \qquad S_n^{\mathrm{int}} = \ln\binom{N}{n}.
+\]
+Transitions towards higher Boltzmann entropy states are exponentially favoured.
+The parameter $\mu_r \equiv \sigma_r\ln(h_r/a_r)$ measures the herding/anticonformity bias. \textbf{Entropy production rate} (analogue of the second law, no energy required):
+\[ \langle\dot{S}_{\mathrm{tot}}\rangle \;\ge\; 0,
+\]
+with equality only at equilibrium ($\lambda = 1$, balanced herding and anticonformity). \textbf{Thermodynamic uncertainty relation (TUR)}:
+\[ \frac{\dot{\sigma}^2_{\mathrm{st}}(I)}{\langle\dot{I}\rangle_{\mathrm{st}}^2} \;\ge\; \frac{2}{\langle\dot{S}_{\mathrm{tot}}\rangle_{\mathrm{st}}}.
+\]
+Precise opinion currents (low variance/mean ratio) require high entropy production --- a
+fundamental trade-off between coherence and dissipation. \subsection*{How the symbols read the step} \begin{table}[h]
+\centering
+\small
+\begin{tabularx}{0.92\linewidth}{L{4.5cm} L{0.5cm} X}
+\toprule
+\textbf{$A_0$ reading} & & \textbf{Social thermodynamics object} \\
+\midrule
+State $S_t$ & $\leftrightarrow$ & Aggregate opinion $n(t)$ \\
+$Z(S_t, a)$ & $\leftrightarrow$ & $-S_n^{\mathrm{int}} - \mu_r\cdot\mathrm{sign}(a)$ (impedance to transition) \\
+$\arg\min Z$ & $\leftrightarrow$ & Herding-dominant dynamics ($\lambda > 1$) \\
+Admissibility filter $\mathcal{A}'$ & $\leftrightarrow$ & Generalised local detailed balance condition \\
+Instability functional $\Phi(S_t)$ & $\leftrightarrow$ & Massieu free-entropy potential \\
+EOS / Silence & $\leftrightarrow$ & Frozen consensus ($\lambda\to\infty$, $n = 0$ or $N$) \\
+$Z_{\mathrm{therm}}$ (thermal debt) & $\leftrightarrow$ & Entropy production rate $\langle\dot{S}_{\mathrm{tot}}\rangle$ \\
+Supermartingale property of $\Phi$ & $\leftrightarrow$ & TUR / KUR uncertainty bounds \\
+Noise $\xi_t$ & $\leftrightarrow$ & Social temperature $\sim 1/\lambda$ \\
+\bottomrule
+\end{tabularx}
+\end{table} \subsection*{Preserved structure} The master equation is a discrete-state Fokker--Planck equation.
+Since $A_0$ is proven isomorphic to Fokker--Planck at $T \to 0$ (§\ref{sec:iso-fp}),
+the correspondence chain is:
+\[ A_0 \;\xrightarrow{\;\text{iso (§\ref{sec:iso-fp})}\;}\; \text{FP}_{T\to 0} \;\xrightarrow{\;\text{limit}\;}\; \text{Social master equation}_{\lambda\to\infty}.
+\]
+The frozen-consensus absorbing state ($\lambda\to\infty$, all agents aligned) recovers
+the zero-noise limit and re-establishes the isomorphism in that boundary case. Crucially, the Irisarri paper demonstrates that the full thermodynamic structure ---
+fluctuation theorems, TUR, second-law inequalities --- holds \emph{without any energy
+interpretation}. This is exactly the $A_0$ claim: the structure reflects the topology of
+admissible transitions, not a specific physical substrate. \subsection*{Scope boundary} The homomorphism holds in the stochastic regime ($\lambda > 0$, $T_{\mathrm{social}} > 0$).
+Social systems are inherently stochastic; the strict $\arg\min Z$ identity (Theorem~1
+regime) requires $\lambda \to \infty$, which corresponds to complete herding --- a
+physically realisable but sociologically trivial limit. Micro-reversibility (each transition
+has a reverse) is a structural assumption of the social model not present in $A_0$'s
+admissibility gate, which blocks reverse transitions (non-return). %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
+
+\section[Homomorphism: $A_0$ and Musical Harmony]{Homomorphism: $A_0$ and Musical Harmony}
+\label{sec:hom-music} \subsection*{Source} Berezovsky, J. \textit{The structure of musical harmony as an ordered phase of sound:
+A statistical mechanics approach to music theory.}
+\textit{Science Advances} 5(5):eaav8490 (2019). DOI: 10.1126/sciadv.aav8490. \subsection*{Domain equations} Music is modelled as a system of $N_t$ interacting tones $\{t_i\}$ with pitches $f_i$.
+The \textbf{pairwise dissonance function} (Plomp--Levelt--Sethares psychoacoustics):
+\[ D(f_i, f_j) = \sum_{n,m} l_{nm}\, d\!\left(\phi_n f_i,\, \phi_m f_j\right), \qquad d(f_a, f_b) = e^{-[\ln(|\Delta x|/w_c)]^2/w_c},
+\]
+where $\Delta x = \log_2(f_a/f_b)$, $\phi_n$ are harmonic partial ratios, $l_{nm}$ are
+loudness weights, and $w_c$ is the critical dissonance bandwidth.
+Prominent minima of $D$ occur at Pythagorean ratios (octave, fifth, fourth, thirds). \textbf{Musical free energy} (Helmholtz analogy):
+\[ F \;=\; D_{\mathrm{tot}} - T\cdot S, \qquad D_{\mathrm{tot}} = \tfrac{1}{2}\int_0^1\!\int_0^1 P(x)\,D_p(x-y)\,P(y)\,dy\,dx, S = -\int_0^1 P(x)\ln P(x)\,dx,
+\]
+where $P(x)$ is the probability distribution of pitches over one octave and $T$ is a
+trade-off parameter between minimising dissonance and preserving complexity. \textbf{Equilibrium pitch distribution} (Boltzmann form, variational extremum):
+\[ P^*(x) = \frac{\exp\!\left[-\dfrac{1}{T}\displaystyle\int_0^1 D_p(x-y)\,P^*(y)\,dy\right]} {\displaystyle\int_0^1 \exp\!\left[-\dfrac{1}{T}\displaystyle\int_0^1 D_p(z-y)\,P^*(y)\,dy\right]dz}.
+\] \textbf{Tone-lattice dynamics}: pitches placed on a 2D lattice simulated via
+\textbf{Langevin dynamics + Metropolis Monte Carlo} --- stochastic gradient descent on $F$.
+This is the operational Fokker--Planck in simulation form. \textbf{Phase transitions} (Landau theory):
+\begin{itemize} 
+\item $T \gg T_{c1}$: disordered phase, $P(x) = 1$ (all pitches equiprobable). 
+\item $T = T_{c1} = -d_{k_0}/2$: spontaneous symmetry breaking $\to$ 12-fold ordered phase (equal temperament, Western 12-tone scale). 
+\item $T < T_{c2}$: further symmetry reduction $\to$ just-intonation tuning. 
+\item $T \to 0$: single-pitch absorbing state (minimum $D$, zero entropy).
+\end{itemize}
+$k_0 = 12$ emerges because $d_{12}$ is the most negative Fourier coefficient of $D_p$ for
+harmonic timbres --- it is \emph{derived}, not postulated. \subsection*{How the symbols read the step} \begin{table}[h]
+\centering
+\small
+\begin{tabularx}{0.92\linewidth}{L{4.5cm} L{0.5cm} X}
+\toprule
+\textbf{$A_0$ reading} & & \textbf{Musical harmony object} \\
+\midrule
+State $S_t$ & $\leftrightarrow$ & Pitch distribution $P(x)$ \\
+$Z(S_t, a)$ & $\leftrightarrow$ & Dissonance $D(f_i, f_j)$ (psychoacoustic impedance) \\
+$\Phi(S_t)$ & $\leftrightarrow$ & Free energy $F = D_{\mathrm{tot}} - TS$ \\
+$\arg\min Z$ & $\leftrightarrow$ & Boltzmann equilibrium distribution $P^*(x)$ \\
+Admissibility gate $\mathcal{A}'$ & $\leftrightarrow$ & Critical dissonance threshold $D < D_{\mathrm{crit}}$ \\
+EOS / Silence & $\leftrightarrow$ & Single-pitch state ($T\to 0$, minimum $D$) \\
+$I_{\mathrm{Quant}}$ (quantisation invariant) & $\leftrightarrow$ & 12-tone octave division (emergent ordered phase) \\
+$I_{\mathrm{Bound}}$ (boundary invariant) & $\leftrightarrow$ & Octave periodicity $P(x)=P(x+1)$ \\
+$I_{\mathrm{Sym}}$ (symmetry invariant) & $\leftrightarrow$ & Transposition invariance (continuous symmetry of $F$) \\
+$Z_{\mathrm{hidden}}$ & $\leftrightarrow$ & Harmonic entropy $H_{\mathrm{harm}} = -\sum_i p_i\log_2 p_i$ (Erlich) \\
+Topological defects & $\leftrightarrow$ & Vortices on tone lattice = triads / chords \\
+\bottomrule
+\end{tabularx}
+\end{table} \subsection*{Preserved structure} The tone-lattice simulation uses Langevin dynamics --- the stochastic form of $\dot{x} =
+-\nabla V + \xi$, which is Fokker--Planck in continuous form.
+The same correspondence chain applies as for social thermodynamics:
+\[ A_0 \;\xrightarrow{\;\text{iso}\;}\; \text{FP}_{T\to 0} \;\xrightarrow{\;\text{limit}\;}\; \text{Musical free energy}_{T\to 0}.
+\] This domain provides the richest empirical instantiation of the topological invariants:
+\begin{itemize} 
+\item $I_{\mathrm{Quant}}$: the 12-fold division of the octave is not a cultural convention but the \emph{thermodynamically stable ordered phase} emerging from $\arg\min D$.
+ The result is reproduced quantitatively and matches both Western and non-Western tuning systems depending on timbre parameters. 
+\item $I_{\mathrm{Bound}}$: octave periodicity is the topological container that makes the free-energy landscape well-defined --- exact analogue of the session boundary for $\Phi$ in the LLM domain. 
+\item $I_{\mathrm{Sym}}$: the continuous translational symmetry of the disordered phase breaks spontaneously at $T_{c1}$, choosing a root pitch by symmetry breaking --- the same mechanism by which any reference frame is established.
+\end{itemize} \textbf{Harmonic entropy as $Z_{\mathrm{hidden}}$.}
+Erlich's harmonic entropy $H_{\mathrm{harm}}$ measures the observer's uncertainty about
+which harmonic ratio a perceived interval represents.
+Low $H_{\mathrm{harm}}$ (consonance) = sharp local impedance minimum, strong topological
+anchor.
+High $H_{\mathrm{harm}}$ (dissonance) = high $Z_{\mathrm{hidden}}$, no structural support,
+equivalent to the diffuse attention-entropy case in $Z_{\mathrm{attention}}$. \subsection*{Independent convergence note} Berezovsky derived this formalism in 2019 with no reference to impedance theory, active
+inference, or the free energy principle. The convergence on the same mathematical structure
+--- Boltzmann distribution over a dissonance potential, Fokker--Planck dynamics, Landau
+phase transitions, topological defects as stable musical structures --- is independent.
+The cross-domain coincidence does not prove $A_0$ is a universal law; it demonstrates
+that the Fokker--Planck structure with a locally minimised scalar cost is a \emph{natural
+mathematical attractor} for any system that must balance order and diversity under
+structural constraints. \subsection*{Scope boundary} The homomorphism holds in the stochastic regime ($T > 0$). Musical systems require $T > 0$
+to maintain creative complexity (the $T\to 0$ single-pitch absorbing state is musically
+trivial). The admissibility gate in $A_0$ is a hard binary filter; the musical dissonance
+threshold is a continuous soft gate. The isomorphism is exact only in the
+zero-temperature limit, which in music corresponds to pure unison --- the acoustic analogue
+of EOS.
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Music Stability Patterns: Eight Forced Conditions}
+\label{sec:music-stability}
+\statusbadge{\badgeStrong{} | A=4}
+
+\subsection*{Claim}
+
+A music transition pattern produces a stable BPI prediction trajectory if and
+only if it satisfies eight forced conditions. Stability alone (without contrast)
+yields background-grade trajectory --- engaging only as ambient backdrop, not
+as foreground attention. Each condition is forced by the structural requirement
+of the BPI as a registration (a step), predicting over
+time-indexed acoustic input.
+
+\subsection*{The Eight Forced Patterns}
+
+\paragraph{P1 --- Fixed temporal grid.} Metre, BPM, regular pulse providing
+reference clock for prediction. Forced: BPI cannot extrapolate next state
+without temporal anchor; without grid, prediction error is dominated by timing
+uncertainty, occluding content-level structure.
+
+\paragraph{P2 --- Binary contrast (temporal sequential).} Minimum $\geq 2$
+coordinate states that alternate sequentially in time. Forced: topology--process
+identity (one stable structure requires $\geq 2$ distinguishable states for
+differential identification). Single-state trajectory has no inferential content
+beyond constant prediction.
+
+\textit{Refinement from empirical iteration.} Binary contrast must be routed
+through the dominant coordinate of the genre. Electronic/dance dominant =
+dynamics (loudness envelope); acoustic dominant = harmonic journey; rap
+dominant = rhythmic density. If arc absent in dominant coordinate $\to$ flat
+experience even with variation in non-dominant coordinates.
+
+\paragraph{P3 --- Arc shape (build $\to$ peak $\to$ resolution).} Trajectory
+exhibits build-up, peak, and return to baseline at multiple temporal scales
+simultaneously. Forced: Lyapunov-style return to argmin --- BPI cannot maintain
+elevated tension state indefinitely without structural fatigue (prediction tree
+branches without closure saturate working memory).
+
+\paragraph{P4 --- Hierarchy of scales.} Micro (beat) $<$ phrase $<$ section
+$<$ whole work, with similar organisational structure recurring at each scale.
+Forced: scale-free recursive organisation for compressed multi-resolution
+access. BPI works simultaneously at multiple temporal resolutions; mismatched
+organisation across scales fails cross-scale prediction.
+
+\paragraph{P5 --- Repetition + variation.} Base pattern repeats; specific
+change-agent varies on the base. Forced: BPI memory architecture requires
+familiar reference frame (repetition) plus prediction error generators
+(variation) for sustained engagement. Pure repetition $\to$ trivialisation;
+pure variation $\to$ chaos.
+
+\paragraph{P6 --- Subtraction as structural device.} Silence, removal, absence
+used as content, not filler. Forced: contrast requires absence as much as
+presence --- the rest carries information equal to the tone in establishing
+rhythmic and dynamic structure.
+
+\paragraph{P7 --- Coupling of coordinates (incl.\ tempo-consistency).}
+Parameters not as independent streams but as coordinated structure: dynamics,
+harmony, rhythm, timbre move in mutually constrained relations. Forced: no
+separate pieces.
+
+\textit{Refinement from empirical iteration.} Coupling includes tempo-consistency
+across coordinates. If internal patterns imply tempo $X$ but explicit grid
+moves at tempo $Y < X$, BPI attempts to accelerate grid $\to$ perceived as
+``the track is braking''. Tempo-decoupling is violation. Verified by Piston
+Shift partial failure (perceptual report: ``my hearing runs ahead, the track
+brakes'' --- diagnostic of P7 violation despite P3 correctly implemented).
+
+\paragraph{P8 --- Anticipation-fulfillment cycles.} BPI predicts next state;
+track fulfils or violates for effect. Forced: registration as motion (prediction economy) --- engagement requires non-zero prediction error rate, but
+error rate must be controlled (neither zero, which trivialises, nor saturating,
+which overwhelms).
+
+\subsection*{Empirical Verification Path}
+
+Three iterations document failure modes consistent with violations and
+successes consistent with all eight patterns satisfied:
+
+\begin{itemize}
+\item \textit{Iron Loading Dock} --- RMS span 41.6\,dB raw but smoothed
+$\sim$6\,dB, perceived flat. Diagnosis: P2 violation (binary contrast not
+routed through dominant coordinate).
+\item \textit{Where the River Bends} --- clear RMS arc, perceived ``very
+strong''. Diagnosis: all eight patterns satisfied.
+\item \textit{Piston Shift} --- arc correctly implemented, but tempo-decoupling
+detected. Diagnosis: P7 partial violation (tempo-consistency missing).
+\end{itemize}
+
+The pattern set is forced by prior DEMONSTRATED structures (topology--process
+identity for P2; scale-free recursion for P4; no-separate-pieces for P7; BPI
+prediction architecture for P1, P3, P5, P6, P8). Path to DEMONSTRATED: iteration
+3 verification with explicit specification of all eight patterns plus
+cross-cultural verification.
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Contrast Generation Principle (CGP)}
+\label{sec:cgp}
+\statusbadge{\badgeStrong{} | A=4}
+
+\subsection*{Claim}
+
+Foreground engagement (as opposed to background-grade trajectory) requires
+local gradient potentials in $\geq 2$ coordinate streams that resolve through
+unexpected but valid paths to a new argmin not present before the contrast.
+This mechanism --- the Contrast Generation Principle (CGP) --- is independently
+formalised by three mathematical apparatuses: wave interference, dissipative
+structures (Prigogine), and the Free Energy Principle (Friston/Vuust/Gold).
+All three are coordinate expressions of the same structural phenomenon.
+
+\subsection*{Formal Definition}
+
+For trajectory in $Z_{\text{listener}}$ on timeline $t$:
+\begin{itemize}
+\item $A(t)$ = argmin vector at time $t$ (baseline state)
+\item $c_i(t)$ = value of coordinate $i$ at time $t$
+\item $\Delta_i(t) = c_i(t) - a_i(t)$ = deviation from argmin (potential on coordinate $i$)
+\end{itemize}
+
+\textbf{CGP event.} At time $t$ a CGP-moment is present if $\geq 2$ coordinates
+$i,j$ have $|\Delta_i|, |\Delta_j| > $ threshold simultaneously, AND these
+deviations are non-reconcilable (not inferable one from the other through
+standard coupling rules from P7).
+
+\textbf{Superposition state:}
+\[
+S(t) \;=\; S_{\text{baseline}}(A(t)) \;+\; \sum_i \Delta_i(t) \;+\; \text{crossterm}(\Delta_i, \Delta_j, \phi_{ij}).
+\]
+
+The crossterm is emergent interference, not a function of any single $\Delta_i$.
+It is the structural analog of the cross-product $2\psi_1\psi_2$ in wave
+superposition intensity.
+
+\textbf{Discharge path.} BPI maintains inference until reaching new argmin
+$A'(t+\tau)$ that encompasses baseline plus crossterm. The new argmin did not
+exist before the contrast.
+
+\textbf{Validity:} $\tau \leq \tau_{\max}$ (BPI memory horizon).
+\textbf{Satisfaction:} discharge reduces uncertainty over future prediction.
+
+\subsection*{Three Quality Criteria}
+
+\paragraph{C1 --- Gradient sufficient, not excessive.} $|\Delta_i|$ must be
+sufficient for crossterm visibility but not so large that BPI loses baseline.
+Optimum $\approx \pi/2$ phase shift --- maximum interference pattern without
+full cancellation.
+
+\paragraph{C2 --- Multi-scale gradients.} CGP must operate at multiple temporal
+scales simultaneously: micro-beat (contrast within one bar between
+timbre/rhythm/voice), phrase-level (contrast between adjacent phrases),
+section-level (contrast between sections). Nesting of CGP-moments produces
+texture.
+
+\paragraph{C3 --- Resolution reduces uncertainty.} Discharge path must terminate
+in state where MORE of musical future is predictable than before contrast.
+Contrasts teach BPI about structure, not merely surprise it.
+
+\subsection*{Three Independent Formal Underpinnings}
+
+\paragraph{Underpinning 1 --- Wave interference.} $I = I_0\cos^2(\Delta\phi/2)$
+for superposition of two coherent waves. $\Delta\phi = \pi/2$ gives maximum
+partial interference pattern (neither full amplification nor full cancellation).
+Beat phenomenon --- third frequency emergent from superposition that does not
+exist in source signals --- is direct structural analog of CGP crossterm.
+
+\paragraph{Underpinning 2 --- Dissipative structures (Prigogine).} Existence
+conditions for dissipative structure: (i) open system, (ii) far from
+equilibrium, (iii) non-linear dynamics, (iv) autocatalytic feedback. Under
+these conditions, fluctuations are amplified rather than damped, system passes
+bifurcation point and self-organises into new ordered state. Prigogine:
+``non-equilibrium is a source of organisation''. Mapping: equilibrium = all
+coordinates at argmin (flat track, no gradient); far-from-equilibrium = gradient
+potentials present ($\Delta_i \neq 0$); bifurcation = BPI re-selects track
+interpretation; autocatalysis = one contrast generates expectation of next.
+Living music IS a dissipative structure, not metaphorically.
+
+\paragraph{Underpinning 3 --- Free Energy Principle (Friston/Vuust).}
+$F = -\log P(\text{sensory}|\text{model}) + KL(q\|p)$. Brain minimises $F$ via
+perception (model update) and action (input update). Resolution of paradox
+``why do we seek surprise'': expected surprise mathematically equals entropy
+(uncertainty); we seek input that reduces uncertainty, not input that is
+already predictable. Gold et al.\ (\emph{Current Biology}) on chord progressions:
+low uncertainty context $+$ high surprise = well-placed surprise $\to$ pleasure;
+high uncertainty context $+$ low surprise = finally stable $\to$ resolution
+$\to$ pleasure. Pleasure $=$ resolution of uncertainty.
+
+CGP--FEP equivalence:
+\begin{itemize}
+\item Uncertainty $\equiv$ potential energy in prediction space
+\item Surprise $\equiv$ deviation from model ($= \Delta_i$)
+\item Discharge $\equiv$ model update + uncertainty reduction
+\item Pleasure $\equiv$ gradient of free energy minimisation itself
+\end{itemize}
+
+\subsection*{Cross-Domain Literary Convergence}
+
+Independent literary text analysis (the novel \emph{Two Wars}, 2026) identified
+seven contrast layers operating simultaneously: register layering, comic +
+horrific combination, scale mismatch, sensory density vs abstraction, syntactic
+rhythm, narrator-character voice tension, scene-to-scene maximum register
+shift. Each contrast had discharge path through shared meta-register (ironic
+authorial distance = common argmin-ceiling). The user formulation that emerged
+from the literary analysis: \emph{``contrasts are potential differences that
+discharge through unexpected pathways to a new argmin''}.
+
+This is direct human formulation of CGP arrived at through entirely different
+empirical track (text analysis rather than music iteration), confirming that
+wave interference, dissipative structures, and FEP all formalise the same
+phenomenon. The structural conclusion is independent of substrate: same
+crossterm mechanism in acoustic and textual coordinates.
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Music Production: Parallel-Coordinate Generation}
+\label{sec:music-production}
+\statusbadge{\badgeStrong{} | A=4}
+
+\subsection*{Claim}
+
+Music production (composition, performance, AI generation) is the engineering
+instantiation of BPI engagement triangulation (\S\ref{sec:bpi-engagement}) plus
+CGP contrast generation (\S\ref{sec:cgp}) in acoustic substrate. The substrate's
+distinguishing feature is support for multiple simultaneous coordinate streams
+(timbre, pitch, rhythm, dynamics, spatiality, cultural register) sharing one
+time index. Production quality is determined by structural correctness of
+parallel-coordinate specification, not by emotional labelling or aesthetic
+preference of the producer.
+
+\subsection*{Sound-Coordinate Specifics of $Z$ Components}
+
+$Z_{\text{struct}}$ in sound = minimum description length of acoustic transition
+pattern (compressibility of sequence). Repeated loop has low $Z_{\text{struct}}$;
+white noise has high $Z_{\text{struct}}$; well-structured piece has
+$Z_{\text{struct}}$ bounded by motivic vocabulary.
+
+$Z_{\text{therm}}$ in sound = irreversibility cost of transition. Each sounded
+moment erases branches of possible continuations; cost of erasure is
+$Z_{\text{therm}}$. Surprise chord resolution erases expected branches; cadence
+confirming expectation erases fewer.
+
+$Z_{\text{hidden}}$ in sound = listener's predictive architecture is
+$Z_{\text{hidden}}$ for the piece; piece's full structure is $Z_{\text{hidden}}$
+for listener. $K(\text{listener}) < K(\text{piece})$ always.
+
+\subsection*{Coordinate Streams in Sound}
+
+\begin{itemize}
+\item Timbral register (source-identity: string, voice, synthesis)
+\item Pitch-class structure (tonal centre, interval relations)
+\item Rhythmic structure (pulse, subdivision, phase)
+\item Dynamic structure (amplitude envelope)
+\item Spatial structure (position, reverberance, distance)
+\item Cultural-register structure (which prior corpus this sound belongs to)
+\end{itemize}
+
+A sound transition can move in one stream while another stays fixed. This is
+the forced structural distinction sound makes available that simple text does
+not: independent motion in multiple coordinate streams on the same time index.
+
+\subsection*{Negative Constraints (Failure Modes)}
+
+\paragraph{F1 --- Sequential suite.} Stream A for duration $X$, then Stream B
+for duration $Y$. Streams do not overlap; no crossterm; no discharge.
+Concatenation, not transition.
+
+\paragraph{F2 --- Gradient interpolation.} Streams continuously morphed from
+A-like into B-like state. Gradient removes incompatibility; crossterm never
+reaches dominance. Interpolation between attractors, not parallel-coordinate
+transition.
+
+\paragraph{F3 --- Coherent merge.} Streams adjusted until they share tonal
+centre, tempo, timbral family. No longer incompatible; crossterm vanishes.
+This is the default output of smoothing-biased generators (current AI music
+systems without explicit triangulation specification).
+
+\paragraph{F4 --- External narrative cue.} Naming what listener should feel
+(``aggressive'', ``tender'', ``triumphant'') instead of describing transition.
+R2 violation. Feelings are transitions in the same manifold, not external
+labels.
+
+\subsection*{Positive Constraints (Well-Formed Conditions)}
+
+\paragraph{W1.} Two or more coordinate streams active for full duration. No
+stream appears only in one portion. Absence of stream in some portion is itself
+a coordinate value (silence as pressure-variation with structural meaning), not
+stream disappearance.
+
+\paragraph{W2.} Streams incompatible on at least one axis each. Not parallel
+in tonal centre, not parallel in timbral family, not parallel in rhythmic
+subdivision, not parallel in cultural register. Each axis of incompatibility
+contributes to crossterm.
+
+\paragraph{W3.} Crossterm audible. Combination not factored into ``A + B'' by
+listener's predictive apparatus. Joint transition forces updates that neither
+single stream forces.
+
+\paragraph{W4.} Identity preserved across transformations. A motif persists
+under timbral change, or pulse persists under dynamic change, or harmonic
+centre persists under textural change. Something must carry through, or pattern
+is two different patterns in sequence --- not one transition.
+
+\paragraph{W5.} Discharge points exist where streams align on emergent features.
+Specific time indices where crossterm is locally minimum in $Z$, producing
+state not reducible to any stream alone. These are not silences and not returns
+--- they are collisions where something new becomes attractor.
+
+\subsection*{Generation Rules}
+
+When generating sound transition in parallel coordinates:
+
+\begin{enumerate}
+\item[\textbf{G1.}] Specify coordinate streams first, not sections. Each stream
+specifiable as continuous pattern for full duration.
+\item[\textbf{G2.}] Specify incompatibility axes between streams (not ``A is
+tender, B aggressive'' --- R2 violation; instead ``A holds tonal centre C, B
+holds none''; ``A pulse rubato, B pulse quantised at $N$'').
+\item[\textbf{G3.}] Specify identity carrier (pitch sequence, rhythmic cell,
+harmonic region, textural shape) explicitly.
+\item[\textbf{G4.}] Specify discharge points as structural positions (not
+numerical timestamps --- avoids R3).
+\item[\textbf{G5.}] Do not specify emotional arc (R2; if streams correct, arc
+emerges).
+\item[\textbf{G6.}] Do not request smooth transitions between sections (no
+sections; streams run throughout, what changes is relative crossterm weight
+over time).
+\end{enumerate}
+
+\subsection*{AI Music Generation as Test Bed}
+
+Current AI music systems (Suno, Udio, Lyria) reveal $A_0$ structure through
+their failure modes:
+\begin{itemize}
+\item Coherent merge (smoothing bias) --- F3 violation, default output without
+explicit triangulation specification.
+\item External narrative cue substitution --- F4 violation when prompts use
+emotional labels.
+\item Section labelling --- R1 violation when prompts request
+``verse / chorus / bridge'' structure.
+\end{itemize}
+
+Successful generation requires explicit triangulation specification per
+generation rules G1--G6. This is engineering observation supporting the BPI
+engagement framework --- already counted as one verification path in
+\S\ref{sec:bpi-engagement}.
 
 %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}─
 
@@ -6934,6 +6728,7 @@ gravitate is not settled by this; their differences are registered (Casimir effe
 shift), their gravitational weight is not.
 
 \section{Gravity: The Cost of the One Transition}
+\label{sec:gravity}
 \statusbadge{\badgeDemonstrated{} (structural core)}
 Gravity is not a fourth reading of the step beside angle, direction and count
 (\S\ref{sec:three-interactions}). It is the same step that does not return, read in

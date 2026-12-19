@@ -8811,7 +8811,7 @@ edges:
     edge_status: D
     justification: |
       N007 establishes A_0 as triangulation of its own gradients
-      (Wheeler identities U/R/T as three independent saddle points).
+      (Wheeler identities U/R/T as three readings of the one step).
       This IS N_Triangulation self-applied — triangulation operating
       on itself as object.
     why_forced: |
@@ -8825,12 +8825,12 @@ edges:
     edge_status: D
     justification: |
       The three Wheeler identities (Surprisal, Landauer, Kolmogorov)
-      that form A_0's saddle point are exactly the three gradients
+      read the one step are exactly the readings
       U, R, T from N009. N007 = self-ref form; N009 = the gradients
       themselves.
     why_forced: |
-      Self-ref form requires gradient content; gradients require
-      saddle-point realisation. Pair structurally required.
+      Self-ref form requires the readings' content; the readings
+      are of one step. Pair structurally required.
 
   # === N014: Ontological Randomness as BPI Artifact ===
 

@@ -1736,7 +1736,7 @@ NOT: $Z$ is a field in space $\cdot$ $A_0$ is teleological $\cdot$ BPI is a cons
 
 [N005]
 Status: DEMONSTRATED | A=8 
-CLAIM: A structural question about the framework: why does the manifold minimise $Z$ rather than maximise it, or optimise some other functional? The Wheeler Identity confirms that minimisation is the unique thermodynamically stable direction — not a postulate but a forced consequence of the second law applied to any transition structure.
+CLAIM: Why “min” is not a choice among functionals. The question “why does the manifold minimise rather than maximise?” lays out a shelf of functionals and a population of paths. There is the step, and it is unique (IsStep = IsUniqueSolution); read as cost, uniqueness takes the form argmin because cost is paid and never refunded (Landauer) and is non-negative. A maximum would need a refund or a step that is not one; another functional would be a free choice of what to count. Not a survivorship filter, not steepest descent in a landscape.
 NOT: $Z$ is a field in space $\cdot$ $A_0$ is teleological $\cdot$ BPI is a conscious agent
 
 [N006]
@@ -1746,18 +1746,18 @@ NOT: $Z$ is a field in space $\cdot$ $A_0$ is teleological $\cdot$ BPI is a cons
 
 [N007 / N008] (Nodes consolidated — duplicate entries)
 Status: DEMONSTRATED | A=8 
-CLAIM: Self-Referential Closure: $A_0$ as Triangulation of Its Own Gradients. The three Wheeler identities — Surprisal, Landauer, and Kolmogorov — are not merely three expressions of $Z$ in different substrates. They are the three independent gradients whose saddle point defines $A_0$ itself. The framework is self-referential: $A_0$ is derived by the same triangulation principle that $A_0$ universally describes.
+CLAIM: Self-Referential Closure: $A_0$ read through its own readings. The three Wheeler identities — Surprisal, Landauer, Kolmogorov — are not three gradients with $A_0$ as their saddle point; they are readings of the one step: what it costs to distinguish, what is paid, what closes as structure. Surprisal and Landauer are one reading at two scales ($Z_{hidden} = Z_{therm}$), so the “three” is the structure of the step (what closes, what does not, what it costs), not three axes. No domain weights $\alpha,\beta,\gamma$ (free numbers) and no candidate paths. Self-reference without completeness: the description is a step among the steps it reads.
 NOT: $Z$ is a field in space $\cdot$ $A_0$ is teleological $\cdot$ BPI is a conscious agent
 
 [N009]
 Status: DEMONSTRATED | A=8 
-CLAIM: The three gradients that define $A_0$ — $U$ (uncertainty), $R$ (resistance), and $T$ (transition cost) — are defined purely in terms of information-theoretic and thermodynamic quantities with no intrinsic length scale, energy scale, or time scale as primitive parameters. All scales in the framework emerge from the local $Z$-field, not from external parameters.
+CLAIM: The three readings of $A_0$ — $U$ (uncertainty), $R$ (resistance), $T$ (transition cost) — are information-theoretic and thermodynamic, with no intrinsic length, energy or time scale. Scale is the coordinate of a reading; units go through anchors. Every reading, at any $r(\mathcal{O})$, reads the same step — no regions sampled, no observer outside the readings.
 NOT: $Z$ is a field in space $\cdot$ $A_0$ is teleological $\cdot$ BPI is a conscious agent
 
 [N010]
 Status: DEMONSTRATED | A=8
-CLAIM: $A_0$ Symmetry Is Larger Than Conformal. (1) Conformal invariance of $A_0$ decision: under $Z \to e^{2w(s)}Z$ both branches from state $s$ receive identical factor; ratio $Z(s \to a_1)/Z(s \to a_2)$ is invariant by cancellation (mathematical identity). (2) Full monotone group invariance: $\text{argmin}_{a} Z(s,a) = \text{argmin}_a f(Z(s,a))$ for any strictly monotone $f$ with $f>0$. This is the definition of order-preservation. Conformal transformations are a proper subgroup of the full $A_0$ symmetry group.
-NOT: $A_0$ symmetry larger than conformal is a physical postulate — it is a mathematical fact about the argmin operator $\cdot$ conformal invariance of $A_0$ requires special form of $Z$ — it requires only that both branches from the same node receive the same conformal factor $\cdot$ AdS/CFT is a constraint $A_0$ must satisfy — it is a special case $A_0$ contains.
+CLAIM: The scale of cost is a unit. $\text{argmin}\, f(Z) = \text{argmin}\, Z$ for any strictly monotone $f$ ($f'>0$): the uniqueness of the step does not depend on the units in which its cost is written. Conformal rescalings are a special case. Not a decision at a branch point among competing transitions — there are none, only the description's alternatives.
+NOT: a physical postulate — it is what argmin as uniqueness means $\cdot$ it requires a special form of $Z$ $\cdot$ AdS/CFT is a constraint $A_0$ must satisfy — a conformal description is the same step in other units.
 
 [N011]
 Status: DEMONSTRATED | A=8 
@@ -2771,7 +2771,7 @@ MIXING TOPOLOGY AND MASS SCALES
 
 [N301 / N302 / N303 / N305 / N306 / N307 / N308 / N309] (Mathematics as $A_0$)
 Status: DEMONSTRATED | A=3
-CLAIM: Mathematics is the coordinate expression of $A_0$. Logical modus ponens = minimal $Z$-chain. Kolmogorov probability rules = normalised $Z_{hidden}$ (forced by $Z_{hidden} \geq 0$ structure). DLA (Diffusion-Limited Aggregation) = $A_0$ in the $r < r_0$ regime. $A_0$ argmin is strictly unique — uniqueness is definitional (the strict minimiser of $Z$), not a consequence of Banach contraction; Banach is one coordinate-discharger of the same fixed-point conclusion, not its mechanism. Time (1D) is the expression of $I_{Null}$. The closure carrying $\mathrm{CS}=1/3$ with one step and no return is $\mathbb{Z}_3$ (Step 3e).
+CLAIM: Mathematics is the coordinate expression of $A_0$. Modus ponens = the step that cannot be otherwise from its premises. Probability = the step read where its label does not return (Lawvere) — not a fraction of hidden paths against a total ($Z_{total}$ would be completeness). DLA = the step read at $r < r_0$, its stochasticity the step unresolved by the description. $A_0$ is unique by definition (IsArgminZ = IsStep = IsUniqueSolution); convexity, compactness and Banach contraction are descriptions in which uniqueness is written, not its source; the Banach fixed point is the step returning itself ($A_0(A_0)=A_0$), not a ground state reached by iteration from an initial state. Time (1D) is the expression of $I_{Null}$. The closure carrying $\mathrm{CS}=1/3$ with one step and no return is $\mathbb{Z}_3$ (Step 3e).
 NOT: this collapses logic into physics (they share variational structure) $\cdot$ DLA applies to hierarchical super-hubs.
 
 [N310] (Gödel's Theorem as Corollary of the Registration Lemma)
@@ -2872,7 +2872,7 @@ axioms are conventional (they are forced by $Z_{\text{hidden}} \geq 0$ structure
 
 [N311 / N312 / N313a / N313b / N314] (Noether and Symmetries)
 Status: DEMONSTRATED | A=4
-CLAIM: $I_{Null}$ is a single principle generating the arrow of time, logical inference, KL-divergence asymmetry, and Bayesian non-invertibility. Noether’s theorem maps every $A_0$-symmetry to a conservation law (e.g., $I_{Null} \to$ energy conservation). The unique $A_0$ fixed point is $\mathbb{Z}_3$-symmetric, strictly identified with the SM vacuum.
+CLAIM: $I_{Null}$ is a single principle generating the arrow of time, logical inference, KL-divergence asymmetry, and Bayesian non-invertibility. Noether’s theorem maps every $A_0$-symmetry to a conservation law ($I_{Sym}$ read along the non-return $\to$ cost conservation, energy; in gravity the Bianchi identity). The unique $A_0$ fixed point is $\mathbb{Z}_3$-symmetric and is the step returning itself — not a resting vacuum state (that identification is withdrawn).
 NOT: $A_0$ identifies specific charge values natively (requires geometric instantiation).
 
 [N315 / N316 / N317 / N318 / N319 / N320 / N321 / N322] (Universality of Variational Principles)
@@ -2885,8 +2885,8 @@ CLAIM: The following are identical coordinate expressions of $A_0 = \text{argmin
 - Hamilton-Jacobi Equation (generating-function space)
 - Pontryagin Maximum Principle (optimal control space)
 - Bellman Equation (discrete dynamic programming)
-- Heisenberg Uncertainty (phase-space coordinate expression of $Z_{hidden} > 0$)
-- Le Chatelier’s Principle ($A_0$ contraction mapping near equilibrium)
+- Heisenberg Uncertainty ($[x,p]=i\hbar$: two readings of one step do not close together, the step comes whole; $Z_{hidden}>0$ — no complete value behind the registration)
+- Le Chatelier’s Principle (holding read near a closure — not a return to a fixed point)
  WHY DEMONSTRATED (upgraded via N_InversiveTheory): conservation law = stable structure = A₀ invariant. N_InversiveTheory (DEMONSTRATED): any stable structure cannot be not-A₀. Noether symmetry = topological invariance of the Z-functional under the symmetry group. Conservation law = the A₀-invariant that persists across transitions. No identification step remains — stable structure IS A₀ coordinate by definition of stability.
 NOT: these are analogies $\cdot$ they require supplementary domain-specific identification steps (Class B).
 
