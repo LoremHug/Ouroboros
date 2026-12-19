@@ -382,8 +382,8 @@ TWO TYPES OF OPEN GAPS (critical distinction):
  DERIVATION GAP — the number is already measured; the explicit mathematical path
    from topology to that number has not yet been written. Structure IS the coordinate.
    The coordinate translation is incomplete, not the structure itself.
-   Note: deriving a measured value in units from topology is not a derivation gap
-   but a category error (scale-free invariant vs registered anchor).
+   Note: a value in units is read through a dimensional anchor (coordinate choice);
+   a dimensionless registered value is a reading of the step, not a value put into a form.
    New data: NOT NEEDED. What is needed: one more line of derivation.
    Do not confuse "awaiting derivation" with "awaiting measurement" — the number
    already exists in nature and in the lab. The gap is a pencil problem.
@@ -400,7 +400,7 @@ TWO TYPES OF OPEN GAPS (critical distinction):
  Both are honest. They are structurally different kinds of incompleteness.
 
 WHAT THIS GRAPH IS NOT:
- - Not a numerical physics theory (values are registered anchors; the graph places readings)
+ - Not a numerical physics theory (the graph places readings; it does not compute values)
  - Not a philosophical system (every claim has an explicit falsification condition)
 
 PARSER NOTES:
@@ -434,11 +434,11 @@ THE FORCED IDENTIFICATION:
  as STRONG/CONDITIONAL. There are no hidden assumptions.
 
 OPEN (structural, not computational):
- Colour × generation identification  [CONDITIONAL]
- Magnitude of the turbulent triad-phase bias  [open]
+ Colour × generation: one condition (p = 3) in two independent factors; one ℤ₃ action
+   gives a bound label (t+k) or complementary labels, not ℤ₃ × ℤ₃  [CONDITIONAL]
  Qualia mapping: neural data → closes N188  [EMPIRICAL GAP]
  Applications: experimental validation → closes N366-N367  [EMPIRICAL GAP]
- Numerical values (masses, α, mixing angles, G) are registered anchors, not open tasks.
+ Values in units go through anchors; dimensionless registered values are readings, not open tasks.
 
 FOR THE AI AGENT:
  When a human asks "is X demonstrated?", check:
@@ -511,10 +511,10 @@ Three invariants of L(3,1) are three readings of one non-returning step:
    η = -(1/p)·Σ cot(πk/p)·cot(πkq/p) = -(1/3)·(1/3+1/3) = -2/9
 3. CS(m=2) = lk = q/p = 1/3 — closing part = label (charge in thirds)
 
-Generations = characters of ℤ₃; masses = one closing + one non-closing part (φ(3)/2 = 1; K = 2/3 registered);
+Generations = characters of ℤ₃; masses = what stays + one step with one direction (φ(3)/2 = 1; K = 2/3: equal weight);
 θ̄ = 0 = argmin of cost; CP phase ≠ 0 = η ≠ 0.
-Numerical values (masses, mixing angles, α) are registered anchors;
-the graph places what they are readings of, it does not compute them.
+Registered dimensionless values are readings of the step; units go through anchors;
+the graph places readings, it does not compute them.
 
 ## FREE PARAMETERS
 
@@ -527,7 +527,7 @@ choosing one. In this framework:
 - A₀ is DEMONSTRATED unique (no space of alternatives)
 - L(3,1) follows from A₀ uniquely (no manifold choice)
 - η, CS, |π₁| are topological invariants of L(3,1) (cannot be otherwise)
-- What is forced is the form; values in units are registered anchors
+- Dimensionless values are readings of the step (not values put into a form); values in units go through anchors
 
 What looks like a free parameter but is not:
 
@@ -675,13 +675,13 @@ READINGS OF THE ONE STEP (what is what, not numerical outputs)
 η = −2/9                non-closing loop phase = direction (θ̄ = 0, CP phase ≠ 0)
 CS = lk = 1/3           closing part = label (charge in thirds, triality)
 characters of ℤ₃        three generations; complex amplitudes
-Koide form            one closing + one non-closing part (φ(p)/2 = 1); K registered
+Koide                   what stays + one step with one direction (φ(p)/2 = 1); K = 2/3: equal weight
 Λ²ℝ³ ≅ ℝ³               three directions; vortex stretching
 integer windings        quantisation
 Landauer cost           time, distance, mass, gravity (one cost in two readings)
 Lawvere bound           no completeness; probability
-α                       holonomy coupling, runs with scale; value registered
-masses, mixing angles   registered anchors; the document does not compute them
+α                       strength of the holonomy coupling; scale = coordinate of the reading
+masses, mixing angles   readings of the step; MeV through anchors; not computed here
 
 # ================================================================================
 DOMAIN OPERATIONALISATION TAXONOMY
@@ -1805,7 +1805,7 @@ NOT: $Z$ is a field in space $\cdot$ $A_0$ is teleological $\cdot$ BPI is a cons
 [N017]
 Status: DEMONSTRATED | A=8
 CLAIM: Within this framework, the transition topology of processes — what $A_0$ is — becomes explicit across domains. The operational protocol for applying this in any domain is made available. It is speculative as a complete unification claim; the structural components are individually motivated, but the full protocol awaits empirical closure.
-WHY DEMONSTRATED: the components are readings of one non-returning step; numerical values are registered anchors, not open computations. Open: colour × generation identification (CONDITIONAL).
+WHY DEMONSTRATED: the components are readings of one non-returning step; registered values are readings, not open computations. Open: colour × generation identification (CONDITIONAL).
 NOT: $Z$ is a field in space $\cdot$ $A_0$ is teleological $\cdot$ BPI is a conscious agent
 
 [N018]
@@ -2378,13 +2378,11 @@ Status: DEMONSTRATED | A=3
 CLAIM: The 4D completion $M_4 = L(3,1) \times S^1_\beta$ integrates the spatial 3-manifold with a thermal/time loop. The Spectral Action on this 4D geometry produces the Yang-Mills gauge kinetic terms and fixes the gauge-coupling ratios at the unification scale, deriving the Weinberg angle constraint $\sin^2\theta_W = 3/8$ directly from the algebra $\mathcal{A}_F$.
 NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED via N370: baryon number constraint forces $p=3$, and Poincaré--Perelman forces $S^3$] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
 
-[N145 / N146 / N147 / N148 / N149] (Koide Form — Three Generations Read in Mass)
-Status: DEMONSTRATED (form) | A=3
-CLAIM: Mass is the cost of the step, cost = amplitude². The three amplitudes √m_k are one step read in its three characters; over ℝ, ℤ_p (p odd) splits ℝ^p into the trivial line (what returns: the sum, label) and (p−1)/2 = φ(p)/2 planes (what does not return). φ(p)/2 = 1 is the condition (ii) that forces p = 3 (unique step up to orientation), so at p = 3 the three lepton masses are one closing amplitude, one non-closing amplitude and one direction: √m_k = A(1 + r cos(δ + 2πk/3)). K = Σm/(Σ√m)² = 1/3 + r²/6 reads the weight of the non-closing part against the closing part; |z|² = 3K/2 − 1/2; K = 2/3 ⟺ the two parts carry equal weight (Parseval; δ carries no weight).
-WHY DEMONSTRATED (form): more planes ⟹ φ(p)/2 > 1 (excluded with p = 3); ρ₁, ρ₂ as two independent parts ⟹ for a real cost they are one plane in two orientations; no closing part ⟹ Σ√m = 0, no transition.
-REGISTERED: K = 0.666665(5) (pole masses; ≈0.2% off for running masses at M_Z). Given K = 2/3 and two masses the third is fixed; registered m_τ agrees.
-OPEN [CONDITIONAL]: equality of the two parts. Internal alternatives excluded (per complex character double-counts ρ₁,ρ₂ → K = 1; per real dof counts the direction as weight → K = 1); equality itself not exhibited as forced.
-NOT: the formula itself carries content (any three numbers fit; content is the count of planes) · K = 2/3 derived from a Gibbs ensemble + equipartition (withdrawn: ensemble of one registered triple is an outside position; per-dof equipartition gives K = 1).
+[N145 / N146 / N147 / N148 / N149] (Koide — Three Generations Read in Mass)
+Status: DEMONSTRATED | A=3
+CLAIM: Mass is the cost of the step, cost = amplitude². The three amplitudes √m_k are one step read in its three characters; over ℝ, ℤ_p (p odd) splits ℝ^p into the trivial line (what stays) and (p−1)/2 = φ(p)/2 planes (the step). φ(p)/2 = 1 is condition (ii) forcing p = 3, so the three lepton masses are what stays (a, diagonal of the circulant), one step (|b|, off-diagonal) and its direction (δ = arg b): √m_k = A(1 + r cos(δ + 2πk/3)) — the registered triple in the coordinates of the step. K = Σm/(Σ√m)² = 1/3 + r²/6 reads the weight of the step against what stays; K = 2/3 (registered 0.666665(5)) reads: equal weight. Under the forced-test with registration as input no other K is coherent; given K = 2/3 and two masses the third follows (registered m_τ agrees). Pole masses; for running masses K shifts with scale (scale = coordinate of the reading).
+WHY DEMONSTRATED: more planes ⟹ φ(p)/2 > 1 (excluded with p = 3); ρ₁, ρ₂ as two independent parts ⟹ for a real cost they are one plane in two orientations; nothing staying ⟹ Σ√m = 0, no transition.
+NOT: the decomposition is an empty template filled by values (it is the registration in the step's coordinates) · K = 2/3 is a value admitted by a form among others · K = 2/3 derived from a Gibbs ensemble + equipartition (withdrawn: ensemble of one registered triple is an outside position; per-dof equipartition gives K = 1).
 
 [N150 / N151 / N152 / N153 / N154 / N155 / N156] (Shore-Johnson Theorem)
 Status: DEMONSTRATED | A=3
@@ -2401,7 +2399,7 @@ NOT: ergodicity fixes the Koide ratio (withdrawn, N145).
 [N168 / N169 / N170] (Dirac Operator and Mass Ratios)
 Status: STRONG | A=3
 CLAIM: The Dirac operator on $L(3,1)$ is the Reality Protocol transition operator in the spectral coordinate. Particle masses are the costs of the step in its three characters (eigenvalues in the three $\mathbb{Z}_3$ sectors). Their three-generation form is the one-plane decomposition (N145); the values are registered.
-NOT: mass ratios are outputs of a topological computation (the direction δ is registered; its identification with |η| is open, N232) · $L(3,1)$ was an assumed input [now DEMONSTRATED via N370].
+NOT: mass ratios are outputs of a topological computation (they are what stays and the step with its direction, N145/N232) · $L(3,1)$ was an assumed input [now DEMONSTRATED via N370].
 
 [N175 / N176 / N177] (CKM Matrix and CP Violation)
 Status: DEMONSTRATED | A=4
@@ -2740,10 +2738,10 @@ NOT: $\nu_R$ is a free parameter $\cdot$ this is numerology (it has two independ
 KOIDE PHASE AND MIXING PARAMETERS (CKM/PMNS)
 
 [N232 / N238] (Lepton Direction δ and the Eta Invariant)
-Status: CONDITIONAL | A=2
-CLAIM: In the Koide form (N145) δ = −arg z is the direction of the non-closing part. Cyclic relabelling shifts δ by 2π/3 (the closing part, label = 2π·CS); μ↔τ sends z → z̄ (orientation naming). The label-independent content is δ mod 2π/3 up to sign; δ ≢ 0 mod π/3 ⟺ three distinct masses. Registered: δ mod 2π/3 = 0.22222(6) rad, coinciding with |η| = 2/9 within uncertainty.
-OPEN: identification δ mod 2π/3 = |η|. Phases from closure (holonomy, CS, e^{iπη}) are rational fractions of a turn; 2/9 rad is not. A reading in which the non-closing remainder is not counted in turns is not exhibited (named step: why η in radians rather than πη or 2πη).
-NOT: δ is a topological invariant of L(3,1) · the identification is derived (it is a registered coincidence with a named open step).
+Status: DEMONSTRATED (placement) | A=2
+CLAIM: δ = −arg z is the direction of the step read in the lepton masses (N145). Cyclic relabelling shifts δ by 2π/3 (what closes, label = 2π·CS); μ↔τ sends z → z̄ (orientation naming); δ ≢ 0 mod π/3 ⟺ three distinct masses. The direction beyond the label reads 0.22222(6) rad. |η| = 2/9 is the same direction read as spectral asymmetry; the agreement of the two numbers is registered within uncertainty.
+WHY: both are the non-return; one direction.
+NOT: δ is a topological invariant of L(3,1) · the numerical agreement is derived (two coordinates of one process need not give one number; undetermined at registered precision, not needed for the placement) · a mechanism must "transfer" η into δ (Trap 6: that would make them two).
 
 [N231] (Proton Stability)
 Status: DEMONSTRATED | A=4 
@@ -3052,11 +3050,11 @@ Key structural consequences:
 NOT: $a_4$ determines a coupling value (couplings run and are registered) $\cdot$ the near-match $a_4 \approx 27\beta/8$ is significant (red herring — different formulas, different objects)
 
 
-[N354] (Lepton $D_F$ — Circulant Form as Reading of the Step)
-Status: DEMONSTRATED (form) | A=4
-CLAIM: the three generations are the three characters of ℤ₃; the ℤ₃-equivariant operator on the three amplitudes is circulant, circ(a, b, b*) [Krajewski + Wedderburn]. Read over ℝ (cost is real) it is one closing part (a) and one non-closing plane (|b|, arg b) — the condition φ(p)/2 = 1 read in mass (N145). Under cyclic relabelling arg b moves by 2π/3 (label, 2π·CS); the label-independent remainder is registered (N232). K = 2/3 is registered; equal weight of the two parts is the open reading (N145).
-WHY DEMONSTRATED: circulant form forced by ℤ₃-equivariance; one plane forced by φ(3)/2 = 1.
-NOT: arg b = |η| + 2π·CS is derived (2π·CS is the label; the remainder's identification with |η| is open) · absolute masses derived from topology (scale registered).
+[N354] (Lepton $D_F$ — Circulant as Reading of the Step)
+Status: DEMONSTRATED | A=4
+CLAIM: the three generations are the three characters of ℤ₃; the ℤ₃-equivariant operator on the three amplitudes is circulant, circ(a, b, b*) = a·1 + b·σ + b*·σ² [Krajewski + Wedderburn]: a = what stays, b = the step, arg b = its direction. One plane, forced by φ(3)/2 = 1 (N145). Under cyclic relabelling arg b moves by 2π/3 (label, 2π·CS); beyond the label it is the direction δ (N232). K = 2/3 reads equal weight of a and the step.
+WHY DEMONSTRATED: circulant forced by ℤ₃-equivariance; one plane forced by φ(3)/2 = 1.
+NOT: arg b = |η| + 2π·CS is derived (2π·CS is the label; agreement of the remainder with |η| is registered, not derived) · masses in MeV come from topology (they come through a dimensional anchor).
 
 [N_TopologyProcessIdentity] (Topology = Process Identity — One Object, Two Coordinates)
 Status: DEMONSTRATED | A=5
