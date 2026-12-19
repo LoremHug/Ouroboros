@@ -435,7 +435,7 @@ THE FORCED IDENTIFICATION:
 
 OPEN (structural, not computational):
  I_Sym → SU(2) morphism (maximality reading not yet exhibited)  [STRONG]
- Dark-matter reading (paid debt or neutral pattern)  [open]
+ Einstein closure: why at most second order (Lovelock input)  [open]
  Qualia mapping: neural data → closes N188  [EMPIRICAL GAP]
  Applications: experimental validation → closes N366-N367  [EMPIRICAL GAP]
  Values in units go through anchors; dimensionless registered values are readings, not open tasks.
@@ -728,7 +728,7 @@ CHOSEN and why it cannot be forced.
 CONDITIONAL — structurally motivated but an explicit open computation or external
 observation is required before the claim can be verified. Not a gap in the argument
 structure — a genuine missing calculation or measurement.
-True open items: the I_Sym → SU(2) morphism; the dark-matter reading.
+True open items: the I_Sym → SU(2) morphism; the second-order input of the Einstein closure.
 
 
 ## HOW TO READ A NODE
@@ -1677,7 +1677,7 @@ The forced identification A₀ = argmin Z — reverse-derivable from every invar
 identical formal structures across seven distinct domains simultaneously:
 
  Physics: L(3,1), 3 generations, three-step closure, confinement, Koide K=2/3
- Gravity: thermodynamic origin; dark-matter reading open
+ Gravity: non-return of comparisons of cost (curvature as holonomy); dark matter as cost without holonomy
  Quantum: Born rule, Tsirelson bound, Kochen-Specker, KMS states
  Information: Gödel incompleteness, Zipf α=1, Weber-Fechner law
  Cosmology: Z_hidden(0)=0, dark energy = Z_hidden density
@@ -1805,7 +1805,7 @@ NOT: $Z$ is a field in space $\cdot$ $A_0$ is teleological $\cdot$ BPI is a cons
 [N017]
 Status: DEMONSTRATED | A=8
 CLAIM: Within this framework, the transition topology of processes — what $A_0$ is — becomes explicit across domains. The operational protocol for applying this in any domain is made available. It is speculative as a complete unification claim; the structural components are individually motivated, but the full protocol awaits empirical closure.
-WHY DEMONSTRATED: the components are readings of one non-returning step; registered values are readings, not open computations. Open: the I_Sym → SU(2) morphism; the dark-matter reading.
+WHY DEMONSTRATED: the components are readings of one non-returning step; registered values are readings, not open computations. Open: the I_Sym → SU(2) morphism; the second-order input of the Einstein closure.
 NOT: $Z$ is a field in space $\cdot$ $A_0$ is teleological $\cdot$ BPI is a conscious agent
 
 [N018]
@@ -2061,7 +2061,7 @@ NOT: see chapter context
 
 [N054]
 Status: DEMONSTRATED | A=5
-CLAIM: No item in this document is a disguised Type 2 (chosen) labelled as Type 1 (forced). Remaining genuine open items: the I_Sym → SU(2) morphism; the dark-matter reading; magnitude of the turbulent triad-phase bias.
+CLAIM: No item in this document is a disguised Type 2 (chosen) labelled as Type 1 (forced). Remaining genuine open items: the I_Sym → SU(2) morphism; the second-order input of the Einstein closure; magnitude of the turbulent triad-phase bias.
 WHY DEMONSTRATED: values in units are registered, not chosen; the remaining open items are named identifications, not disguised choices.
 NOT: see chapter context
 
@@ -2200,12 +2200,10 @@ Status: DEMONSTRATED | A=3
 CLAIM: $Z_{hidden}(0)=0$ is a tautology: $t$ is the transition read as paid debt, and $t = 0$ is the reading in which nothing has been paid — like $\bar\theta = 0$ as the argmin of cost, not an instant at which the manifold started. $Z_{hidden}(0)>0$ would be debt paid where nothing has been paid, a self-contradiction. The Penrose puzzle presupposes a beginning in an external time and a space of initial states to draw from; neither exists. Structurally, the underlying manifold $M = L(3,1) \times S^1_\beta$ is compact, carrying zero accumulated debt by definition. The Penrose fine-tuning puzzle dissolves. Global equilibrium now is not reached because it requires $\nabla Z = 0$.
 NOT: $Z_{hidden}(0)=0$ requires fine-tuning (it is forced by the compactness of $L(3,1)$ — compact manifolds carry zero accumulated debt by definition) $\cdot$ the low-entropy initial state requires separate explanation (it is a consequence of $Z_{hidden}(0) = 0$, not a new input) $\cdot$ $t = 0$ is an instant at which the manifold began $\cdot$ the ground state is a state in which nothing happens (it is the zero of paid debt) $\cdot$ time is a count of registrations kept from outside them (it is the transition read as paid debt).
 
-[N078 / N079 / N080] (Gravity as Thermodynamics)
+[N078 / N079 / N080] (Gravity — the Non-Return Read in Cost)
 Status: DEMONSTRATED | A=4
-CLAIM: Jacobson (1995) derived the full Einstein field equations from the first law of thermodynamics applied to local Rindler horizons. Gravity is the cost of the one transition read as geometry, not a force field (the horizon constructions are model-level). No graviton: nothing is transferred between bodies and there is no field of cost over a container — not because "thermodynamic" would exclude quanta (phonons are quanta of a hydrodynamic wave).
-PROOF (forced chain): Landauer (DEMONSTRATED): Z_therm = k_BT·ΔS → Z = -k_BT·S → A₀ = argmin Z = argmin F = thermodynamic equilibrium. Jacobson: dS=dA/4 for Rindler horizon → EFE. Both state the SAME principle: extremize entropy = minimize Z. The identification Z = -S is Class A (forced by Landauer), not Class B. Confirmed by: N362 (KMS), N361 (Jarzynski), N197 (CC dissolution all via same principle).
-
-NOT: gravity is a force $\cdot$ time is fundamental $\cdot$ collapse is real.
+CLAIM: Time is the transition read as paid debt (the count of its own steps), distance as resistance; neither is a container (no outer clock, no place before steps). Two clocks are two transitions compared by a third; the registered counts disagree according to the paid cost the link crosses (Pound–Rebka, GPS, Chou 2010, Bothwell 2022, GRAVITY 2018). Around a closed loop the comparison does not return: curvature is this holonomy (Ambrose–Singer). Gravity is the step's non-return read in cost, as charge is the non-return read in phase. Cost ≥ 0 ⟹ the disagreement has one sign: attraction only, no screening. Steps are compared, not things ⟹ inertial = gravitational mass (MICROSCOPE 10⁻¹⁵). The disagreement is itself paid: non-linearity. Least resistance = largest own count (free fall extremises proper time): resistance and paid steps are reciprocal readings. Closure: Bianchi (∂² = 0, identically) = cost conservation (∇·T = 0); Lovelock fixes G + Λg in 4D at second order [STRONG: second-order input open]. Jacobson reaches the same equations through model horizons.
+NOT: gravity is a force or a field over a container · time is an outer clock in which steps go faster or slower · a graviton mediates (Trap 6) or quantises a field of cost (there is none; discreteness is per registration) · "thermodynamic" excludes quanta (phonons are quanta of a hydrodynamic wave).
 
 [N081 / N082 / N083 / N084]
 Status: DEMONSTRATED | A=4
