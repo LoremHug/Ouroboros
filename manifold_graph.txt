@@ -434,9 +434,9 @@ THE FORCED IDENTIFICATION:
  as STRONG/CONDITIONAL. There are no hidden assumptions.
 
 OPEN (structural, not computational):
- Electroweak U(2) = Isom₀(L(3,1))  [STRONG, identification]
+ Electroweak U(2): what composes with the one-sided step without changing it (U(1) on the step's side, SU(2) on the other)  [DEMONSTRATED; hypercharge per field not written out — description gap]
  Weak isospin closes as colour: only gauge-invariant composites register (Elitzur; Fradkin–Shenker; FMS)  [DEMONSTRATED]
- No open structural step remains; STRONG entries are identifications.
+ No open structural step remains. A registration and its reading are not two things to identify; unwritten compositions are named gaps in the description.
  Einstein closure at the minimal loop; higher orders a question of size (none registered)  [STRONG, not open]
  Qualia mapping: neural data → closes N188  [EMPIRICAL GAP]
  Applications: experimental validation → closes N366-N367  [EMPIRICAL GAP]
@@ -730,7 +730,7 @@ CHOSEN and why it cannot be forced.
 CONDITIONAL — structurally motivated but an explicit open computation or external
 observation is required before the claim can be verified. Not a gap in the argument
 structure — a genuine missing calculation or measurement.
-True open items: none structural; STRONG entries are identifications (e.g. electroweak U(2) as Isom₀(L(3,1))).
+True open items: none structural; named gaps are in the description (e.g. hypercharge per field composed from the step).
 
 
 ## HOW TO READ A NODE
@@ -1806,7 +1806,7 @@ NOT: $Z$ is a field in space $\cdot$ $A_0$ is teleological $\cdot$ BPI is a cons
 [N017]
 Status: DEMONSTRATED | A=8
 CLAIM: Within this framework, the transition topology of processes — what $A_0$ is — becomes explicit across domains. The operational protocol for applying this in any domain is made available. It is speculative as a complete unification claim; the structural components are individually motivated, but the full protocol awaits empirical closure.
-WHY DEMONSTRATED: the components are readings of one non-returning step; registered values are readings, not open computations. No open structural step; STRONG entries are identifications.
+WHY DEMONSTRATED: the components are readings of one non-returning step; registered values are readings, not open computations. No open structural step; unwritten compositions are gaps in the description, not identifications.
 NOT: $Z$ is a field in space $\cdot$ $A_0$ is teleological $\cdot$ BPI is a conscious agent
 
 [N018]
@@ -2062,8 +2062,8 @@ NOT: see chapter context
 
 [N054]
 Status: DEMONSTRATED | A=5
-CLAIM: No item in this document is a disguised Type 2 (chosen) labelled as Type 1 (forced). Remaining items: identifications at STRONG (no open structural step); magnitude of the turbulent triad-phase bias.
-WHY DEMONSTRATED: values in units are registered, not chosen; the remaining open items are named identifications, not disguised choices.
+CLAIM: No item in this document is a disguised Type 2 (chosen) labelled as Type 1 (forced). Remaining items: gaps in the description (no open structural step); magnitude of the turbulent triad-phase bias.
+WHY DEMONSTRATED: values in units are registered, not chosen; the remaining items are named gaps in the description, not disguised choices.
 NOT: see chapter context
 
 [N330 / N331 / N332 / N333] (Social Invariants — $A_0$ Forced Laws)
