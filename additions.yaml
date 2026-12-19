@@ -2066,13 +2066,13 @@ edges:
 
   - source: N370
     target: N231
-    label: three_step_closure_grounds_proton_as_contractible_loop
+    label: closure_grounds_proton_as_contractible
     edge_status: D
     justification: |
-      N370 grounds N231: the proton is the closed three-step loop; with pi_1 = Z3 it is contractible (3 = 0).
+      N370 grounds N231: the proton is one closure written with three labels; with pi_1 = Z3 it is contractible (3 = 0).
     why_forced: |
-      N231's claim invokes the three-step closure of N370;
-      removing N370 dissolves the reading of the proton as a closed loop.
+      N231's claim invokes the closure of N370;
+      removing N370 dissolves the reading of the proton as a closure.
 
   - source: N370
     target: N232
