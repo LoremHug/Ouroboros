@@ -2145,7 +2145,7 @@ COORDINATES
 
 [N057]
 Status: DEMONSTRATED | A=3 
-CLAIM: The identification of quantum mechanics as the structural coordinate system for sub-resolution manifold dynamics does not require Process Completeness (Audit 3) as a premise. It follows from the Registration Lemma alone: $r(O)$ finite implies $Z_{hidden} > 0$, which determines the Hilbert space structure and Born rule via Gleason’s theorem.
+CLAIM: The identification of quantum mechanics as the structural coordinate system for sub-resolution manifold dynamics does not require "one process" (Audit 3) as a premise. It follows from the Registration Lemma alone: $r(O)$ finite implies $Z_{hidden} > 0$, which determines the Hilbert space structure and Born rule via Gleason’s theorem.
 NOT: gravity is a force $\cdot$ time is fundamental $\cdot$ collapse is real
 
 [N058]
