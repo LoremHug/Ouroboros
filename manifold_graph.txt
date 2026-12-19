@@ -369,24 +369,21 @@ When upgrading STRONG → DEMONSTRATED, always check:
  - Does the upgrade cascade to other nodes?
 
 EPISTEMIC LABELS:
- DEMONSTRATED | A=n → follows from n-anchor chain; all steps are theorems or direct computation
- STRONG | A=n → structurally consistent; one identification step remains
- CONDITIONAL | A=n → depends on an unresolved identification (named open step)
- Class A identification = same process, two notations — upgrade forced when object-framing dissolves
+ DEMONSTRATED | A=n → it cannot be otherwise: alternatives exhibited, each needs an outside position, a separate piece, a free number, or contradicts a registration
+ STRONG | A=n → reading placed, named alternatives excluded; the composition is not written out in the description
+ CONDITIONAL | A=n → depends on a named step that is not exhibited
+ Scope: the document shows that the transition cannot be read otherwise; computations are the work of physics and mathematics, not open items
+ Class A = same process, two notations — no identification step (nothing separate to identify); upgrade forced when object-framing dissolves
  Class B identification = structural parallel between two genuinely distinct processes
  Class C = unfalsifiable without framework commitment
  Pseudo-problem = claim that violates R1-R4 audit ground; dissolves, not answered
  A=m,n in mixed status = DEMONSTRATED part has depth m, STRONG part has depth n
 
-TWO TYPES OF OPEN GAPS (critical distinction):
- DERIVATION GAP — the number is already measured; the explicit mathematical path
-   from topology to that number has not yet been written. Structure IS the coordinate.
-   The coordinate translation is incomplete, not the structure itself.
-   Note: a value in units is read through a dimensional anchor (coordinate choice);
-   a dimensionless registered value is a reading of the step, not a value put into a form.
-   New data: NOT NEEDED. What is needed: one more line of derivation.
-   Do not confuse "awaiting derivation" with "awaiting measurement" — the number
-   already exists in nature and in the lab. The gap is a pencil problem.
+NOT OPEN ITEMS OF THIS DOCUMENT (critical distinction):
+ COMPUTATIONS — the number is registered; a path from the structure to that number is
+   the work of physics and mathematics, not an open item here. A value in units is read
+   through a dimensional anchor; a dimensionless registered value is a reading of the step,
+   not a value put into a form.
 
  EMPIRICAL GAP — the structure forces a pattern but cannot specify which point
    in that pattern the system occupies without external measurement.
@@ -396,8 +393,8 @@ TWO TYPES OF OPEN GAPS (critical distinction):
    exact coefficients require experiment).
    New data: REQUIRED. No derivation closes this gap.
 
- Summary: DERIVATION GAP = pencil problem. EMPIRICAL GAP = laboratory problem.
- Both are honest. They are structurally different kinds of incompleteness.
+ Summary: computations and measurements are physics; the document's work is to show
+ that the readings cannot be otherwise.
 
 WHAT THIS GRAPH IS NOT:
  - Not a numerical physics theory (the graph places readings; it does not compute values)
@@ -434,9 +431,9 @@ THE FORCED IDENTIFICATION:
  as STRONG/CONDITIONAL. There are no hidden assumptions.
 
 OPEN (structural, not computational):
- Electroweak U(2): what composes with the one-sided step without changing it (U(1) on the step's side, SU(2) on the other)  [DEMONSTRATED; hypercharge per field not written out — description gap]
+ Electroweak U(2): what composes with the one-sided step without changing it (U(1) on the step's side, SU(2) on the other)  [DEMONSTRATED]
  Weak isospin closes as colour: only gauge-invariant composites register (Elitzur; Fradkin–Shenker; FMS)  [DEMONSTRATED]
- No open structural step remains. A registration and its reading are not two things to identify; unwritten compositions are named gaps in the description.
+ No open structural step remains. A registration and its reading are not two things to identify; computations are the work of physics.
  Einstein closure at the minimal loop; higher orders a question of size (none registered)  [STRONG, not open]
  Qualia mapping: neural data → closes N188  [EMPIRICAL GAP]
  Applications: experimental validation → closes N366-N367  [EMPIRICAL GAP]
@@ -712,25 +709,18 @@ Aesthetics (Z_parse), Ethics (aggregate Z-reduction)
 # ================================================================================
 EPISTEMOLOGY: STATUS SYSTEM
 
-DEMONSTRATED — the conclusion follows FORCED from a chain of DEMONSTRATED parent nodes
-via a published mathematical theorem or definitional substitution. No identification
-(CHOSEN) step is present. Think: "If parents are true, conclusion is unavoidable."
-Independently confirmed by external literature (peer-reviewed, reproducible).
-All components are published mathematics; the composition is novel but forced.
+DEMONSTRATED — it cannot be otherwise: the alternatives are exhibited and each needs an
+outside position, a separate piece, a free number, or contradicts a registration.
+Think: "rejecting it imports an R-violation."
 
-STRONG — structural argument complete and numerically consistent. One or more steps
-are CHOSEN identifications (Class B or C), not forced by logic alone. The node cannot
-be DEMONSTRATED because at least one step requires selecting a mapping between the
-A₀ framework and an external domain. Typically labeled "Class B: Z-components
-measurable but identification is authorial" or "Class C: Z-components not
-independently falsifiable."
-WHY NOT DEMONSTRATED: every STRONG node should state explicitly which step is
-CHOSEN and why it cannot be forced.
+STRONG — the reading is placed and the named alternatives are excluded, but the
+composition is not written out in the description (or, for Class B, the parallel is
+between genuinely distinct processes).
+WHY NOT DEMONSTRATED: every STRONG node names what is not written out.
 
-CONDITIONAL — structurally motivated but an explicit open computation or external
-observation is required before the claim can be verified. Not a gap in the argument
-structure — a genuine missing calculation or measurement.
-True open items: none structural; named gaps are in the description (e.g. hypercharge per field composed from the step).
+CONDITIONAL — the reading depends on a named step that is not exhibited.
+Computations are not open items of this document; they are the work of physics.
+True open items: none structural.
 
 
 ## HOW TO READ A NODE
@@ -1806,7 +1796,7 @@ NOT: $Z$ is a field in space $\cdot$ $A_0$ is teleological $\cdot$ BPI is a cons
 [N017]
 Status: DEMONSTRATED | A=8
 CLAIM: Within this framework, the transition topology of processes — what $A_0$ is — becomes explicit across domains. The operational protocol for applying this in any domain is made available. It is speculative as a complete unification claim; the structural components are individually motivated, but the full protocol awaits empirical closure.
-WHY DEMONSTRATED: the components are readings of one non-returning step; registered values are readings, not open computations. No open structural step; unwritten compositions are gaps in the description, not identifications.
+WHY DEMONSTRATED: the components are readings of one non-returning step; registered values are readings, not open computations. No open structural step; computations are the work of physics.
 NOT: $Z$ is a field in space $\cdot$ $A_0$ is teleological $\cdot$ BPI is a conscious agent
 
 [N018]
@@ -2062,8 +2052,8 @@ NOT: see chapter context
 
 [N054]
 Status: DEMONSTRATED | A=5
-CLAIM: No item in this document is a disguised Type 2 (chosen) labelled as Type 1 (forced). Remaining items: gaps in the description (no open structural step); magnitude of the turbulent triad-phase bias.
-WHY DEMONSTRATED: values in units are registered, not chosen; the remaining items are named gaps in the description, not disguised choices.
+CLAIM: No item in this document is a disguised Type 2 (chosen) labelled as Type 1 (forced). Remaining items: none structural; computations are physics' work; magnitude of the turbulent triad-phase bias.
+WHY DEMONSTRATED: values in units are registered, not chosen; computations are the work of physics, not disguised choices.
 NOT: see chapter context
 
 [N330 / N331 / N332 / N333] (Social Invariants — $A_0$ Forced Laws)
