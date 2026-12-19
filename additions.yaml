@@ -1944,26 +1944,6 @@ edges:
       N145's claim invokes N165-content as structural input;
       removing N165 dissolves N145's derivation chain.
 
-  - source: N063
-    target: N157
-    label: kochen_specker_grounds_tsirelson_bridge
-    edge_status: D
-    justification: |
-      N063 grounds N157's argument: KS theorem (qutrit Hilbert space dim 3) bridges to lepton mass amplitudes.
-    why_forced: |
-      N157's claim invokes N063-content as structural input;
-      removing N063 dissolves N157's derivation chain.
-
-  - source: N145
-    target: N157
-    label: koide_grounds_z_lep_amplitudes
-    edge_status: D
-    justification: |
-      N145 grounds N157's argument: normalized Z_3-amplitude vector z_lep from Koide.
-    why_forced: |
-      N157's claim invokes N145-content as structural input;
-      removing N145 dissolves N157's derivation chain.
-
   - source: N370
     target: N168
     label: L31_grounds_dirac_operator
@@ -2233,26 +2213,6 @@ edges:
     why_forced: |
       N265's claim invokes N067-content as structural input;
       removing N067 dissolves N265's derivation chain.
-
-  - source: N370
-    target: N281
-    label: L31_eta_grounds_brannen_neutrino_phase
-    edge_status: D
-    justification: |
-      N370 grounds N281's argument: theta_Brannen = 132.7324° geometrically identical to delta_L31.
-    why_forced: |
-      N281's claim invokes N370-content as structural input;
-      removing N370 dissolves N281's derivation chain.
-
-  - source: N145
-    target: N281
-    label: koide_grounds_brannen_geometric_phase
-    edge_status: D
-    justification: |
-      N145 grounds N281's argument: Koide phase identification ties to neutrino phase.
-    why_forced: |
-      N281's claim invokes N145-content as structural input;
-      removing N145 dissolves N281's derivation chain.
 
   - source: N245
     target: N323
@@ -10727,37 +10687,6 @@ edges:
     why_forced: |
       Decoherence + path integral paired by definition.
 
-  - source: N157
-    target: DEF
-    label: amplitudes_argmin_Z_grounds_tsirelson
-    edge_status: D
-    justification: |
-      |z|² = 1/2 from Koide K = 2/3 yields Tsirelson 2√2 = argmin Z
-      bound on quantum non-locality.
-    why_forced: |
-      Tsirelson bound without DEF grounding is QM-only; with DEF,
-      it is forced cross-substrate amplitude bound.
-
-  - source: N157
-    target: N370
-    label: amplitudes_grounds_in_Z3_geometry
-    edge_status: D
-    justification: |
-      Z_3-amplitude vector from L(3,1) Z_3 covering. N370 + N157
-      paired.
-    why_forced: |
-      Z_3 geometry source forced.
-
-  - source: N157
-    target: N_InversiveTheory
-    label: tsirelson_bound_inversive_at_amplitude_level
-    edge_status: D
-    justification: |
-      Tsirelson bound = forced upper bound, no alternative quantum
-      correlation exceeds it. Inversive removal at amplitude level.
-    why_forced: |
-      Bound + inversive paired.
-
   - source: N194
     target: DEF
     label: classical_limit_argmin_Z_at_large_r
@@ -12404,18 +12333,6 @@ edges:
       group-theoretic theorem; with DEF, it is forced consequence
       of argmin Z over representation choice.
 
-  - source: N281
-    target: DEF
-    label: koide_brannen_phase_argmin_Z_geometric_output
-    edge_status: D
-    justification: |
-      θ_Brannen = 132.7324° = δ_L(3,1) is argmin Z geometric
-      output from L(3,1) η-invariant. DEF in fermion-mass-phase
-      substrate.
-    why_forced: |
-      Phase as free parameter violates DEF; geometric derivation
-      respects it.
-
   - source: N364
     target: DEF
     label: confinement_argmin_Z_BPI_constraint
@@ -12501,17 +12418,6 @@ edges:
       Randomness-as-separate-piece contradicts N_NoSeparatePieces
       total claim; observer-relative reading respects it.
 
-  - source: N281
-    target: N_InversiveTheory
-    label: koide_brannen_phase_inversive_at_geometric_level
-    edge_status: D
-    justification: |
-      θ_Brannen = 132.7324° geometric identification with δ_L(3,1)
-      is inversive removal — alternative phases do not survive
-      geometric constraint.
-    why_forced: |
-      Geometric phase + inversive paired at fermion-mass level.
-
   - source: N364
     target: N112
     label: confinement_realises_BPI_containment_at_QCD
@@ -12544,18 +12450,6 @@ edges:
 
   # === CKM/lepton phase cluster: η-invariant siblings ===
   # === Spectral / heat kernel cluster ===
-  - source: N281
-    target: N353
-    label: koide_brannen_phase_grounded_in_heat_kernel_on_L31
-    edge_status: D
-    justification: |
-      Koide-Brannen phase derives from spectral data on
-      M_4 = L(3,1) × S^1_β; N353 supplies the heat-kernel
-      coefficients. Phase + heat kernel paired.
-    why_forced: |
-      Phase computation requires heat-kernel input; pair
-      definitionally required.
-
   - source: N364
     target: N353
     label: confinement_scale_grounded_in_heat_kernel_data
@@ -17160,19 +17054,6 @@ edges:
     why_forced: |
       Removing this edge loses a forcing relation the node's own text states;
       restoring it makes the grounds link visible in topology rather than
-      routed through the generic A_0 root. Edge-discipline: forced edges are payload.
-
-  - source: N281
-    target: N354
-    label: r_sqrt2_grounds_lepton_DF_uniqueness
-    edge_status: D
-    justification: |
-      Forced (derivation-step). Source content asserts: "Ergodic BPI + K=2/3 → |b|/a = 1/√2 (r=√2) uniquely [DEMONSTRATED, N281]".
-      The relation was present in node content but absent from topology
-      (met only via DEF / generic hub), erasing the specific forcing.
-    why_forced: |
-      Removing this edge loses a forcing relation the node's own text states;
-      restoring it makes the derivation-step link visible in topology rather than
       routed through the generic A_0 root. Edge-discipline: forced edges are payload.
 
   - source: N_Invariants
@@ -24228,11 +24109,6 @@ nodes:
     z_therm: 0.1
     z_hidden: 0.1
 
-  - id: N157
-    z_struct: 0.6
-    z_therm: 0.2
-    z_hidden: 0.2
-
   - id: N168
     z_struct: 0.6
     z_therm: 0.2
@@ -24342,11 +24218,6 @@ nodes:
     z_struct: 0.4
     z_therm: 0.3
     z_hidden: 0.3
-
-  - id: N281
-    z_struct: 0.6
-    z_therm: 0.2
-    z_hidden: 0.2
 
   - id: N301
     z_struct: 0.8
@@ -24731,14 +24602,6 @@ nodes:
       (2) Direct calculation: K = 1/3 + r²/6 = 1/3 + 2/6 = 2/3 from r=√2.
       (3) Empirical match: K=2/3 holds for charged lepton masses to 6 significant figures.
       (4) Inversive: alternative r values produce non-Koide ratios; r=√2 forced by argmin Z over ergodic spread under three constraints.
-
-  - id: N281
-    why_status: |
-      DEMONSTRATED for geometric identity, STRONG for derived claims:
-      (1) DEMONSTRATED: θ_Brannen = 132.7324° geometrically identical to δ_L(3,1) = |η| + 2π·CS = 2/9 + 2π/3 — direct computation, exact.
-      (2) DEMONSTRATED: phase-charge identity θ_f = |Q_partner| × |η| connects gauge charges to mass spectral phases — derivable from L(3,1) invariant structure.
-      (3) STRONG: neutrino phase formula θ_ν = |η| + π/(4q) — π/(4q) factor is proposed, not yet derived from standard Pancharatnam-Berry 2π/(3q); identification step pending.
-      (4) Inversive: alternative phase formulas inconsistent with empirical CKM CP phase (PDG); θ_Brannen identification structurally forced by L(3,1) δ.
 
   # ─── Stub nodes: descriptive titles per structural role ───
 

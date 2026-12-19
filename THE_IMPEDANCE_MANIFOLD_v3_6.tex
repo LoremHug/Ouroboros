@@ -2469,8 +2469,8 @@ spite of any limitation.
 
 \item \textbf{Invariance under the full monotone group (\badgeDemonstrated{}).} The $A_0$ decision rule is $\arg\min_{a} Z(s,a)$. For any strictly monotone $f$ ($f' > 0$), $\arg\min f(Z) = \arg\min Z$ identically --- this is the definition of order-preservation. No geometric or physical input is required. Conformal transformations ($Z \to e^{2\omega} Z$, a linear positive rescaling) are a special case of strictly monotone functions. The full $A_0$ symmetry group (all order-preserving maps of the $Z$-field) strictly contains the conformal group.
 \end{enumerate} Both steps are mathematical identities requiring no identification of physical
-quantities. This differs from the equivalence principle (RP-15) and Koide $r=\sqrt{2}$
-(RP-9), where a physical identification precedes the tautology. Here the tautology is
+quantities. This differs from the equivalence principle (RP-15), where a physical
+identification precedes the tautology. Here the tautology is
 unconditional: argmin is order-invariant by definition of a total order. \textbf{NOT:} $A_0$ symmetry larger than conformal is a physical postulate ---
 it is a mathematical fact about the argmin operator.\\
 \textbf{NOT:} conformal invariance of $A_0$ requires a special form of $Z$ ---
@@ -6269,14 +6269,6 @@ No item in this document is a disguised Type~2 labelled as Type~1. \medskip
 
 \item \textbf{Spectral triple uniqueness.} Is $\mathbb{C} \oplus \mathbb{H} \oplus M_3(\mathbb{C})$ the unique finite spectral triple with $\mathbb{Z}_3$ symmetry and KO-dimension~6? A complete classification of such triples would confirm or falsify the Standard Model algebra derivation. (PhD-level algebraic geometry problem.) \textbf{Updated load assessment.} This task now carries more structural weight than previously documented. $\mathcal{A}_F$ is required for: (a)~fermion mass ratios (Koide); (b)~gauge coupling ratios (Weinberg angle); and (c)~the $[\mathbb{Z}_3]^2 \times U(1)$ perturbative anomaly cancellation, which relies on $\sum Y = 0$ within each SM generation --- a consequence of $\mathcal{A}_F$'s representation content, not of the $\mathbb{Z}_3$ generation symmetry alone. Concretely: three of four anomaly types cancel from $\pi_1(L(3,1))=\mathbb{Z}_3$ directly ($\sum k = 0$, $\sum k^3 = 0$ mod~3); the fourth requires $\mathcal{A}_F$. Open Task~1 is now resolved: Step~3 is demonstrated via Krajewski classification and triality grading of $H_F$ (see Step~3 notebox above). The ``no postulates'' chain holds: $L(3,1) \xrightarrow{\text{triality+Krajewski}} \mathcal{A}_F \Rightarrow \text{all anomalies cancelled} + \text{masses} + \text{couplings}$. Remaining input: $N_\mathrm{gen}=3$ is consistent with $|\pi_1(L(3,1))|=3$. 
 
-\item \textbf{Analytic proof of $\arg(z_{\text{lep}}) = -\delta_{L(3,1)}$ (Step~5 only).} Steps~1--4 are established (Theorem notebox in the $\arg(z)$ section): $\arg(z_{\mathrm{lep}}) = -\arg(b)$ where $b$ is the off-diagonal element of the circulant $D_F = \mathrm{circ}(a,b,b^*)$. Numerical agreement: $|\arg(z_{\mathrm{lep}})| = 132.7325°$ versus $\delta_{L(3,1)} = 132.7324°$; difference $0.00015°$, within PDG uncertainty $\pm 0.0004°$. \medskip \textbf{Step~5 is now split into two sub-problems with different statuses.} \medskip \textit{Sub-problem~5a: $|\eta(L(3,1))| = \delta_{\text{Brannen}}$.} \badgeDemonstrated{} Brannen (2006) fitted the circulant Koide phase empirically: $\delta = 0.2222220(19)$, numerically close to $2/9$, but with no geometric explanation. The $L(3,1)$ framework provides the first geometric identification: \[ \delta_{\text{Brannen}} \;=\; 2/9 \;=\; |\eta(L(3,1))|, \] where $|\eta(L(3,1))| = 2/9$ follows from Boldt's formula (Corollary, \S5 of arXiv:1504.03121): \[ |\eta^{L(3,1)}| \;=\; \tfrac{1}{6}\cdot 2 \cdot \tfrac{4}{3} \;=\; \tfrac{2}{9}. \] This is not a fit: the $\eta$-invariant is computed independently via Dedekind sums. Brannen's open question ``why $\delta \approx 2/9$?''\ is answered: $2/9$ is the spectral asymmetry of the Dirac operator on $L(3,1)$. \medskip 
-\begin{notebox}[title={Brannen mass formula from $L(3,1)$: exact formulas}] \badgeStr{} (overall); \badgeDemonstrated{} for $|\eta|$ and $\mathbb{Z}_3$ factors \medskip \textbf{Charged leptons} (Brannen 2006, arXiv:hep-ph/0605079, Eq.~(6.1)): \[ \sqrt{m_g} \;=\; 17716\,\sqrt{\mathrm{eV}} \;\bigl[1 + \sqrt{2}\cos\!\bigl(\tfrac{2g\pi}{3} + \tfrac{2}{9}\bigr)\bigr], \quad g = 1\,(e),\; 2\,(\mu),\; 3\,(\tau). \] Accurate to $O(10^{-5})$; the formula is due originally to G.\ Rosen (1967). The mass scale $17716\,\sqrt{\mathrm{eV}}$ was the single free parameter in Brannen (2006); in the present framework it is a registered dimensional anchor, not derived. \medskip \textbf{Neutrinos} (Brannen 2006, Eq.~(6.3), updated 2009): \[ \sqrt{m_{\nu g}} \;=\; 0.0990\,\sqrt{\mathrm{eV}} \;\Bigl[1+\sqrt{2}\cos\!\Bigl(\tfrac{2g\pi}{3}+\tfrac{\pi}{12}+\tfrac{2}{9}\Bigr)\Bigr]. \] Predictions: $m_{\nu 1} = 0.00038$, $m_{\nu 2} = 0.0089$, $m_{\nu 3} = 0.0507$ eV (2006 values, normal ordering). \begin{align*} \Delta m^2_{21} &= m^2_{\nu 2} - m^2_{\nu 1} \approx 7.91\times10^{-5}\;\mathrm{eV}^2, \\ \Delta m^2_{32} &= m^2_{\nu 3} - m^2_{\nu 2} \approx 2.49\times10^{-3}\;\mathrm{eV}^2, \\ \Sigma m_\nu &\approx 0.060\;\mathrm{eV}. \end{align*} PDG/NuFIT 5.3 (2023, NO): $\Delta m^2_{21} = (7.41\pm0.21)\times10^{-5}$ (prediction $2.4\sigma$ high), $\Delta m^2_{32} = (2.51\pm0.03)\times10^{-3}$ (prediction within $1\sigma$). Cosmological bound $\Sigma m_\nu < 0.12$ eV satisfied. The $\approx2\sigma$ tension in $\Delta m^2_{21}$ shifts the mass scale $0.0990\sqrt{\mathrm{eV}}$ but leaves the phase $\theta_\nu = 2/9 + \pi/12$ unchanged. \medskip \textbf{Structural constants and their $L(3,1)$ origins:} \begin{enumerate}[noitemsep,topsep=2pt] 
-\item $\boldsymbol{2g\pi/3}$: $\mathbb{Z}_3 = \pi_1(L(3,1))$ (three generations, \badgeDemonstrated{}). 
-\item $\boldsymbol{|\eta| = 2/9}$: APS $\eta$-invariant of $L(3,1)$ (\badgeDemonstrated{}). 
-\item $\boldsymbol{\sqrt{2}}$: $r = \sqrt{\dim_{\mathbb{C}}(\mathrm{spinor})}$ (\badgeStr{}). 
-\item $\boldsymbol{\pi/12}$ \emph{(neutrino shift only)}: Pancharatnam--Berry geometric phase from the MUB spin path integral. In Brannen's derivation this appears as $e^{i\pi/12}$ in the factor $\eta_g = \sqrt{1/2}\,e^{i\pi/12}\,w^g$. In $A_0$ language: $\pi/12 = \pi/(4q) = \pi/(4\cdot3)$ (\badgeStr{}). \end{enumerate} \medskip \textbf{Relation to $\arg(b) = 132.7324°$.} Brannen's convention $g{=}1{=}e$ uses only $|\eta| = 2/9$ rad as the phase angle. Our convention $k{=}0{=}e$ gives $\arg(b) = |\eta| + 2\pi\cdot CS(m{=}2) = 132.7324°$. Both encode the same physics; the $+2\pi/3 = CS$ term accounts for the $k$-index shift. \medskip \textbf{NOT:} $\pi/12$ is an independent free parameter --- it is determined by the MUB structure of the spin-1/2 path integral ($\sqrt{\pm i} = e^{\pm i\pi/4}$, two MUB transitions, giving $\pi/4 \to \pi/12$ after normalisation by $q = 3$). \end{notebox} \medskip \textbf{Note on Brannen's $\theta \approx -4.8°$.} Brannen (2006) published the lepton Koide phase as $\theta \approx -4.8°$. This appears to conflict with $\delta_{L(3,1)} = 132.7324°$, but is a \emph{convention artefact}: \begin{itemize}[noitemsep,topsep=2pt] 
-\item With ordering $k{=}0{=}e,\; k{=}1{=}\mu,\; k{=}2{=}\tau$ (our convention), computing $\theta$ directly from PDG masses gives $\theta = 132.7329°$, agreeing with $\delta_{L(3,1)} = 132.7324°$ to 0.0004\% (within $\tau$-mass uncertainty $\pm 0.17\,\mathrm{MeV}$). 
-\item Brannen's $-4.8°$ arises from a different reference-generation assignment or sign convention for the angle. Both describe the \emph{same} physical invariant. \end{itemize} The ``genuinely open: $\theta_{\mathrm{Brannen}} \approx -4.8°$'' issue is therefore \badgeDemonstrated{}: the Koide phase \emph{is} $\delta_{L(3,1)} = |\eta| + 2\pi\cdot CS(m{=}2) = 132.7324°$; the $-4.8°$ discrepancy was a convention artefact, not a physical gap. \medskip \textit{Sub-problem~5b: $\arg(b) = 2\pi\cdot CS(m{=}2) + |\eta|$ from explicit $D_F$ construction.} \badgeStrong{} The analytic structure of $\arg(b)$ is now fully identified via three independent steps. \medskip \textbf{Step~5b-i: Twisted spinor sector and non-vanishing of $b$.} \badgeDemonstrated{} The twisted spinor $D^{1/2}\otimes s_{A_2}$ (half-spin representation tensored with the flat $U(1)$ connection of holonomy $e^{4\pi i/3}$, winding $m=2$) transforms under the $\mathbb{Z}_3$ deck action as: \[ \omega \;\times\; e^{4\pi i/3} \;=\; 1 \;\in\; \rho_0. \] Therefore $\gamma(A_2)|v_{\rho_1}\rangle \in H^{\rho_0}$, and the matrix element $b = \langle v_{\rho_0}|\gamma(A_2)|v_{\rho_1}\rangle \neq 0$. The off-diagonal entry is non-vanishing by symmetry sector analysis alone. \medskip \textbf{Step~5b-ii: Exact amplitude via Wigner $d$-matrix integrals.} \badgeDemonstrated{} The amplitude is computed via the Wigner $d$-matrix integrals on $SU(2)/\mathbb{Z}_3$: \[ I\!\left(\tfrac{1}{2},\tfrac{3}{2};-\tfrac{1}{2},\tfrac{1}{2}\right) = \frac{1}{\sqrt{3}}, \qquad I\!\left(\tfrac{3}{2},\tfrac{3}{2};\tfrac{1}{2},\tfrac{1}{2}\right) = \frac{2}{3}. \] This gives the canonical real amplitude: \[ b_{\mathrm{can}} \;=\; 0.910684 \;\in\; \mathbb{R}_+. \] \medskip \textbf{Step~5b-iii: Analytic decomposition of $\arg(b)$.} \badgeStrong{} \begin{lemma}[Structural decomposition of $\arg(b)$]\label{lem:aps-phase} Under APS normalisation of $D_F = \mathrm{circ}(a,b,b^*)$ on $L(3,1)$, the off-diagonal phase decomposes as: \[ \arg(b) \;=\; \underbrace{(\eta_{\rho_1} - \eta_{\rho_0})}_{=\,|\eta(L(3,1))|} \;+\; \underbrace{\bigl(-2\pi\cdot CS(A_2) + \arg(\mathrm{Hol}(A_2))\bigr)}_{=\,2\pi\cdot CS(m=2)} \;=\; \delta_{L(3,1)}. \] The three terms are not three independent numbers: they reduce to exactly the two topological invariants ($|\eta|$ and $2\pi\cdot CS(m{=}2)$) through which $\delta_{L(3,1)}$ is defined. \end{lemma} \begin{proof}[Proof (APS identification $+$ two algebraic identities)] \textit{APS identification (identification step, \badgeStr{}).} The APS normalisation fixes the phase of the eigenvector in the $\rho_k$ sector to $\eta_{\rho_k}(0)$ --- the equivariant $\eta$-invariant restricted to the $\rho_k$ representation (Atiyah--Patodi--Singer 1975, \S4, \textit{Math.\ Proc.\ Cambridge Phil.\ Soc.}\ \textbf{77}:43--69; verified via Boldt arXiv:1504.03121, Cor.~5.2 --- sign convention difference Bär vs.\ APS confirmed, numerical value $|\eta|=2/9$ identical). This is the identification step: once it is granted, the two identities below are forced. \textit{First identity (\badgeDemonstrated{}, given the identification step).} $\eta_{\rho_1} - \eta_{\rho_0} = 0 - (-2/9) = 2/9 = |\eta(L(3,1))|$, where $\eta_{\rho_0} = \eta(L(3,1)) = -2/9$ (the invariant sector of the cover is the quotient; Boldt arXiv:1504.03121, Corollary~5.1) and $\eta_{\rho_1} = \eta_{\rho_2} = 0$ is the CPT normalisation fixed by the APS identification ($\rho_1 \cong \bar\rho_2$ forces $\eta_{\rho_1} = \eta_{\rho_2}$; the normalisation sets both to zero). This normalised assignment is not a spectral splitting of the cover: it sums to $-2/9$, whereas the spectral sectors sum to $\eta(S^3) = 0$ (RP-gate note below). \textbf{RP-gate note.} The $z{\to}1$ regularised equivariant $\eta$-function gives a \emph{different} sector decomposition: $\eta_{\rho_0}^z = -2/9$, $\eta_{\rho_1}^z = +1/9$, yielding the \emph{inter-sector gap} $\eta_{\rho_1}^z - \eta_{\rho_0}^z = 3/9 = 1/3 = \mathrm{CS}(L(3,1),m{=}2) = \mathrm{lk}(L(3,1))$. The $z$-regularised assignment is a genuine splitting of the spectrum of the cover: $\sum_k \eta^z_{\rho_k} = -2/9 + 1/9 + 1/9 = 0 = \eta(S^3)$, with $\eta^z_{\rho_0} = \eta(L(3,1)) = -2/9$ (Boldt Cor.~5.1); the CPT-normalised assignment sums to $-2/9$ and is a normalisation, not a splitting. These measure \textbf{distinct spectral quantities}: the CPT-normalised gap $= |\eta| = 2/9$ enters the $\arg(b)$ formula above; the $z$-regularised inter-sector gap $= \mathrm{CS} = \mathrm{lk} = 1/3$ is the topological invariant of $L(3,1)$. The two values are \emph{not} in contradiction: $2/9 \neq 1/3$, and neither is wrong in its respective computational context. (\badgeDem{}) \textit{Second identity (\badgeDemonstrated{}).} $CS(A_2) = 1/3$ for $L(3,1)$, so $2\pi\cdot CS(A_2) = 2\pi/3$. The holonomy $\mathrm{Hol}(A_2) = e^{4\pi i/3}$ is a complex number; its argument is $\arg(\mathrm{Hol}(A_2)) = 4\pi/3$. Therefore: \[ -2\pi\cdot CS(A_2) + \arg(\mathrm{Hol}(A_2)) \;=\; -\tfrac{2\pi}{3} + \tfrac{4\pi}{3} \;=\; \tfrac{2\pi}{3} \;=\; 2\pi\cdot CS(m{=}2). \quad\square \] \end{proof} Applying the lemma, $\arg(b)$ decomposes into three geometric contributions: \[ \arg(b) \;=\; \underbrace{(\eta_{\rho_1} - \eta_{\rho_0})}_{\text{geometric}} \;-\; \underbrace{2\pi\cdot CS(A_2)}_{\text{topological}} \;+\; \underbrace{\tfrac{4\pi}{3}}_{\text{holonomy}} \;=\; \frac{2}{9} + \frac{2\pi}{3} \;=\; 132.7324°. \] PDG value: $132.7325°$. Residual: $0.0001°$. The three contributions are structurally independent: the geometric term $(\eta_{\rho_1}-\eta_{\rho_0}) = 0-(-2/9) = 2/9$ comes from spectral asymmetry (APS Lemma~\ref{lem:aps-phase}); the topological term $-2\pi\cdot CS(A_2) = -2\pi/3$ from the Chern--Simons invariant of the flat connection; the holonomy term $+4\pi/3$ from the $e^{4\pi i/3}$ phase of $A_2$. All three are determined by the geometry of $L(3,1)$ with no free parameters. 
 
 \item \textbf{$\mathbb{Z}_3$ discrete anomaly matching: resolved.} Perturbative anomalies cancel via two separate mechanisms: $\sum k = 3\equiv 0$ (mixed $\mathbb{Z}_3\times[G]^2$, cubic $\sum k^3=9\equiv 0$), and SM hypercharge cancellation $\sum Y=0$ for the $[\mathbb{Z}_3]^2\times U(1)$ term (where $\sum k^2=5\not\equiv 0$, so generation structure alone is insufficient). The non-perturbative (SPT) anomaly is non-trivial: $CS(m{=}2) = \tfrac{1}{3} \in H^3(B\mathbb{Z}_3,U(1)) = \mathbb{Z}_3$. 't~Hooft matching holds. This item is closed; see the dedicated notebox in \S\ref{sec:strong-cp}.
 \end{enumerate}
@@ -6457,8 +6449,7 @@ without any free-parameter adjustment. \renewcommand{\arraystretch}{1.55}
 Graviton not found (90 yrs) & Expected particle, not found & Topology has no particle & \textbf{Yes} \\
 Dark matter particle not found (LUX, XENON, LHC, 40 yrs) & Expected particle, not found & $Z_{\text{hidden}}$ is metric, not matter & \textbf{Yes} \\
 No fourth generation (LEP, LHC) & Input parameter, not derived & Topologically forbidden ($w{=}3{\equiv}0$) & \textbf{Yes} \\
-Koide formula $K=2/3$ (6 sig.\ figs) & Unexplained coincidence & Derived: $\mathbb{Z}_3$ + equipartition & \textbf{Yes} \\
-$m_\tau = 1776.86$\,MeV & Free input parameter & $K{=}2/3 + m_e + m_\mu \to 1776.97$\,MeV ($0.006\%$); ratios $m_\mu/m_e$, $m_\tau/m_\mu$ fixed by $\arg(b)=132.7324°$ to $<0.01\%$ & \textbf{Yes} \\
+Koide form of the lepton masses & Unexplained coincidence & One closing and one non-closing part: the condition $\varphi(p)/2 = 1$ that forces $p=3$, read in mass; $K = 2/3$ registered & \textbf{Form: yes} \\
 12-tone scale is universal cross-cultural attractor & Cultural convention & $k_0 = \arg\min_k d_k = 12$; topological attractor for harmonic timbre & \textbf{Yes (Berezovsky 2019)} \\
 Non-12-tone scales in inharmonic-instrument cultures & Anomaly & Inharmonic timbre ($n^{1.5}$) $\to k_0 = 16$ (A$_0$ prediction) & \textbf{Yes} \\
 Weber--Fechner $\Delta I/I = \mathrm{const}$ (all sensory modalities) & Empirical law without derivation & Unique optimal coding for $p(I)\propto 1/I$; $1/f$ from manifold scale invariance & \textbf{Yes (exact)} \\
@@ -6474,8 +6465,7 @@ Bell inequality violations & Rules out local hidden variables & Consistent: $Z$-
 \textbf{Hubble tension} ($5\sigma$ open problem) & \textbf{Unresolved in standard model} & $\Lambda$ grows $\Rightarrow$ $H_0$ epoch-dependent & \textbf{Predicted} \\
 $\Lambda = 1.106\times10^{-52}$\,m$^{-2}$ (Planck 2018) & Free parameter in $\Lambda$CDM & $\rho_\Lambda = S_\Lambda k_B T_\Lambda / V_\Lambda$; $1.09\times10^{-52}$\,m$^{-2}$ at measured $H_\Lambda$ (consistency, not prediction) & \textbf{Yes, $<$2\%} \\
 \midrule
-Lepton mass ratios (Koide $K=2/3$, 6 sig.\ figs.) & Not derived in SM & $\mathbb{Z}_3$ + equipartition + unique spin structure & \textbf{Yes} \\
-$A^2 \approx m_p/3 \approx \Lambda_{\text{QCD}}$ (0.35\%) & Unrelated scales in SM & Common $\mathbb{Z}_3$ origin: generations + colour & \textbf{Structural} \\
+Lepton masses: one closing and one non-closing part (Koide form) & Not addressed in SM & $\varphi(p)/2 = 1$ read in mass; $K = 2/3$ registered & \textbf{Form} \\
 \end{longtable} \medskip
 Two observations deserve emphasis. \textbf{Null results as confirmed predictions.} The 40-year failure to find
 a dark matter particle and the 90-year failure to detect a graviton are
@@ -6794,7 +6784,7 @@ are the same claim in two coordinate representations. %\vspace{2pt}\noindent\rul
 The reference set at the end of this document is larger, more
 self-consistent, and more tightly constrained than at the beginning.
 The formal chain (Step~3 of the $\mathcal{A}_F$ derivation,
-full Dirac spectrum of $L(3,1)$, for $\alpha_{\rm em}$ and $\delta_{\rm CKM}$) contains the remaining open computations. Lepton mass ratios are one phase read in three characters (\S\ref{sec:koide}); absolute scales are registered anchors.
+full Dirac spectrum of $L(3,1)$, for $\alpha_{\rm em}$ and $\delta_{\rm CKM}$) contains the remaining open computations. The three lepton masses are one closing and one non-closing amplitude with one direction (\S\ref{sec:koide}); their values are registered anchors.
 The bootstrap does not substitute for it; it shows that the framework
 is already sufficiently constrained that the computation's
 outcome is strongly predicted --- not merely hoped for. \begin{notebox}
@@ -6893,11 +6883,10 @@ computation at all?
 
 \textit{Concrete examples from this document.}
 \begin{itemize}
-\item ``Show $\eta$ transfers its phase to $D_F$.'' $D_M$ and $D_F$ are not
-  two objects with a causal mechanism: they are one process in two coordinate
-  descriptions. Both $(\delta - 2\pi/3)$ and $|\eta(\rho_0)|$ equal $2/9$ ---
-  the $\mathbb{Z}_3$ winding fraction --- because they are the same topological
-  datum read from two coordinates (\S\ref{sec:koide}).
+\item ``Show that the cost transfers from inertial to gravitational mass.''
+  There is one cost of the step read in two coordinates (inertia and weight);
+  nothing transfers between them, and the equivalence is not a mechanism to be
+  exhibited.
 \end{itemize}
 
 \textit{Trigger signal:} ``show that $[X]$ cancels / transfers / flows into $[Y]$''
@@ -9228,21 +9217,11 @@ the same forces with the same charges.
 colour-neutral composites are observable.
 (4)~\textit{Absence of a fourth generation}: a structural prohibition, not
 a phenomenological constraint. \medskip
-\textbf{Status of $\delta$ and the $m_\tau$ prediction.}
-The phase $\delta \approx 132.7^\circ$ is a topological invariant of $L(3,1)$,
-fixed by the unique spin structure (\badgeStrong{}).
-The explicit numerical value of $\delta$ requires solving a nonlinear eigenvalue
-problem for the conformally rescaled Dirac operator on $L(3,1)$; this computation
-is well-posed and is a concrete open task.
-Analysis shows that the $\mathbb{Z}_3$ Gibbs normalisation and conformal
-self-consistency are satisfied for \emph{all} $\delta$ --- these conditions fix
-$r = \sqrt{2}$ but not the absolute phase.
-$\delta$ is determined by the normalisation $r_L \sim \hbar c/\Lambda_{\text{QCD}}$,
-which ties the phase to the QCD confinement scale. The prediction of $m_\tau$ from $m_e$, $m_\mu$, and $K = 2/3$ is
-\badgeDemonstrated{} \emph{independently} of the $\delta$ computation:
-given two masses and the topological constraint, the third mass is fixed by
-a quadratic equation (\S\ref{sec:koide}), yielding
-$m_\tau^{\text{predicted}} = 1776.97\;\text{MeV}$ ($0.91\,\sigma$ from PDG).
+\textbf{Status of $\delta$.}
+The direction $\delta$ of the non-closing part of the three lepton masses is
+registered ($\delta \bmod 2\pi/3 = 0.22222(6)$\,rad); its identification with
+$|\eta| = 2/9$ is open (\S\ref{sec:koide}). Given $K = 2/3$ and two masses, the
+third is fixed; the registered $m_\tau$ agrees.
 \end{epistemicbox} %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
 
 % ─────────────────────────────────────────────────────────────────────────────
@@ -9324,7 +9303,7 @@ In group-theoretic coordinates, the triangulation principle reads:
   $\pi_1(L(3,1)) = \mathbb{Z}_3$ (three sectors),
   $H^1(L(3,1);\,\mathbb{Z}_2) = 0$ (unique spin structure),
   $\eta(L(3,1)) = -2/9$ (exact rational, no free parameters),
-  $K = 2/3$ from the Koide self-consistency condition.
+  one closing and one non-closing part in the three masses (Koide form).
   These invariants are not verified against a catalogue --- they are
   what $L(3,1)$ means.
 \end{itemize}
@@ -9802,8 +9781,8 @@ The choice $M = L(3,1)$ is no longer a postulate; it is a derived result.
 The choice $M = L(3,1)$ is a derived result, not a postulate. The only remaining foundational inputs are the three prerequisites above
 (definitions of $Z$, BPI, and $d_s$), which are themselves
 definitional rather than empirical choices. The predictions remain the same and remain falsifiable:
-$K = 2/3$, $\theta_{\mathrm{QCD}} = 0$, $\delta_{\mathrm{CP}} = 132.7°$,
-$d_n < 10^{-32}\,e\cdot\mathrm{cm}$, $m_\tau$ from $m_e$ and $m_\mu$.
+$N_{\mathrm{gen}} = 3$, $\theta_{\mathrm{QCD}} = 0$, $d_n < 10^{-32}\,e\cdot\mathrm{cm}$,
+and the Koide form of the lepton masses (one closing and one non-closing part).
 \end{notebox}
 
 \begin{notebox}
@@ -9854,11 +9833,10 @@ state with $\mathbb{Z}_3$ symmetry. The 't~Hooft anomaly of the boundary
 theory is matched by the SM fermion spectrum through the standard
 't~Hooft anomaly-matching condition
 (Gaiotto--Kapustin--Seiberg--Willett 2014). \medskip
-\textit{Connection to $\delta_{L(3,1)}$.}
-The non-trivial element $CS(m=2) = \tfrac{1}{3} \in H^3(B\mathbb{Z}_3)$
-is precisely the component that enters $\delta_{L(3,1)} = 2\pi\cdot CS(m{=}2)
-+ |\eta|$, providing an independent topological reason why $m=2$ is the
-distinguished flat connection.
+\textit{Connection to the lepton masses.}
+The non-trivial element $CS(m=2) = \tfrac{1}{3} \in H^3(B\mathbb{Z}_3)$ is the
+closing part of the step; in the three lepton masses it is the label shift
+$2\pi/3$ of the direction $\delta$ under cyclic relabelling (\S\ref{sec:koide}).
 \end{notebox} \begin{axiombox}
 \textbf{Lemma 7 --- Three sectors with identical gauge quantum numbers.}
 \badgeDemonstrated $H_1 = \mathbb{Z}_3$ implies that the space of matter fields decomposes
@@ -10407,11 +10385,9 @@ where diagonal blocks $D_{kk}$ encode intra-generation masses (Dirac
 masses) and off-diagonal blocks $D_{kj}$ ($k\neq j$) encode
 inter-generation mixing (CKM and PMNS matrices).
 The Connes--Lott Yukawa matrix $D_F$ is precisely this block expression in
-the Standard Model coordinate basis. The Koide formula (Lemma~8, \S\ref{sec:gen-derivation}) is the
-self-consistency condition $D_Z \psi = \lambda\psi$ applied to lepton
-masses: the equal-amplitude superposition $r = \sqrt{2}$ is forced by the
-unique stationary distribution $\pi = \mathrm{const}$ (ergodic RP,
-Theorem~\ref{sec:ergodicity}). The Yukawa matrix is therefore not a free
+the Standard Model coordinate basis. The Koide form of the lepton masses (\S\ref{sec:koide}) is this block
+structure read over $\mathbb{R}$: one closing part and one non-closing plane;
+the values are registered. The Yukawa matrix is therefore not a free
 parameter --- it is a coordinate expression of the self-consistent
 impedance eigenstructure. \medskip
 \textbf{Step 6 --- Spectral Action gives the SM Lagrangian.}
@@ -10585,517 +10561,116 @@ depend on them.
 \end{notebox}
 
 %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
-\section{Mass Hierarchy: A Structural Hypothesis}
-\label{sec:mass-hypothesis}
-\statusbadge{\badgeStrong{} (winding-number topology, mass ordering, generation count); \badgeConditional{} (absolute scale in MeV --- one QCD input required)}
+\section{Three Generations Read in Mass: the Koide Form}
+\label{sec:koide}\label{sec:mass-hypothesis}\label{sec:koide-45deg}
+\statusbadge{\badgeDemonstrated{} (form: one closing and one non-closing part); values registered}
 \begin{notebox}
-\textbf{Epistemic status.}
-\begin{itemize}[noitemsep, topsep=2pt] 
-\item \textit{Winding-number interpretation of mass ordering}: \badgeStrong{} --- the three $\mathbb{Z}_3$-winding sectors are derived from the $L(3,1)$ topology (Lemma~6, \badgeDem{}); each sector having a distinct impedance eigenvalue follows from the sector structure. 
-\item \textit{Ordering $m_0 < m_1 < m_2$}: \badgeStrong{} (corollary of Koide formula and monotone winding-number). 
-\item \textit{Uniqueness of the self-consistent spectrum}: \badgeStrong{} ($\delta$ fixed by unique spin structure of $L(3,1)$; the scale $A$ is a registered anchor). 
-\item \textit{Absolute mass scale} ($m_e, m_\mu, m_\tau$ in MeV): \badgeConditional{} --- this is a substrate parameter (the physical value of $A$), requiring one empirical input from QCD. The \emph{ratios} are topology-determined; the overall scale is not.
-\end{itemize}
+\textbf{What is placed here.} Not the values of the lepton masses --- they are
+registered anchors --- but the form in which the three generations appear in
+mass, and where that form closes with the step. Masses do not differ because a
+prior $\mathbb{Z}_3$-symmetric state is broken; there is no such prior state.
+They are one step read in its three characters.
 \end{notebox}
 
-\begin{notebox}
-\textbf{What $\mathbb{Z}_3$ does and does not permute.} $\mathbb{Z}_3$ is a symmetry of the \emph{sector labels}, not of the
-mass eigenvalues.
-It permutes the winding sectors $\mathcal{H}^{(0)} \to \mathcal{H}^{(1)}
-\to \mathcal{H}^{(2)} \to \mathcal{H}^{(0)}$ and their associated
-topological winding numbers $w = 0 \to 1 \to 2 \to 0$.
-The three sectors have \emph{identical gauge quantum numbers}
-(Lemma~7: $\mathbb{Z}_3 \leq Z(\mathrm{SU}(3))$ acts trivially on the adjoint),
-which is why three generations exist and are gauge-copies of each other. The sector masses $m_0 \ll m_1 \ll m_2$ are \emph{different} because they
-are eigenvalues of the Dirac operator $D_F$ in each sector.
-$D_F$ is not a scalar on the sectors: it carries the phase $\delta_{L(3,1)}$ of the
-step itself (spin structure of $L(3,1)$). The masses differ because this one phase is
-read in the three characters of the step --- not because a prior $\mathbb{Z}_3$-symmetric
-state is broken; there is no such prior state.
-The Koide parameterisation $\sqrt{m_k} = A(1 + \sqrt{2}\cos(\delta + 2\pi k/3))$
-makes this explicit: the $\mathbb{Z}_3$ rotation by $2\pi/3$ shifts the phase
-but does not preserve individual mass values. In summary: \textbf{$\mathbb{Z}_3$ acts on sector labels and winding numbers;
-masses transform under $\mathbb{Z}_3$ by a cyclic shift of the Koide phase,
-not a symmetry of the mass spectrum.}
-This is why $\mathbb{Z}_3$ symmetry is compatible with $m_e \ll m_\mu \ll m_\tau$.
-\end{notebox} The three $\mathbb{Z}_3$-sectors correspond to winding numbers
-$w \in \{0, 1, 2\}$ in the first homology of the $Z$-graph. The structural
-impedance $Z_{\text{struct}}$ of a configuration is proportional to its
-topological complexity. Each additional winding introduces an additional
-topological loop, increasing the complexity multiplicatively:
-\[ Z_{\text{struct}}^{(k)} \;\propto\; e^{\,k \cdot \Delta Z}
+\subsection*{The step read in amplitudes}
+Mass is the cost of the step; cost is the square of the amplitude. The three
+generations are the three characters of the step, so the three amplitudes
+$\lambda_k = \sqrt{m_k}$ ($k = 0,1,2$) are one transition read three times.
+Cost is real, so the amplitudes decompose over $\mathbb{R}$. For odd $p$ the
+real decomposition of $\mathbb{Z}_p$ acting on $\mathbb{R}^p$ is
+\[ \mathbb{R}^p \;=\; \underbrace{\mathbb{R}_{\mathrm{triv}}}_{\text{returns}}
+\;\oplus\; \bigoplus_{j=1}^{(p-1)/2} \underbrace{\mathbb{R}^2_j}_{\text{does not return}} ,
 \]
-for some geometry-dependent constant $\Delta Z > 0$. Since mass is the observer-level manifestation of $Z_{\text{struct}}$
-(the structural resistance of a stable configuration), generation masses
-satisfy:
-\[ m_k \;\propto\; e^{\,k \cdot \Delta Z}, \qquad k = 0, 1, 2.
+a line on which the step acts trivially (the sum of the passes: what returns
+after $p$ steps) and $(p-1)/2$ planes on which it rotates. For prime $p$ the
+number of planes is $(p-1)/2 = \varphi(p)/2$ --- the same count that appears in
+condition~(ii) of Theorem~\ref{thm:L31-inevitable}, Step~(3e): the step is
+unique up to orientation $\iff \varphi(p)/2 = 1$. At $p = 3$ there is exactly
+one plane, and the three amplitudes take the form
+\[ \sqrt{m_k} \;=\; A\bigl(1 + r\cos(\delta + \tfrac{2\pi k}{3})\bigr),
 \]
-This gives:
-\begin{itemize} 
-\item \textbf{Masses grow} with generation number~--- never decrease. 
-\item \textbf{Exactly three generations} exist: $w = 3 \equiv 0$ is the same state as $w = 0$; no fourth mass scale arises. 
-\item The ratio $\Delta Z$ between consecutive generations is not constant in general, because the crossing number of topological windings is a non-linear function of $w$ (a known result in knot theory). The empirical inequality $\ln(m_\mu/m_e) \neq \ln(m_\tau/m_\mu)$ is therefore expected, not a failure of the model.
-\end{itemize} \paragraph{Corollary: ``Masses grow'' from Koide.}
-The Koide parameterisation
-$\sqrt{m_k} = A\bigl(1 + \sqrt{2}\cos(\delta + 2\pi k/3)\bigr)$
-already implies an ordering of the three masses. For
-$\delta \in (\pi/2, 5\pi/6)$ (in radians), the three cosines satisfy
-$\cos(\delta) < \cos(\delta + 2\pi/3) < \cos(\delta + 4\pi/3)$, hence
-$\sqrt{m_0} < \sqrt{m_1} < \sqrt{m_2}$ and therefore
-$m_0 < m_1 < m_2$. The empirically extracted phase
-$\delta \approx 132.7° \approx 2.32\,\text{rad}$ lies in this interval.
-So \textbf{masses grow with generation number} is not an independent
-hypothesis; it is a consequence of the Koide form (derived from
-$\mathbb{Z}_3$ + $r = \sqrt{2}$) and the observed value of $\delta$.
-The winding-number picture (exponential in $k$) remains a qualitative
-structural account of \emph{why} the sector index $k$ corresponds to
-increasing topological complexity; the exact ordering is already fixed
-by Koide. \badgeStrong{} for the ordering; the derivation of $\delta$
-is now \badgeStrong{}: $\delta$ is fixed by the unique spin structure of
-$L(3,1)$, not a free parameter. \section{The Koide Constraint: A Numerical Verification}
-\label{sec:koide}
-\begin{notebox}
-\textbf{Epistemic status:} \badgeStrong{} The following result is metric-independent. It does not require knowing the
-exact $Z$-field distribution and provides the first concrete numerical test
-of the $\mathbb{Z}_3$-sector structure.
-\end{notebox} \subsection*{The Empirical Fact} In 1982 Yoshio Koide observed that the three charged lepton masses satisfy:
-\[ K \;=\; \frac{m_e + m_\mu + m_\tau}{\bigl(\sqrt{m_e} + \sqrt{m_\mu} + \sqrt{m_\tau}\bigr)^2} \;=\; \frac{2}{3}
-\]
-to within current measurement precision. Inserting the PDG values:
-\[ K \;=\; \frac{0.511 + 105.66 + 1776.86}{\,(0.715 + 10.279 + 42.154)^2\,} \;=\; \frac{1883.03}{2824.7} \;=\; 0.6\overline{6}
-\]
-The relation is confirmed to six significant figures and has no explanation
-within the Standard Model: it is a pure numerical coincidence from that
-perspective. \subsection*{The $\mathbb{Z}_3$-Sector Derivation} \begin{axiombox}
-\textbf{Proposition --- $\mathbb{Z}_3$ symmetry implies the Koide structure.}
-\badgeDemonstrated If the three generation masses are parameterised by their $\mathbb{Z}_3$-sector
-index $k \in \{0,1,2\}$ as
-\[ \sqrt{m_k} \;=\; A\!\left(1 + r\cos\!\left(\delta + \tfrac{2\pi k}{3}\right)\right)
-\]
-for constants $A > 0$, $r \geq 0$, $\delta \in [0,2\pi)$, then:
-\[ K \;=\; \frac{1}{3} + \frac{r^2}{6}.
-\]
-\textit{Proof.}
-Let $x_k = 1 + r\cos(\delta + 2\pi k/3)$. Then $\sqrt{m_k} = A x_k$.
-\begin{align*} \textstyle\sum_k x_k &= 3 + r\!\underbrace{\textstyle\sum_k \cos(\delta + 2\pi k/3)}_{=\,0} = 3,\\ \textstyle\sum_k x_k^2 &= 3 + 2r\!\underbrace{\textstyle\sum_k \cos(\ldots)}_{=\,0} + r^2\!\underbrace{\textstyle\sum_k \cos^2(\ldots)}_{=\,3/2} = 3 + \tfrac{3r^2}{2}.
-\end{align*}
-Therefore $K = \frac{A^2(3 + 3r^2/2)}{(3A)^2} = \frac{1}{3} + \frac{r^2}{6}$.~$\square$
-\end{axiombox} \noindent
-Setting $K = 2/3$ gives $r = \sqrt{2}$. The parameterisation becomes:
-\[ \sqrt{m_k} = A\!\left(1 + \sqrt{2}\cos\!\left(\delta + \tfrac{2\pi k}{3}\right)\right),
-\]
-which places the three values $\sqrt{m_0}, \sqrt{m_1}, \sqrt{m_2}$ on a circle
-of radius $A\sqrt{2}$ centred at $A$ in $\mathbb{R}$~--- a direct geometric
-expression of the $\mathbb{Z}_3$ rotational symmetry of the three sectors. \subsection*{Calibration and Interpretation} From the three measured masses one extracts:
-\[ A \;=\; \frac{\sqrt{m_e}+\sqrt{m_\mu}+\sqrt{m_\tau}}{3} \;\approx\; 17.72\;\text{MeV}^{1/2}, \qquad \delta \;\approx\; 132.7°.
-\]
-These two numbers encode all three masses. The Koide constraint is then the
-statement that no third parameter is needed: the $\mathbb{Z}_3$ circle has a
-fixed radius $r = \sqrt{2}$ relative to its centre. This is a \emph{one-parameter
-reduction}: three masses are described by two constants. \subsection*{What Is and Is Not Derived} \subsection*{Derivation of $r = \sqrt{2}$ via Thermodynamic Isomorphism} \begin{notebox}
-\textbf{Epistemic status:} \badgeStrong{} The following derives $r = \sqrt{2}$ from three elements already present
-in the $A_0$ framework: $I_{\text{Sym}}$, the Observer Containment Lemma
-($Z_{\text{hidden}} > 0$), and the BPI compression structure. No new
-axioms are introduced.
-\end{notebox} \paragraph{Step 1 --- Equal energy coefficients from $I_{\text{Sym}}$.}
-On a vertex-transitive graph ($I_{\text{Sym}}$), every node contributes
-equally to any Fourier mode. Therefore the $Z_{\text{struct}}$ cost of a
-mode with squared amplitude $a^2$ is
-\[ Z_{\text{struct}}(f^{(k)}) \;=\; c \cdot a^2
-\]
-with the \emph{same constant $c$ for all modes $k$}. If any mode had a
-different coefficient, one could exhibit a preferred node via the asymmetric
-energy contribution, contradicting vertex-transitivity. This step is strict. \paragraph{Step 2 --- Gibbs state from BPI and $Z_{\text{hidden}} > 0$.}
-The BPI compresses the full $Z$-state into the observer-accessible
-subspace, irreversibly discarding information to $Z_{\text{hidden}}$.
-By the Shore--Johnson theorem (1980) --- normatively accepted as the uniqueness
-result for consistent inference update --- MaxEnt is the \emph{unique consistent}
-inference procedure under incomplete information: any alternative violates at
-least one of the four consistency axioms (uniqueness, invariance, system
-independence, subset independence). Since the BPI compression creates
-$Z_{\text{hidden}} > 0$ by the Observer Containment Lemma, the Gibbs density
-matrix follows as the \emph{only} consistent inference:
-\[ \rho_{\text{obs}} \;=\; \frac{e^{-\beta H_{\text{obs}}}}{Z_{\text{partition}}}, \qquad \beta \;=\; \frac{1}{Z_{\text{hidden}}}.
-\]
-This is not a choice of Jaynes's principle as a heuristic tool; it is the
-unique output of Shore--Johnson applied to the OC-guaranteed information gap.
-The effective temperature $T_{\text{eff}} = Z_{\text{hidden}}$ is guaranteed
-positive by the Observer Containment Lemma. \paragraph{Step 3 --- Mode independence.}
-On $L(3,1)$, the Fourier modes of the $Z$-field are eigenfunctions of the
-Laplace--Beltrami operator and are mutually orthogonal. The quadratic
-Hamiltonian therefore contains no cross-terms: the modes are independent. \paragraph{Step 4 --- Equipartition gives $r = \sqrt{2}$.}
-For a Gibbs state with independent quadratic modes and equal energy
-coefficients (Steps 1--3), the equipartition theorem assigns equal
-average energy to every mode:
-\[ \bigl\langle c \cdot A^2 \bigr\rangle_{\text{DC}} \;=\; \bigl\langle c \cdot \tfrac{(Ar)^2}{2} \bigr\rangle_{\text{AC}} \;=\; \frac{T_{\text{eff}}}{2}.
-\]
-Dividing:
-\[ A^2 \;=\; \frac{(Ar)^2}{2} \;\;\Longrightarrow\;\; r^2 = 2 \;\;\Longrightarrow\;\; \boxed{r = \sqrt{2}.}
-\] \begin{axiombox}
-\textbf{Corollary --- Koide formula from $A_0$ axioms.}
-\badgeStrong From $I_{\text{Sym}}$ (vertex-transitivity), $Z_{\text{hidden}} > 0$
-(Observer Containment Lemma), and the BPI maximum-entropy compression:
-\[ r = \sqrt{2} \;\;\Longrightarrow\;\; K \;=\; \frac{1}{3} + \frac{r^2}{6} \;=\; \frac{2}{3}.
-\]
-The Koide ratio $K = 2/3$ is a consequence of the $A_0$ framework,
-not a free parameter.
-\end{axiombox} \medskip
-\begin{center}
-\begin{tabular}{p{0.58\textwidth}l}
-\toprule
-\textbf{Statement} & \textbf{Status} \\
-\midrule
-$\mathbb{Z}_3$ parameterisation $\Rightarrow K = 1/3 + r^2/6$ & \badgeDemonstrated \\
-Koide formula confirmed experimentally to 6 sig.\ figs. & \badgeDemonstrated \\
-$I_{\text{Sym}}$ $\Rightarrow$ equal energy coefficients for all modes & \badgeDemonstrated \\
-BPI + $Z_{\text{hidden}}>0$ $\Rightarrow$ Gibbs state (Shore--Johnson) & \badgeDemonstrated \\
-Mode independence on $L(3,1)$ & \badgeDemonstrated \\
-Equipartition $\Rightarrow$ $r = \sqrt{2}$ & \badgeStrong \\
-\bottomrule
-\end{tabular}
-\end{center} \begin{notebox}
-\textbf{Where precisely does \badgeStrong{} live?} The table labels ``Equipartition $\Rightarrow$ $r=\sqrt{2}$'' as \badgeStrong{}.
-This entry conflates two logically distinct steps: \medskip
-\begin{enumerate} 
+with $A$ the closing amplitude, $Ar$ the non-closing amplitude and $\delta$ its
+direction.
 
-\item \textbf{Identification step (STRONG):} The lepton mass parameters $A$ (DC offset) and $Ar$ (AC amplitude) are identified as the DC and AC thermal mode amplitudes of the same $\mathbb{Z}_3$-symmetric Gibbs ensemble. This identification is \emph{structural} --- it follows from the $\mathbb{Z}_3$ parameterisation and the Gibbs derivation above, but the explicit isomorphism between the abstract Gibbs modes and the physical mass parameters requires the full Dirac spectrum computation on $L(3,1)$ (the same Type~1 open task as $\delta_{\text{CKM}}$ and $\alpha$). \emph{Status: \badgeStrong{}.} 
+\begin{axiombox}
+\textbf{Proposition (form).} \badgeDemonstrated{} The three lepton masses are
+one closing amplitude, one non-closing amplitude and one direction --- not three
+independent numbers. This is the condition $\varphi(p)/2 = 1$ that forces
+$p = 3$, read in mass.
 
-\item \textbf{Equipartition given the identification (DEMONSTRATED):} If $A^2$ and $(Ar)^2$ are the squared amplitudes of two independent quadratic degrees of freedom in a Gibbs state with equal energy coefficients (Steps~1--3 above, all \badgeDemonstrated{}), then the equipartition theorem --- a proven result of statistical mechanics --- forces $\langle A^2 \rangle = \langle (Ar)^2/2 \rangle$, yielding $r^2 = 2$ exactly. \emph{Status: \badgeDemonstrated{} (theorem, conditional on the identification).}
-\end{enumerate} \medskip
-The combined chain is therefore \badgeStrong{} because step~1 is \badgeStrong{},
-not because the equipartition theorem is uncertain.
-The open task that would upgrade the full chain to \badgeDemonstrated{} is
-the explicit Dirac spectrum computation on $L(3,1)$ identifying the mass
-parameters with the thermal mode amplitudes.
-\end{notebox} \medskip
+\smallskip
+\textit{It cannot be otherwise.}
+(a)~More non-closing planes means $\varphi(p)/2 > 1$: the step is not unique up
+to orientation --- excluded by the same substitution that gives $p = 3$.
+(b)~Two independent non-closing amplitudes would need $\rho_1$ and $\rho_2$ as
+separate parts; for a real cost they are one plane in its two orientations
+($\hat c_2 = \bar{\hat c}_1$), as $L(3,2) = -L(3,1)$ is one manifold named with
+two orientations.
+(c)~No closing part means $\sum_k \sqrt{m_k} = 0$: no transition.
+\end{axiombox}
+
 \noindent
-The step ``BPI $+$ $Z_{\text{hidden}}>0$ $\Rightarrow$ Gibbs state'' is now
-\badgeDemonstrated{} rather than \badgeStrong{}. \textbf{Shore--Johnson theorem (1980).} Shore and Johnson proved that MaxEnt is
-the \emph{unique} inference procedure satisfying four consistency axioms:
-uniqueness (the method gives a unique answer), invariance (independent of the
-coordinate representation), system independence (subsystems can be treated
-independently), and subset independence (updating on a subset is consistent with
-updating on the whole). Any alternative to MaxEnt \emph{violates at least one} of
-these axioms. The result is a uniqueness theorem, not a preference. \textbf{Cox's theorem (1946)} establishes the complementary result: given the
-axioms of consistent plausible reasoning, the unique consistent extension of Boolean
-logic to degrees of belief is probability theory. Probability calculus is not a
-modelling choice; it is the only consistent framework. \textbf{Implication for this framework.} The Observer Containment Lemma gives
-$K(\mathcal{O}) < K(\mathcal{F})$, which directly implies $Z_{\text{hidden}} > 0$:
-the observer has incomplete information. Shore--Johnson then states that the unique
-consistent inference given this incomplete information is MaxEnt. The Gibbs state
-is not derived by \emph{choosing} Jaynes's principle; it follows as a theorem from
-OC $+$ Shore--Johnson. Jaynes is not an assumption appended to the topology ---
-it is necessitated by the topology via the Observer Containment Lemma. \subsection*{Geometric Reformulation: The 45-Degree Theorem}
-\label{sec:koide-45deg} \begin{axiombox}
-\textbf{Theorem --- $K = 2/3 \iff |z|^2 = 1/2$.}
-\badgeDemonstrated{} Define the normalised $\mathbb{Z}_3$-amplitude vector
-\[ z \;=\; \frac{\sqrt{m_e} \;+\; \sqrt{m_\mu}\,\omega \;+\; \sqrt{m_\tau}\,\omega^2} {\sqrt{m_e} \;+\; \sqrt{m_\mu} \;+\; \sqrt{m_\tau}}, \qquad \omega = e^{2\pi i/3}.
-\]
-Then
-\[ \boxed{|z|^2 \;=\; \frac{3K}{2} - \frac{1}{2}}
-\]
-and therefore $K = 2/3 \iff |z|^2 = 1/2 \iff |z| = 1/\!\sqrt{2}$. \medskip
-\textit{Proof.}
-Let $S_1 = \sqrt{m_e}+\sqrt{m_\mu}+\sqrt{m_\tau}$,
-$S_2 = m_e+m_\mu+m_\tau$, and
-$C = \sqrt{m_e m_\mu}+\sqrt{m_e m_\tau}+\sqrt{m_\mu m_\tau}$.
-Then $S_1^2 = S_2 + 2C$ and $K = S_2/S_1^2$. For $\omega = e^{2\pi i/3}$: $\omega + \omega^{-1} = -1$, $\omega^2 + \omega^{-2} = -1$,
-$\omega\cdot\omega^{-2} + \omega^{-1}\cdot\omega^2 = -1$.
-Therefore:
-\begin{align*} |{\textstyle\sum_k} \sqrt{m_k}\,\omega^k|^2 &= S_2 + (\sqrt{m_e m_\mu} + \sqrt{m_e m_\tau} + \sqrt{m_\mu m_\tau})\cdot(-1) \cdot 2 \\ &\phantom{{}={}} \textit{\small(Wait: each cross-term appears once with factor $-1$)}\\ &= S_2 - C.
-\end{align*}
-More precisely:
-$|\sqrt{m_e}+\sqrt{m_\mu}\omega+\sqrt{m_\tau}\omega^2|^2
-= S_2 + \sqrt{m_e m_\mu}(\omega+\omega^{-1}) + \sqrt{m_e m_\tau}(\omega^2+\omega^{-2})
-+ \sqrt{m_\mu m_\tau}(\omega^{-1}+\omega) = S_2 - C$. Therefore $|z|^2 = (S_2 - C)/S_1^2$.
-Since $C = (S_1^2 - S_2)/2$:
-\[ |z|^2 = \frac{S_2 - (S_1^2-S_2)/2}{S_1^2} = \frac{3S_2/2 - S_1^2/2}{S_1^2} = \frac{3K}{2} - \frac{1}{2}. \quad\square
-\]
-\end{axiombox} \medskip
-\textbf{Geometric interpretation.}
-The condition $|z| = 1/\!\sqrt{2}$ means the $\mathbb{Z}_3$-amplitude vector
-has modulus $45°$ from the origin in the complex plane.
-The Koide formula $K = 2/3$, confirmed experimentally to six significant figures,
-is therefore equivalent to the statement that the three charged-lepton amplitudes
-form a $\mathbb{Z}_3$-balanced configuration at the maximum-coherence radius. The value $1/\!\sqrt{2}$ is the same modulus as in the maximally entangled Bell
-state $|\Phi^+\rangle = (|{00}\rangle + |{11}\rangle)/\!\sqrt{2}$.
-Within the framework, vertex-transitivity ($I_{\text{Sym}}$) forces the three
-sectors to contribute equally, and equal $\mathbb{Z}_3$-weighting maximises
-inter-sector coherence --- giving $|z| = 1/\!\sqrt{2}$ as the unique symmetric
-fixed point. \begin{notebox}
-\textbf{Structural observation: Tsirelson bound $= 2/|z_{\text{lep}}|$.}
-\badgeStrong{} (structural connection); not an analytic derivation The Tsirelson (Cirel'son 1980) bound for the CHSH inequality is:
-\[ S_{\max} \;=\; 2\sqrt{2}.
-\]
-Since $|z_{\text{lep}}| = 1/\!\sqrt{2}$ (from $K = 2/3$), we have:
-\[ S_{\max} \;=\; 2\sqrt{2} \;=\; \frac{2}{|z_{\text{lep}}|}.
-\]
-This numerical equality is exact. \textbf{Structural root.}
-The $\sqrt{2}$ in the Tsirelson bound arises because quantum correlations
-exceed classical correlations by a factor of $\sqrt{2}$: the classical CHSH
-bound is $2$, and the quantum bound is $2\sqrt{2} = 2 \cdot \sqrt{2}$.
-The same $\sqrt{2}$ appears in $|z_{\text{lep}}| = 1/\sqrt{2}$ because
-$I_{\text{Sym}}$ forces maximum $\mathbb{Z}_3$-coherence, and maximum
-coherence in a two-dimensional (complex) representation achieves amplitude
-$1/\sqrt{2}$ per component. Both results are manifestations of the same geometric fact: $1/\sqrt{2}$
-is the amplitude of maximum quantum coherence in a balanced bipartite
-or $\mathbb{Z}_3$-symmetric system. \textbf{Status: two separate results.} \textit{Result~1 (Tsirelson bound): \badgeDemonstrated{}}
-The algebra $\mathcal{A}_F = \mathbb{C}\oplus\mathbb{H}\oplus M_3(\mathbb{C})$
-contains $\mathbb{H}$, whose unit group is $SU(2)$. Spin measurements
-$A = \hat{n}\cdot\boldsymbol{\sigma} \in \mathbb{H} \subset \mathcal{A}_F$
-with $\hat{n} \in S^2$ are physically realised observables in the manifold.
-The $SU(2)$ singlet
-$|\psi\rangle = (|\rho_2\rangle_A|\rho_1\rangle_B -
-|\rho_1\rangle_A|\rho_2\rangle_B)/\sqrt{2}$
-(where $S^+ = \rho_2$, $S^- = \rho_1$ from the branching rules)
-is $\mathbb{Z}_3$-neutral ($\rho_2 \otimes \rho_1 = \rho_0$) and hence
-compatible with the manifold's symmetry. The standard result
-$\max_{\hat{n},\hat{m}} \text{CHSH} = 2\sqrt{2}$ follows immediately.
-Tsirelson's bound is not an assumption: it is a consequence of
-$\mathbb{H} \subset \mathcal{A}_F$. \textit{Result~2 (generation Bell inequality): \badgeStrong{}}
-Lepton-flavour measurements have three outcomes $\{e, \mu, \tau\}$, so
-the relevant inequality is \textbf{CGLMP} (Collins--Gisin--Linden--Massar--Popescu
-2002), not CHSH. CHSH requires binary outcomes; applying it to 3-valued
-measurements requires binarisation, which is choice-dependent and not canonical. For $d=3$ outcomes the CGLMP inequality is $I_3 \leq 2$ (classical bound).
-The maximally entangled $\mathbb{Z}_3$-neutral state
-$|\psi\rangle = (1/\sqrt{3})\sum_{k=0}^{2}|\rho_k\rangle_A|\rho_k\rangle_B$
-violates it at the quantum maximum:
-\[ I_3^{\text{QM}} \;\approx\; 2.8729 \qquad \bigl(= 1 + \sqrt{11}/3 \text{ analytically}\bigr).
-\]
-This is a new prediction: a Bell test with flavour measurement basis
-($e/\mu/\tau$ selection) rather than spin direction would violate CGLMP at
-$I_3 \approx 2.873$, not at $2\sqrt{2}$. The two bounds are structurally
-distinct: $2\sqrt{2}$ is the $SU(2)$ (spin) bound from $\mathbb{H}$;
-$2.873$ is the $\mathbb{Z}_3$ (generation) bound from $\pi_1(L(3,1))$.
-Technically demanding but in principle falsifiable. The numerical equality $2\sqrt{2} = 2/|z_{\text{lep}}|$ remains exact
-and is explained by Result~1: both reflect $1/\sqrt{2}$ as the amplitude
-of maximum $SU(2)$ coherence.
-\end{notebox} \medskip
-\textbf{Two levels of the $z$-vector: invariant and coordinate-dependent.}
-\badgeDemonstrated{} Before computing $\arg(z)$ it is essential to separate what is $\mathbb{Z}_3$-invariant
-from what depends on the ordering of generations. \begin{itemize} 
+Any three numbers can be written in this form (it is the discrete Fourier
+transform over the three characters); the content is not in the formula but in
+the count --- one plane, not more --- and in what each coordinate reads.
 
-\item \textbf{Level~0 --- $\mathbb{Z}_3$-invariant:} $|z|$ is the same for all three cyclic orderings $(e,\mu,\tau)$, $(\mu,\tau,e)$, $(\tau,e,\mu)$. This follows from $|z|^2 = 3K/2 - 1/2$ and the fact that the Koide ratio $K$ is symmetric in the three masses. The theorem $K = 2/3 \iff |z| = 1/\!\sqrt{2}$ is therefore a genuine $\mathbb{Z}_3$ invariant, independent of ordering. 
+\subsection*{The two coordinates: $K$ and $\delta$}
+Define $z = \sum_k \sqrt{m_k}\,\omega^k \big/ \sum_k \sqrt{m_k}$, $\omega = e^{2\pi i/3}$,
+and $K = \sum_k m_k \big/ (\sum_k \sqrt{m_k})^2$. Then (direct expansion with
+$\omega + \bar\omega = -1$)
+\[ |z|^2 \;=\; \tfrac{3K}{2} - \tfrac{1}{2}, \qquad K = \tfrac{1}{3} + \tfrac{r^2}{6}.
+\]
+By Parseval, $\sum_k m_k = \tfrac{1}{3}\bigl(\hat c_0^{\,2} + |\hat c_1|^2 + |\hat c_2|^2\bigr)$
+with $\hat c_0 = \sum_k\sqrt{m_k}$ the closing part and $\hat c_{1,2}$ the
+non-closing plane; $\delta$ does not enter. So:
+\begin{itemize}[noitemsep]
+\item $K$ reads the weight of the non-closing part against the closing part.
+$K = 1/3$: no non-closing part (equal masses). $K = 2/3 \iff |z| = 1/\sqrt{2}
+\iff \hat c_0^{\,2} = |\hat c_1|^2 + |\hat c_2|^2$: the two parts carry equal weight.
+\item $\delta = -\arg z$ reads the direction of the non-closing part. A cyclic
+relabelling of the generations shifts it by $2\pi/3$ --- the closing part, the
+label ($2\pi\cdot CS = 2\pi/3$); the transposition $m_\mu \leftrightarrow m_\tau$
+sends $z \mapsto \bar z$ --- the orientation naming. The label-independent
+content is $\delta \bmod 2\pi/3$ up to sign. $\delta \not\equiv 0 \pmod{\pi/3}$
+$\iff$ the three masses are distinct.
+\end{itemize}
 
-\item \textbf{Level~1 --- coordinate-dependent:} $\arg(z)$ depends on which generation is placed at position~0, position~1 (coefficient $\omega$), and position~2 (coefficient $\omega^2$). Different cyclic orderings shift $\arg(z)$ by $\pm 2\pi/3$; the three cyclic variants give $\arg(z)$, $\arg(z)+120°$, $\arg(z)-120°$.
-\end{itemize} \textbf{The winding assignment is structural, not conventional.}
-In the $A_0$ framework the three lepton generations correspond to winding sectors
-$w = 0,1,2$ of $\pi_1(L(3,1)) = \mathbb{Z}_3$.
-The winding sector with the lowest $Z_{\text{struct}}$ supports the lightest
-effective mass, because structural impedance and inertia are monotonically related.
-Consequently:
-\[ w = 0 \;\longleftrightarrow\; m_e, \qquad w = 1 \;\longleftrightarrow\; m_\mu, \qquad w = 2 \;\longleftrightarrow\; m_\tau.
-\]
-This is not a BPI coordinate choice but a \emph{structural consequence} of the
-impedance ordering. Once the winding assignment is fixed structurally,
-$\arg(z_{\text{lep}})$ is well-defined and takes the value $-132.733°$. \medskip
-\textbf{Explicit formula for $\arg(z)$.}
-The argument of $z$ is a closed-form function of the mass ratios alone.
-Writing $r = \sqrt{m_\mu/m_\tau}$ and $s = \sqrt{m_e/m_\tau}$:
-\[ \arg(z_{\text{lep}}) \;=\; \arctan\!\left( \frac{\sqrt{3}\,(\sqrt{m_\mu} - \sqrt{m_\tau})} {2\sqrt{m_e} - \sqrt{m_\mu} - \sqrt{m_\tau}} \right).
-\]
-This formula is an exact analytic result; it depends only on the three masses,
-not on the $A_0$ framework. It assumes the structural winding assignment
-above (i.e.\ $m_e$ in the $\omega^0$ position). \medskip
-\textbf{Numerical verification.}
-Using PDG 2022 masses ($\sqrt{m_e} = 0.715$, $\sqrt{m_\mu} = 10.279$,
-$\sqrt{m_\tau} = 42.154$ in $\text{MeV}^{1/2}$):
-\[ z = \frac{0.715 + 10.279\,\omega + 42.154\,\omega^2}{53.148} \;=\; 0.7082\,e^{-i\,132.733°}.
-\]
-$|z| = 0.7082$; $\;1/\!\sqrt{2} = 0.7071$ --- agreement $0.16\%$
-(reflecting the fact that $K$ deviates from exactly $2/3$ at the $10^{-5}$ level). \medskip
-\textbf{Explicit formula for $\delta_{L(3,1)}$.}
-\badgeStrong{} The invariant $\delta_{L(3,1)}$ is determined by two independently
-computed topological invariants of $L(3,1)$:
-\[ \delta_{L(3,1)} \;=\; 2\pi\cdot CS(m{=}2) + |\eta(\mathrm{Dirac})| \;=\; \tfrac{2\pi}{3} + \tfrac{2}{9} \;=\; 132.7324°,
-\]
-where:
-\begin{itemize} 
-\item $CS(m{=}2) = \tfrac{1}{3}$: Chern--Simons invariant of the non-trivial flat $U(1)$ connection with winding number $m=2$ on $L(3,1)$. Formula: $CS(L(p,q);m) = m^2 q/(4p) \bmod 1$. Sources: Kirk--Klassen (1990) via Dedekind sums; Jeffrey (1992) via Gauss sums; Kirk--Klassen (1993) Thm.~4.3 via Seifert-fibred formula ($cs(\rho_1; L(3,1)) = -1/3$ confirms $|CS| = 1/3$ independently). 
-\item $|\eta| = \tfrac{2}{9}$: absolute value of the $\eta$-invariant of the Dirac operator on $L(3,1)$. Source: Atiyah--Patodi--Singer (1975); explicit formula from Boldt (arXiv:1504.03121, Corollary \S5): $|\eta^{L(3,1)}| = \tfrac{1}{6}\cdot 2\cdot\tfrac{4}{3} = \tfrac{2}{9}$. Verified independently via three methods. \textbf{Note:} Brannen (2006) fitted the Koide circulant phase empirically as $\delta = 0.222222(19) \approx 2/9$, leaving open ``why $2/9$?''. The identification $\delta_{\text{Brannen}} = |\eta(L(3,1))| = 2/9$ answers this question geometrically for the first time.
-\end{itemize} \medskip
-Numerically: $|\arg(z_{\text{lep}})| = 132.7325°$ (PDG 2024 masses)
-versus $\delta_{L(3,1)} = 132.7324°$. Difference $= 0.00015°$,
-within PDG measurement uncertainty $\pm 0.0004°$ (from $\Delta m_\tau
-= \pm 0.09\,\text{MeV}$). \medskip
-\textbf{Additional structural facts.}
-The $\rho$-invariant (APS) of $L(3,1)$ for flat connection $m$:
-\[ \rho(L(3,1); A_m) = \eta(D_{A_m}) - \eta(D_0) = 2\cdot CS(m).
-\]
-This gives $\rho(m{=}2) = \tfrac{2}{3} = \beta$ (Koide ratio),
-identifying $m=2$ as the unique flat connection whose $\rho$-invariant
-equals the fundamental parameter $\beta = (d-1)/d$ for $d=3$.
-Furthermore, $|\eta| = \beta(1-\beta) = \tfrac{2}{9}$ is a property
-specific to $L(3,1)$: for $p \neq 3$ the equality
-$|\eta(L(p,1))| = \beta_p(1-\beta_p)$ does not hold. \medskip
-\textbf{Relationship to $\delta_{L(3,1)} = 132.7°$: partial proof.} $\delta_{L(3,1)}$ is a topological invariant of $L(3,1)$ that does not depend on
-lepton masses. $\arg(z_{\text{lep}})$ is computed from the masses.
-Their near-equality is a non-trivial physical statement admitting two
-interpretations: \begin{itemize} 
+\noindent
+\textbf{Registered.} With $m_\tau = 1776.93 \pm 0.09$\,MeV:
+$K = 0.666665(5)$ and $\delta \bmod 2\pi/3 = 0.22222(6)$\,rad. Both coincide with
+$2/3$ and $2/9$ within the uncertainty; given $K = 2/3$ and two masses the third
+is fixed, and the registered $m_\tau$ agrees. $K = 2/3$ holds for pole masses;
+for running masses it is scale-dependent ($\approx 0.2\%$ off at $M_Z$; Xing \&
+Zhang 2006). This is the same status as $\alpha$ at zero momentum: a registered
+value at a distinguished point.
 
-\item \textbf{Variant A} (stronger): $\arg(z_{\text{lep}}) = -\delta_{L(3,1)}$ is exact, and both are derived from the same Dirac operator on $L(3,1)$. In this case the lepton masses encode the topological phase directly, and the $\arg(z)$ formula becomes an independent way to compute $\delta_{L(3,1)}$ from masses. 
+\subsection*{What is open}
+\begin{itemize}
+\item \textbf{Equal weight ($K = 2/3$).} The two counts available from inside
+give $K = 1$ and are excluded: equal weight per complex character counts $\rho_1$
+and $\rho_2$ twice (they are one plane); equal weight per real degree of freedom
+counts the direction $\delta$ as weight, while Parseval shows it carries none.
+That the two irreducible parts carry \emph{equal} weight is not exhibited as
+forced. \badgeConditional{} (named step: equality of the two parts).
+\item \textbf{$\delta \bmod 2\pi/3$ and $|\eta| = 2/9$.} The closing part is
+counted in turns ($2\pi\cdot\tfrac13$). Phases that come from closure ---
+holonomy, $CS$, $e^{i\pi\eta}$ --- are rational fractions of a turn; $2/9$\,rad is
+not. A reading in which the non-closing remainder is not counted in turns has
+not been exhibited. \badgeConditional{} (named step: why the remainder is $\eta$
+in radians rather than $\pi\eta$ or $2\pi\eta$).
+\end{itemize}
 
-\item \textbf{Variant B} (weaker): the coincidence is approximate, arising because lepton masses are structurally coupled to $\delta_{L(3,1)}$ but not equal to it. Any residual is below current measurement precision ($|\arg(z_{\text{lep}})| = 132.7325°$, $\delta_{L(3,1)} = 132.7324°$, difference $\approx 0.0001°$, within PDG uncertainty $\pm 0.0004°$ from $\Delta m_\tau$). Variants A and B are numerically indistinguishable with current data; Variant A is the simpler hypothesis (no higher-order corrections required).
-\end{itemize} Steps~1--4 of the Variant~A proof are now established (see below).
-Step~5 is structurally reduced: the Structural Decomposition Lemma
-(\ref{lem:aps-phase}) shows that $\arg(b) = \delta_{L(3,1)}$ follows from
-the APS identification of $D_F$ by two forced algebraic identities.
-The one remaining element is verifying that identification explicitly
-(that $D_F$ on $L(3,1)$ is normalised in APS convention ---
-a one-paragraph computation from Boldt arXiv:1504.03121, Section~3).
-The $\arg(z)$ formula is recorded here as \badgeStrong{}
-(steps 1--4) with \badgeConditional{} for the APS identification step. \begin{notebox}
-\textbf{Theorem (Steps~1--4 of Variant~A proof).}
-\badgeDemonstrated{} Let $D_F$ be the finite spectral triple Dirac operator on the lepton sector
-of $A_F = \mathbb{C}\oplus\mathbb{H}\oplus M_3(\mathbb{C})$, constrained
-by the $\mathbb{Z}_3 = \pi_1(L(3,1))$ symmetry. \medskip
-\textbf{Step~1} [$\mathbb{Z}_3 \to$ algebra]: $\pi_1(L(3,1)) = \mathbb{Z}_3$
-and three lepton generations imply $D_F$ on the lepton sector commutes with
-the $\mathbb{Z}_3$ action. Hence $D_F$ is a Hermitian circulant:
-$D_F = \mathrm{circ}(a, b, b^*)$. \medskip
-\textbf{Step~2} [algebra $\to$ spectrum]: The eigenvalues of a Hermitian
-circulant are $\lambda_k = a + 2|b|\cos(\arg(b) + 2\pi k/3)$, $k = 0,1,2$. \medskip
-\textbf{Step~3} [spectrum $\to$ masses]: With the NCG convention $m_k = \lambda_k^2$,
-the square roots take the Brannen form
-$\sqrt{m_k} = \lambda_k = a + 2|b|\cos(\delta + 2\pi k/3)$
-where $\delta \equiv \arg(b)$. \medskip
-\textbf{Step~4} [Brannen form $\to$ arg$(z)$]: \textit{Proof.}
-\begin{align*} z_{\mathrm{lep}} &= \sum_{k=0}^{2} \lambda_k\,\omega^k = a\sum_{k=0}^{2}\omega^k + 2|b|\sum_{k=0}^{2}\cos(\delta+\tfrac{2\pi k}{3})\,\omega^k \\ &= a\cdot 0 + 2|b|\cdot\tfrac{1}{2}\Bigl[e^{i\delta}\underbrace{\sum\omega^{2k}}_{=0} + e^{-i\delta}\underbrace{\sum 1}_{=3}\Bigr] = 3|b|\,e^{-i\delta}.
-\end{align*}
-Therefore $\arg(z_{\mathrm{lep}}) = -\delta = -\arg(b)$.~$\square$ \medskip
-\textbf{Status of Step~5.} \badgeStr{} Once the APS identification step is granted (Lemma~\ref{lem:aps-phase},
-identification step), the decomposition
-\[ \arg(b) = (\eta_{\rho_1}-\eta_{\rho_0}) - 2\pi\cdot CS(A_2) + \arg(\mathrm{Hol}(A_2)) = \tfrac{2}{9} + \tfrac{2\pi}{3} = 132.7324°
-\]
-reduces by two forced algebraic identities to exactly $\delta_{L(3,1)}$
-(Lemma~\ref{lem:aps-phase}, both identities \badgeDemonstrated{}).
-The three terms are not three independent numbers: they are two topological
-invariants ($|\eta|$ and $2\pi\cdot CS(m{=}2)$) --- the same pair that
-defines $\delta_{L(3,1)}$.
-Once the identification holds, the equality $\arg(b) = \delta_{L(3,1)}$
-is forced, not a separate result to prove. The remaining \badgeConditional{} element is solely the APS identification:
-verifying that $D_F$ on $L(3,1)$ is normalised in APS convention.
-This is a one-paragraph computation from the explicit eigenvector construction
-in Boldt (arXiv:1504.03121, Section~3), not yet carried out explicitly. \medskip
-\textbf{Analysis of Kirk--Klassen (1993) for Gap~D.}
-Kirk and Klassen (1993), ``Chern--Simons invariants of 3-manifolds
-decomposed along tori and the circle bundle over lens spaces'',
-\textit{Math.\ Ann.}\ 287 (1993), provides three results relevant to
-the $\arg(b)$ computation: \begin{itemize}[noitemsep,topsep=2pt] 
-\item \textit{Theorem~4.3} (Seifert-fibred formula): $cs(\rho_1; L(3,1)) = -k^2/n = -1/3$ for the non-trivial $SU(2)$ flat connection on $L(3,1) = M(n{=}3)$. This is a \emph{third independent computation} of $CS(A_2; L(3,1)) = 1/3$ (joining KK 1990 via Dedekind sums and Jeffrey 1992 via Gauss sums), using the Seifert-fibred structure of $L(3,1)$ as a circle bundle over $S^2$ with Euler number~$3$. Status of the second identity: \badgeDemonstrated{} (no change). 
-\item \textit{Theorem~2.7} (path formula): The change in $CS$ along a smooth path of representations $\rho_t$ equals a path integral of a canonical 2-form on the representation variety. This is the 3-manifold analogue of the spectral-flow formula, establishing the theoretical link $\Delta CS \leftrightarrow \text{spectral flow}$ that underlies the APS identification. It \emph{motivates} the identification step but does not prove it for $D_F$ in the CCM spectral triple, since KK93 addresses topology of $M^3$, not the normalisation convention of a specific Dirac-operator construction. 
-\item \textit{Proposition~4.4} (Seifert-fibred complement): General CS formula for Seifert-fibred 3-manifolds; supplies the computational framework behind Theorem~4.3.
-\end{itemize} \textbf{Verdict on Gap~D.}
-KK93 does \emph{not} close Gap~D.
-The APS identification---``$D_F$ on $L(3,1)$ is normalised in APS
-convention''---is a statement about the CCM spectral triple construction,
-not about the topology of $L(3,1)$.
-KK93 works entirely in the latter domain.
-What KK93 adds: a third independent proof that $CS(A_2; L(3,1)) = 1/3$
-(strengthening the second identity), and the spectral-flow--$CS$ framework
-as theoretical motivation for the identification step.
-Gap~D remains \badgeConditional{}.
-Closure requires a direct check that the Boldt (arXiv:1504.03121,
-Section~3) eigenvector construction lands in APS normalisation, or
-a general theorem about APS normalisation in CCM-type spectral triples.
-\end{notebox} \medskip
-\textbf{Master equation (conditional on Variant~A).}
-\badgeCond{} If $\arg(z_{\text{lep}}) = -\delta_{L(3,1)}$ exactly (Variant~A), then
-the $\mathbb{Z}_3$ amplitude vector takes the compact form:
-\[ \boxed{z_{\text{lep}} \;=\; \frac{1}{\sqrt{2}}\,e^{-i\,\delta_{L(3,1)}}}
-\]
-This single equation encodes both the Koide constraint ($|z| = 1/\!\sqrt{2}$)
-and the lepton-mass phase ($\arg(z) = -132.73°$, computed from masses via the
-arctan formula; whether this equals the independent topological number
-$\delta_{L(3,1)} = 132.7°$ exactly is the open question of Variant~A vs.~B).
-All subsequent algebraic identities in this subsection are corollaries of it. \medskip
-\textbf{Corollary: $K \cdot |z|^2 = 1/3$.}
-\badgeDemonstrated{} From the two demonstrated facts $K = 2/3$ and $|z|^2 = 1/2$:
-\[ K \cdot |z|^2 \;=\; \frac{2}{3} \cdot \frac{1}{2} \;=\; \frac{1}{3}.
-\]
-This is an exact algebraic consequence and holds regardless of Variant~A or~B. \medskip
-\textbf{Imaginary part formula.}
-\badgeDem{} (mass formula); \badgeCond{} (connection to $\delta_{L(3,1)}$) From direct computation of $\mathrm{Im}(z)$:
-\[ |\mathrm{Im}(z)| \;=\; \frac{\sqrt{3}}{2}\cdot \frac{\sqrt{m_\tau}-\sqrt{m_\mu}}{\sqrt{m_e}+\sqrt{m_\mu}+\sqrt{m_\tau}}.
-\]
-Numerically this gives $0.51938$.
-Under Variant~A ($|z| = 1/\!\sqrt{2}$, $\arg(z) = -\delta$):
-$|\mathrm{Im}(z)| = |z|\cdot|\sin\delta| = \sin(\delta_{L(3,1)})/\!\sqrt{2}$,
-giving the same value to 6 significant figures.
-This is a further consistency check between the mass formula and the topological
-phase; it is analytic if Variant~A holds, numerical otherwise. \medskip
-\textbf{Neutrino $z$-vector: structural separation.} For normal-ordered neutrinos with the lightest mass $m_1 \to 0$ (NuFIT~6.0
-best-fit: $\Delta m_{21}^2 = 7.41 \times 10^{-5}\,\text{eV}^2$,
-$\Delta m_{31}^2 = 2.51 \times 10^{-3}\,\text{eV}^2$):
-\[ \arg(z_\nu) \;\approx\; -144.2°.
-\]
-This differs from $\delta_{L(3,1)} = 132.7°$ by $11.5°$.
-The difference is expected: neutrinos are Majorana fields living in the
-$w=0$ winding sector of $L(3,1)$, while charged leptons are Dirac fields
-in the $w=1$ sector. The two sectors have structurally different phase
-assignments from the Dirac operator, so $\arg(z_\nu) \neq \arg(z_{\text{lep}})$
-is a structural prediction, not a discrepancy.
-The precise value $-144.2°$ and its relationship to $\delta_{L(3,1)}$ are
-Type~1 open tasks (spectral computation on the $w=0$ sector). \medskip
-\textbf{Analytic theorem: generation transposition is complex conjugation.}
-\badgeDemonstrated{} Under the transposition $m_\mu \leftrightarrow m_\tau$ (swapping the 2nd and
-3rd generation masses):
-\[ z_{\text{swap}} \;=\; \frac{\sqrt{m_e} + \sqrt{m_\tau}\,\omega + \sqrt{m_\mu}\,\omega^2}{S_1} \;=\; \bar{z}.
-\]
-\textit{Proof.} Since $\omega^2 = \bar\omega$ (both are primitive cube roots of unity),
-swapping $\sqrt{m_\mu}$ and $\sqrt{m_\tau}$ in the numerator interchanges the
-coefficients of $\omega$ and $\bar\omega$, which is precisely complex conjugation.
-The denominator $S_1$ is symmetric and unchanged. $\square$ \textit{Consequences (exact):}
-\begin{itemize} 
-\item $|z_{\text{swap}}| = |\bar z| = |z|$ --- the Koide value $K = 2/3$ is preserved under generation transposition. 
-\item $\arg(z_{\text{swap}}) = -\arg(z)$ --- the phase reverses sign.
-\end{itemize} \textit{Physical interpretation.}
-The transposition $m_\mu \leftrightarrow m_\tau$ is the $\mathbb{Z}_3$ CP operation:
-it maps $\omega \mapsto \omega^2 = \bar\omega$, i.e.\ reverses the orientation of
-the $\mathbb{Z}_3$ cycle.
-The fact that $z \mapsto \bar z$ under this operation means:
-\textbf{CP conjugation on the lepton mass sector acts as complex conjugation on
-the $\mathbb{Z}_3$ amplitude vector.}
-This is analytic and exact, independent of the values of the masses or of Fact 2. \textit{Connection to Fact 2 (conditional).}
-If Variant~A holds ($\arg(z) = -\delta_{L(3,1)}$ exactly), then the transposition
-$m_\mu \leftrightarrow m_\tau$ sends $\delta_{L(3,1)} \to -\delta_{L(3,1)}$,
-which corresponds to what would be CP conjugation on $L(3,1)$ if Variant~A holds.
-The relationship $\arg(z) - \arg(z_{\text{swap}}) = 2\arg(z) = -2\delta_{L(3,1)}$
-then follows --- but this is Fact~2 multiplied by 2, not an independent result.
-The analytic content is the conjugation theorem above (exact); the identification
-with CP conjugation on $L(3,1)$ requires the open Dirac computation (conditional). \medskip
-\textbf{Theorem: $\mathbb{Z}_3$ cyclic sum vanishes identically.}
-\badgeDemonstrated{} Define the three cyclic permutations of the $z$-vector:
-\begin{align*} z_{e\mu\tau} &\;=\; \frac{\sqrt{m_e} + \sqrt{m_\mu}\,\omega + \sqrt{m_\tau}\,\omega^2}{S_1}, \\ z_{\mu\tau e} &\;=\; \frac{\sqrt{m_\mu} + \sqrt{m_\tau}\,\omega + \sqrt{m_e}\,\omega^2}{S_1}, \\ z_{\tau e\mu} &\;=\; \frac{\sqrt{m_\tau} + \sqrt{m_e}\,\omega + \sqrt{m_\mu}\,\omega^2}{S_1}.
-\end{align*}
-Then:
-\[ \boxed{z_{e\mu\tau} \;+\; z_{\mu\tau e} \;+\; z_{\tau e\mu} \;=\; 0.}
-\] \textit{Proof.} Sum the three numerators:
-\[ (\sqrt{m_e}+\sqrt{m_\mu}+\sqrt{m_\tau})\,(1 + \omega + \omega^2) \;=\; S_1 \cdot 0 \;=\; 0. \qquad\square
-\] \textit{Significance.}
-This is the $\mathbb{Z}_3$ analogue of $1+\omega+\omega^2 = 0$, lifted from the
-unit scalars to the amplitude vectors themselves.
-Three properties make it a genuine $\mathbb{Z}_3$ invariant in the strictest sense:
-\begin{itemize} 
-\item \textbf{Coordinate-independent}: holds for any ordering of the three generations (cyclic relabelling merely permutes the three $z_k$). 
-\item \textbf{Mass-independent}: holds for any three positive masses, not only the Koide-constrained case $K = 2/3$. 
-\item \textbf{Exact}: no approximation; follows from $1+\omega+\omega^2 = 0$ alone.
-\end{itemize} \textit{Geometric interpretation.}
-The three vectors $z_{e\mu\tau}$, $z_{\mu\tau e}$, $z_{\tau e\mu}$ have equal
-magnitude ($|z|$ is $\mathbb{Z}_3$-invariant, Level~0 above) and are separated by
-$120°$ in the complex plane (up to a common phase determined by the masses).
-Their vanishing sum expresses that the $\mathbb{Z}_3$ orbit has zero ``centre of
-mass'' in $\mathbb{C}$: the three winding sectors contribute equally and opposite,
-with no preferred direction.
-When $K = 2/3$ (charged leptons), each $|z_k| = 1/\!\sqrt{2}$: the three vectors
-form an equilateral triangle inscribed in the circle of maximum quantum coherence. \textit{Consequence.} Given two of the three masses, the third follows: the third is not free (registered: $m_\tau$ agrees with the value fixed by $m_e$ and $m_\mu$). Quark masses do not satisfy $K = 2/3$; why, and absolute mass scales, are not structural questions --- the scales are registered anchors. \medskip
+\noindent
+\textbf{Withdrawn.} The earlier thermal derivation of $r = \sqrt{2}$ (Gibbs state
+plus equipartition) is withdrawn: an ensemble of configurations of one registered
+triple is an outside position, and equipartition per quadratic degree of freedom
+gives $r = 2$, $K = 1$, not $K = 2/3$.
 \section{Ergodicity of the Reality Protocol}
 \label{sec:ergodicity}
 \begin{notebox}
 \textbf{Epistemic status:} \badgeDemonstrated{} (conditional on finite $Z$-graph) The following theorem shows that the Reality Protocol is an ergodic Markov
-chain. This single result simultaneously closes three previously open
-problems: the derivation of $r = \sqrt{2}$, the Poisson distribution of
-$A_0$ transitions, and the emergence of complex Hilbert space.
+chain. It bears on two questions: the Poisson distribution of
+$A_0$ transitions and the complex Hilbert space.
 \end{notebox} \subsection*{The Physical Intuition} Water flowing through a landscape does not ``choose'' a path --- the medium
 (soil, bedrock) determines accessibility. The water itself has no preferred
 state; the structure of the medium is what creates stable channels. Lightning,
@@ -11123,21 +10698,14 @@ Then:
 \item $\pi$ is invariant under the $\mathbb{Z}_3$ symmetry ($I_{\text{Sym}}$); therefore $\pi$ is \emph{uniform on each $\mathbb{Z}_3$-orbit}.
 \end{enumerate}
 This uniform stationary distribution is the Gibbs state of the system.
-\end{tcolorbox} \subsection*{Consequences: Three Open Problems Closed} \paragraph{1.~$r = \sqrt{2}$ and the Koide formula.}
-The unique Gibbs state is the maximum-entropy distribution consistent with
-the $Z$-graph constraints. By $I_{\text{Sym}}$, all three $\mathbb{Z}_3$
-sectors carry equal statistical weight. Applying the equipartition theorem
-to the three equal modes of the Gibbs state (Step~4 of the thermodynamic
-derivation in \S\ref{sec:koide}) yields $r = \sqrt{2}$. The conditional
-status of this result is now upgraded: the Jaynes derivation of $r = \sqrt{2}$
-is \emph{demonstrated}, not merely assumed. \paragraph{2.~Poisson distribution of $A_0$ transitions.}
+\end{tcolorbox} \subsection*{Consequences} \paragraph{1.~Poisson distribution of $A_0$ transitions.}
 A stationary Markov chain with uniform distribution over vertex-transitive
 orbits generates transition events that are (i)~independent (Markov
 property), (ii)~occur at a constant average rate (stationarity), and
 (iii)~have equal probability per site ($I_{\text{Sym}}$). By the standard
 \emph{law of rare events} (Poisson limit theorem for Markov chains),
 the number of transitions in any interval follows a Poisson distribution.
-This closes the previously open derivation. \paragraph{3.~Complex Hilbert space.}
+This closes the previously open derivation. \paragraph{2.~Complex Hilbert space.}
 The space of square-integrable functions on $L(3,1)$, i.e.\
 $L^2(L(3,1))$, is the natural Hilbert space of the $Z$-manifold.
 The $\mathbb{Z}_3$ action on $L(3,1)$ decomposes $L^2$ into
@@ -11148,18 +10716,16 @@ The representation therefore requires complex coefficients: the Hilbert
 space is irreducibly complex. The real and quaternionic alternatives
 are excluded by the $\mathbb{Z}_3$ spectrum (which has no
 irreducible real representation of degree~3). \badgeStrong{} \begin{notebox}
-\textbf{Structural precision: where the \badgeStrong{} lives.} Unlike consequences~1 and~2, consequence~3 does \emph{not} follow from the ergodicity
+\textbf{Structural precision: where the \badgeStrong{} lives.} Unlike consequence~1, consequence~2 does \emph{not} follow from the ergodicity
 theorem. The argument has two logically distinct steps: \begin{enumerate} 
 
-\item \textbf{Identification (STRONG):} $L^2(L(3,1))$ is the physical Hilbert space of the $Z$-manifold. This is a structural identification, not a computation. It is the same kind of step as the DC/AC identification in the Koide derivation (RP~iteration~9): the identification is \badgeStrong{} because it connects a mathematical object ($L^2(L(3,1))$) to physical observables (quantum amplitudes) via the Observer Containment Lemma and the $Z$-field structure. 
+\item \textbf{Identification (STRONG):} $L^2(L(3,1))$ is the physical Hilbert space of the $Z$-manifold. This is a structural identification, not a computation: the identification is \badgeStrong{} because it connects a mathematical object ($L^2(L(3,1))$) to physical observables (quantum amplitudes) via the Observer Containment Lemma and the $Z$-field structure. 
 
 \item \textbf{Character theory (DEMONSTRATED given identification):} Given that the Hilbert space is $L^2(L(3,1))$, the $\mathbb{Z}_3$ deck action decomposes it into eigenspaces with eigenvalues $\{1,\omega,\omega^2\}$. Since $\mathbb{Z}_3$ has no irreducible real representation of degree~3 (standard result of finite group character theory; the Burnside character table of $\mathbb{Z}_3$ over $\mathbb{R}$ decomposes as $1 \oplus 2$, not $3\times 1$), complex coefficients are structurally necessary. \emph{Status: \badgeDemonstrated{} conditional on the identification in step~1.}
 \end{enumerate} The overall status is therefore \badgeStrong{} (carried by step~1), with step~2
-being \badgeDemonstrated{} given step~1. This is the same structure as the Koide
-$r=\sqrt{2}$ result. The claim in the header of this section that the ergodicity theorem ``closes''
-all three consequences requires qualification: it closes consequences~1 and~2
-directly. Consequence~3 is closed by $\mathbb{Z}_3$ representation theory
-independently of ergodicity. The ergodicity theorem contributes to consequence~3
+being \badgeDemonstrated{} given step~1. The ergodicity theorem closes
+consequence~1 directly. Consequence~2 is closed by $\mathbb{Z}_3$ representation theory
+independently of ergodicity. The ergodicity theorem contributes to consequence~2
 indirectly, by establishing the Gibbs state over which $L^2$ is defined. \textbf{NOT:} real or quaternionic alternatives are possible for the Hilbert space
 on $L(3,1)$ --- the $\mathbb{Z}_3$ spectrum excludes them by character theory.
 \textbf{NOT:} complex structure is an external assumption imported into the
@@ -11232,71 +10798,20 @@ via the $Z$-field density:
 \[ Z(v) \;=\; \sum_k |\psi_k(v)|^2 \cdot \lambda_k.
 \]
 This is a fixed-point condition---analogous to Hartree--Fock or density
-functional theory---where metric and spectrum must be solved simultaneously. \subsection*{Koide Formula as the Self-Consistency Condition} On $L(3,1) = S^3/\mathbb{Z}_3$ the $\mathbb{Z}_3$ deck symmetry constrains
-the three lowest spinorial modes. The self-consistency condition, combined with
-the $\mathbb{Z}_3$ parameterisation
-\[ Z_k \;\propto\; \bigl(1 + \sqrt{2}\cos(\delta + 2\pi k/3)\bigr)^2
-\]
-(where $r = \sqrt{2}$ follows from ergodicity, \S\ref{sec:ergodicity}),
-yields the Koide relation $K = 2/3$ as a \emph{necessary} consequence: the
-lepton masses are precisely the fixed points of $A_0$ dynamics on $L(3,1)$. \begin{tcolorbox}[breakable, colback=bgAxiom, colframe=colorDemonstrated!50, boxrule=0.8pt, arc=3pt, left=8pt, right=8pt, top=6pt, bottom=6pt]
-\textbf{Corollary (Dirac--$A_0$ isomorphism).}\; \badgeStrong{} The Dirac operator on $L(3,1)$ is isomorphic to the RP transition operator
-on the $Z$-manifold. Particle masses are equilibrium impedance eigenvalues.
-The Koide formula is not merely compatible with $A_0$: it \emph{is} the
-self-consistency condition for the $Z$-field on $L(3,1)$, satisfied uniquely
-by the fixed-point spectrum.
-\end{tcolorbox} \subsection*{Reformulating the spectrum problem from $A_0$ first principles} We are not searching for an analytical method in the dark. The framework
-already fixes almost everything. The following restates the problem using
-only what the theory determines, and what the parser contributes. \paragraph{What is fixed (manifold level).}
-\begin{itemize} 
-\item \textbf{Topology:} $M = L(3,1) = S^3/\mathbb{Z}_3$. Determined by Lemmas 1--6: trichotomy of $Z$, vertex-transitivity ($I_{\text{Sym}}$), spherical space form, free $\mathbb{Z}_3$ action. No choice. 
-\item \textbf{Symmetry:} $\mathbb{Z}_3$ acts freely. The three spinorial sectors are the three generation labels; eigenfunctions transform under the same representation. 
-
-\item \textbf{Radius $r = \sqrt{2}$:} From equipartition on the Gibbs state (\S\ref{sec:ergodicity}), given $I_{\text{Sym}}$, BPI compression, and $Z_{\text{hidden}} > 0$. So the mass parameterisation has the form $\sqrt{m_k} = A\bigl(1 + \sqrt{2}\cos(\delta + 2\pi k/3)\bigr)$; no free $r$. 
-\item \textbf{Self-consistency:} $Z(v) = \sum_k |\psi_k(v)|^2 \lambda_k$. The metric that defines the Dirac operator is not arbitrary; it is that which makes this equation hold (fixed point). 
-
-\item \textbf{Single $Z$-field at manifold level:} The split $Z_{\text{struct}} + Z_{\text{therm}} + Z_{\text{hidden}}$ is a BPI artifact; on the manifold there is one $Z$. So the ``metric'' entering $D$ is determined by $Z$ (e.g.\ conformal to the round metric on $L(3,1)$ with conformal factor depending on $Z$).
-\end{itemize} \paragraph{What the parser does (observer level).}
-The BPI does not invent new degrees of freedom. It compresses: it projects
-the $Z$-manifold state into the observer-accessible subspace. The observable
-``masses'' are the equilibrium impedance values $\lambda_k$ at which
-spinorial modes are stable---i.e.\ the eigenvalues of $D_Z$. So
-$m_e, m_\mu, m_\tau$ \emph{are} $\lambda_1, \lambda_2, \lambda_3$ up to at
-most one global scale (the absolute-scale open problem). The parser may
-distort scale (e.g.\ log-like encoding); it does not change ratios. The
-Koide relation is a statement about ratios; it is parser-robust. \paragraph{Constrained fixed-point problem.}
-The task is not ``solve the Dirac equation on $L(3,1)$ with an arbitrary
-metric.'' It is: find (or prove uniqueness of) triples $(g_Z, \{\psi_k\},
-\{\lambda_k\})$ such that
-\begin{enumerate} 
-\item $g_Z$ is a metric on $L(3,1)$ consistent with the $Z$-field (e.g.\ $g_Z = f(Z)\, g_{\text{round}}$ for some $f \geq 0$); 
-\item $Z(v) = \sum_k |\psi_k(v)|^2 \lambda_k$ (self-consistency); 
-\item $D_{g_Z} \psi_k = \lambda_k \psi_k$ (eigenvalue equation); 
-\item $\mathbb{Z}_3$-symmetry and equipartition hold, hence $r = \sqrt{2}$ and the spectrum has Koide form.
-\end{enumerate}
-The framework already implies that \emph{if} a solution exists, its
-eigenvalues must be of the form
-$\lambda_k = M\bigl(1 + \sqrt{2}\cos(\delta + 2\pi k/3)\bigr)^2$.
-Then $M$ and $\delta$ are determined by any two masses (e.g.\ $m_e, m_\mu$);
-the third mass ($m_\tau$) is then fixed algebraically. No numerical PDE
-solver is required for the ``1919'' prediction: it is the Koide formula
-itself, which is already verified to 6 significant figures. \paragraph{What would close the loop.}
-A \textbf{uniqueness theorem}: any solution of the fixed-point system
-(metric from $Z$, $Z$ from eigenfunctions of $D$) on $L(3,1)$ with
-$\mathbb{Z}_3$ and $r = \sqrt{2}$ has spectrum in Koide form. Then the
-``exact mass ratios'' item becomes \badgeStrong{}: the only self-consistent
-spectrum is Koide; given two masses, the third is determined. The absolute
-mass scale is a registered anchor, not a structural question. \subsection*{CP Violation and Baryonic Asymmetry from the Spin Structure Phase}
+functional theory---where metric and spectrum must be solved simultaneously. \subsection*{The lepton masses in this reading}
+The eigenvalues of $D_Z$ in the three $\mathbb{Z}_3$ sectors are the costs of the
+step read in its three characters. Their three-generation form is the one-plane
+decomposition of \S\ref{sec:koide}: one closing part, one non-closing part, one
+direction. The values are registered anchors; no fixed-point computation of
+them is attempted here. \subsection*{CP Violation and Baryonic Asymmetry: One Direction}
 \label{sec:cp-violation}
-\statusbadge{\badgeStrong{} (structural chain); \badgeConditional{} (numerical $\delta_{\text{CKM}}$)}
-%\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt} The document already establishes $\delta \approx 132.7^\circ$ as a topological datum
-fixed by the unique spin structure of $L(3,1)$. The off-diagonal blocks $D_{kj}$
+\statusbadge{\badgeDemonstrated{} (one direction); values registered}
+%\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt} The step carries one direction ($\eta \neq 0$). The off-diagonal blocks $D_{kj}$
 ($k \neq j$) of the $D_Z$ operator (\S\ref{sec:SM-algebra-derivation}, Step~5) couple
 generations within one charge sector; a circulant per sector alone commutes across
 sectors and gives $V = \mathbf{1}$. Mixing is the one doublet $Q_L$ read at two charges
-(\S\ref{sec:strong-cp}, \textit{One vertex, five readings}). These blocks are complex matrices whose phases are phases of
-the Dirac operator on $L(3,1)$ --- they are projections of the same spin-structure datum
-that fixes $\delta_{\text{lepton}}$. \textbf{Kobayashi--Maskawa (1973; Nobel Prize 2008).}
+(\S\ref{sec:strong-cp}, \textit{One vertex, five readings}). These blocks are complex matrices whose phases are readings of the same direction
+that appears as $\delta_{\text{lepton}}$ in the lepton masses. \textbf{Kobayashi--Maskawa (1973; Nobel Prize 2008).}
 CP violation in the Standard Model requires a complex phase in the CKM mixing matrix.
 This phase can appear \emph{only if there are at least three generations}: with two
 generations, the CKM matrix can always be made real by rephasing the quark fields.
@@ -11305,45 +10820,35 @@ The empirical CP-violating phase is $\delta_{\text{CKM}} \approx 69^\circ$. \tex
 \item $I_{\text{Sym}}$ (vertex-transitivity of the transition graph) $\Rightarrow$ $\mathbb{Z}_3$ is the minimal acting group (Lemma~5). 
 \item $\mathbb{Z}_3$ deck structure of $L(3,1)$ $\Rightarrow$ exactly three $\mathbb{Z}_3$-winding sectors $\Rightarrow$ exactly three generations. 
 \item Three generations $+$ Kobayashi--Maskawa $\Rightarrow$ a rephasing-invariant CP phase is \emph{admitted} (KM gives possibility, not necessity). Necessity comes from the single Yukawa vertex: charge and generation are one $\mathbb{Z}_3$ cycle --- an independent generation factor would be a coordinate taking no part in the registration --- so $V \neq \mathbf{1}$, $J \neq 0$ are forced (\S\ref{sec:strong-cp}, \textit{No independent cycle}). 
-\item The complex phase of $D_Z$ off-diagonal blocks is determined by the spin structure of $L(3,1)$ --- the same datum that fixes $\delta_{\text{lepton}}$. 
-\item Therefore: the spin structure phase $\delta$ determines \emph{both} $\delta_{\text{PMNS}}$ (lepton mixing) and $\delta_{\text{CKM}}$ (quark mixing) as sector projections of one topological object.
+\item The phases of the $D_Z$ off-diagonal blocks and $\delta_{\text{lepton}}$ are readings of one direction of the step. 
+\item Therefore $\delta_{\text{PMNS}}$, $\delta_{\text{CKM}}$ and $\delta_{\text{lepton}}$ are one direction read in three sectors; their values are registered.
 \end{enumerate} Steps 1--3 are \badgeDemonstrated{}: Kobayashi--Maskawa admits the phase, and its
 necessity is the absence of an independent piece. \textbf{CP violation is not a
-free parameter of the Standard Model; it is the direction of the one Yukawa transition.} Steps 4--5 are \badgeConditional{}: they require the explicit spectral geometry
-computation of the Dirac operator phases on $L(3,1)$ to yield $\delta_{\text{CKM}}$ and
-$\delta_{\text{PMNS}}$ as specific numbers. \textbf{Baryonic asymmetry.}
+free parameter of the Standard Model; it is the direction of the one Yukawa transition.} Steps 4--5 place the phases; they do not compute them. \textbf{Baryonic asymmetry.}
 In the standard description the matter excess requires Sakharov's (1967) three
 conditions --- baryon number violation, C and CP violation, departure from
 thermal equilibrium --- each read as the breaking of a prior symmetric state.
 No such prior state is present here: the excess is the same direction as the CP
 phase, not a fourth phenomenon produced by it
-(\S\ref{sec:baryogenesis-dissolution}). The same datum ($\delta$, spin
-structure of $L(3,1)$) is read as:
+(\S\ref{sec:baryogenesis-dissolution}). The same direction is read as:
 \begin{itemize}[noitemsep]
 \item three generations (not a free parameter);
 \item the CP direction (the direction of the one Yukawa transition, not a fitted parameter);
-\item the masses of the three charged leptons (Koide $+$ $\delta$);
+\item the direction $\delta$ of the non-closing part of the three charged-lepton masses;
 \item the matter excess (the same direction).
 \end{itemize}
-The quantitative value of $\delta_{\text{CKM}}$ from the Dirac spectrum of $L(3,1)$
-is a concrete open computation. If $\delta_{\text{CKM}}$ can be derived from the same
-spectral geometry as $\delta_{\text{lepton}}$, this constitutes a complete derivation of
-all inter-generation mixing parameters from one topological datum. \medskip
+\medskip
 \textbf{One phase of the step, not three conditions.}
-\badgeDemonstrated{} The step carries one phase,
-\[ \arg(b) \;=\; \tfrac{2\pi}{3} + \tfrac{2}{9}. \]
-Over the loop of three steps, $3\cdot\tfrac{2\pi}{3} = 2\pi$ closes: this is
-$CS(m{=}2) = \mathrm{lk}(L(3,1)) = \tfrac{1}{3}$, the step as one third of the
-loop; the label returns. $3\cdot\tfrac{2}{9} = \tfrac{2}{3}$ does not close: this
-is $\eta(L(3,1)) \neq 0$, the direction. The two parts enter differently: $CS$
-enters as a fraction of the circle ($2\pi\cdot\tfrac{1}{3}$) and closes after three
-steps; $|\eta| = \tfrac{2}{9}$ enters in radians (the APS identification; Brannen's
-fit $0.2222220(19)$), so $n\cdot\tfrac{2}{3} \not\equiv 0 \pmod{2\pi}$ for every
-$n \geq 1$, $\pi$ being irrational --- the loop does not return after any number of
-turns, not merely after one. Under rephasings that preserve the circulant form,
-$\arg(b)$ shifts only by multiples of $2\pi/3$: the label-independent data are
-$\tfrac{2}{9} \bmod \tfrac{2\pi}{3}$ per step and $\tfrac{2}{3} \bmod 2\pi$ per
-loop; the closing part is exactly what relabeling moves. Nothing else is CP-odd.
+\badgeDemonstrated{} The step carries one phase: a closing part $2\pi/3$ and a
+non-closing remainder. Over the loop of three steps the closing part gives
+$3\cdot\tfrac{2\pi}{3} = 2\pi$: this is $CS(m{=}2) = \mathrm{lk}(L(3,1)) = \tfrac{1}{3}$,
+the step as one third of the loop; the label returns. The remainder does not
+close: this is the direction ($\eta(L(3,1)) \neq 0$). In the lepton masses the
+remainder is registered as $0.22222(6)$\,rad; its identification with $|\eta|$ is
+open (\S\ref{sec:koide}). Under rephasings that preserve the circulant form the
+phase shifts only by multiples of $2\pi/3$: the label-independent datum is the
+remainder modulo $2\pi/3$; the closing part is exactly what relabeling moves.
+Nothing else is CP-odd.
 There is no CP
 operation applied to the structure, no pair of vacua to compare, and no second
 source of direction beside the one Yukawa transition:
@@ -11352,7 +10857,7 @@ source of direction beside the one Yukawa transition:
 ($\mathbb{Z}_3$-neutral). $B = +1$ and $B = -1$ are one loop read in its two
 directions, not two states with a phase difference between them; the phases
 $e^{\pm 2\pi i/3}$ per step are the step and its inverse. What does not return
-over the loop is the same $\tfrac{2}{3}$.
+over the loop is the same remainder.
 \item \textbf{CP.} The non-closing part of the loop phase is the only CP-odd
 content; $CS = \tfrac{1}{3}$ is the closing part. (No ``additional structural CP
 violation'' $2\pi\cdot\Delta CS = 90^\circ$ arises from $CS(m{=}1) = \tfrac{1}{12}$:
@@ -11385,49 +10890,11 @@ $G(t)$ (open task): \badgeConditional{}. \begin{center}
 3 generations $\Rightarrow$ CP violation possible & Kobayashi--Maskawa (1973) & \badgeStr{} \\
 3 generations from $\mathbb{Z}_3$ & Lemma 5 + Perelman & \badgeDem{} \\
 CP violation structurally necessitated & One Yukawa vertex; no independent generation factor & \badgeDem{} \\
-$\delta$ fixes all CKM/PMNS phases & Single spin-structure datum & \badgeCond{} \\
-$\delta_{\text{CKM}} \approx 69^\circ$ from Dirac spectrum & Numerical computation open & \badgeCond{} \\
+CKM, PMNS and lepton-mass phases are one direction & One step, three sectors & \badgeStr{} \\
+Values of the phases & Registered & --- \\
 \bottomrule
 \end{tabular}
-\end{center} \begin{notebox}
-\textbf{Experimental status update: NuFIT~6.0 (September 2024).} NuFIT~6.0 (Esteban, Gonzalez-Garcia, Maltoni, Schwetz \& Denton 2024) is the
-most recent global analysis of neutrino oscillation data, incorporating
-T2K~2023, NOvA~2023, and updated reactor measurements. For \textbf{Normal Ordering} (preferred at $\sim 2.5\sigma$):
-\begin{itemize} 
-\item $\delta_{\text{CP}}$ is poorly constrained --- the full range $[0^\circ, 360^\circ]$ is allowed at $\lesssim 2\sigma$. 
-\item The best-fit value has shifted from $\approx 197^\circ$ (NuFIT~5.1) toward $\sim 180^\circ$, consistent with CP conservation. 
-\item CP conservation ($\delta = 180^\circ$) is \emph{not} excluded at $1\sigma$.
-\end{itemize} \textbf{Status of the framework prediction $\delta_{L(3,1)} = 132.7^\circ$:}
-the predicted value lies within the $1\sigma$ allowed range of NuFIT~6.0.
-It is neither confirmed nor excluded by current data. \textbf{Decisive test:} DUNE~($\sim$2030) will measure $\delta_{\text{CP}}$ with
-precision $\pm 10^\circ$ over the full parameter space, providing a definitive
-test. If $\delta = 132.7^\circ \pm 10^\circ$ is confirmed, the prediction is
-validated; if $\delta > 200^\circ$ is firmly established, the framework's
-identification of $\delta_{\text{lepton}}$ with the $L(3,1)$ spin-structure
-phase is falsified.
-\end{notebox} \medskip
-\textbf{Structural comparison across theories.}
-After systematic review, the manifold framework is the only known theory that
-derives $\delta_{\text{CP}}$ from first principles as a fixed topological
-invariant, rather than treating it as a free parameter to be fitted. \begin{center}
-\small
-\begin{tabular}{p{3.2cm} p{3.0cm} p{2.8cm} p{2.8cm}}
-\toprule
-\textbf{Theory} & \textbf{$\delta_{\text{CP}}$} & \textbf{Koide $K$} & \textbf{$\alpha$ (fine structure)} \\
-\midrule
-Standard Model & Free parameter & Not explained & Free parameter \\
-String theory & No prediction & No prediction & No prediction (landscape) \\
-Loop Quantum Gravity & Not addressed & Not addressed & Not addressed \\
-\textbf{This framework} & $132.7^\circ$ from $L(3,1)$ & Derived ($\mathbb{Z}_3$ + equipartition) & Open computation \\
-\bottomrule
-\end{tabular}
-\end{center} \noindent
-This table records a \emph{structural} fact, not a performance claim.
-The Standard Model is not deficient for leaving $\delta_{\text{CP}}$ free ---
-it was not designed to explain generation structure.
-The table shows which predictions each framework currently makes;
-the distinctive feature of this framework is that $\delta_{\text{CP}} = 132.7^\circ$
-is a \emph{falsifiable} fixed output, not an input. %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
+\end{center} %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
 \section{The Strong CP Problem: Geometric Resolution via $\mathbb{Z}_3$ Topology}
 \label{sec:strong-cp}
 \statusbadge{\badgeDemonstrated{} (structural chain complete)}
@@ -11607,7 +11074,7 @@ zero.
 alone.} For $p = 2$, $\sigma = \sigma^{-1}$ merges the coefficients $b, b^*$
 into $2\,\mathrm{Re}\,b$ and no phase survives; for $p = 3$ a phase is
 possible but not fixed by the step's orientation (real $b$ is admitted). Its
-value is fixed by $\eta$ through the $\arg(b)$ identification.
+value is registered (\S\ref{sec:koide}).
 \smallskip
 
 \textit{No independent cycle} (\badgeDemonstrated{}). $V = \mathbf{1}$ (up to
@@ -11836,7 +11303,7 @@ Colour $\times$ generation ($3 \times 3$) & two readings of one three; relation 
 Weak $SU(2)$ & the step is not its own inverse: one chirality couples & \badgeStr{} \\
 $U(1)$, electric charge & holonomy of the step; quantised in thirds (triality, global form $/\mathbb{Z}_6$) & \badgeDem{} \\
 $\alpha$ & the coupling of the holonomy: not free, dimensionless, running; value registered & \badgeDem{} (structure) \\
-Masses & the $L \leftrightarrow R$ transition; ratios as one phase in three characters (Koide); scales anchored by $v$ & \badgeStr{} (APS identification step) \\
+Masses & the $L \leftrightarrow R$ transition; three generations as one closing and one non-closing part (Koide form, \S\ref{sec:koide}); values registered & \badgeDem{} (form) \\
 CKM mixing, CP & no independent cycle: $V \neq \mathbf{1}$; direction $\eta \neq 0$ & \badgeDem{} / \badgeStr{} \\
 $\bar\theta = 0$ & argmin of transition cost & \badgeDem{} \\
 Fermi statistics & orientation of the step (KO-dimension 6) & \badgeDem{} \\
@@ -13829,11 +13296,10 @@ The table below makes the levels explicit.
 \midrule
 0 & $z_1 + z_2 + z_3 = 0$ (Z$_3$ cyclic sum) & Theorem & Exact for any masses; follows from $1+\omega+\omega^2=0$ alone. Coordinate-independent. \\
 0 & $\eta(L(3,1)) = -2/9$ & Fact & APS $\eta$-invariant of $L(3,1)$. Depends only on the manifold structure (Thm.\ \ref{thm:L31-inevitable}), not on any BPI frame. \\
-1 & $K = 2/3$ (Koide ratio) & Strong & Derived from $L(3,1)$ (Thm.\ \ref{thm:L31-inevitable}) via Dirac-operator BPI coordinatisation, under the equipartition assumption. Measured fact, no free parameter; derivation conditional on six structural inputs. \\
+1 & Koide form (one non-closing plane) & Theorem & $\varphi(p)/2 = 1$ read in mass (\S\ref{sec:koide}). $K = 2/3$ registered; equality of the two parts not exhibited as forced. \\
 1 & $N_{\mathrm{gen}} = 3$ & Theorem & Follows from $\pi_1(L(3,1)) = \mathbb{Z}_3$ (Thm.\ \ref{thm:L31-inevitable}, Step~4). \\
 1 & $\theta_{\mathrm{QCD}} = 0$ & Theorem & Derived from $\pi_1 = \mathbb{Z}_3 \Rightarrow$ PSU(3) fractional instantons. \\
-1 & $\delta_{L(3,1)} = 132.7°$ & Fact & Seifert invariant of $L(3,1)$. Explicit value requires open Dirac computation (Variants A/B). \\
-1 & $|\arg(z_{\mathrm{lep}})| = 132.7325°$ & \badgeDem{} & Closed-form from PDG masses. Agrees with $\delta_{L(3,1)} = 132.7324°$ to $0.0001°$ ($<$ PDG $\pm 0.0004°$). \\
+1 & $\delta \bmod 2\pi/3$ (lepton masses) & Registered & $0.22222(6)$\,rad; identification with $|\eta| = 2/9$ open (\S\ref{sec:koide}). \\
 2 & $\mathcal{A}_F = \mathbb{C}{\oplus}\mathbb{H}{\oplus}M_3(\mathbb{C})$ & \badgeStr{} & Triality grading $+$ Krajewski elimination (CC2007 Thm.~4.1); KO-dim~6 selects $\mathcal{A}_F$ uniquely. \\
 2 & $S_{\mathrm{SM+grav}}$ via Spectral Action & Prop.\ & Follows \emph{if} Step 3 ($\mathcal{A}_F$ derivation) is complete; chain is BPI, not logical deduction alone. \\
 \midrule
@@ -14095,7 +13561,7 @@ and incompleteness beyond that scope is structurally expected, not a defect.
 \textbf{Claim} & $A(C)$ & \textbf{Independent external anchors} & \textbf{Depth} \endhead
 \midrule\endfoot
 \bottomrule\endlastfoot
-$Z$ = fixation condition (definition) & 11 & Landauer erasure bound (1961); Shannon entropy (1948); Kolmogorov complexity (algorithmic incompressibility); Free Energy Principle --- Friston (2010); Boltzmann $H$-theorem; Wheeler ``it from bit'' (1990); Levin--Zurek logical irreversibility; Zipf's law (1949, cross-domain); thermodynamics of computation (Bennett 1982); Minimum Description Length --- Rissanen (1978): $\arg\min$ description length $=$ $A_0$ structurally; Holographic bound --- Bekenstein (1973), Bousso (2002): $K(O) \leq S_{\text{BH}} = A/4$ is the physical upper bound on Observer Containment & Foundational \\ $A_0$ minimises $Z$ (structural principle) & 10 & Principle of least action (Hamilton 1833); Feynman path integral (1948); Fokker--Planck gradient flow; Fermat's principle (optics); Free Energy Principle (action minimisation formulation); evolutionary fitness maximisation (Fisher 1930); Landauer minimum-dissipation trajectory; Onsager reciprocal relations (1931): irreversible flows $= -L\nabla Z_{\text{therm}}$, gradient-flow minimisation near equilibrium; Prigogine minimum entropy production (1945): non-equilibrium stationary states minimise $\dot{S}$ --- same attractor as $A_0$; Jaynes MaxEnt (1957): the ``least chosen'' distribution is the $\arg\min Z_{\text{hidden}}$ distribution --- MaxEnt is $A_0$ applied to prior selection & Foundational \\ Winding monotone with mass $+$ $\dim = 8$ spectral triple & 3 & Weyl spectral law (eigenvalue growth rate fixes dimension); $\mathbb{Z}_2 \not\subset \mathrm{Spin}(3)$ (representation theory, no spin-$\tfrac{1}{2}$ for $\pi_1 = \mathbb{Z}_2$); Connes bimodule axiom (real structure $J$ fixes KO-dimension) & Deep \\ $L(3,1)$ inevitable $\bigstar$ (Thm.~\ref{thm:L31-inevitable}) & 9 & \textit{Triangulation node: ontological stream} ($Z \to A_0 \to \text{BPI} \to d_s=3$) \textit{meets external stream independently.} Perelman geometrisation (2003); Connes reconstruction (2008); Weyl spectral law (1912); APS $\eta$-invariant $-2/9$ (1975); LEP $N_{\text{gen}}=3$ (1989--2000); PDG lepton masses (three generations confirmed); hydrodynamic $m=3$ modes at $Re_c$; Thurston geometrisation (1982): $L(3,1)$ is the unique spherical 3-manifold with $\pi_1 = \mathbb{Z}_3$ admitting a spin structure --- independent topological characterisation (\emph{note}: Thurston classified all eight 3-manifold geometries and established this uniqueness result in 1982; Perelman (2003) provided the global existence proof that every 3-manifold admits one of these geometries --- two logically distinct contributions counted as separate invariant anchors); Kobayashi--Maskawa (1973): $N_{\text{gen}} \geq 3$ is \emph{necessary} for CP violation via the CKM phase --- independent particle-physics derivation of the generation bound & Very deep \\ $\mathbb{Z}_3 \Rightarrow N_{\text{gen}} = 3$ & 3 & LEP direct $Z^0$ decay width; LHC (no 4th-gen quarks $< 500\,\text{GeV}$); APS topology ($\pi_1 = \mathbb{Z}_3$ admits exactly 3 inequivalent sectors) & Deep \\ Koide $K = 2/3$ (theorem) & 4 & Koide (1982) original observation; PDG 2022 precision masses (deviation $< 0.07\%$); Radler et al.\ (2022) re-derivation via $\mathbb{Z}_3$ symmetry; Brannen (2006) neutrino extension: $\Delta m^2_{21}$ and $\Delta m^2_{31}$ satisfy Koide-type relation independently of charged lepton sector & Deep \\ $\theta_{\text{QCD}} = 0$ (structural) & 4 & nEDM upper bound $d_n < 1.8 \times 10^{-26}\,e\cdot\text{cm}$ (Abel et al.\ 2020); strong CP problem existence (Peccei--Quinn 1977, confirming $\theta \approx 0$ is non-trivial); Di~Vecchia--Veneziano (1980): $\theta = 0$ is the stationary point of QCD vacuum energy $E(\theta) \propto -\cos\theta$ --- independent field-theoretic derivation; Witten effect (1979): $\theta \neq 0$ forces fractional electric charge on magnetic monopoles; non-observation of fractional charges provides independent upper bound $|\theta| \ll 1$ & Deep \\ $d_s(r)$ crossing $d_s = 3$ at $r_0$ & 2 & Fractal dimension of crystal $d_f = 3.0$ maps to $r/r_0 = 1.0$ (zero free params); cortex $d_f \approx 2.73$ maps to $r/r_0 \approx 0.65$ (Kiselev et al.\ 2003) & Solid \\ $\delta_{\text{CP}} = 132.7°$ (non-free) & 2 & NuFIT 6.0 (2024): $132.7°$ within $1\sigma$ for NO; T2K/NOvA joint analysis (consistent, not decisive) & Frontier \\ $\arg(z_{\text{lep}}) = -\delta_{L(3,1)}$ (Variant~A) & 4 & $|\arg(z_{\text{lep}})| = 132.7325°$ vs $\delta_{L(3,1)} = 132.7324°$: difference $0.0001°$, within PDG uncertainty $\pm 0.0004°$ (from $\Delta m_\tau = \pm 0.12\,\text{MeV}$) --- indistinguishable from zero; APS Lemma (APS 1975 \S4; Boldt arXiv:1504.03121, Cor.~5.2): $\arg(b)$ analytically decomposed via sectoral $\eta$-values (\badgeStr{} Step~5b, Lem.~\ref{lem:aps-phase}); Kirk--Klassen (1990): $CS(L(3,1)) = \frac{1}{3}$ via Dedekind sums --- independent computation of the Chern--Simons invariant entering $\delta_{L(3,1)}$; Jeffrey (1992): $CS$ via Gauss sums --- second independent mathematical route; Kirk--Klassen (1993) Thm.~4.3: $CS = 1/3$ via Seifert-fibred formula --- third independent route (anchor depth $A+1$; does not close Gap~D) & Deep \\ \multicolumn{4}{l}{\textit{$A \geq 5$: very deep. $A = 3$--$4$: deep. $A = 2$: solid. $A = 1$: frontier.}} \\
+$Z$ = fixation condition (definition) & 11 & Landauer erasure bound (1961); Shannon entropy (1948); Kolmogorov complexity (algorithmic incompressibility); Free Energy Principle --- Friston (2010); Boltzmann $H$-theorem; Wheeler ``it from bit'' (1990); Levin--Zurek logical irreversibility; Zipf's law (1949, cross-domain); thermodynamics of computation (Bennett 1982); Minimum Description Length --- Rissanen (1978): $\arg\min$ description length $=$ $A_0$ structurally; Holographic bound --- Bekenstein (1973), Bousso (2002): $K(O) \leq S_{\text{BH}} = A/4$ is the physical upper bound on Observer Containment & Foundational \\ $A_0$ minimises $Z$ (structural principle) & 10 & Principle of least action (Hamilton 1833); Feynman path integral (1948); Fokker--Planck gradient flow; Fermat's principle (optics); Free Energy Principle (action minimisation formulation); evolutionary fitness maximisation (Fisher 1930); Landauer minimum-dissipation trajectory; Onsager reciprocal relations (1931): irreversible flows $= -L\nabla Z_{\text{therm}}$, gradient-flow minimisation near equilibrium; Prigogine minimum entropy production (1945): non-equilibrium stationary states minimise $\dot{S}$ --- same attractor as $A_0$; Jaynes MaxEnt (1957): the ``least chosen'' distribution is the $\arg\min Z_{\text{hidden}}$ distribution --- MaxEnt is $A_0$ applied to prior selection & Foundational \\ Winding monotone with mass $+$ $\dim = 8$ spectral triple & 3 & Weyl spectral law (eigenvalue growth rate fixes dimension); $\mathbb{Z}_2 \not\subset \mathrm{Spin}(3)$ (representation theory, no spin-$\tfrac{1}{2}$ for $\pi_1 = \mathbb{Z}_2$); Connes bimodule axiom (real structure $J$ fixes KO-dimension) & Deep \\ $L(3,1)$ inevitable $\bigstar$ (Thm.~\ref{thm:L31-inevitable}) & 9 & \textit{Triangulation node: ontological stream} ($Z \to A_0 \to \text{BPI} \to d_s=3$) \textit{meets external stream independently.} Perelman geometrisation (2003); Connes reconstruction (2008); Weyl spectral law (1912); APS $\eta$-invariant $-2/9$ (1975); LEP $N_{\text{gen}}=3$ (1989--2000); PDG lepton masses (three generations confirmed); hydrodynamic $m=3$ modes at $Re_c$; Thurston geometrisation (1982): $L(3,1)$ is the unique spherical 3-manifold with $\pi_1 = \mathbb{Z}_3$ admitting a spin structure --- independent topological characterisation (\emph{note}: Thurston classified all eight 3-manifold geometries and established this uniqueness result in 1982; Perelman (2003) provided the global existence proof that every 3-manifold admits one of these geometries --- two logically distinct contributions counted as separate invariant anchors); Kobayashi--Maskawa (1973): $N_{\text{gen}} \geq 3$ is \emph{necessary} for CP violation via the CKM phase --- independent particle-physics derivation of the generation bound & Very deep \\ $\mathbb{Z}_3 \Rightarrow N_{\text{gen}} = 3$ & 3 & LEP direct $Z^0$ decay width; LHC (no 4th-gen quarks $< 500\,\text{GeV}$); APS topology ($\pi_1 = \mathbb{Z}_3$ admits exactly 3 inequivalent sectors) & Deep \\ Koide $K = 2/3$ (registered; form forced) & 4 & Koide (1982) original observation; PDG 2022 precision masses (deviation $< 0.07\%$); Radler et al.\ (2022) re-derivation via $\mathbb{Z}_3$ symmetry; Brannen (2006) neutrino extension: $\Delta m^2_{21}$ and $\Delta m^2_{31}$ satisfy Koide-type relation independently of charged lepton sector & Deep \\ $\theta_{\text{QCD}} = 0$ (structural) & 4 & nEDM upper bound $d_n < 1.8 \times 10^{-26}\,e\cdot\text{cm}$ (Abel et al.\ 2020); strong CP problem existence (Peccei--Quinn 1977, confirming $\theta \approx 0$ is non-trivial); Di~Vecchia--Veneziano (1980): $\theta = 0$ is the stationary point of QCD vacuum energy $E(\theta) \propto -\cos\theta$ --- independent field-theoretic derivation; Witten effect (1979): $\theta \neq 0$ forces fractional electric charge on magnetic monopoles; non-observation of fractional charges provides independent upper bound $|\theta| \ll 1$ & Deep \\ $d_s(r)$ crossing $d_s = 3$ at $r_0$ & 2 & Fractal dimension of crystal $d_f = 3.0$ maps to $r/r_0 = 1.0$ (zero free params); cortex $d_f \approx 2.73$ maps to $r/r_0 \approx 0.65$ (Kiselev et al.\ 2003) & Solid \\ \multicolumn{4}{l}{\textit{$A \geq 5$: very deep. $A = 3$--$4$: deep. $A = 2$: solid. $A = 1$: frontier.}} \\
 \end{longtable}
 
 \begin{notebox}
@@ -14103,13 +13569,9 @@ $Z$ = fixation condition (definition) & 11 & Landauer erasure bound (1961); Shan
 Its core structural result --- $L(3,1)$ is the inevitable BPI geometry ---
 is entrenched by seven independent results from four different decades
 and three different fields (topology, particle physics, condensed matter).
-Its most open claim --- Variant~A, that $\arg(z_{\text{lep}}) = -\delta_{L(3,1)}$ exactly ---
-now carries two invariant anchors ($A = 2$): the numerical coincidence
-($0.0001°$ residual, within PDG uncertainty $\pm 0.0004°$, indistinguishable from zero)
-and the analytic decomposition of $\arg(b)$ via the APS Lemma
-(APS 1975 \S4; Boldt Cor.~5.2, \badgeStr{} Step~5b).
-The remaining \badgeConditional{} gap is the explicit $D_F$--APS identification,
-not the existence of the analytic route. $L(3,1)$ is the sole triangulation node ($\bigstar$) of the map ---
+Its open identifications are named: the equality of the two parts behind
+$K = 2/3$, and the identification of the registered lepton direction with $|\eta|$
+(\S\ref{sec:koide}). $L(3,1)$ is the sole triangulation node ($\bigstar$) of the map ---
 the point where the ontological chain ($Z \to A_0 \to \text{BPI} \to d_s=3$)
 and the independent physical chain (Perelman, LEP, PDG, APS) converge
 on the same result.
@@ -14129,13 +13591,9 @@ In each case 7 is the $A_0$ attractor for triangulation nodes ---
 not a number of nature but a number of the relationship between BPI and substrate.
 \end{notebox} This is the honest picture: a deeply-grounded core with a speculative frontier.
 The depth of the core makes the frontier worth investigating;
-the frontier's thinness makes it falsifiable by a single computation
-(the full Dirac spectrum of $L(3,1)$). \textbf{The SM comparison, restated honestly.}
-The SM has no anchor for $K = 2/3$, $\theta_{\text{QCD}} = 0$ (structural),
-or $\delta_{\text{CP}} = 132.7°$ (the SM treats these as free parameters
-or unsolved problems).
-The manifold framework derives all three from the same topological input,
-with anchor counts $A = 3$, $2$, and $2$ respectively.
+the frontier's thinness keeps its open steps named. \textbf{The SM comparison, restated honestly.}
+The SM has no structural reading of the Koide form, of $\theta_{\text{QCD}} = 0$
+or of the three generations; here all three are readings of the same step.
 These are not coincidences: they are consequences of a common structure
 that the SM describes empirically but does not explain.
 \end{notebox} %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
@@ -14163,8 +13621,7 @@ stable structure: thermodynamics, information theory, quantum mechanics,
 biology, computation. Each independent substrate that supports the claim
 contributes one invariant anchor. Foundational claims therefore accumulate
 high anchor counts (8--11) because the count of substrates supporting them
-is itself large. Derived claims (Koide $K = 2/3$, $\theta_{\text{QCD}} = 0$,
-$\delta_{\text{CP}} = 132.7°$) project onto a narrower set of substrates ---
+is itself large. Derived claims (Koide form, $\theta_{\text{QCD}} = 0$) project onto a narrower set of substrates ---
 typically only the specific physics measurement chains that probe the relevant
 quantities. They accumulate lower anchor counts (2--4) because the count of
 substrates accessible to them is smaller. \medskip
