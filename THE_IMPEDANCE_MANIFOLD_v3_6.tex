@@ -2688,6 +2688,27 @@ A correspondence between two domains is then not a bridge built between two thin
 the same step read twice. Each section says what the domain's law is as a reading, and ---
 where it cannot be otherwise --- what an alternative would need, why it cannot be built, and
 a familiar example.
+
+\smallskip
+\textbf{Why the alternatives cannot be built.} Every ``It cannot be'' below rests on four things
+that cannot be brought in:
+\begin{itemize}[noitemsep, topsep=2pt, leftmargin=1.2em]
+\item \emph{an outside position} --- a place from which the step is watched, compared or chosen.
+  A position that registers anything is itself a registration, a step; so it is not outside.
+\item \emph{a separate piece} --- something that shares nothing with the rest. What shares
+  nothing registers nothing and is not there to be described.
+\item \emph{a free number} --- a value set from outside the registration. A number is a
+  comparison; a comparison with something outside the registration needs that outside.
+\item \emph{a return} --- a step that comes back unchanged at no cost. Every registration pays
+  (Landauer), so nothing comes back for free.
+\end{itemize}
+\textbf{Words.} \emph{Step}: the one transition, which does not return and cannot be otherwise.
+\emph{Registration}: the step as it records; registration and what it registers are one.
+\emph{Reading}: the step as it registers in a given description. \emph{Closes / label}: the part
+of the step that comes back to itself; \emph{direction}: the part that does not.
+\emph{Holding}: a pattern that keeps reproducing itself by what it does --- and pays for it.
+\emph{Cost $Z$}: what a step pays, in bits or joules. The full list is in Part~III
+(\S\ref{ch:formal-definition}).
 \end{tcolorbox}
 
 \section{Why Cross-Domain Correspondences Are Not Analogies}
@@ -2718,9 +2739,9 @@ the joule (Landauer, $k_BT\ln 2$ per bit). \medskip
 \label{sec:qm-coordinate}
 \statusbadge{\badgeDemonstrated{}}
 Completeness has no reading where there is registration, so $Z_{\text{hidden}} > 0$
-(Registration Lemma). Where the labels of a reading do not close at its scale, the reading is
-written in a basis, with labels, and what registers is its label-free content: the Born
-probability. Quantum probability is neither a property of a completed whole nor a limit of an
+(Registration Lemma). At the scale of a single step, the part that would label an outcome
+(``here'', ``spin up'') does not come back to itself; what registers is what remains when that
+label is removed --- the Born probability. Quantum probability is neither a property of a completed whole nor a limit of an
 observer's resolving power: it is the step read with its label removed.
 \begin{center}
 \renewcommand{\arraystretch}{1.3}
@@ -2738,7 +2759,9 @@ Quantum mechanics is the reading where the labels do not close; classical mechan
 same reading where they close in sum. Wherever the labels of a registration do not close at
 its scale, the same probability structure appears; order effects and preference reversals in
 human judgement are described by quantum probability (Busemeyer and Bruza 2012) without any
-claim that neurons are quantum objects.
+claim that neurons are quantum objects: asked ``is Clinton honest?'' and then ``is Gore
+honest?'', people answer differently than when the questions come in the other order --- the
+order of registration matters, as it does for spin.
 
 \noindent\textbf{Could it be otherwise?} An alternative would need two laws --- one for the
 small, one for the large --- with a boundary placed between them from outside, or labels that
@@ -2760,6 +2783,14 @@ To read a domain $X$:
 There are no weights to set between the readings: they are one cost. If no $Z_X$ carrying the
 four invariants can be written, the reading of that domain fails --- this is its falsification
 condition.
+
+\textit{Worked example: a chemical reaction.} (1) $\mathcal{U}$: how many ways the molecules can
+pass from reactants to products (reaction-path entropy); $\mathcal{R}$: the barrier they must
+cross (the transition state); $\mathcal{T}$: what is paid to cross it, $\Delta G^\ddagger$.
+(2) Check: the reaction does not run back for free ($I_{\text{Null}}$); molecules react whole,
+not in fractions ($I_{\text{Quant}}$); the barrier is finite ($I_{\text{Bound}}$); the same
+reaction has the same cost wherever it happens ($I_{\text{Sym}}$). All four hold, so chemistry
+is read --- and the rate law follows (\S\ref{sec:tst}).
 \begin{center}
 \renewcommand{\arraystretch}{1.3}
 \small
@@ -2782,9 +2813,10 @@ Classical logic and probability are not structures standing before the step: the
 step read as inference and where its label does not return. They are set out in Part~III
 (\S\ref{sec:a0-logic}): identity, non-contradiction and modus ponens as the step that cannot
 be otherwise from its premises; Kolmogorov's axioms and the Born rule as the step with its
-label removed. Where the labels do not close (single steps), excluded middle does not hold and
-the logic is the orthomodular lattice of quantum mechanics --- the same boundary as in the
-table above.
+label removed. Where the labels do not close (single steps), ``either $A$ or not $A$'' is not
+settled before registration: an electron's spin along $x$ is neither ``up'' nor ``down'' until
+it is registered along $x$. The logic there is the quantum one (an orthomodular lattice) --- the
+same boundary as in the table above.
 
 %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
 \chapter{Readings in Physics and Chemistry}
@@ -2818,7 +2850,8 @@ The activation free energy is the cost of the step read in chemical coordinates,
 $Z_{\text{chem}} = \Delta G^\ddagger/k_BT$, and the rate is that cost read as frequency. A
 reaction is not a molecule waiting in a well for a fluctuation: the waiting and the fluctuation
 are how a description that uses an outer clock writes a step that pays. Catalysis is the same
-reaction registered with a lower cost; selectivity is which reading of the products closes.
+reaction registered with a lower cost; selectivity --- which product forms --- is which of them
+can be reached at the lower cost.
 At low temperature tunnelling makes rates non-Arrhenius: that is the quantum reading of the same
 step (the label does not close), not an exception to it.
 
@@ -2855,8 +2888,10 @@ read with that linking held --- the only reading that carries it.
 \noindent\textbf{Could it be otherwise?} An alternative would need a second state with the same
 helicity and the same least energy, or helicity to change at no cost. It cannot be: the
 variational problem has a unique solution, and linking that undoes itself at no cost would be a
-return. \textit{Example.} A smoke ring keeps its shape across a room: its vortex lines are
-linked, and the linking is what holds while the rest of the energy goes. \medskip
+return. \textit{Example.} Pull a coiled telephone cord straight: the twist does not disappear, it
+jumps into loops --- twist and coiling add up to a linking that does not change
+(C\u{a}lug\u{a}reanu). Magnetic flux ropes on the Sun do the same: they relax, keep their twist, and
+erupt. \medskip
 
 \section{The Dirac Equation}
 \label{sec:iso-dirac}
@@ -2864,9 +2899,9 @@ linked, and the linking is what holds while the rest of the energy goes. \medski
 Dirac (1928) asked for a first-order operator whose square is the Klein--Gordon operator. The
 answer is unique up to equivalence: $(i\gamma^\mu\partial_\mu - m)\psi = 0$ with
 $\{\gamma^\mu, \gamma^\nu\} = 2g^{\mu\nu}$. Spin $\tfrac12$ is the smallest representation of
-that algebra, and the negative-energy sector is forced. Read as the step: a description of the
-same step at first order, with the same reading in every frame ($I_{\text{Sym}}$), has no other
-form --- uniqueness with no candidates.
+that algebra, and the negative-energy sector is forced. Read as the step: a first-order
+description that is the same in every inertial frame (Lorentz invariance; $I_{\text{Sym}}$) has
+no other form --- uniqueness with no candidates.
 
 \noindent\textbf{Could it be otherwise?} An alternative would need a different first-order
 square root of the Klein--Gordon operator, or one that is not the same in every frame. It cannot
@@ -2900,18 +2935,15 @@ sheets, and it is there, not evenly everywhere, that the motion turns into warmt
 
 \section{Evolutionary Dynamics}
 \label{sec:evolutionary-dynamics}
-\statusbadge{\badgeDemonstrated{}} \textbf{The reification.} Evolution is read as a
-population of organisms laid out in an environment, moving over a fitness landscape in an
-outer time, with selection comparing them and keeping the best. That reading needs a
-container (the landscape), many separate pieces (the population), a comparer (selection)
-and a clock.
-
-\textbf{What it is as a reading.} An organism is a step that holds: its registration of
-itself is the step, and the step is paid (Part~II, \textit{Evolution as holding}).
+\statusbadge{\badgeDemonstrated{}}
+Classically, evolution is a population laid out in an environment, moving over a fitness
+landscape in time, with selection comparing organisms and keeping the best. That picture needs a
+container (the landscape), many separate pieces (the population), a comparer (selection) and a
+clock. Read as the step, an organism is a pattern that holds: what it does keeps reproducing it,
+and it pays for that (Part~II, \textit{Evolution as holding}).
 \begin{itemize}
-\item \emph{Holding} is the step returning itself as non-return ($A_0(A_0) = A_0$);
-  ``generation after generation'' is how the description reads that non-return, not a
-  counter running beside it.
+\item \emph{Holding}: the pattern keeps reproducing itself by what it does; ``generation after
+  generation'' is how a description with a clock writes this, not a counter running beside it.
 \item \emph{The environment} is not a landscape the organism sits in: organism and
   environment are one transition, read at two resolutions.
 \item \emph{Mutation} is the step not returning: no copy returns unchanged (Landauer).
