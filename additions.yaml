@@ -1679,32 +1679,6 @@ edges:
       that N367 relies on. Direction: cited grounds citing per framework
       convention.
 
-  - source: N357
-    target: N355
-    label: CKM_phase_grounds_quark_DF_derivation
-    edge_status: D
-    justification: |
-      N357 grounds N355's structural derivation as cited in N355's
-      content: "phase delta_q = 126.3662 deg DEMONSTRATED (N357)".
-    why_forced: |
-      Explicit citation in N355's claim/content identifies N357 as
-      structural input. Removing N357 dissolves the derivation chain
-      that N355 relies on. Direction: cited grounds citing per framework
-      convention.
-
-  - source: N354
-    target: N357
-    label: lepton_step_5b_chain_applied_to_quark_rho1
-    edge_status: D
-    justification: |
-      N354 grounds N357's structural derivation as cited in N357's
-      content: "same Bar 1992 + APS section 4 chain as lepton Step 5b (N354), applied to rho_1".
-    why_forced: |
-      Explicit citation in N357's claim/content identifies N354 as
-      structural input. Removing N354 dissolves the derivation chain
-      that N357 relies on. Direction: cited grounds citing per framework
-      convention.
-
   - source: N188
     target: N016
     label: qualia_specifics_ground_zombie_critique
@@ -1920,36 +1894,6 @@ edges:
       N133's claim invokes N370-content as structural input;
       removing N370 dissolves N133's derivation chain.
 
-  - source: N138
-    target: N135
-    label: 4D_completion_grounds_higgs_mass
-    edge_status: D
-    justification: |
-      N138 grounds N135's argument: m_H = v sqrt(8/pi^3) from quartic coupling 4/pi^3 on M_4 = L(3,1)xS^1.
-    why_forced: |
-      N135's claim invokes N138-content as structural input;
-      removing N138 dissolves N135's derivation chain.
-
-  - source: N207
-    target: N135
-    label: higgs_computation_grounds_higgs_mass_value
-    edge_status: D
-    justification: |
-      N207 grounds N135's argument: lambda_H = 4/pi^3 derived geometrically via Peter-Weyl in N207.
-    why_forced: |
-      N135's claim invokes N207-content as structural input;
-      removing N207 dissolves N135's derivation chain.
-
-  - source: N209
-    target: N135
-    label: spectral_action_BC_grounds_higgs_mass
-    edge_status: D
-    justification: |
-      N209 grounds N135's argument: lambda_H from spectral action on L(3,1)xF via Chamseddine-Connes.
-    why_forced: |
-      N135's claim invokes N209-content as structural input;
-      removing N209 dissolves N135's derivation chain.
-
   - source: N370
     target: N138
     label: L31_grounds_4D_completion
@@ -1969,66 +1913,6 @@ edges:
     why_forced: |
       N138's claim invokes N129-content as structural input;
       removing N129 dissolves N138's derivation chain.
-
-  - source: N138
-    target: N207
-    label: 4D_completion_grounds_higgs_computation
-    edge_status: D
-    justification: |
-      N138 grounds N207's argument: Higgs quartic via Peter-Weyl on M_4 = L(3,1) x S^1.
-    why_forced: |
-      N207's claim invokes N138-content as structural input;
-      removing N138 dissolves N207's derivation chain.
-
-  - source: N129
-    target: N207
-    label: connes_algebra_grounds_higgs_computation
-    edge_status: D
-    justification: |
-      N129 grounds N207's argument: lambda_PW(j=1/2) = 4/3 from A_F representation theory.
-    why_forced: |
-      N207's claim invokes N129-content as structural input;
-      removing N129 dissolves N207's derivation chain.
-
-  - source: N138
-    target: N209
-    label: 4D_completion_grounds_spectral_action_BC
-    edge_status: D
-    justification: |
-      N138 grounds N209's argument: spectral action on L(3,1) x F gives Higgs coupling.
-    why_forced: |
-      N209's claim invokes N138-content as structural input;
-      removing N138 dissolves N209's derivation chain.
-
-  - source: N129
-    target: N209
-    label: connes_algebra_grounds_spectral_action_BC
-    edge_status: D
-    justification: |
-      N129 grounds N209's argument: CC formulas on A_F = ℂ⊕ℍ⊕M_3(ℂ).
-    why_forced: |
-      N209's claim invokes N129-content as structural input;
-      removing N129 dissolves N209's derivation chain.
-
-  - source: N145
-    target: N140
-    label: koide_grounds_mass_ordering
-    edge_status: D
-    justification: |
-      N145 grounds N140's argument: mass ordering m_0 < m_1 < m_2 strict corollary of Koide.
-    why_forced: |
-      N140's claim invokes N145-content as structural input;
-      removing N145 dissolves N140's derivation chain.
-
-  - source: N370
-    target: N140
-    label: L31_winding_grounds_mass_phase
-    edge_status: D
-    justification: |
-      N370 grounds N140's argument: phase Omega fixed by unique spin structure of L(3,1).
-    why_forced: |
-      N140's claim invokes N370-content as structural input;
-      removing N370 dissolves N140's derivation chain.
 
   - source: N_Invariants
     target: N145
@@ -2080,26 +1964,6 @@ edges:
       N157's claim invokes N145-content as structural input;
       removing N145 dissolves N157's derivation chain.
 
-  - source: N145
-    target: N161
-    label: koide_grounds_mtau_prediction
-    edge_status: D
-    justification: |
-      N145 grounds N161's argument: tau mass prediction uses K=2/3 with measured m_e and m_mu.
-    why_forced: |
-      N161's claim invokes N145-content as structural input;
-      removing N145 dissolves N161's derivation chain.
-
-  - source: N_Bar
-    target: N161
-    label: bar_dirac_spectrum_grounds_mtau_prediction
-    edge_status: D
-    justification: |
-      N_Bar grounds N161's argument: Bar Dirac spectrum + Koide gives complete numerical derivation.
-    why_forced: |
-      N161's claim invokes N_Bar-content as structural input;
-      removing N_Bar dissolves N161's derivation chain.
-
   - source: N370
     target: N168
     label: L31_grounds_dirac_operator
@@ -2109,26 +1973,6 @@ edges:
     why_forced: |
       N168's claim invokes N370-content as structural input;
       removing N370 dissolves N168's derivation chain.
-
-  - source: N078
-    target: N171
-    label: gravity_thermo_grounds_QCD_scale
-    edge_status: D
-    justification: |
-      N078 grounds N171's argument: mass scale A structurally identified as Lambda_QCD via string-tension.
-    why_forced: |
-      N171's claim invokes N078-content as structural input;
-      removing N078 dissolves N171's derivation chain.
-
-  - source: N138
-    target: N171
-    label: 4D_completion_grounds_QCD_scale
-    edge_status: D
-    justification: |
-      N138 grounds N171's argument: QCD scale linked to mass relation Y^2(S) = 4g^2 on M_4.
-    why_forced: |
-      N171's claim invokes N138-content as structural input;
-      removing N138 dissolves N171's derivation chain.
 
   - source: N370
     target: N175
@@ -2301,16 +2145,6 @@ edges:
       removing N370 dissolves N235's derivation chain.
 
   - source: N370
-    target: N243
-    label: L31_eta_grounds_cabibbo_angle
-    edge_status: D
-    justification: |
-      N370 grounds N243's argument: sin(theta_Cabibbo) = |eta(L(3,1))| = 2/9.
-    why_forced: |
-      N243's claim invokes N370-content as structural input;
-      removing N370 dissolves N243's derivation chain.
-
-  - source: N370
     target: N245
     label: L31_grounds_chern_simons_invariants
     edge_status: D
@@ -2329,26 +2163,6 @@ edges:
     why_forced: |
       N250's claim invokes N129-content as structural input;
       removing N129 dissolves N250's derivation chain.
-
-  - source: N_WylerStepG
-    target: N252
-    label: wyler_step_G_grounds_137_036
-    edge_status: D
-    justification: |
-      N_WylerStepG grounds N252's argument: alpha = 1/137.036 from Z_3-reduction of Wyler boundary.
-    why_forced: |
-      N252's claim invokes N_WylerStepG-content as structural input;
-      removing N_WylerStepG dissolves N252's derivation chain.
-
-  - source: N370
-    target: N252
-    label: L31_grounds_wyler_formula
-    edge_status: D
-    justification: |
-      N370 grounds N252's argument: L(3,1) is Z_3-reduction of Wyler conformal boundary.
-    why_forced: |
-      N252's claim invokes N370-content as structural input;
-      removing N370 dissolves N252's derivation chain.
 
   - source: DEF
     target: N258
@@ -2440,86 +2254,6 @@ edges:
       N281's claim invokes N145-content as structural input;
       removing N145 dissolves N281's derivation chain.
 
-  - source: N145
-    target: N289
-    label: koide_grounds_top_quark_via_lepton_scale
-    edge_status: D
-    justification: |
-      N145 grounds N289's argument: top quark mass via lepton scale m_0^lep = m_proton/3.
-    why_forced: |
-      N289's claim invokes N145-content as structural input;
-      removing N145 dissolves N289's derivation chain.
-
-  - source: N138
-    target: N289
-    label: 4D_completion_grounds_top_quark
-    edge_status: D
-    justification: |
-      N138 grounds N289's argument: CCM mass relation Y^2(S) = 4g^2 at unification scale.
-    why_forced: |
-      N289's claim invokes N138-content as structural input;
-      removing N138 dissolves N289's derivation chain.
-
-  - source: N370
-    target: N293
-    label: L31_eta_grounds_neutrino_delta_m_squared
-    edge_status: D
-    justification: |
-      N370 grounds N293's argument: Delta m^2_21 = 7 |Q_d|^2 |eta|^2 / q^4 from L(3,1) invariants.
-    why_forced: |
-      N293's claim invokes N370-content as structural input;
-      removing N370 dissolves N293's derivation chain.
-
-  - source: N145
-    target: N293
-    label: koide_grounds_neutrino_mass_pattern
-    edge_status: D
-    justification: |
-      N145 grounds N293's argument: neutrino sector ties to lepton Koide structure.
-    why_forced: |
-      N293's claim invokes N145-content as structural input;
-      removing N145 dissolves N293's derivation chain.
-
-  - source: N370
-    target: N294
-    label: L31_eta_grounds_theta_13
-    edge_status: D
-    justification: |
-      N370 grounds N294's argument: sin(theta_13) = 4/27 from L(3,1) invariants.
-    why_forced: |
-      N294's claim invokes N370-content as structural input;
-      removing N370 dissolves N294's derivation chain.
-
-  - source: N_Bar
-    target: N294
-    label: bar_dirac_grounds_bismut_freed_correction
-    edge_status: D
-    justification: |
-      N_Bar grounds N294's argument: Bismut-Freed theorem gives imaginary effective contribution.
-    why_forced: |
-      N294's claim invokes N_Bar-content as structural input;
-      removing N_Bar dissolves N294's derivation chain.
-
-  - source: N370
-    target: N295
-    label: L31_grounds_cos2theta_pattern
-    edge_status: D
-    justification: |
-      N370 grounds N295's argument: pattern cos^2(theta_f) = 3/8 + n_f/12 from L(3,1) structure.
-    why_forced: |
-      N295's claim invokes N370-content as structural input;
-      removing N370 dissolves N295's derivation chain.
-
-  - source: N138
-    target: N295
-    label: 4D_completion_grounds_weinberg_3_8
-    edge_status: D
-    justification: |
-      N138 grounds N295's argument: Weinberg sin^2(theta_W) = 3/8 from algebra A_F.
-    why_forced: |
-      N295's claim invokes N138-content as structural input;
-      removing N138 dissolves N295's derivation chain.
-
   - source: N245
     target: N323
     label: CS_invariant_grounds_topological_gaps
@@ -2549,16 +2283,6 @@ edges:
     why_forced: |
       N334's claim invokes DEF-content as structural input;
       removing DEF dissolves N334's derivation chain.
-
-  - source: N357
-    target: N358
-    label: CKM_phase_grounds_quark_mass_ratios
-    edge_status: D
-    justification: |
-      N357 grounds N358's argument: quark ratios from D_F^quark with delta_q = 126.3662°.
-    why_forced: |
-      N358's claim invokes N357-content as structural input;
-      removing N357 dissolves N358's derivation chain.
 
   - source: DEF
     target: N361
@@ -3041,24 +2765,6 @@ edges:
       RP gate trap catalogue (8 systematic failure modes) grounds Sr_2RuO_4 superconducting Z-minimum (E_g block) through the relationship encoded as 'trap 8 documented here'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
     why_forced: |
       Alternative requires either (a) Sr_2RuO_4 superconducting Z-minimum (E_g block) without reliance on RP gate trap catalogue (8 systematic failure modes) — but the labelled relationship 'trap 8 documented here' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
-
-  - source: N_EpistemicTraps
-    target: N_WylerStepG
-    label: trap_5_and_6_documented_here
-    edge_status: D
-    justification: |
-      RP gate trap catalogue (8 systematic failure modes) grounds Wyler Step G (alpha = 1/137.036) through the relationship encoded as 'trap 5 and 6 documented here'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
-    why_forced: |
-      Alternative requires either (a) Wyler Step G (alpha = 1/137.036) without reliance on RP gate trap catalogue (8 systematic failure modes) — but the labelled relationship 'trap 5 and 6 documented here' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
-
-  - source: N_EpistemicTraps
-    target: N_LeptonMassScale
-    label: trap_5_documented_here
-    edge_status: D
-    justification: |
-      RP gate trap catalogue (8 systematic failure modes) grounds lepton mass scale derivation through the relationship encoded as 'trap 5 documented here'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
-    why_forced: |
-      Alternative requires either (a) lepton mass scale derivation without reliance on RP gate trap catalogue (8 systematic failure modes) — but the labelled relationship 'trap 5 documented here' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
 
   - source: N_EpistemicTraps
     target: N_TopologyProcessIdentity
@@ -3645,15 +3351,6 @@ edges:
     why_forced: |
       Alternative requires either (a) A_0 = argmin Z (foundational definition) without reliance on qualia as Z-component patterns — but the labelled relationship 'qualia realise argmin Z in BPI internal coordinate' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
 
-  - source: N240
-    target: N_LeptonMassScale
-    label: mass_scale_grounds_ratios
-    edge_status: D
-    justification: |
-      node N240 (N240) grounds lepton mass scale derivation through the relationship encoded as 'mass scale grounds ratios'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
-    why_forced: |
-      Alternative requires either (a) lepton mass scale derivation without reliance on node N240 (N240) — but the labelled relationship 'mass scale grounds ratios' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
-
   - source: N354
     target: N372
     label: analogous_forcing_logic_different_group_structure
@@ -3662,33 +3359,6 @@ edges:
       Lepton Step 5b (D_F via Bär+APS) grounds Sr_2RuO_4 superconducting Z-minimum (E_g block) through the relationship encoded as 'analogous forcing logic different group structure'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
     why_forced: |
       Alternative requires either (a) Sr_2RuO_4 superconducting Z-minimum (E_g block) without reliance on Lepton Step 5b (D_F via Bär+APS) — but the labelled relationship 'analogous forcing logic different group structure' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
-
-  - source: N354
-    target: N_LeptonMassScale
-    label: scale_derived_here
-    edge_status: D
-    justification: |
-      Lepton Step 5b (D_F via Bär+APS) grounds lepton mass scale derivation through the relationship encoded as 'scale derived here'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
-    why_forced: |
-      Alternative requires either (a) lepton mass scale derivation without reliance on Lepton Step 5b (D_F via Bär+APS) — but the labelled relationship 'scale derived here' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
-
-  - source: N354
-    target: N_LeptonMassScale
-    label: scale_parameter_derived_here
-    edge_status: D
-    justification: |
-      Lepton Step 5b (D_F via Bär+APS) grounds lepton mass scale derivation through the relationship encoded as 'scale parameter derived here'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
-    why_forced: |
-      Alternative requires either (a) lepton mass scale derivation without reliance on Lepton Step 5b (D_F via Bär+APS) — but the labelled relationship 'scale parameter derived here' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
-
-  - source: N354
-    target: N240
-    label: structure_uniqueness_grounds_ratios
-    edge_status: D
-    justification: |
-      Lepton Step 5b (D_F via Bär+APS) grounds node N240 (N240) through the relationship encoded as 'structure uniqueness grounds ratios'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
-    why_forced: |
-      Alternative requires either (a) node N240 (N240) without reliance on Lepton Step 5b (D_F via Bär+APS) — but the labelled relationship 'structure uniqueness grounds ratios' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
 
   - source: N_TopologyProcessIdentity
     target: N377
@@ -3788,78 +3458,6 @@ edges:
       topology-process identity (object frame removed) grounds A_0 = argmin Z (foundational definition) through the relationship encoded as 'definition not enumeration'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
     why_forced: |
       Alternative requires either (a) A_0 = argmin Z (foundational definition) without reliance on topology-process identity (object frame removed) — but the labelled relationship 'definition not enumeration' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
-
-  - source: N_LeptonMassScale
-    target: N_Bar
-    label: eta_invariant_gives_delta
-    edge_status: D
-    justification: |
-      lepton mass scale derivation grounds Bär+Vassilevich Dirac spectrum on L(3,1) through the relationship encoded as 'eta invariant gives delta'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
-    why_forced: |
-      Alternative requires either (a) Bär+Vassilevich Dirac spectrum on L(3,1) without reliance on lepton mass scale derivation — but the labelled relationship 'eta invariant gives delta' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
-
-  - source: N_LeptonMassScale
-    target: N_TopologyProcessIdentity
-    label: DM_DF_same_object_two_coordinates
-    edge_status: D
-    justification: |
-      lepton mass scale derivation grounds topology-process identity (object frame removed) through the relationship encoded as 'DM DF same object two coordinates'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
-    why_forced: |
-      Alternative requires either (a) topology-process identity (object frame removed) without reliance on lepton mass scale derivation — but the labelled relationship 'DM DF same object two coordinates' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
-
-  - source: N_LeptonMassScale
-    target: N354
-    label: scale_A2_closes_N354
-    edge_status: D
-    justification: |
-      lepton mass scale derivation grounds Lepton Step 5b (D_F via Bär+APS) through the relationship encoded as 'scale A2 closes N354'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
-    why_forced: |
-      Alternative requires either (a) Lepton Step 5b (D_F via Bär+APS) without reliance on lepton mass scale derivation — but the labelled relationship 'scale A2 closes N354' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
-
-  - source: N_LeptonMassScale
-    target: N240
-    label: corrected_A_gives_masses
-    edge_status: D
-    justification: |
-      lepton mass scale derivation grounds node N240 (N240) through the relationship encoded as 'corrected A gives masses'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
-    why_forced: |
-      Alternative requires either (a) node N240 (N240) without reliance on lepton mass scale derivation — but the labelled relationship 'corrected A gives masses' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
-
-  - source: N_LeptonMassScale
-    target: N_ForcedId
-    label: delta_proved_by_gauge_invariance
-    edge_status: D
-    justification: |
-      lepton mass scale derivation grounds forced identification principle through the relationship encoded as 'delta proved by gauge invariance'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
-    why_forced: |
-      Alternative requires either (a) forced identification principle without reliance on lepton mass scale derivation — but the labelled relationship 'delta proved by gauge invariance' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
-
-  - source: N_WylerStepG
-    target: N_LeptonMassScale
-    label: alpha_measured_constant_not_free
-    edge_status: D
-    justification: |
-      Wyler Step G (alpha = 1/137.036) grounds lepton mass scale derivation through the relationship encoded as 'alpha measured constant not free'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
-    why_forced: |
-      Alternative requires either (a) lepton mass scale derivation without reliance on Wyler Step G (alpha = 1/137.036) — but the labelled relationship 'alpha measured constant not free' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
-
-  - source: N_WylerStepG
-    target: N_TopologyProcessIdentity
-    label: R2_error_corrected
-    edge_status: D
-    justification: |
-      Wyler Step G (alpha = 1/137.036) grounds topology-process identity (object frame removed) through the relationship encoded as 'R2 error corrected'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
-    why_forced: |
-      Alternative requires either (a) topology-process identity (object frame removed) without reliance on Wyler Step G (alpha = 1/137.036) — but the labelled relationship 'R2 error corrected' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
-
-  - source: N_WylerStepG
-    target: N_ForcedId
-    label: boundary_irrelevance_ForcedId
-    edge_status: D
-    justification: |
-      Wyler Step G (alpha = 1/137.036) grounds forced identification principle through the relationship encoded as 'boundary irrelevance ForcedId'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
-    why_forced: |
-      Alternative requires either (a) forced identification principle without reliance on Wyler Step G (alpha = 1/137.036) — but the labelled relationship 'boundary irrelevance ForcedId' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
 
   - source: N364
     target: N_ZGaugeDecomposition
@@ -5496,40 +5094,6 @@ edges:
       exactly its negation.
 
   - source: N_EpistemicTraps
-    target: N_LeptonMassScale
-    label: trap_5_documented_here
-    edge_status: D
-    justification: |
-      Trap 5 (overfitting Z-coordinate values to numerology when forced
-      structure is the real explanation) is documented in the lepton
-      mass scale derivation: Koide K=2/3 looks like coincidence under
-      naïve numerology but is forced by the ℂ⊕ℍ⊕M_3(ℂ) algebra and
-      L(3,1) spectrum. N_LeptonMassScale is the trap-5 case study.
-    why_forced: |
-      Alternative requires either (a) trap 5 without empirical anchor
-      — but the catalogue explicitly tags lepton-mass derivation as the
-      canonical case; or (b) lepton-mass derivation independent of the
-      trap classification — but its forced/numerology distinction is
-      exactly what trap 5 names.
-
-  - source: N_EpistemicTraps
-    target: N_WylerStepG
-    label: trap_5_and_6_documented_here
-    edge_status: D
-    justification: |
-      Wyler's Step G (α = 1/137.036) is the joint trap-5 and trap-6
-      case study: trap 5 because the value looks like numerical coincidence
-      but is forced by boundary irrelevance; trap 6 because two superficially
-      different geometric coordinates (Wyler's volume ratio vs the spectral
-      construction) describe one A_0 minimum.
-    why_forced: |
-      Alternative requires either (a) Wyler-G analysed via only one trap
-      — but the catalogue explicitly co-flags 5 and 6 here; or (b) the
-      trap catalogue lacking a documented Wyler-G case — but it is among
-      the highest-quality cases for both traps and is referenced by
-      multiple downstream nodes.
-
-  - source: N_EpistemicTraps
     target: N372
     label: trap_8_documented_here
     edge_status: D
@@ -6438,20 +6002,6 @@ edges:
   # === N354 outgoing (4) ===
 
   - source: N354
-    target: N240
-    label: structure_uniqueness_grounds_ratios
-    edge_status: D
-    justification: |
-      N354 derives the lepton spectrum from the unique D_F via Bär+APS
-      construction. Mass ratios in N240 follow because the same D_F
-      uniqueness picks out specific eigenvalue ratios — no free
-      parameters survive the construction.
-    why_forced: |
-      Alternative requires either non-unique D_F (contradicting
-      Bär+APS) or D_F not determining ratios (false: spectrum is
-      eigenvalue ratios up to overall scale).
-
-  - source: N354
     target: N372
     label: analogous_forcing_logic_different_group_structure
     edge_status: D
@@ -6465,34 +6015,6 @@ edges:
       D_4h cases — but Bär+APS is symmetry-general within the spectral
       triple framework; or no analogous forcing — but Sr₂RuO₄'s active
       space is empirically forced exactly by the analogous logic.
-
-  - source: N354
-    target: N_LeptonMassScale
-    label: scale_derived_here
-    edge_status: D
-    justification: |
-      The lepton mass scale (N_LeptonMassScale) is the absolute scale
-      derived from N354's D_F construction; without N354 the scale is
-      undetermined, with N354 it is fixed by the eta-invariant boundary
-      contribution.
-    why_forced: |
-      No alternative construction in the spectral-triple framework
-      produces the lepton mass scale without going through D_F via
-      APS or an equivalent boundary-spectrum method.
-
-  - source: N354
-    target: N_LeptonMassScale
-    label: scale_parameter_derived_here
-    edge_status: D
-    justification: |
-      The specific scale parameter A in the lepton-mass formula is
-      computed in N354 via D_F's eigenvalue spectrum on L(3,1). This
-      is the definitional source of A; N_LeptonMassScale uses A as
-      input.
-    why_forced: |
-      Alternative derivation of A would require either a different
-      manifold (forbidden by L(3,1) inevitability in N370) or a
-      non-Dirac operator (forbidden by spectral-triple structure).
 
   # === N372 outgoing (4) — sibling pairings ===
 
@@ -6773,78 +6295,6 @@ edges:
 
   # === N_LeptonMassScale outgoing (5) ===
 
-  - source: N_LeptonMassScale
-    target: N240
-    label: corrected_A_gives_masses
-    edge_status: D
-    justification: |
-      The corrected scale parameter A from N_LeptonMassScale, when
-      substituted into the mass-ratio formulas, yields lepton masses
-      matching N240. The bridge is direct numerical substitution
-      with no additional fits.
-    why_forced: |
-      Any other A value either misses the experimental masses or
-      requires an ad-hoc correction term — but A is fixed by the D_F
-      eigenvalue spectrum, with no degree of freedom for ad-hoc
-      adjustment.
-
-  - source: N_LeptonMassScale
-    target: N354
-    label: scale_A2_closes_N354
-    edge_status: D
-    justification: |
-      The A₂ sub-scale from N_LeptonMassScale closes N354's
-      construction by providing the specific eta-invariant boundary
-      contribution that fixes the absolute mass scale. Without A₂,
-      N354 produces only ratios; with A₂, it produces masses.
-    why_forced: |
-      A₂ is the unique boundary contribution consistent with APS;
-      no alternative closes the construction without violating
-      Bär+APS uniqueness.
-
-  - source: N_LeptonMassScale
-    target: N_Bar
-    label: eta_invariant_gives_delta
-    edge_status: D
-    justification: |
-      The eta-invariant from N_Bar (Bär+Vassilevich Dirac spectrum
-      on L(3,1)) supplies the δ correction that enters the lepton
-      mass formula as the boundary-spectrum contribution. The eta
-      structure is what determines δ; nothing else does.
-    why_forced: |
-      δ as a free parameter would be fittable to experiment but
-      structurally unmoored; as the eta-invariant readout, δ is
-      uniquely determined by L(3,1) topology.
-
-  - source: N_LeptonMassScale
-    target: N_ForcedId
-    label: delta_proved_by_gauge_invariance
-    edge_status: D
-    justification: |
-      The δ in the lepton mass formula is gauge-invariant — it does
-      not depend on coordinate choice — which proves it is a
-      ForcedId invariant of the underlying structure rather than a
-      coordinate artifact.
-    why_forced: |
-      A gauge-dependent δ would change under boundary-condition
-      reparametrisation, but its empirical value does not — proving
-      it is identified with the structural invariant.
-
-  - source: N_LeptonMassScale
-    target: N_TopologyProcessIdentity
-    label: DM_DF_same_object_two_coordinates
-    edge_status: D
-    justification: |
-      The mass operator D_M and the Dirac operator D_F appear as
-      separate quantities but are the same object viewed through
-      mass-coordinate vs spectral-coordinate readings — a direct
-      instance of N_TopologyProcessIdentity in the spectral-triple
-      formalism.
-    why_forced: |
-      Treating D_M and D_F as independent leads to over-counting
-      the spectral data; the topology-process identity unifies them
-      with no loss of information and gains the eigenvalue↔mass map.
-
   # === N_CommThm outgoing (3) ===
 
   - source: N_CommThm
@@ -6889,48 +6339,6 @@ edges:
       conditions; soft is the minimum protocol layer.
 
   # === N_WylerStepG outgoing (3) ===
-
-  - source: N_WylerStepG
-    target: N_ForcedId
-    label: boundary_irrelevance_ForcedId
-    edge_status: D
-    justification: |
-      Wyler's Step G result α = 1/137.036 is boundary-irrelevant —
-      the value does not depend on which boundary regularisation is
-      used. This boundary-independence proves α is a ForcedId invariant,
-      not a regulator artifact.
-    why_forced: |
-      A boundary-dependent α would change under regulator choice;
-      its empirical constancy across regulators is the ForcedId
-      signature.
-
-  - source: N_WylerStepG
-    target: N_LeptonMassScale
-    label: alpha_measured_constant_not_free
-    edge_status: D
-    justification: |
-      α from Step G enters the lepton mass scale as a measured
-      structural constant, not a free parameter. The mass-scale
-      derivation uses α as fixed input from Step G's boundary-irrelevant
-      computation.
-    why_forced: |
-      Treating α as free reintroduces a fit parameter the framework
-      explicitly excludes; Step G's derivation is what makes α a
-      structural constant.
-
-  - source: N_WylerStepG
-    target: N_TopologyProcessIdentity
-    label: R2_error_corrected
-    edge_status: D
-    justification: |
-      Step G's R₂ error term, originally treated as a separate
-      correction, is identified via N_TopologyProcessIdentity as a
-      coordinate-readout of the same boundary-spectrum structure that
-      gives the leading α value — one object, two coordinates.
-    why_forced: |
-      Treating R₂ as independent over-counts the boundary-spectrum
-      content; the topology-process identity unifies them and yields
-      the precise α = 1/137.036 value.
 
   # === N371 outgoing (3) ===
 
@@ -7280,19 +6688,6 @@ edges:
     why_forced: |
       Without N187's dissolution template, N188 has no path from
       structure to first-person content; with it, the path is direct.
-
-  - source: N240
-    target: N_LeptonMassScale
-    label: mass_scale_grounds_ratios
-    edge_status: D
-    justification: |
-      N_LeptonMassScale provides the absolute scale in which N240's
-      mass ratios become absolute masses. The ratios alone are
-      scale-free; the scale converts them to physical quantities.
-    why_forced: |
-      Without an absolute scale, mass ratios are dimensionless and
-      cannot be compared to experimental masses; the scale is the
-      necessary additional structural input.
 
   - source: N304
     target: N377
@@ -9077,19 +8472,6 @@ edges:
       Theorem without instance content is abstract; instance without
       theorem is unanchored. Pair structurally required.
 
-  - source: N140
-    target: N370
-    label: mass_ordering_grounds_in_L31_unique_spin
-    edge_status: D
-    justification: |
-      The strict mass ordering m_0 < m_1 < m_2 follows from L(3,1)'s
-      unique spin structure fixing the phase Ω. Without L(3,1), the
-      ordering has no structural anchor; with it, the ordering is
-      forced.
-    why_forced: |
-      L(3,1)'s spin uniqueness is the only structural feature that
-      fixes the ordering without empirical fitting. Forced link.
-
   - source: N218
     target: N370
     label: generation_isomorphism_grounds_in_L31
@@ -9129,59 +8511,6 @@ edges:
 
   # === N157, N161, N240, N281: Lepton mass derivation chain ===
 
-  - source: N157
-    target: N240
-    label: amplitudes_and_lepton_masses_two_sides_of_same_geometry
-    edge_status: D
-    justification: |
-      |z|² = 1/2 from Koide K = 2/3 (N157) and lepton mass ratios
-      (N240) come from the same Z_3-amplitude geometry. The Tsirelson
-      mirror at 2√2 ties quantum non-locality bound to the same
-      ratio. Three readings, one geometry.
-    why_forced: |
-      Treating amplitude and mass as separate geometric facts
-      violates N_NoSeparatePieces; identifying them as one
-      Z_3-amplitude geometry respects it.
-
-  - source: N161
-    target: DEF
-    label: zero_free_parameter_tau_mass_grounds_in_argmin_uniqueness
-    edge_status: D
-    justification: |
-      Tau mass derived with zero free parameters (from m_e, m_μ, K)
-      is the canonical evidence for DEF's argmin uniqueness in
-      lepton substrate: forced derivation = no parameter freedom.
-    why_forced: |
-      Zero-free-parameter result without argmin grounding is just
-      "lucky fit"; with DEF grounding, it is forced consequence.
-      Required pair.
-
-  - source: N161
-    target: N_InversiveTheory
-    label: zero_free_parameter_is_inversive_at_numerical_level
-    edge_status: D
-    justification: |
-      "Zero free parameters" is the inversive removal test at numerical
-      level: alternative tau-mass values do not survive removal under
-      the K = 2/3 + L(3,1) constraints. N161 IS N_InversiveTheory's
-      empirical demonstration in lepton mass.
-    why_forced: |
-      Inversive theory without numerical-level case lacks empirical
-      cleanness; N161 supplies the cleanest possible demonstration
-      (zero-parameter prediction). Pair is required.
-
-  - source: N281
-    target: N240
-    label: koide_brannen_phases_paired_with_lepton_ratios
-    edge_status: D
-    justification: |
-      θ_Brannen = 132.7324° = δ_L(3,1) supplies the geometric angle
-      that N240 uses to compute mass ratios. Phase + ratio pair are
-      one geometry seen as angle and as ratio.
-    why_forced: |
-      Phase without ratio derivation is geometric only; ratio without
-      phase grounding is empirical only. Required pair.
-
   # === N168: Dirac Operator + Mass Ratios ===
 
   - source: N168
@@ -9197,30 +8526,6 @@ edges:
       is the unique constructive source. Forced pairing.
 
   # === N171, N364: Confinement / QCD scale ===
-
-  - source: N171
-    target: N370
-    label: QCD_scale_grounds_in_L31_radius
-    edge_status: D
-    justification: |
-      Λ_QCD ≈ A is structurally identified with c/r_L where r_L is
-      the L(3,1) radius. The mass scale is not a free parameter but
-      a topological invariant of the manifold.
-    why_forced: |
-      Free Λ_QCD violates DEF's substrate-generality (would need
-      external dimension); topologically derived Λ_QCD respects it.
-
-  - source: N171
-    target: N364
-    label: confinement_scale_paired_with_confinement_principle
-    edge_status: D
-    justification: |
-      N364 (confinement as A_0 BPI constraint) and N171 (the actual
-      confinement scale Λ_QCD) are principle + value pair: N364 says
-      why confinement; N171 says at what scale.
-    why_forced: |
-      Principle without scale is abstract; scale without principle is
-      empirical only. Pair is required.
 
   # === N175, N178, N294: CKM and CP ===
 
@@ -9267,18 +8572,6 @@ edges:
     why_forced: |
       Strong CP as fine-tuning fails inversive test; topological
       restriction passes it. Forced.
-
-  - source: N294
-    target: N175
-    label: theta13_CKM_CP_paired_via_bismut_freed
-    edge_status: D
-    justification: |
-      sin θ_13 = 4/27 (DEMONSTRATED) and CKM CP phase from
-      Bismut-Freed Im[S_eff] = -π/9 — both come from the same
-      L(3,1) topological data. N294 ties θ_13 to CP via Bismut-Freed.
-    why_forced: |
-      Two derivations from same topology must be linked; pair is
-      structurally required.
 
   # === N182, N027: Path integral / Fermat ===
 
@@ -9483,30 +8776,6 @@ edges:
     why_forced: |
       Abstract invariants need concrete substrate realisation;
       L(3,1) is the canonical such substrate. Pair forced.
-
-  - source: N252
-    target: N_WylerStepG
-    label: Wyler_formula_grounds_in_StepG
-    edge_status: D
-    justification: |
-      1/α = 137.036 from Wyler conformal boundary IS the Step G
-      result of N_WylerStepG. Same numerical derivation in two
-      structural framings.
-    why_forced: |
-      Two same-result independent derivations must be linked;
-      duplication without identification violates N_NoSeparatePieces.
-
-  - source: N252
-    target: N370
-    label: Wyler_via_L31_Z3_reduction
-    edge_status: D
-    justification: |
-      Wyler conformal boundary IS the Z_3 reduction of L(3,1).
-      N370 supplies L(3,1); N252 uses its Z_3 reduction for α
-      derivation.
-    why_forced: |
-      Wyler without L(3,1) grounding is ad-hoc; with grounding,
-      α value is forced topological consequence.
 
   # Round 23: web-up batch 3 — cognition, biology, social, paradoxes
   # Closes forced edges for ~25 nodes in cognition/biology/social-info substrates
@@ -10194,29 +9463,6 @@ edges:
 
   # === N232, N243: CKM derivation chain ===
 
-  - source: N232
-    target: N240
-    label: eta_invariant_grounds_lepton_mass_phase
-    edge_status: D
-    justification: |
-      δ = |η(L(3,1))| = 2/9 from APS eta-invariant supplies the
-      Koide circulant phase Brannen fitted empirically. N232 supplies
-      the geometric derivation; N240 uses it for mass ratios.
-    why_forced: |
-      Geometric phase without empirical use is abstract; mass ratios
-      without geometric phase are empirical only.
-
-  - source: N243
-    target: N175
-    label: cabibbo_angle_paired_with_CKM_CP
-    edge_status: D
-    justification: |
-      sin(θ_Cabibbo) = |η(L(3,1))| = 2/9 ties Cabibbo angle to same
-      η that controls CKM CP phase (N175). One geometric invariant,
-      two CKM observables.
-    why_forced: |
-      One invariant controlling multiple observables forces the link.
-
   # === N327, N328, N332: thermodynamic / social ===
 
   - source: N327
@@ -10641,17 +9887,6 @@ edges:
       Same boundary, two metric readings; pair structurally required.
 
   - source: N168
-    target: N240
-    label: dirac_op_directly_yields_lepton_mass_ratios
-    edge_status: D
-    justification: |
-      Lepton mass ratios are eigenvalue-ratio-squareds of the Dirac
-      operator (N168). N240 supplies the empirical ratios; N168 the
-      operator-eigenvalue derivation.
-    why_forced: |
-      Operator + ratios pair definitionally.
-
-  - source: N168
     target: DEF
     label: dirac_op_realises_argmin_Z_in_spinor_substrate
     edge_status: D
@@ -10685,28 +9920,6 @@ edges:
       coordinate readings — quantum-action vs scale-dimension.
     why_forced: |
       Sibling classical-limit readings forced by structural unity.
-
-  - source: N243
-    target: N281
-    label: cabibbo_paired_with_koide_brannen_via_eta
-    edge_status: D
-    justification: |
-      Cabibbo angle (N243) sin θ_C = |η| = 2/9 and Koide-Brannen
-      phase (N281) δ = 2/9 share the same eta-invariant value.
-      Two CKM/lepton observables, one geometric invariant.
-    why_forced: |
-      One invariant controlling multiple sectors must be cross-linked.
-
-  - source: N243
-    target: N294
-    label: cabibbo_paired_with_theta_13_bismut_freed_in_CKM
-    edge_status: D
-    justification: |
-      Cabibbo (θ_12) and θ_13 (N294 via Bismut-Freed) are paired CKM
-      angles — same mixing matrix, two angles. Both grounded in
-      L(3,1) topological data.
-    why_forced: |
-      CKM angles from same topology must be cross-linked.
 
   - source: N250
     target: N218
@@ -11187,42 +10400,6 @@ edges:
 
   # === N240, N354, N355, N357, N358, N289 — lepton/quark mass derivations ===
 
-  - source: N240
-    target: DEF
-    label: lepton_mass_ratios_zero_free_param_argmin_Z
-    edge_status: D
-    justification: |
-      Lepton mass ratios m_μ/m_e and m_τ/m_μ are zero-free-parameter
-      derivations from Koide K = 2/3 + L(3,1) eigenvalues — direct
-      forced argmin Z output in fermion-mass substrate.
-    why_forced: |
-      Without DEF grounding, ratios are empirical fits; with DEF,
-      they are forced consequence of argmin uniqueness on the
-      manifold's spectrum.
-
-  - source: N240
-    target: N370
-    label: lepton_ratios_grounds_in_L31_eigenvalues
-    edge_status: D
-    justification: |
-      Mass ratios derive from Bär-Vassilevich eigenvalues on L(3,1).
-      N370 supplies manifold; N240 the eigenvalue ratios.
-    why_forced: |
-      Without manifold, eigenvalues have no canonical home; pair
-      definitionally required.
-
-  - source: N240
-    target: N_InversiveTheory
-    label: zero_free_param_is_inversive_at_lepton_mass
-    edge_status: D
-    justification: |
-      "Zero free parameters" = inversive removal test at numerical
-      level: alternative mass values do not survive K=2/3 + L(3,1)
-      constraints. N240 IS inversive theory's empirical demonstration.
-    why_forced: |
-      Inversive method needs canonical numerical demonstration;
-      lepton-ratio prediction is the cleanest such case.
-
   - source: N354
     target: DEF
     label: lepton_DF_uniqueness_realises_argmin_in_spectral_triple
@@ -11254,110 +10431,6 @@ edges:
       unique = inversive removal at spectral-triple level.
     why_forced: |
       Uniqueness IS inversive removal in mathematical form.
-
-  - source: N355
-    target: DEF
-    label: quark_DF_realises_argmin_in_quark_spectral_substrate
-    edge_status: D
-    justification: |
-      Quark D_F with Koide K and scale a_q is argmin Z on quark
-      sector spectral triple. Same argmin structure as lepton D_F,
-      different sector.
-    why_forced: |
-      Cross-sector argmin in same framework forced by DEF.
-
-  - source: N355
-    target: N370
-    label: quark_DF_uses_L31_substrate
-    edge_status: D
-    justification: |
-      Quark sector lives in L(3,1) covering with Z_3 acting on
-      M_3(C) algebra (per N235); N355 the resulting Dirac operator.
-    why_forced: |
-      Manifold + sector operator paired.
-
-  - source: N355
-    target: N354
-    label: quark_DF_paired_with_lepton_DF
-    edge_status: D
-    justification: |
-      Lepton (N354) and quark (N355) D_F are sibling realisations
-      in lepton vs quark sectors of the same spectral framework.
-    why_forced: |
-      Same framework, two sectors; pair forced.
-
-  - source: N357
-    target: DEF
-    label: quark_CKM_phase_via_argmin_Z_eta_invariant
-    edge_status: D
-    justification: |
-      δ_q is determined by L(3,1) eta-invariant + Bismut-Freed
-      contributions — argmin Z structural readout in CKM substrate.
-    why_forced: |
-      Free CKM phase violates DEF substrate-generality; forced
-      derivation respects it.
-
-  - source: N357
-    target: N370
-    label: quark_CKM_phase_via_L31_topology
-    edge_status: D
-    justification: |
-      δ_q derives from L(3,1) topological invariants. Manifold +
-      CKM phase pair.
-    why_forced: |
-      Topological invariants need manifold source; pair forced.
-
-  - source: N358
-    target: DEF
-    label: quark_mass_ratios_argmin_Z_spectral_substrate
-    edge_status: D
-    justification: |
-      Quark mass ratios from D_q eigenvalues = argmin Z output in
-      quark spectral substrate.
-    why_forced: |
-      Mass ratios as separate fits violate DEF; forced derivation
-      respects it.
-
-  - source: N358
-    target: N370
-    label: quark_ratios_grounds_in_L31_via_quark_DF
-    edge_status: D
-    justification: |
-      Quark mass ratios via quark D_F on L(3,1). Manifold +
-      operator + ratios chain.
-    why_forced: |
-      Eigenvalue chain forced by manifold-operator pairing.
-
-  - source: N289
-    target: DEF
-    label: top_quark_mass_scale_argmin_Z_consequence
-    edge_status: D
-    justification: |
-      Top quark mass scale is forced by structural derivation —
-      argmin Z output for the heaviest quark eigenvalue.
-    why_forced: |
-      Free top mass violates substrate-generality; forced
-      derivation respects it.
-
-  - source: N289
-    target: N370
-    label: top_quark_mass_via_L31_eigenvalue_extremum
-    edge_status: D
-    justification: |
-      Top quark sits at an extremum of L(3,1) Dirac spectrum;
-      manifold + extremum pair.
-    why_forced: |
-      Spectral extrema forced by manifold structure.
-
-  - source: N289
-    target: N240
-    label: top_quark_paired_with_lepton_mass_chain
-    edge_status: D
-    justification: |
-      Top quark and lepton mass chains are siblings in fermion
-      mass spectrum from L(3,1) eigenvalues.
-    why_forced: |
-      Same eigenvalue framework, two fermion sectors; pair forced.
 
   # === N029, N340 — chemistry/biology rate substrates ===
 
@@ -11654,26 +10727,6 @@ edges:
     why_forced: |
       Decoherence + path integral paired by definition.
 
-  - source: N135
-    target: DEF
-    label: higgs_mass_argmin_Z_via_v
-    edge_status: D
-    justification: |
-      m_H = v√(8/π³) uses measured v=246 GeV → argmin Z output
-      with no free parameters. DEF in Higgs sector.
-    why_forced: |
-      Higgs mass without DEF is fit; with DEF, forced.
-
-  - source: N135
-    target: N370
-    label: higgs_mass_grounds_in_L31_via_pi3_volume
-    edge_status: D
-    justification: |
-      π³ in m_H formula derives from Hua denominator on L(3,1) Wyler
-      conformal boundary. N370 + N135 paired.
-    why_forced: |
-      π³ source forced by manifold geometry.
-
   - source: N157
     target: DEF
     label: amplitudes_argmin_Z_grounds_tsirelson
@@ -11725,66 +10778,6 @@ edges:
       N194 + N182 are paired classical-limit readings.
     why_forced: |
       Classical limit cross-readings forced.
-
-  - source: N207
-    target: DEF
-    label: higgs_computation_argmin_Z_in_higgs_substrate
-    edge_status: D
-    justification: |
-      Higgs mass computation IS argmin Z in Higgs sector — DEF
-      specialised.
-    why_forced: |
-      Computation result forced by DEF in substrate.
-
-  - source: N207
-    target: N370
-    label: higgs_computation_grounds_in_L31_spectral_data
-    edge_status: D
-    justification: |
-      Higgs sector data derives from L(3,1) Wyler boundary +
-      spectral triple; N370 + N207 paired.
-    why_forced: |
-      Spectral data manifold-grounded.
-
-  - source: N209
-    target: DEF
-    label: spectral_action_BC_argmin_in_higgs_coupling
-    edge_status: D
-    justification: |
-      Spectral action boundary conditions for Higgs coupling = argmin
-      Z over BC choice — DEF at boundary substrate.
-    why_forced: |
-      Free BC violates DEF; argmin BC respects it.
-
-  - source: N209
-    target: N129
-    label: spectral_action_BC_uses_AF_algebra
-    edge_status: D
-    justification: |
-      Spectral action is functional of A_F + D_F (N129 + N354);
-      BC uses A_F structure.
-    why_forced: |
-      Spectral action + algebra paired.
-
-  - source: N251
-    target: DEF
-    label: alpha_RGE_argmin_Z_running_coupling
-    edge_status: D
-    justification: |
-      Fine structure constant + RGE running = argmin Z over
-      energy-scale dependent coupling.
-    why_forced: |
-      Without DEF, RGE is empirical formula; with DEF, forced.
-
-  - source: N251
-    target: N_WylerStepG
-    label: alpha_RGE_paired_with_step_G
-    edge_status: D
-    justification: |
-      α + RGE (N251) and Step G α value (N_WylerStepG) are paired —
-      bare value + running.
-    why_forced: |
-      Bare + running pair forced.
 
   # === N311, N350, N351, N352 — math/topology infrastructure ===
 
@@ -11984,16 +10977,6 @@ edges:
       N_Bar are manifold + spectrum paired.
     why_forced: |
       Spectrum + manifold paired by definition.
-
-  - source: N_Bar
-    target: N240
-    label: bar_spectrum_grounds_lepton_mass_ratios
-    edge_status: D
-    justification: |
-      Lepton mass ratios use Bär eigenvalues directly. N_Bar
-      supplies eigenvalues; N240 the ratios.
-    why_forced: |
-      Eigenvalue + ratio pair definitional.
 
   # === N_LeDoux, N_MI, N_SIT — psychology/communication ===
 
@@ -12245,26 +11228,6 @@ edges:
     why_forced: |
       Cosmological Λ value forced through natural-units bridge.
 
-  - source: N004
-    target: N252
-    label: natural_units_paired_with_alpha_via_Wyler
-    edge_status: D
-    justification: |
-      α = 1/137.036 (N252) emerges in natural units from L(3,1)
-      Wyler boundary; N004 is the natural-units framework.
-    why_forced: |
-      Constant emergence requires natural units framework.
-
-  - source: N004
-    target: N251
-    label: natural_units_paired_with_alpha_RGE
-    edge_status: D
-    justification: |
-      α + RGE running operates in natural units; N004's framework
-      makes the running structurally meaningful.
-    why_forced: |
-      RGE in natural units forced.
-
   # === N010 (A_0 Symmetry > Conformal) — 0 lateral ===
   - source: N010
     target: N311
@@ -12495,48 +11458,6 @@ edges:
       Generation iso + SPT-derived stability paired.
 
   # === Mass derivation chain laterals ===
-  - source: N140
-    target: N240
-    label: mass_scales_paired_with_lepton_ratios
-    edge_status: D
-    justification: |
-      Mass scales (m_0 < m_1 < m_2) and lepton mass ratios (N240)
-      are paired absolute-scale + ratio readings of the same
-      eigenvalue spectrum.
-    why_forced: |
-      Scale + ratio paired definitionally.
-
-  - source: N140
-    target: N281
-    label: mass_scales_paired_with_koide_brannen_phases
-    edge_status: D
-    justification: |
-      Mass scales + Koide-Brannen phases (N281) are paired —
-      magnitudes + phases of fermion mass complex structure.
-    why_forced: |
-      Magnitude + phase paired.
-
-  - source: N252
-    target: N087
-    label: alpha_via_wyler_paired_with_G_decomposition
-    edge_status: D
-    justification: |
-      Wyler formula α + G structural decomposition (N087) both
-      derive constants from L(3,1) topology. Sibling
-      constant-derivations.
-    why_forced: |
-      Constant-from-topology siblings forced.
-
-  - source: N252
-    target: N251
-    label: wyler_alpha_paired_with_RGE_running
-    edge_status: D
-    justification: |
-      Wyler α (N252) + RGE running α (N251) paired — bare value +
-      energy-scale dependence.
-    why_forced: |
-      Bare + running pair forced.
-
   # === N027 (Fermat) lateral ===
   - source: N027
     target: N182
@@ -12732,16 +11653,6 @@ edges:
       Sectors + content paired.
 
   - source: N178
-    target: N294
-    label: strong_CP_paired_with_theta13_bismut_freed
-    edge_status: D
-    justification: |
-      Strong CP (N178) + θ_13 via Bismut-Freed (N294) are paired
-      CP-violation phenomena resolved by L(3,1) topology.
-    why_forced: |
-      L(3,1)-topology CP siblings.
-
-  - source: N178
     target: N175
     label: strong_CP_paired_with_CKM_CP
     edge_status: D
@@ -12773,16 +11684,6 @@ edges:
     why_forced: |
       Invariants + use paired.
 
-  - source: N245
-    target: N294
-    label: L31_invariants_paired_with_bismut_freed
-    edge_status: D
-    justification: |
-      Bismut-Freed Im[S_eff] (N294) is one of L(3,1) invariants
-      (N245) used for CKM CP.
-    why_forced: |
-      Invariant + use paired.
-
   - source: N259
     target: N016
     label: classical_paradoxes_paired_with_zombie_dissolution
@@ -12813,16 +11714,6 @@ edges:
       structure.
     why_forced: |
       Thermodynamic-substrate siblings forced.
-
-  - source: N364
-    target: N171
-    label: confinement_principle_paired_with_QCD_scale
-    edge_status: D
-    justification: |
-      Confinement as A_0 BPI constraint (N364) + QCD confinement
-      scale (N171) paired — principle + scale.
-    why_forced: |
-      Principle + numerical-scale paired.
 
   - source: N364
     target: N366
@@ -13383,16 +12274,6 @@ edges:
       this value does not depend on naming. Removing N275 loses the
       label-independence restriction; removing N178 loses the value.
 
-  - source: N275
-    target: N294
-    label: CP_Z3_paired_with_CKM_CP_via_eta_invariant
-    edge_status: D
-    justification: |
-      N275's CP Z_3 reflection paired with N294's CKM CP via
-      Bismut-Freed eta-invariant structure.
-    why_forced: |
-      CP-Z_3 + CKM-CP siblings.
-
   # === N276: antimatter Z_3 inversion ===
   - source: N276
     target: N370
@@ -13523,29 +12404,6 @@ edges:
       group-theoretic theorem; with DEF, it is forced consequence
       of argmin Z over representation choice.
 
-  - source: N243
-    target: DEF
-    label: cabibbo_angle_argmin_Z_via_eta_invariant
-    edge_status: D
-    justification: |
-      Cabibbo angle sin(θ_C) = |η(L(3,1))| = 2/9 is argmin Z
-      structural output via eta-invariant — DEF in CKM substrate.
-    why_forced: |
-      Free Cabibbo angle violates DEF substrate-generality;
-      η-invariant derivation respects it.
-
-  - source: N294
-    target: DEF
-    label: theta13_bismut_freed_argmin_Z_topological_output
-    edge_status: D
-    justification: |
-      sin(θ_13) = 4/27 + Bismut-Freed Im[S_eff] = -π/9 are argmin
-      Z topological outputs from L(3,1). DEF in topological-
-      anomaly substrate.
-    why_forced: |
-      Free θ_13 + free CP phase violate DEF; topology-derived
-      values respect it.
-
   - source: N281
     target: DEF
     label: koide_brannen_phase_argmin_Z_geometric_output
@@ -13591,18 +12449,6 @@ edges:
     why_forced: |
       Spectral data without DEF grounding is computation only;
       with DEF, forced argmin Z output.
-
-  - source: N171
-    target: DEF
-    label: QCD_scale_argmin_Z_topological_invariant
-    edge_status: D
-    justification: |
-      Λ_QCD ≡ A is argmin Z structural invariant from L(3,1)
-      radius — DEF in QCD substrate. Not free parameter, forced
-      topological output.
-    why_forced: |
-      Free Λ_QCD violates DEF substrate-generality; topological
-      derivation respects it.
 
   - source: N371
     target: DEF
@@ -13655,18 +12501,6 @@ edges:
       Randomness-as-separate-piece contradicts N_NoSeparatePieces
       total claim; observer-relative reading respects it.
 
-  - source: N294
-    target: N_InversiveTheory
-    label: theta13_zero_free_param_inversive_at_topology
-    edge_status: D
-    justification: |
-      θ_13 = 4/27 with 0.37% accuracy from L(3,1) Bismut-Freed
-      = inversive removal at topological level — alternative
-      θ_13 values do not survive L(3,1) constraint.
-    why_forced: |
-      Inversive method at numerical-topology level forced by
-      structural derivation precision.
-
   - source: N281
     target: N_InversiveTheory
     label: koide_brannen_phase_inversive_at_geometric_level
@@ -13709,29 +12543,6 @@ edges:
   # sub-r_0 regime, BPI substrate, etc.).
 
   # === CKM/lepton phase cluster: η-invariant siblings ===
-  - source: N281
-    target: N294
-    label: koide_brannen_paired_with_theta13_via_eta_invariant
-    edge_status: D
-    justification: |
-      Koide-Brannen phase θ_Brannen and θ_13 both derive from
-      L(3,1) η-invariant (|η| = 2/9 + Bismut-Freed contribution).
-      Same geometric source, two CKM/lepton observables.
-    why_forced: |
-      One η-invariant controlling multiple phases must cross-link;
-      shared geometric source forces sibling pair.
-
-  - source: N294
-    target: N281
-    label: theta13_paired_with_koide_brannen_via_shared_topology
-    edge_status: D
-    justification: |
-      Reverse direction: θ_13 and Brannen phase are paired
-      L(3,1)-topology consequences. Both use eta + Bismut-Freed
-      structural data.
-    why_forced: |
-      Bidirectional pairing forced by symmetric geometric origin.
-
   # === Spectral / heat kernel cluster ===
   - source: N281
     target: N353
@@ -13745,18 +12556,6 @@ edges:
       Phase computation requires heat-kernel input; pair
       definitionally required.
 
-  - source: N294
-    target: N353
-    label: bismut_freed_contribution_uses_heat_kernel_data
-    edge_status: D
-    justification: |
-      Bismut-Freed Im[S_eff] = -π/9 (N294) is computed from the
-      heat-kernel coefficients on L(3,1) × S^1 (N353). Effective
-      action + heat-kernel data paired.
-    why_forced: |
-      Effective action + spectral data paired by Bismut-Freed
-      construction.
-
   - source: N364
     target: N353
     label: confinement_scale_grounded_in_heat_kernel_data
@@ -13767,16 +12566,6 @@ edges:
       N353 the spectral input.
     why_forced: |
       Confinement scale + spectral data paired definitionally.
-
-  - source: N171
-    target: N353
-    label: QCD_scale_uses_heat_kernel_on_L31
-    edge_status: D
-    justification: |
-      Λ_QCD = c/r_L (per N171) where r_L is L(3,1) radius derived
-      from heat-kernel data (N353). Scale + spectral input paired.
-    why_forced: |
-      Scale formula requires spectral data; pair forced.
 
   # === Sub-r_0 / Z_3 representation cluster ===
   - source: N094
@@ -13838,29 +12627,6 @@ edges:
       BPI-constraint phenomena across substrates paired.
 
   # === Mass + manifold cluster ===
-  - source: N281
-    target: N294
-    label: brannen_phase_paired_with_theta13_geometric_link
-    edge_status: D
-    justification: |
-      Brannen phase 132.7324° and θ_13 are paired geometric
-      consequences of L(3,1) topology — supplements the
-      eta-invariant edge with explicit geometric pairing.
-    why_forced: |
-      Geometric phases with shared topological source forced
-      sibling.
-
-  - source: N243
-    target: N353
-    label: cabibbo_via_eta_paired_with_heat_kernel_data
-    edge_status: D
-    justification: |
-      Cabibbo angle sin(θ_C) = |η| = 2/9 uses η-invariant computed
-      from heat-kernel data on L(3,1). Phase + spectral data
-      paired.
-    why_forced: |
-      Phase + spectral data shared on same manifold; pair forced.
-
   # Round 34: multi-target drug as rate-axis modulator — lithium analysis
 
   - source: DEF
@@ -24798,12 +23564,6 @@ nodes:
     z_hidden: 0.2
     # Koide K=2/3 — algebraic structural identity
 
-  - id: N_LeptonMassScale
-    z_struct: 0.6
-    z_therm: 0.3
-    z_hidden: 0.1
-    # mass scale via QCD string tension — Z_struct + Z_therm
-
   - id: N129
     z_struct: 0.8
     z_therm: 0.1
@@ -25011,12 +23771,6 @@ nodes:
     z_hidden: 0.3
     # BPI fundamental operation = dimensional projection (structural with hidden K-gap)
 
-  - id: N240
-    z_struct: 0.7
-    z_therm: 0.1
-    z_hidden: 0.2
-    # lepton mass ratios — structural eigenvalue ratios
-
   - id: N304
     z_struct: 0.6
     z_therm: 0.2
@@ -25034,12 +23788,6 @@ nodes:
     z_therm: 0.2
     z_hidden: 0.1
     # Dirac spectrum + heat kernel on L(3,1) — structural with thermal trace
-
-  - id: N_WylerStepG
-    z_struct: 0.7
-    z_therm: 0.1
-    z_hidden: 0.2
-    # Step G α=1/137.036 — boundary-irrelevant structural derivation
 
   # === structure (3) ===
   - id: N110
@@ -25470,17 +24218,7 @@ nodes:
     z_therm: 0.1
     z_hidden: 0.1
 
-  - id: N135
-    z_struct: 0.6
-    z_therm: 0.2
-    z_hidden: 0.2
-
   - id: N138
-    z_struct: 0.6
-    z_therm: 0.2
-    z_hidden: 0.2
-
-  - id: N140
     z_struct: 0.6
     z_therm: 0.2
     z_hidden: 0.2
@@ -25495,17 +24233,7 @@ nodes:
     z_therm: 0.2
     z_hidden: 0.2
 
-  - id: N161
-    z_struct: 0.6
-    z_therm: 0.2
-    z_hidden: 0.2
-
   - id: N168
-    z_struct: 0.6
-    z_therm: 0.2
-    z_hidden: 0.2
-
-  - id: N171
     z_struct: 0.6
     z_therm: 0.2
     z_hidden: 0.2
@@ -25550,16 +24278,6 @@ nodes:
     z_therm: 0.1
     z_hidden: 0.1
 
-  - id: N207
-    z_struct: 0.6
-    z_therm: 0.2
-    z_hidden: 0.2
-
-  - id: N209
-    z_struct: 0.6
-    z_therm: 0.2
-    z_hidden: 0.2
-
   - id: N218
     z_struct: 0.8
     z_therm: 0.1
@@ -25580,27 +24298,12 @@ nodes:
     z_therm: 0.1
     z_hidden: 0.1
 
-  - id: N243
-    z_struct: 0.6
-    z_therm: 0.2
-    z_hidden: 0.2
-
   - id: N245
     z_struct: 0.8
     z_therm: 0.1
     z_hidden: 0.1
 
   - id: N250
-    z_struct: 0.6
-    z_therm: 0.2
-    z_hidden: 0.2
-
-  - id: N251
-    z_struct: 0.6
-    z_therm: 0.2
-    z_hidden: 0.2
-
-  - id: N252
     z_struct: 0.6
     z_therm: 0.2
     z_hidden: 0.2
@@ -25641,26 +24344,6 @@ nodes:
     z_hidden: 0.3
 
   - id: N281
-    z_struct: 0.6
-    z_therm: 0.2
-    z_hidden: 0.2
-
-  - id: N289
-    z_struct: 0.6
-    z_therm: 0.2
-    z_hidden: 0.2
-
-  - id: N293
-    z_struct: 0.6
-    z_therm: 0.2
-    z_hidden: 0.2
-
-  - id: N294
-    z_struct: 0.6
-    z_therm: 0.2
-    z_hidden: 0.2
-
-  - id: N295
     z_struct: 0.6
     z_therm: 0.2
     z_hidden: 0.2
@@ -25746,21 +24429,6 @@ nodes:
     z_hidden: 0.1
 
   - id: N353
-    z_struct: 0.6
-    z_therm: 0.2
-    z_hidden: 0.2
-
-  - id: N355
-    z_struct: 0.6
-    z_therm: 0.2
-    z_hidden: 0.2
-
-  - id: N357
-    z_struct: 0.6
-    z_therm: 0.2
-    z_hidden: 0.2
-
-  - id: N358
     z_struct: 0.6
     z_therm: 0.2
     z_hidden: 0.2
@@ -25897,22 +24565,6 @@ nodes:
       (3) Politeness theory (N_BrownLev): face-redress strategies are argmin over Z_therm interpersonal cost; embedded in optimal communication.
       (4) Class A: optimal communication IS argmin Z in symbolic-communicative substrate; not analogical claim.
 
-  - id: N_LeptonMassScale
-    why_status: |
-      DEMONSTRATED via:
-      (1) Sub-A1 (m_e from Wyler-derived α and other measured constants): all elements DEMONSTRATED individually with chain to L(3,1) topology + measured constants.
-      (2) Sub-A2 (m_τ via Koide K=2/3): DEMONSTRATED via Shore-Johnson additivity + equipartition argument forcing K=2/3 attractor.
-      (3) Trap 5 dissolution (R3-disguised): demanding "derivation of α" before granting m_e DEMONSTRATED is R3 error; α is measured constant per N_WylerStepG, not free parameter — measured constants do NOT lower status.
-      (4) Together with N_WylerStepG (Step G boundary irrelevance DEMONSTRATED), full lepton-mass chain has no remaining identification gaps.
-
-  - id: N_WylerStepG
-    why_status: |
-      DEMONSTRATED via:
-      (1) Hua-Cartan formula: boundary S^1 does not enter Vol(D_5) calculation. The cancellation question is asking about a quantity that isn't in the calculation at all.
-      (2) Trap 6 dissolution: asking "show X cancels" presupposes X enters; first question is whether X enters. For S^1 in Wyler ratio: it does not enter (Hua-Cartan).
-      (3) Trap 5 dissolution: requiring α derivation for m_e DEMONSTRATED is R3 error; α is measured constant, not free parameter, so its measurement does not lower the derivation status.
-      (4) Result: α^{-1} = 137.036... DEMONSTRATED via Wyler(L(3,1)) = Wyler(S^3); m_e structurally determined per N_LeptonMassScale Sub-A1.
-
   # ─── Phase 2: 9 stub-node why_status fills (chain-membership justification) ───
 
   - id: N274
@@ -26048,14 +24700,6 @@ nodes:
       (3) I_Quant requires quantised flux → H_1 ≠ 0 with finite discrete spectrum → H_1 = ℤ_n for integer n ≥ 2.
       (4) Inversive: alternative chain complexes violate at least one of four invariants; ∂²=0 with three non-trivial boundary operators is uniquely forced.
 
-  - id: N240
-    why_status: |
-      DEMONSTRATED via:
-      (1) Direct derivation: m_e:m_μ:m_τ ratios from geometric angle arg(b) = 132.7324° via λ_k eigenvalues.
-      (2) m_μ/m_e = (λ_1/λ_0)² ≈ 206.77 (PDG: 206.77); m_τ/m_μ = (λ_2/λ_1)² ≈ 16.82 (PDG: 16.82) — zero-free-parameter predictions matching to PDG precision.
-      (3) Inversive: alternative ratios require different D_F structure; D_F is forced by L(3,1) topology + Krajewski/Wedderburn (per N_LeptonMassScale Sub-A1 chain).
-      (4) Absolute mass scale A² = (m_p/3)(1+3α/2π) DEMONSTRATED via N_LeptonMassScale; both Sub-A1 and Sub-A2 closed.
-
   - id: N218
     why_status: |
       DEMONSTRATED via:
@@ -26063,14 +24707,6 @@ nodes:
       (2) Algebra constraint: A*F = ℂ ⊕ ℍ ⊕ M_3(ℂ) acts generation-independently — algebraic structure forces 3-fold partition.
       (3) Independent topological path: provides second derivation of N_gen=3 via covering topology (parallel to N370 baryon argument).
       (4) Inversive: alternative iso would require breaking algebra-action-on-generations symmetry; falsified by SM phenomenology consistency.
-
-  - id: N294
-    why_status: |
-      DEMONSTRATED via:
-      (1) sin(θ_13) = |Q_u|·|η| = 4/27 → 0.14761 (PDG 0.14816, Δ=0.37%) — DEMONSTRATED for θ_13 itself with no identification gap.
-      (2) Bismut-Freed theorem: Im[S_eff(L(3,1))] = (π/2)·η = -π/9 (exact mathematical theorem applied to L(3,1) topology).
-      (3) Class B identification with CKM phase: η̄_CKM = π/9 ≈ 0.3491 (PDG 0.348, Δ=0.31%) — identification step from Im[S_eff] to physical CKM phase is one Class-B identification, hence STRONG portion.
-      (4) Gatto-Sartori-Tonin: m_d/m_s ≈ |η|² = 4/81 — additional cross-check from quark sector.
 
   - id: N353
     why_status: |

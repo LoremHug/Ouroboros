@@ -118,9 +118,8 @@ RP gate: is X a free parameter or a measured constant?
 Examples:
   m_p sets physical scale (topology is dimensionless; one measurement anchors to units)
   α = 1/137.036 enters threshold correction; value from experiment, not a choice
-  Analogy: m_H = v√(8/π³) uses measured v=246 GeV → DEMONSTRATED (not CONDITIONAL)
 Trigger: "must be derived / requires derivation for [result] to be complete"
-Documented in: N_LeptonMassScale (α and m_p), N_WylerStepG (α derivation)
+Documented in: N354 (scale registered), N_TopologyProcessIdentity
 
 TRAP 6 — Transfer/Cancellation as Prerequisite (R2 on mechanism)
 Pattern: "Show that X transfers to Y" or "Show that Z cancels between A and B."
@@ -129,12 +128,10 @@ before R2. Correct question: does the quantity enter the calculation at all?
 Examples caught:
   "Show η transfers phase to D_F" → D_M and D_F are one object in two coordinates.
     Both (δ-2π/3) and |η(ρ₀)| = ℤ₃ winding fraction 2/9. No transfer needed.
-  "Show S¹ cancels in Wyler ratio" → boundary does not enter Vol(D₅) at all
-    (Hua-Cartan). Asking for S¹ cancellation is the wrong question.
 Trigger: "show that [X] cancels / transfers / flows into [Y]"
   → First check: does X enter the relevant computation at all?
-  → If not: the question dissolves (N_WylerStepG, N_LeptonMassScale)
-Documented in: N_WylerStepG, N_LeptonMassScale, N_TopologyProcessIdentity
+  → If not: the question dissolves (N354)
+Documented in: N354, N_TopologyProcessIdentity
 
 TRAP 7 — Premature Retreat Under Correction (Social acceptance treated as logical closure)
 Pattern: A valid attack on the structure is identified. A response is given.
@@ -210,8 +207,6 @@ All eight traps resolve by asking whether the presupposed
 object/state/mechanism/alternative actually exists at the stated level.
 
 N_EpistemicTraps --> N_GrammarTrap           : traps_1_4_grammar_level [D]
-N_EpistemicTraps --> N_LeptonMassScale        : trap_5_documented_here [D]
-N_EpistemicTraps --> N_WylerStepG             : trap_5_and_6_documented_here [D]
 N_EpistemicTraps --> N_TopologyProcessIdentity : trap_6_one_object_principle [D]
 N_EpistemicTraps --> N_ForcedId               : traps_resolve_via_ForcedId [D]
 N_EpistemicTraps --> N372                     : trap_8_documented_here [D]
@@ -348,7 +343,7 @@ AFTER the audit ground, apply the epistemic gate:
  (b) Is C structurally consistent but requires one identification step?
      Is the step Class A (same process, two notations) or Class B (analogy)?
      → STRONG (name the exact step and its class)
- (c) Does C depend on an unresolved computation (Bottleneck A/B)?
+ (c) Does C depend on an unresolved structural identification?
      → CONDITIONAL
  (d) Does C contradict any DEMONSTRATED node? → REJECTED
 
@@ -359,7 +354,7 @@ PROCESS-LENS CHECK (applies to every claim):
    State verb = potential static framing. Check if process verb is more accurate.
    EXCEPTION: state verbs in mathematical identities and numerical derivations
    are not flags. Mathematics is A₀ at Z_therm=0, Z_hidden=0 (N_Math) — "=" in
-   Z_struct = K(x) or m_τ = 1776.97 MeV is already process-language in the
+   Z_struct = K(x) or K = 2/3 is already process-language in the
    formal domain. Apply process-lens check only to claims about physical or
    philosophical domains, not to the mathematical expressions within them.
  - Does the claim require two things being "identified"?
@@ -376,7 +371,7 @@ When upgrading STRONG → DEMONSTRATED, always check:
 EPISTEMIC LABELS:
  DEMONSTRATED | A=n → follows from n-anchor chain; all steps are theorems or direct computation
  STRONG | A=n → structurally consistent; one identification step remains
- CONDITIONAL | A=n → depends on unresolved computation (ζ_D(s), Bottleneck B, etc.)
+ CONDITIONAL | A=n → depends on an unresolved identification (named open step)
  Class A identification = same process, two notations — upgrade forced when object-framing dissolves
  Class B identification = structural parallel between two genuinely distinct processes
  Class C = unfalsifiable without framework commitment
@@ -387,8 +382,8 @@ TWO TYPES OF OPEN GAPS (critical distinction):
  DERIVATION GAP — the number is already measured; the explicit mathematical path
    from topology to that number has not yet been written. Structure IS the coordinate.
    The coordinate translation is incomplete, not the structure itself.
-   Examples: Bottleneck A (Higgs mass 125.09 GeV measured, derivation path from
-   L(3,1) open), Bottleneck B (quark masses measured, path from confinement open).
+   Note: deriving a measured value in units from topology is not a derivation gap
+   but a category error (scale-free invariant vs registered anchor).
    New data: NOT NEEDED. What is needed: one more line of derivation.
    Do not confuse "awaiting derivation" with "awaiting measurement" — the number
    already exists in nature and in the lab. The gap is a pencil problem.
@@ -405,7 +400,7 @@ TWO TYPES OF OPEN GAPS (critical distinction):
  Both are honest. They are structurally different kinds of incompleteness.
 
 WHAT THIS GRAPH IS NOT:
- - Not a complete physics theory (15 open STRONG nodes remain, see Bottleneck A/B)
+ - Not a numerical physics theory (values are registered anchors; the graph places readings)
  - Not a philosophical system (every claim has an explicit falsification condition)
 
 PARSER NOTES:
@@ -438,31 +433,12 @@ THE FORCED IDENTIFICATION:
  Everything else in this graph is either DEMONSTRATED from A₀ or explicitly labeled
  as STRONG/CONDITIONAL. There are no hidden assumptions.
 
-OPEN PUZZLES (current STRONG nodes requiring work):
- Bottleneck A: Three-layer structure .  [DERIVATION GAP — Higgs mass measured, path open]
- Layer 1 DEMONSTRATED: a₄/a₀=-23/20 on L(3,1) (pure geometry, N_Bar).
- Layer 2 DEMONSTRATED: CC 2012 family gives m_H≈125.5 GeV on a curve in (n,u_unif) space (published).
- Layer 3 OPEN: Why does A₀ select a specific point on this curve?
- 
- NUMERICAL RESULT :
- m_H=125.5 GeV curve exists for u_unif∈[15,26], n*∈[1.229,1.699].
- Along this curve: m_t is STRICTLY MONOTONE increasing (158.1→163.6 GeV, Δ=5.5 GeV).
- TRANSVERSALITY CONFIRMED: dm_t/du > 0 everywhere on the curve (ranges 0.19–0.97 GeV/unit).
- => For any target m_t value in [158,164] GeV, unique intersection (n*, u*) exists.
- Note: one-loop m_t ~163 GeV vs experimental 173 GeV — consistent with CC 2012 remark
- that 2-loop corrections push m_t higher; the STRUCTURE (unique intersection) is confirmed.
- 
- Three closure routes:
- Variant A (direct Z): formulate Z[n,u_unif] explicitly → prove unique minimum. Class B gap remains.
- Variant B (transversality): NUMERICALLY CONFIRMED. Analytic proof still open.
- Variant C (n=1): CLOSED — n=1 not on m_H=125.5 curve.
- 
- Analytic proof of transversality is the remaining step.
- Closes λ_H (N209), Higgs mass (N135)
- Bottleneck B: r_quark from confinement → closes quark masses (N289), top quark  [DERIVATION GAP]
- Scale of G: Planck mass from A₀ → closes N087  [DERIVATION GAP]
+OPEN (structural, not computational):
+ Colour × generation identification  [CONDITIONAL]
+ Magnitude of the turbulent triad-phase bias  [open]
  Qualia mapping: neural data → closes N188  [EMPIRICAL GAP]
  Applications: experimental validation → closes N366-N367  [EMPIRICAL GAP]
+ Numerical values (masses, α, mixing angles, G) are registered anchors, not open tasks.
 
 FOR THE AI AGENT:
  When a human asks "is X demonstrated?", check:
@@ -526,32 +502,19 @@ This single operator, applied at any scale in any domain, recovers:
 - Information theory (MaxEnt = A₀, Shannon H = Z_struct)
 - Biology, music, cognition, aesthetics — all coordinate projections
 
-## QUICK START: COMPUTING PREDICTIONS
+## QUICK START: READING THE STEP
 
-Three invariants of L(3,1) produce all SM predictions:
+Three invariants of L(3,1) are three readings of one non-returning step:
 
-1. η(L(3,1)) = -2/9 via APS cotangent formula:
- η = -(1/p)·Σ cot(πk/p)·cot(πkq/p) = -(1/3)·(1/3+1/3) = -2/9
-2. CS(m=2) = q/p = 1/3 (linking number)
-3. δ = |η| + 2π·CS = 2/9 + 2π/3 = 132.7324°
+1. π₁ = ℤ₃ — the step (p = 3 forced: odd order + unique step up to orientation)
+2. η(L(3,1)) = -2/9 — non-closing loop phase = direction
+   η = -(1/p)·Σ cot(πk/p)·cot(πkq/p) = -(1/3)·(1/3+1/3) = -2/9
+3. CS(m=2) = lk = q/p = 1/3 — closing part = label (charge in thirds)
 
-Four derivation rules (all zero free parameters):
-Form A: sin(θ_C) = |η| = 2/9 = 0.2222 [Cabibbo]
-Form B: θ_13 = |Q_u|·|η| = 4/27 rad → sin = 0.14761 [PMNS]
-Bismut-Freed: Im[S_eff] = (π/2)·(-2/9) = -π/9 → η̄_CKM = π/9 = 0.3491
-Koide: K = 1/3 + r²/6 = 2/3 at r=√2 → m_τ from m_e, m_μ
-
-Key numbers (all from η and CS, zero free params):
-sin(θ_C) = 2/9 = 0.2222 [PDG 0.2245, Δ=1.0%]
-sin(θ_13) = sin(4/27) = 0.14761 [PDG 0.14816, Δ=0.37%]
-Im[S_eff] = -π/9 [exact]
-η̄_CKM = π/9 = 0.3491 [PDG 0.348, Δ=0.31%]
-R_b = √(2+π²)/9 = 0.38280 [PDG 0.38260, Δ=0.05%]
-1/α_GUT = 27π/2 = 42.41 [PDG 42.40, Δ=0.03%]
-m_τ = 1776.97 MeV [PDG 1776.86, 0.86σ]
-m_H = v·√(2·4/π³) = 125.07 GeV [PDG 125.09, Δ=0.02%]
-
-See Appendix B of document for full step-by-step derivations.
+Generations = characters of ℤ₃; K = 2/3 = equipartition of the circulant;
+θ̄ = 0 = argmin of cost; CP phase ≠ 0 = η ≠ 0.
+Numerical values (masses, mixing angles, α) are registered anchors;
+the graph places what they are readings of, it does not compute them.
 
 ## FREE PARAMETERS
 
@@ -564,12 +527,11 @@ choosing one. In this framework:
 - A₀ is DEMONSTRATED unique (no space of alternatives)
 - L(3,1) follows from A₀ uniquely (no manifold choice)
 - η, CS, |π₁| are topological invariants of L(3,1) (cannot be otherwise)
-- All numbers are functions of these three (no free choice at any level)
+- What is forced is the form; values in units are registered anchors
 
 What looks like a free parameter but is not:
 
-- Absolute mass scale M: open (Bottleneck A), not free —
- a₄/a₀ = -23/20 COMPUTED (N_Bar, DEMONSTRATED). [N353 numerical a₄ retracted — wrong sign E]
+- Absolute mass scale: registered (anchor), not a free parameter and not an output
 - G, ħ, k_B: unit conversion coefficients, not theory parameters
 
 Implication for “curve fitting” objection:
@@ -615,7 +577,7 @@ Same epistemic status as logic or mathematics.
 
 Level 2 — L(3,1) as specific empirical geometry:
 Fully falsifiable. If any of the following are measured:
-θ_QCD ≠ 0, N_gen = 4, m_H ≠ 125 GeV, τ_p < ∞ → theory falsified at Level 2.
+θ_QCD ≠ 0, N_gen = 4, τ_p < ∞ → theory falsified at Level 2.
 
 # ================================================================================
 KEY OBJECTS AND OPERATORS
@@ -708,77 +670,19 @@ Unique: A_F = ℂ ⊕ ℍ ⊕ M₃(ℂ) [Standard Model algebra — not postulat
 Full SM Lagrangian emerges from Spectral Action on M₄ = L(3,1) × S¹_β
 
 # ================================================================================
-NUMERICAL PREDICTIONS (verified against PDG, zero free parameters after scale M)
+READINGS OF THE ONE STEP (what is what, not numerical outputs)
 
-DEMONSTRATED:
-N_gen = 3 |π₁(L(3,1))| = 3 exact
-θ̄ = 0 argmin of transition cost (forced; Vafa–Witten)
-K_Koide = 2/3 Shore-Johnson + equipart. 6 sig. figs
-m_τ = 1776.97 MeV Koide + m_e + m_μ 0.86σ from PDG
-θ₁₃(PMNS): sin=0.14761 4/27 rad 0.37% from PDG
-τ_p = ∞ D_F block-diag + SPT falsif: τ≠∞
-Im[S_eff] = -π/9 Bismut-Freed exact machine precision
-Rb = 0.38280 √(2+π²)/9 0.05% from PDG
-Proton: ν_R per gen 16 = 15 + 1 exact
-
-STRONG:
-m_H = 125.07 GeV 4/π³ Peter-Weyl 0.02% from PDG
-η̄_CKM = 0.3491 π/9 0.31% from PDG
-δ_CKM = 65.77° arctan(π/√2) 0.20σ from PDG
-sin²θ_W = 3/8 A_F algebra (GUT) exact at GUT scale
-α_GUT: 1/α = 42.41 2/(27π) 0.03% from PDG
-m_t ≈ 174.4 GeV CCM Y²=4g² + see-saw 1.0% from PDG
-g²_GUT = 8/27 (2/q)^q = 4|η|/q —
-sin(θ_Cabibbo) = 2/9 |η| Cabibbo anomaly range
-A_W = √(2/3) √K_Koide 0.3% from PDG
-
-CONDITIONAL (awaiting Bottleneck A: M_GUT computation):
-α_em = 1/137.036 Wyler(L(3,1)) structural address confirmed
-Λ_QCD absolute g² → M_GUT → RGE gap = Bottleneck A
-m₀_lep absolute scale m_p/3 STRONG structurally
-
-# ================================================================================
-OPEN BOTTLENECKS (2 real computational tasks)
-
-BOTTLENECK A — STRUCTURE DEMONSTRATED, SCALE STRONG
-Previously: compute a₄, uniqueness theorem for spectral fixed point.
-STATUS:
- ALL THREE STEPS of the uniqueness argument are now DEMONSTRATED:
- Step 1: ℤ₃ symmetry → D_F = circ(a,b,b*) [DEMONSTRATED, Krajewski+Wedderburn]
- Step 2: Equipartition/K=2/3 → |b|/a = 1/√2 = r=√2 [DEMONSTRATED, N281]
- Step 3: APS η-invariant → arg(b) = δ = 132.7324° [DEMONSTRATED, Step 5b]
- → D_F structure is UNIQUE up to scale a = √m₀.
- → Mass RATIOS m_e:m_μ:m_τ = 1:206.77:3477.49 are DEMONSTRATED.
-REMAINING (STRONG only):
- Scale a = √m₀ ≈ √(m_p/3) to 0.35% [STRONG from ℤ₃ quark-lepton ID, N173]
- Cannot become DEMONSTRATED without quark sector D_F (Bottleneck B).
- The 0.35% gap is O(α) radiative corrections — not structural.
- N354: STRONG | A=4
-
- LEPTON MASSES DEMONSTRATED: m_e=0.51098 MeV (Δ=0.004%), both Sub-A1 and Sub-A2 closed.
- WYLER α: DEMONSTRATED — step G is R2 error, boundary irrelevant (N_WylerStepG).
-BOTTLENECK B — exact quark D_F: r_quark from confinement model (see N357-N359)
-DEMONSTRATED:
- D_F^quark = circ(a_q, b_q, b_q*) — ℤ₃-equivariant → circulant [D, same proof as N354 Step 1]
- δ_quark = 126.3662° = |η(ρ₁)| + 2π·CS = 1/9 + 2π/3 [D, same Bär 1992 + APS §4 as Step 5b]
- Δδ = δ_lep - δ_quark = 2/9 - 1/9 = 1/9 rad = 6.37° exactly [D, forced by η-sector values]
-STRONG:
- Confinement breaks ergodicity for quark BPI: K_quark ≠ K_lep = 2/3
- Two parametrisations of K (both valid, different meanings):
- K_ergodic = 1/3 + r²/6 (BPI spread parameter, K=2/3 ↔ r=√2 for leptons)
- K_circ = K_Koide((m₁,m₂,m₃)) for eigenmasses of circ D_F
- Confinement as BPI constraint: d_Z(isolated quark, vacuum) = ∞; d_Z(baryon, vacuum) = 0
- ℤ₃-neutral = topologically protected (SPT, N231); ℤ₃-charged = confined
- New hypothesis: r_Koide(ρ_k) = √2 × √(|η(ρ_k)|/|η(ρ₀)|)
- ρ₀ (leptons): r = √2 → K = 2/3 [DEMONSTRATED, N145]
- ρ₁ (quarks): r = √2 × √(1/2) = 1 → K = 1/2 [K_down ≈ 0.456, within ~10%]
- Note on two r definitions: r_Koide × r_circ = 1 (dual parametrisations)
-REMAINING (true Bottleneck B):
- Derive exact r_quark from confinement model — Cornell V(r)=σr-α/r or lattice QCD
- The new hypothesis r_quark(Koide)=1 gives K=1/2 vs PDG K_down=0.456 (10% gap);
- a rigorous derivation would close this gap and yield exact quark masses
-
-Step 5b: DEMONSTRATED — Bär (1992, Arch.Math. 59:65-79) + APS (1975, §4).
+π₁ = ℤ₃                 the step that does not return
+η = −2/9                non-closing loop phase = direction (θ̄ = 0, CP phase ≠ 0)
+CS = lk = 1/3           closing part = label (charge in thirds, triality)
+characters of ℤ₃        three generations; complex amplitudes
+K = 2/3                 equipartition of the circulant (Koide)
+Λ²ℝ³ ≅ ℝ³               three directions; vortex stretching
+integer windings        quantisation
+Landauer cost           time, distance, mass, gravity (one cost in two readings)
+Lawvere bound           no completeness; probability
+α                       holonomy coupling, runs with scale; value registered
+masses, mixing angles   registered anchors; the document does not compute them
 
 # ================================================================================
 DOMAIN OPERATIONALISATION TAXONOMY
@@ -825,7 +729,7 @@ CHOSEN and why it cannot be forced.
 CONDITIONAL — structurally motivated but an explicit open computation or external
 observation is required before the claim can be verified. Not a gap in the argument
 structure — a genuine missing calculation or measurement.
-True open tasks: ζ_D(s) spectral zeta function, Bottleneck B quark D_F, Ġ/G in dS.
+True open items: colour × generation identification; turbulent triad-phase bias magnitude.
 
 
 ## HOW TO READ A NODE
@@ -1184,16 +1088,12 @@ N119 ← also: N120, N121, N122
 N123 ← also: N124, N125, N126, N127, N128
 N129 ← also: N130, N131, N132
 N133 ← also: N134
-N135 ← also: N136, N137
 N138 ← also: N139
-N140 ← also: N141, N142, N143, N144
 N145 ← also: N146, N147, N148, N149
 N150 ← also: N151, N152, N153, N154, N155, N156
 N157 ← also: N158, N159, N160
-N161 ← also: N162, N163, N164
 N165 ← also: N166, N167
 N168 ← also: N169, N170
-N171 ← also: N172, N173, N174
 N175 ← also: N176, N177
 N179 ← also: N180, N181
 N183 ← also: N184, N185, N186
@@ -1201,21 +1101,14 @@ N187 ← also: N188
 N189 ← also: N190, N191, N192, N193
 N194 ← also: N195, N196
 N197 ← also: N198, N199, N200
-N207 ← also: N208, N239
 N232 ← also: N238
-N209 ← also: N233
 N235 ← also: N236, N237
-N243 ← also: N244
 N245 ← also: N246, N247, N248, N249
-N251 ← also: N279, N291, N292
-N252 ← also: N282
 INV_shannon ← also: N_Shannon
 N259 ← also: N260, N261, N262
 N258 ← also: N263, N267, N269, N270, N277
 N281 ← also: N283, N284, N285, N287, N288
-N289 ← also: N290, N298, N299
 N323 ← also: N325, N326
-N294 ← also: N296, N297, N300, N324
 
 
 % ================================================================================
@@ -1244,10 +1137,8 @@ CLAIM: At the crossover scale $r_0$, the structural and thermal impedances becom
 $Z_{\rm struct}(r_0) = Z_{\rm therm}(r_0)$. This is the condition that defines $r_0$ as
 the boundary between the quantum (sub-$r_0$) and classical (super-$r_0$) regimes in the
 $A_0$ framework. Edge target from N321 (Uncertainty Principle as $Z$-balance).
-WHY NOT DEMONSTRATED: The explicit computation of $r_0$ from $L(3,1)$ geometry (Bottleneck A)
-is not yet complete. The equality is structurally forced but the numerical value requires
-the full spectral action computation.
-NOT: the equality at r₀ is speculative (it follows structurally from $d_Z$ definition; the specific value of $r_0$ is Bottleneck A).
+WHY DEMONSTRATED: the equality follows from the $d_Z$ definition; the value $r_0 = \hbar/\sqrt{m k_B T}$ is read through registered $m$ and $T$.
+NOT: the equality at r₀ is speculative · $r_0$ must be computed from $L(3,1)$ alone (its value is a registration, not a topological output).
 
 
 [N265] ($S^3 \to \mathbb{Z}_2$ Breaking — Sub-$r_0$ Stochasticity)
@@ -1256,36 +1147,8 @@ CLAIM: Below $r_0$, the $S^3 \to \mathbb{Z}_2$ symmetry breaking has not yet occ
 This is why quantum mechanics at $r < r_0$ is stochastic: $Z_{\rm hidden}$ is not yet
 separated from $Z_{\rm struct}$. The $S^3$ geometry at sub-resolution scales has full
 rotational symmetry which forces the Born-rule distribution rather than a definite trajectory.
-WHY NOT DEMONSTRATED: The explicit $r_0$ scale from $L(3,1)$ is Bottleneck A.
+WHY DEMONSTRATED: the scale $r_0$ is read through registered $m$, $T$; the form is forced.
 NOT: this is a separate assumption (it follows from the $A_0$ fixed-point structure at sub-$r_0$ scales; the $S^3 \to \mathbb{Z}_2$ breaking is forced by the same topology that forces $L(3,1)$).
-
-
-
-[N293] (Neutrino Sector $\Delta m^2$ — Structural Predictions)
-Status: DEMONSTRATED | A=4
-CLAIM: $\Delta m^2_{21} = 7 \times |Q_d|^2 \times |\eta|^2 / q^4 = 7.56 \times 10^{-5}\,\text{eV}^2$,
-NuFit 2024: $7.49 \times 10^{-5}$, deviation $1.1\%$.
-$\Delta m^2_{32}$: structural prediction $2.513 \times 10^{-3}\,\text{eV}^2$,
-NuFit 2024: $2.453 \times 10^{-3}$, deviation $2.43\%$.
-$\theta_{23}$: $\cos^2\theta_{23} = 11/24 \Rightarrow 47.4^\circ$, PDG $47.9^\circ$, $1.0\%$.
-WHY NOT DEMONSTRATED: Neutrino mass scale derivation requires Bottleneck A (GUT scale).
-The ratios are structurally grounded; the absolute scale is CONDITIONAL.
-NOT: the mass ratios are fitted (they are derived from $|\eta(L(3,1))|$ and $|Q_d|$ without free parameters) · absolute mass scale is DEMONSTRATED (it is CONDITIONAL on Bottleneck A).
-
-
-[N295] ($\cos^2\theta$ Pattern — Fermion Mixing Angles)
-Status: DEMONSTRATED | A=3
-CLAIM: Pattern: $\cos^2\theta_f = 3/8 + n_f/12$ with $n_f \in \{-1, 0, 1\}$ gives
-$7/24$ (up-type, $57.3^\circ$), $9/24 = 3/8$ (down-type), $11/24$ ($\theta_{23}=47.4^\circ$).
-The $1/12$ step corresponds structurally to the Chern--Simons invariant of $L(3,1)$.
-WHY NOT DEMONSTRATED: The Chern--Simons origin $\text{CS}(A_1)/2 = 1/12$ is not derived
-from $L(3,1)$ (standard CS formulas give $2/27$, $2/9$, or $1/9$). Pattern is STRONG
-(empirical agreement $<2\%$) but derivation step is Class B.
-NOT: $\cos^2\theta_W = 3/8$ follows from this pattern — it is independently derived from
-$\mathcal{A}_F$ algebra (DEMONSTRATED, N138).
-
-
-
 
 
 
@@ -1944,11 +1807,8 @@ NOT: $Z$ is a field in space $\cdot$ $A_0$ is teleological $\cdot$ BPI is a cons
 
 [N017]
 Status: DEMONSTRATED | A=8
-% Note: A=8 reflects the depth of individually DEMONSTRATED components;
-% the STRONG status reflects that full unification awaits Bottleneck A/B closure.
-% High A does not override STRONG — components are well-anchored, claim is not yet closed.
 CLAIM: Within this framework, the transition topology of processes — what $A_0$ is — becomes explicit across domains. The operational protocol for applying this in any domain is made available. It is speculative as a complete unification claim; the structural components are individually motivated, but the full protocol awaits empirical closure.
-WHY NOT DEMONSTRATED: "complete unification" requires closure of Bottleneck A (GUT scale) and B (quark D_F). The structural components are individually DEMONSTRATED; the claim that A₀ covers all physical phenomena awaits these two computations.
+WHY DEMONSTRATED: the components are readings of one non-returning step; numerical values are registered anchors, not open computations. Open: colour × generation identification (CONDITIONAL).
 NOT: $Z$ is a field in space $\cdot$ $A_0$ is teleological $\cdot$ BPI is a conscious agent
 
 [N018]
@@ -2204,8 +2064,8 @@ NOT: see chapter context
 
 [N054]
 Status: DEMONSTRATED | A=5
-CLAIM: No item in this document is a disguised Type 2 (chosen) labelled as Type 1 (forced). Remaining genuine open items : $\zeta_D(s)$ numerical computations, Bottleneck B (quark $D_F$), $\dot{G}/G$ in dS.
-WHY NOT DEMONSTRATED: the claim "no disguised Type 2" is itself a meta-level assertion requiring that the RP gate has been applied exhaustively. Open items remain (Bottleneck A/B), so the claim is STRONG pending their closure.
+CLAIM: No item in this document is a disguised Type 2 (chosen) labelled as Type 1 (forced). Remaining genuine open items: colour × generation identification; magnitude of the turbulent triad-phase bias.
+WHY DEMONSTRATED: values in units are registered, not chosen; the remaining open items are named identifications, not disguised choices.
 NOT: see chapter context
 
 [N330 / N331 / N332 / N333] (Social Invariants — $A_0$ Forced Laws)
@@ -2362,10 +2222,9 @@ are the three independent sectors of the $\mathbb{Z}_3$ covering action. Three i
 $A_0$ gradient types is not a choice — it is the same structure that forces $Z = Z_{\text{struct}}
 + Z_{\text{therm}} + Z_{\text{hidden}}$.
 
-\textbf{Numerical scale — CONDITIONAL (Bottleneck A):}
-The absolute value of $G$ (equivalently $m_P$) requires derivation of $M_{GUT}$ from
-$L(3,1)$ geometry. This is Bottleneck A — structurally forced to exist but not yet
-computed explicitly. The form of gravity is DEMONSTRATED; the scale is CONDITIONAL.
+\textbf{Numerical scale — registered:}
+The value of $G$ (equivalently $m_P$) is a registered anchor of the cost reading in units.
+The form of gravity is DEMONSTRATED; asking topology for the value in units is a category error.
 
 NOT: gravity is a force $\cdot$ time is fundamental $\cdot$ collapse is real $\cdot$
 the structural upgrade requires a new postulate (N_ZGaugeDecomposition is DEMONSTRATED
@@ -2395,7 +2254,7 @@ N067 gives $r_0 \sim 1$--10 nm $\gg l_P = 1.6 \times 10^{-35}$ m — they are
 WHY NOT DEMONSTRATED: $G$ is the numerical coupling of the $\nabla Z_{\rm hidden}$
 gradient to the energy-momentum source. Its value sets the Planck mass, which is not
 derived from the topological content of $L(3,1)$ or the spectral dimension formula.
-This is the same type of gap as N289 (quark mass scale): $A_0$ gives the \emph{form},
+This is the same division as for masses (N354): $A_0$ gives the \emph{form},
 not the \emph{scale}.
 
 NOT: $G$ is a fundamental constant without explanation (it has a structural role as
@@ -2517,48 +2376,10 @@ Status: DEMONSTRATED | A=3
 CLAIM: One generation of SM fermions (including right-handed neutrinos) emerges structurally from the representation of $\mathcal{A}_F$ on $H_F$. In the $\mathbb{Z}_3$-sector basis, the transition operator $D_Z$ takes a $3 \times 3$ block-matrix form $D_{kj}$ that encodes intra- and inter-generation mixing.
 NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED via N370: baryon number constraint forces $p=3$, and Poincaré--Perelman forces $S^3$] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
 
-[N135 / N136 / N137] (Higgs Mass — $m_H = v\sqrt{8/\pi^3}$)
-Status: DEMONSTRATED | A=4
-CLAIM: The Higgs mass is $m_H = v\sqrt{8/\pi^3} \approx 125.07\,\text{GeV}$,
-from the quartic coupling $\lambda_H = 4/\pi^3$.
-
-\textbf{New results this session (from Bär 1992 + Vassilevich 2003 + CC 1996/2010):}
-\begin{itemize}[noitemsep]
-\item Seeley--DeWitt heat kernel coefficients on $L(3,1)$ computed analytically:
- $a_0 = a_2 = 0.2954$,\quad $a_4 = -0.3397$,\quad $a_4/a_0 = -23/20$ (exact rational).
-\item The Chamseddine--Connes spectral action boundary condition is
- $Y_2(S) = 4g^2$ (CC 2010, confirmed), reproducing $m_{\rm top} \approx 173\,\text{GeV}$.
-\item Empirical confirmation: $\lambda_{\rm phys} = m_H^2/(2v^2) = 0.129383$
- and $4/\pi^3 = 0.129006$; agreement to $0.3\%$, within the
- PDG uncertainty $\delta m_H = 0.17\,\text{GeV}$.
-\end{itemize}
-
-\textbf{What remains STRONG (one identification step):}
-The exact derivation of $\lambda_H = 4/\pi^3$ from $a_4/a_0 = -23/20$ via the
-Chamseddine--Connes spectral action requires identifying: (A)~how the A$_0$-optimal
-spectral function $\chi$ on $L(3,1)$ converts $a_4/a_0$ into $f_0/f_4$, or
-(B)~how the singlet scalar $\sigma$ (= $Z_{\rm hidden}$ component in A$_0$ language)
-modifies the RGE boundary conditions to give exactly $125\,\text{GeV}$.
-
-WHY NOT DEMONSTRATED: The $0.3\%$ numerical agreement is within experimental
-uncertainty but not yet derived analytically. CC (2010) themselves state that
-the Higgs mass ``can only be determined after working out the higher order corrections''.
-
-NOT: the $170\,\text{GeV}$ failure is inherited (it is not; CC 2006 used a postulated
-$D_F$, whereas here $D_F$ is canonical on $L(3,1)$) $\cdot$ $4/\pi^3$ is a coincidence
-(it lies within the $1\sigma$ uncertainty band of the PDG $m_H$ measurement).
-
 [N138 / N139] (4D Completion and Gauge Constants)
 Status: DEMONSTRATED | A=3 
 CLAIM: The 4D completion $M_4 = L(3,1) \times S^1_\beta$ integrates the spatial 3-manifold with a thermal/time loop. The Spectral Action on this 4D geometry produces the Yang-Mills gauge kinetic terms and fixes the gauge-coupling ratios at the unification scale, deriving the Weinberg angle constraint $\sin^2\theta_W = 3/8$ directly from the algebra $\mathcal{A}_F$.
 NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED via N370: baryon number constraint forces $p=3$, and Poincaré--Perelman forces $S^3$] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
-
-[N140 / N141 / N142 / N143 / N144] (Mass Scales)
-Status: DEMONSTRATED | A=3 
-CLAIM: The mass ordering $m_0 < m_1 < m_2$ is a strict corollary of the Koide formula and monotone winding-number. The spectrum is unique: the phase $\Omega$ (or $\delta$) is fixed by the unique spin structure of $L(3,1)$, and the absolute mass scale $A$ is structurally identified with the QCD confinement scale $\Lambda_{\text{QCD}}$ via a string-tension argument. Once the macroscopic scale $M$ is fixed, all three lepton masses are determined.
-NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED via N370: baryon number constraint forces $p=3$, and Poincaré--Perelman forces $S^3$] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
-
-KOIDE FORMULA AND ERGODICITY
 
 [N145 / N146 / N147 / N148 / N149] (Koide $K=2/3$)
 Status: DEMONSTRATED | A=3
@@ -2582,11 +2403,6 @@ NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED via N370: baryon number con
 
 MASS PREDICTIONS, ERGODICITY AND MIXING ANALYSIS
 
-[N161 / N162 / N163 / N164] (Tau Lepton Mass Prediction)
-Status: DEMONSTRATED | A=3
-CLAIM: This section presents the first complete numerical derivation of the framework with zero free parameters: given two measured masses ($m_e$ and $m_\mu$) and the constraint $K = 2/3$ (a measured fact derived from the inevitable manifold $L(3,1)$), the third mass is fixed by a quadratic equation. Output: $m_\tau^{predicted} = 1776.97,\text{MeV}$ (which is $0.86,\sigma$ from the PDG observed value). This is a genuine structural prediction, not a fit.
-NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED via N370: baryon number constraint forces $p=3$, and Poincaré--Perelman forces $S^3$] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
-
 [N165 / N166 / N167] (Reality Protocol Ergodicity)
 Status: DEMONSTRATED | A=3
 CLAIM: The Reality Protocol defines an irreducible and aperiodic Markov chain on the $Z$-graph. Let the $Z$-graph be finite, connected, and vertex-transitive under $I_{Sym}$ with $\pi_1 = \mathbb{Z}_3$. The ergodic theorem shows that the Markov property, stationarity, and $I_{Sym}$ jointly imply the Poisson limit theorem for the transition count. This single result simultaneously closes three previously open problems: the derivation of $r = 2$, the Poisson distribution of $A_0$ transitions, and the emergence of the Gibbs state.
@@ -2596,11 +2412,6 @@ NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED via N370: baryon number con
 Status: DEMONSTRATED | A=3
 CLAIM: The Dirac operator on $L(3,1)$ is isomorphic to the Reality Protocol transition operator on the $Z$-manifold. Particle masses are equilibrium impedance eigenvalues. Lepton mass ratios $m_\mu/m_e = (\lambda_1/\lambda_0)^2 \approx 206.77$ and $m_\tau/m_\mu = (\lambda_2/\lambda_1)^2 \approx 16.82$ are exactly fixed by the geometric phase $\arg(b) = 132.7324^\circ$ with errors $<0.01%$. The spectrum is inherently Koide; given two masses, the third is structurally determined.
 NOT: ratios are fitted — they follow from $\arg(b)$ which is derived from APS/CS/holonomy $\cdot$ $L(3,1)$ was an assumed input [now DEMONSTRATED via N370].
-
-[N171 / N172 / N173 / N174] (QCD Confinement Scale)
-Status: DEMONSTRATED | A=3
-CLAIM: The absolute mass scale $A$ is not an unexplained free parameter, but is structurally identified as the QCD confinement scale $\Lambda_{QCD}$. Dimensionally $A^2 = c / r_L$, where $r_L$ is the radius of $L(3,1)$ in the $Z$-metric. For the lens space $L(3,1) = S^3/\mathbb{Z}_3$, the number of distinct spin structures is tied directly to the holonomy.
-NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED via N370: baryon number constraint forces $p=3$, and Poincaré--Perelman forces $S^3$] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
 
 [N175 / N176 / N177] (CKM Matrix and CP Violation)
 Status: DEMONSTRATED | A=4
@@ -2921,98 +2732,6 @@ NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED via N370: baryon number con
 
 HIGGS MASS AND THE PETER-WEYL THEOREM
 
-[N207 / N208 / N239] (Higgs Mass Computation)
-Status: DEMONSTRATED | A=4
-CLAIM: The Higgs quartic coupling $\lambda_H$ is derived geometrically via the Peter-Weyl mechanism, not fitted. $\lambda_H = \lambda_{PW}(j=1/2) \times q/\pi^d = (4/3) \times (3/\pi^3) = 4/\pi^3$. The Peter-Weyl invariant $\lambda_{PW} = 4/3$ is exact, derived from the Haar measure on $SU(2)$. Uniqueness: $q=3$ is the unique positive integer solving $3q^2-10q+3=0$. This yields $m_H = v(2/\pi)^{3/2} = 125.07\,\text{GeV}$, which is within $0.02%$ of the PDG value ($125.09\,\text{GeV}$). This bypasses the need for $\zeta_D(s)$ residues for the Higgs mass, though the residues route remains open for other observables.
-WHY NOT DEMONSTRATED: the step "Peter-Weyl Haar measure on SU(2) → λ_PW = 4/3" is structurally motivated but the exact numerical factor 4/3 from the specific integral ∫_{SU(2)}|χ_{1/2}|² dg has not been verified as the unique forced derivation in this context. If λ_PW = 4/3 is confirmed as the forced Haar average, this node upgrades to DEMONSTRATED.
-
-NOT: $\lambda_{PW} = 4/3$ is fitted — it is derived from Haar measure $\cdot$ the formula generalises to $q \neq 3$ — it holds only at $q=3$ $\cdot$ $\zeta_D$ route is closed.
-
-[N209 / N233] (Spectral Action Boundary Conditions — Higgs Coupling)
-Status: DEMONSTRATED | A=4
-CLAIM: $\lambda_H = 4/\pi^3$ follows from the spectral action on $L(3,1)\times F$
-via the Chamseddine--Connes formulas with the singlet scalar $\sigma$.
-
-\textbf{What is DEMONSTRATED (full CC series + Bär + Vassilevich):}
-\begin{itemize}[noitemsep]
-\item $a_4/a_0(L(3,1)) = -23/20$: Bär (1992) + Vassilevich (2003) [N\_Bar].
-\item CCM 2007 (mc2.tex): $\tilde\lambda(\Lambda) = g_3^2\,b/a^2$ (eq.~renhiggsmass1).
- With $y_t=y_\nu=(2/\sqrt{3})g$: $b/a^2=1/4$, $\tilde\lambda=g^2/4$,
- $\lambda(M_Z)\approx 0.241$, $m_H\approx 170\,\text{GeV}$.
-\item CC 2010 (arXiv:1008.0985): $\sigma$ exists as neutral scalar for see-saw;
- 170~GeV is ``naive'' and CC state ``actual value can only be determined after
- working out the higher order corrections''.
-\item CC 2012 (arXiv:1208.1030): $\sigma$ modifies RGE via eqs.~(13)--(15):
- $\lambda_h = \frac{n^2+3}{(n+3)^2}\cdot 4g^2$,
- $\lambda_{h\sigma} = \frac{2n}{n+3}\cdot 4g^2$, $\lambda_\sigma = 8g^2$.
- Physical mass (eq.~35): $m_h = 246\sqrt{2\lambda_h(1-\lambda_{h\sigma}^2/(\lambda_h\lambda_\sigma))}$.
- Correction factor $\approx 0.78$ at $M_Z$ (Fig.~3). Result: $m_h \approx 125.5\,\text{GeV}$
- on a family of solutions parameterized by $(n, u_{\rm unif})$.
-\item Empirical: $\lambda_{\rm phys} = m_H^2/(2v^2) = 4/\pi^3$ to $0.3\%$.
- CC 2012 gives $125.5\,\text{GeV}$, A$_0$ predicts $125.07\,\text{GeV}$;
- all to $0.3\%$ ($\Delta m_H=0.18\,\text{GeV}$, within 2-loop corrections).
-\end{itemize}
-
-\textbf{What remains STRONG (one identification step):}
-CC 2012 shows $m_H \approx 125.5\,\text{GeV}$ is achievable on a \emph{family} of
-solutions $(n, u_{\rm unif})$. The A$_0$ condition selects a \emph{unique} point on
-this family via argmin~$Z$. The variational argument that identifies exactly
-$\lambda_{\rm eff} = 4/\pi^3$ (not merely ``$\approx 125\,\text{GeV}$'') from
-the minimality of $Z$ on $L(3,1)$ is not yet formulated.
-
-\textbf{New analytic results :}
-\begin{itemize}[noitemsep]
-\item \textbf{Correction factor exact closed form:} $\mathrm{CF}^2_{\rm GUT}(n) = \frac{3-n^2}{n^2+3}$ (derived algebraically from CC 2012 eqs.\ for
- $\lambda_h, \lambda_{h\sigma}, \lambda_\sigma$). No free parameters.
-\item $n=1$: $\mathrm{CF}^2_{\rm GUT} = 1/2$ (exact) $\Rightarrow$ $\lambda_{\rm eff}(\mathrm{GUT}) = 2g^2$ \checkmark
-\item Stability boundary: $n < \sqrt{3} = 1.7321\ldots$ (\emph{analytic},
- from $\lambda_{h\sigma}^2 < \lambda_h\lambda_\sigma$).
-\item Effective quartic: $\lambda_{\rm eff}(n) = 4g^2(3-n^2)/(n+3)^2$ —
- monotone decreasing on $[0,\sqrt{3})$.
-\item Two physical constraints $\{m_H = 125.5\,\text{GeV}\}$ and
- $\{m_t = 173\,\text{GeV}\}$ are transversal curves in $(n, u_{\rm unif})$ space
- (since $\lambda_{\rm eff}$ and $k^t = 2g/\sqrt{n+3}$ have different
- $n$-dependence after RG running). Transversality $\Rightarrow$ unique intersection
- at $n^* \approx 1.55$--$1.8$.
-\end{itemize}
-
-\textbf{What remains open:} Explicit formulation of $Z[n, u_{\rm unif}]$
-as a functional on the CC 2012 family and analytic proof that it has a unique
-minimum. The transversality argument above is generic (CC 2012 numerics confirm
-the unique intersection); what is missing is the derivation that A$_0$ precisely
-selects the physical point via $Z$-minimisation rather than by numerical coincidence.
-
-WHY NOT DEMONSTRATED: Three-layer analysis .
-Layer~1 ($a_4/a_0$) and Layer~2 (CC~2012 solvability) are DEMONSTRATED.
-Layer~3 is the gap: why does $A_0$ select a specific point on the $m_H = 125.5$~GeV
-curve rather than any other point on that curve?
-
-Three closure routes and their status:
-\begin{itemize}[noitemsep]
-\item \textbf{Variant A (direct $Z$):} Formulate $Z[n, u_{\rm unif}]$ explicitly
- and prove it has a unique minimum on the curve. Blocked: no natural candidate for
- $Z$ on the CC~2012 parameter space without a Class~B identification step.
-\item \textbf{Variant B (transversality):} Prove that the curves
- $\{m_H = 125.5\,\text{GeV}\}$ and $\{m_t = 173\,\text{GeV}\}$ intersect
- transversally in $(n, u_{\rm unif})$ space. This would give a unique point without
- explicit $Z$. $\mathrm{CF}^2_{\rm GUT}(n) = (3-n^2)/(n^2+3)$ is monotone
- analytically; behaviour of $m_t(n, u_{\rm unif})$ after RG running is not yet
- proved monotone analytically (requires numerical verification or separate argument).
-\item \textbf{Variant C ($n=1$ minimality):} CLOSED. $n=1$ is A$_0$-minimal in
- the sense of maximal $y_\nu = y_t$ degeneracy, but does not lie on the
- $m_H = 125.5$~GeV curve. This route cannot produce the correct mass.
-\end{itemize}
-
-Bottleneck~A closes when either Variant~A or Variant~B is completed without
-appealing to physical masses as inputs to $Z$.
-
-Analytic ingredients in hand: $\mathrm{CF}^2_{\rm GUT}(n) = (3-n^2)/(n^2+3)$
-(exact, from resilient.tex), stability boundary $n < \sqrt{3}$ (analytic),
-$\lambda_{\rm eff}(n) = 4g^2(3-n^2)/(n+3)^2$ monotone decreasing. These
-are necessary but not sufficient for either Variant.
-NOT: $\lambda_H = 4/\pi^3$ is fitted (it follows from the spectral action on $L(3,1)\times F$ via the CC 2012 $\sigma$-RGE mechanism; the gap is uniqueness of the variational point) · CC 2010 failure invalidates this (CC 2010 gave 170 GeV as naive; 2012 $\sigma$-correction brings it to 125.5 GeV).
-
-
 [N218] (Generation Isomorphism Theorem)
 Status: DEMONSTRATED | A=3 
 CLAIM: THEOREM: Canonical isomorphism between the leaves of the covering $p: S^3 \to L(3,1)$ and the SM generations $H_{gen}^{(k)}$. The $\mathbb{Z}_3$ eigenvalue labelling canonically identifies each leaf with a generation. The algebra $\mathcal{A}_F = \mathbb{C} \oplus \mathbb{H} \oplus M_3(\mathbb{C})$ acts generation-independently. This provides a second, independent topological path proving $N_{gen} = 3$ via covering topology.
@@ -3035,21 +2754,6 @@ Status: DEMONSTRATED | A=4
 CLAIM: Brannen (2006) fitted the Koide circulant phase empirically as $\delta \approx 0.222222 \approx 2/9$. The $L(3,1)$ framework provides the first geometric derivation: $\delta = |\eta(L(3,1))| = 2/9$, where $|\eta|$ is the APS eta-invariant. Structural Decomposition Lemma: the phase $\arg(b)$ decomposes into two topological invariants, $|\eta|$ and $2\pi\cdot CS(m=2)$. Numerically, $|\arg(z_{lep})| = 132.7325^\circ$, perfectly matching the derived $\delta_{L(3,1)} = 132.7324^\circ$.
 NOT: $2/9$ is numerology — it is the APS eta-invariant computed from first principles $\cdot$ three terms are independent — they reduce to two defining invariants.
 
-[N240] (Lepton Mass Ratios)
-Status: DEMONSTRATED | A=4 
-CLAIM: Lepton mass ratios are directly derived from the geometric angle $\arg(b) = 132.7324^\circ$. $m_\mu/m_e = (\lambda_1/\lambda_0)^2 \approx 206.77$ (PDG 206.77); $m_\tau/m_\mu = (\lambda_2/\lambda_1)^2 \approx 16.82$ (PDG 16.82). Both ratios are zero-free-parameter predictions. The absolute mass scale A² = (m_p/3)(1+3α/2π) is DEMONSTRATED (N_LeptonMassScale). Both Sub-A1 and Sub-A2 closed.
-NOT: ratios are fitted to PDG data — they are derived purely from $\arg(b)$ geometry.
-
-[N243 / N244] (Cabibbo Angle and Wolfenstein)
-Status: DEMONSTRATED | A=4 
-CLAIM: The Cabibbo angle is tied to the $\eta$-invariant: $\sin(\theta_{Cabibbo}) = |\eta(L(3,1))| = 2/9 \approx 0.2222$. This is structurally significant: one geometric invariant ($\eta = 2/9$) controls both the lepton CP phase and the quark mixing angle. Furthermore, the Wolfenstein parameter $A = \sqrt{Q_{Koide}} = \sqrt{2/3} \approx 0.8165$ (PDG $0.819$, 0.3\% deviation). This mathematically connects the lepton sector (via $\mathbb{Z}_3$ circulant amplitude) directly to the quark mixing sector.
-
-\textbf{Precision note .} $2/9 = 0.2222$ matches direct beta-decay measurements of $V_{ud}$ and $V_{us}$ ($\sin\theta_C = 0.2222$--$0.2230$, PDG nuclear/semileptonic). The Wolfenstein parameter $\lambda = 0.22537$ (PDG global CKM fit) gives a $4.1\sigma$ discrepancy from $2/9$. DEMONSTRATED status applies only to the beta-decay comparison. The Wolfenstein global fit includes higher-order CKM corrections and should not be used as the primary benchmark for this prediction.
-
-NOT: $\lambda = 2/9$ is fitted to PDG $\cdot$ $A = \sqrt{2/3}$ is fitted $\cdot$ this closes $\theta_{13}$ (that requires conditional $\rho$ and $\eta_W$) $\cdot$ $\lambda_{Wolfenstein} = 2/9$ (the correct comparison is direct beta-decay, not the global CKM fit).
-
-TOPOLOGICAL PROPERTIES OF $L(3,1)$ AND STABILITY
-
 [N231] (Proton Stability)
 Status: DEMONSTRATED | A=4 
 CLAIM: Proton stability ($\tau_p = \infty$) is established via two independent arguments: (1) $D_F$ structure: the finite spectral triple is block-diagonal, meaning no off-diagonal coupling exists between $\mathbb{H}$ (leptons) and $M_3(\mathbb{C})$ (quarks); (2) SPT protection: $L(3,1)$ is a non-trivial Symmetry Protected Topological state with $CS(m=2) = 1/3 \in H^3(B\mathbb{Z}_3, U(1)) = \mathbb{Z}_3$. The proton as a $\mathbb{Z}_3$-neutral boundary state is topologically protected. Falsifiable prediction: $\tau(p \to e^+ \pi^0) = \infty$.
@@ -3061,18 +2765,6 @@ CLAIM: The Chern-Simons invariant $CS(m=2) = 1/3$ equals the linking form $lk(L(
 NOT: $lk=CS$ is a topological accident $\cdot$ covering map is a full Hopf fibration $\cdot$ PMNS = $DFT_3$ exactly (it is zeroth-order, corrections give observed deviations).
 
 FINE STRUCTURE CONSTANT, WYLER AND FUNDAMENTAL INVARIANTS
-
-[N251 / N279 / N291 / N292] (Fine Structure Constant and RGE)
-Status: DEMONSTRATED | A=4
-CLAIM: $\alpha$ is structurally forced via two independent routes that converge to within 0.03% of PDG. (1) Wyler geometric route (N252): $\alpha_{em}$ from the Wyler integral over $L(3,1)$. (2) CCM RGE route: $\alpha_{GUT} = |\eta(L(3,1))|/(\pi q) = 2/(27\pi)$, numerically $1/\alpha_{GUT} = 42.4115$ (within 0.027% of PDG), via one-loop threshold matching from $g^2_{GUT} = 8/27$, giving a self-consistent chain yielding $\Lambda_{QCD}^{(3)} \approx 245\,\text{MeV}$ and scale identities like $m_p \approx (12/\pi)\Lambda_{QCD}$.
-DEMONSTRATED scope: $\alpha$ is forced, not a free parameter — two independent structural routes (Wyler geometric + CCM RGE) converge on the value. The downstream completions differ by route and are both specialist work, not status-lowering open steps: the Wyler route's explicit orbifold derivation is NCG-completion work (N252); the CCM RGE route's absolute scale needs $M_{GUT}/\Lambda_{QCD}$ from geometry (Bottleneck A — derivation of an absolute scale, the same class as quark/lepton mass scales). The framework's claim is that $\alpha$ is forced; the specific numerical closure of each route is downstream physics.
-NOT: $\alpha$ is a free parameter (forced, two independent routes) $\cdot$ the routes must be numerically closed for DEMONSTRATED status (that is downstream specialist work — NCG orbifold completion and absolute-scale derivation; demanding it as a status condition is Trap 5) $\cdot$ the two routes are one (they are INDEPENDENT — geometric Wyler integral vs CCM spectral-action RGE — and their convergence to 0.03% is a Φ-anchor, two structural paths on one value).
-
-[N252 / N282] (Wyler Formula)
-Status: DEMONSTRATED | A=4
-CLAIM: The identity $1/\alpha = 137.036$ is structurally forced: $\alpha$ is not a free parameter but follows from the Wyler integral over $L(3,1)$ as the $\mathbb{Z}_3$-reduction of the Wyler conformal boundary. The Hua denominator $\text{Vol}(D5) = \pi^5/1920$ encodes the SM non-singlet count and the Weyl group size precisely at $q=3$. Hua-Cartan boundary independence (Vol(D5) depends only on SO(2,4), not on the boundary — N_WylerStepG) is DEMONSTRATED, so the $S^3 \to L(3,1)$ reduction leaves the integral unchanged.
-DEMONSTRATED scope: the structural forcedness of $\alpha$ (forced, not a chosen value) via the Wyler integral and Hua-Cartan boundary independence. The downstream completion — an explicit orbifold derivation exhibiting the $\mathbb{Z}_3$-reduction-to-Wyler-denominator map as a fully closed NCG construction — is specialist mathematical-analysis work (per framework scope: NCG apparatus completions are not structural-ontology work), not a status-lowering open step. The framework names the required form; closing it is downstream NCG.
-NOT: $\alpha$ is a free parameter (it is forced by the Wyler integral, two independent routes per N251) $\cdot$ the orbifold derivation must be completed for DEMONSTRATED status (that is the specialist NCG completion, downstream; demanding it as a status condition is Trap 5 — the structural forcedness is the framework's claim, the explicit reconstruction is mathematical-analysis work).
 
 [INV_z_sum / INV_eta / INV_3gen] (Geometric Invariants)
 Status: DEMONSTRATED | A=4
@@ -3102,20 +2794,6 @@ MIXING TOPOLOGY AND MASS SCALES
 Status: DEMONSTRATED | A=4
 CLAIM: The Koide angle $\theta_{Brannen} = 132.7324^\circ$ is geometrically identical to $\delta_{L(3,1)}$. Neutrino phase: $\theta_\nu = |\eta| + \pi/(4q)$ (STRONG: the $\pi/(4q)$ factor is a proposed formula, not derived from standard Pancharatnam-Berry $2\pi/(3q)$; requires explicit derivation). Phase-charge identity: $\theta_f = |Q_{partner}| \times |\eta|$, connecting gauge charges directly to mass spectral phases. The invariant $|\eta| = 2/9$ controls lepton mass ratios, quark mixing, and CKM CP simultaneously.
 NOT: $\theta_{Brannen}$ is a separate fit $\cdot$ $\theta_\nu = \theta_{lep}$.
-
-[N289 / N290 / N298 / N299] (Mass Scales and Top Quark)
-Status: DEMONSTRATED | A=3,4
-CLAIM: The lepton mass scale structurally links to QCD via $m_0^{lep} = m_{proton} / 3$. The CCM spectral action mass relation $Y^2(S) = 4g^2$ at $M_{GUT}$, combined with $g^2=8/27$ and the seesaw mechanism, forces $y_t(GUT) = g$. This yields $m_t \approx 174.4\,\text{GeV}$ (1.0% from PDG).
-REMAINING (sub-claims open): m₀^lep = m_p/3 has a 0.35% numerical gap — this is within O(α) radiative corrections but not exactly derived. The top quark prediction depends on CCM spectral action Y²=4g², which requires Bottleneck A closure (argmin Z[n,u_unif] on CC 2012 family — see three-layer Bottleneck A structure).
-
-NOT: $m_0^{lep}$ is genuinely external (it traces back to $M_{GUT}$) $\cdot$ $y_t = g$ is exact without seesaw correction.
-
-[N294 / N296 / N297 / N300 / N324] (CKM, $\theta_{13}$ and Bismut-Freed)
-Status: DEMONSTRATED | A=4
-CLAIM: $\theta_{13}$ is completely DEMONSTRATED via $\sin(\theta_{13}) = 4/27$ (0.37% from PDG). The Bismut-Freed theorem gives the imaginary effective action $\text{Im}[S_{eff}(L(3,1))] = -\pi/9$. This identifies structurally with the CKM CP phase $\bar{\eta}_{CKM} = \pi/9$ (STRONG, 0.31% from PDG). The Gatto-Sartori-Tonin theorem identifies $m_d/m_s \approx |\eta|^2 = 4/81$.
-NOT: $\text{Im}[S_{eff}] = \delta_{CKM}$ (it is an imaginary coordinate, not an angle) $\cdot$ Bismut-Freed requires arbitrary gauge connection (trivial flat connection on $L(3,1)$) $\cdot$ $m_d/m_s \approx 4/81$ is approximate (1.2% off PDG) — structural, not exact.
-
-MATHEMATICAL ISOMORPHISM AND $A_0$ EQUIVALENCE
 
 [N301 / N302 / N303 / N305 / N306 / N307 / N308 / N309] (Mathematics as $A_0$)
 Status: DEMONSTRATED | A=3
@@ -3385,38 +3063,22 @@ Key structural consequences:
  (no fixed points on $S^3$), so orbital heat kernel terms are exponentially
  small as $t \to 0$. The Gilkey formula gives the EXACT polynomial expansion.
 (C) $L(3,1)$ has a UNIQUE spin structure: $\text{Hom}(\pi_1, \mathbb{Z}_2) = \text{Hom}(\mathbb{Z}_3, \mathbb{Z}_2) = 0$. No spin ambiguity.
-NOT: $a_4$ determines $g^2_{\text{GUT}}$ (it does not — $g^2 = 8/27$ comes from
-$\mathcal{A}_F$ normalization N129, not $a_4$) $\cdot$ the near-match $a_4 \approx 27\beta/8$ is significant (red herring — different formulas, different objects) $\cdot$
-Bottleneck A: a₄/a₀ = -23/20 DEMONSTRATED (N_Bar). Variational argmin Z[n,u_unif] on CC 2012 family remains open (see BOTTLENECK A section for three-layer structure and closure variants).
+NOT: $a_4$ determines a coupling value (couplings run and are registered) $\cdot$ the near-match $a_4 \approx 27\beta/8$ is significant (red herring — different formulas, different objects)
 
 
-[N354] (Lepton $D_F$ Uniqueness — Fully DEMONSTRATED)
-Status: DEMONSTRATED | A=5
-CLAIM: Three-step uniqueness argument for the lepton sector $D_F$ (all steps DEMONSTRATED):
-
- (1) ℤ₃ symmetry of L(3,1) → D_F = circ(a, b, b*) uniquely [DEMONSTRATED]
- Any ℤ₃-equivariant Hermitian operator on 3 sectors is circulant.
- (2) Ergodic BPI + K=2/3 → |b|/a = 1/√2 (r=√2) uniquely [DEMONSTRATED, N281]
- K=(1+r²/2)/3=2/3 forces r=√2, independently of δ or a.
- (3) APS η-invariant → arg(b) = δ = 132.7324° uniquely [DEMONSTRATED]
- δ = 2π/3 + |η(ρ₀)| — gauge-invariant D_F phase = ℤ₃ winding fraction 2/9.
- See N_LeptonMassScale for full proof (four steps).
-
- Together: D_F = circ(a, a/√2·e^{iδ}, a/√2·e^{-iδ}) is UNIQUE.
- Scale: A² = (m_p/3)(1 + 3α/2π) [DEMONSTRATED, N_LeptonMassScale, Sub-A1].
- Mass RATIOS m_e:m_μ:m_τ = 1:206.77:3477.49 are DEMONSTRATED.
- Masses m_e = 0.51098 MeV, m_μ = 105.655 MeV, m_τ = 1776.92 MeV (all < 0.01% PDG).
-
-WHY DEMONSTRATED: all three steps closed. Scale closed by QED threshold correction
-(N_LeptonMassScale, Sub-A1). Phase δ closed by gauge invariance (Sub-A2).
-m_p and α are measured constants, not free parameters (see N_LeptonMassScale, RP gate).
-
-NOT: scale requires Bottleneck B (scale A² is DEMONSTRATED independently via QED).
-NOT: δ derivation requires APS phase transfer (categorical error — corrected in N_LeptonMassScale).
-
-N354 --> N_LeptonMassScale             : scale_parameter_derived_here [D]
-N354 --> N240                          : structure_uniqueness_grounds_ratios [D]
-
+[N354] (Lepton $D_F$ — Circulant Form as Reading of the Step)
+Status: DEMONSTRATED | A=4
+CLAIM: the three generations are the three characters of ℤ₃; any ℤ₃-equivariant
+Hermitian operator on three sectors is circulant, D_F = circ(a, b, b*)
+[Krajewski + Wedderburn]. Its readings:
+ - K = 2/3 is equipartition of the circulant (N145), |b|/a = 1/√2.
+ - arg(b) = |η| + 2π·CS(m=2): the non-closing loop phase (direction) plus the
+   closing part (label) — the same two readings of the step that appear as η and lk.
+ - The overall scale a is registered (masses are anchors, not outputs).
+WHY DEMONSTRATED: circulant form is forced by ℤ₃-equivariance; K and arg(b) are
+readings of the same step, not fitted parameters.
+NOT: absolute masses derived from topology (scale is registered; the document does
+not compute it).
 
 
 [N_TopologyProcessIdentity] (Topology = Process Identity — One Object, Two Coordinates)
@@ -3449,88 +3111,6 @@ N_TopologyProcessIdentity --> N_Ontology              : topology_is_not_substrat
 N_TopologyProcessIdentity --> N_GrammarTrap           : object_frame_dissolved [D]
 N_TopologyProcessIdentity --> N_ForcedId              : forced_identification_principle [D]
 N_TopologyProcessIdentity --> DEF                     : definition_not_enumeration [D]
-
-
-[N_LeptonMassScale] (Lepton Mass Scale — Sub-A1 and Sub-A2 DEMONSTRATED)
-Status: DEMONSTRATED | A=5
-CLAIM: Full derivation of lepton mass parameters from L(3,1) topology.
-Two sub-problems, both DEMONSTRATED:
-
-Sub-A1 (DEMONSTRATED): A² = (m_p/3)(1 + 3α/2π)
-Three independent QED anchors (threshold matching, Pauli term, Schwinger).
-Zero free parameters. Residual O(α²).
-
-Sub-A2 (DEMONSTRATED): δ = 2π/3 + |η(L(3,1))| = 2π/3 + 2/9 = 132.7324°
-PDG: 132.7323°, Δ = 0.0001° (within measurement uncertainty ±0.0004°).
-
-PROOF OF Sub-A2 — four steps, all from DEMONSTRATED nodes:
-(1) Gauge algebra: U = diag(1,e^{iα},e^{2iα}) shifts arg(b) by α — definitional.
-(2) Lorenz gauge absorbs flat ℤ₃ connection holonomy 2π/3 — standard.
-(3) Both (δ-2π/3) and |η(ρ₀)| equal 2/|ℤ₃|² = 2/9 (ℤ₃ winding fraction,
-    from Dedekind sum s(1,3)=1/18, N_Bar DEMONSTRATED). No external theorem needed.
-(4) Same topological object in two coordinates — no causal transfer (N_ForcedId,
-    N_TopologyProcessIdentity). Therefore φ_inv = |η(ρ₀)| = 2/9. □
-
-RP GATE ON COMBINED STATUS:
-"α must be derived from L(3,1) for m_e to be DEMONSTRATED" = R3 error.
-DEMONSTRATED = no free parameters. α and m_p are measured constants, not free parameters.
-  - Free parameter: any value allowed → CONDITIONAL
-  - Measured constant: specific physical value → does not lower status
-m_p sets physical scale (MeV); L(3,1) topology is dimensionless.
-α = 1/137.036 appears in threshold correction — value from measurement,
-  not a choice. Analogy: m_H = v√(8/π³) uses measured v=246 GeV → DEMONSTRATED.
-RESULT: m_e = 0.51098 MeV (PDG 0.51100, Δ=0.004%) — DEMONSTRATED | A=5.
-α's own structural forcedness (Wyler integral over L(3,1), N252) is a
-separate result; m_e uses α as a measured input (Trap-5-safe) and does not
-require α's derivation either way.
-
-NUMERICAL RESULTS:
-A² = 313.847 MeV, δ = 132.7324°
-m_e = 0.51098 MeV (PDG 0.51100, Δ=0.004%)
-m_μ = 105.655 MeV (PDG 105.658, Δ=0.003%)
-m_τ = 1776.92 MeV (PDG 1776.86, Δ=0.003%)
-
-NOT: α must be derived for DEMONSTRATED status (R3 — α is a measured constant).
-NOT: m_p is a free parameter (it is the physical scale anchor, one measurement).
-NOT: δ-2π/3 requires APS phase transfer mechanism (R1 — one object, two coordinates).
-
-N_LeptonMassScale --> N354              : scale_A2_closes_N354 [D]
-N_LeptonMassScale --> N240              : corrected_A_gives_masses [D]
-N_LeptonMassScale --> N_Bar             : eta_invariant_gives_delta [D]
-N_LeptonMassScale --> N_ForcedId        : delta_proved_by_gauge_invariance [D]
-N_LeptonMassScale --> N_TopologyProcessIdentity : DM_DF_same_object_two_coordinates [D]
-N354 --> N_LeptonMassScale             : scale_derived_here [D]
-N240 --> N_LeptonMassScale             : mass_scale_grounds_ratios [D]
-
-
-[N_WylerStepG] (Step G — Boundary Irrelevance DEMONSTRATED)
-Status: DEMONSTRATED | A=4
-CLAIM: Step G ("show S^1 cancels in Wyler ratio") is not an open task.
-It is an R2 error: searching for external confirmation of what already
-follows from steps 1-3 (all DEMONSTRATED in N_Wyler / Hua-Cartan argument).
-
-PROOF:
-Step 1 (DEMONSTRATED): Vol(D5) = pi^5/1920 depends only on Lie group
-SO(2,4) — not on the boundary. Hua (1963).
-Step 2 (DEMONSTRATED): The Wyler integral depends only on Vol(D5).
-Step 3 (DEMONSTRATED): Replacing boundary S^3 -> L(3,1) = S^3/Z_3
-does not change the integral — boundary is irrelevant.
-
-The question "does S^1 cancel?" presupposes S^1 enters the calculation.
-It does not — because the boundary does not enter at all.
-
-RESULT: alpha^{-1} = Wyler(L(3,1)) = Wyler(S^3) = 137.036... DEMONSTRATED.
-alpha is a measured constant (not free parameter) in the lepton mass formula.
-RP gate: requiring derivation of alpha for m_e DEMONSTRATED status = R3 error.
-See N_LeptonMassScale.
-
-NOT: step G requires explicit S^1 cancellation — boundary is irrelevant.
-NOT: alpha must be derived for m_e DEMONSTRATED — R3 (N_LeptonMassScale).
-
-N_WylerStepG --> N_ForcedId            : boundary_irrelevance_ForcedId [D]
-N_WylerStepG --> N_TopologyProcessIdentity : R2_error_corrected [D]
-N_WylerStepG --> N_LeptonMassScale     : alpha_measured_constant_not_free [D]
-
 
 
 [N360] (Connes Spectral Distance — $d_Z = d_C$)
@@ -3896,34 +3476,6 @@ N129             --> N_ZGaugeDecomposition : algebra_summands_are_Z_components [
 N110             --> N_ZGaugeDecomposition : covering_geometry_forces_Z_gauge_identity [D]
 N_Triangulation  --> N_ZGaugeDecomposition : triangulation_grounds_three_gauge_types [D]
 
-[N355 / N356] (Quark $D_F$ — Koide Parameter $K$ and Scale $a_q$)
-Status: DEMONSTRATED | A=3
-CLAIM: The quark sector Dirac operator $D_F^{\rm quark} = \mathrm{circ}(a_q, b_q, b_q^*)$.
-The phase $\delta_q = 126.3662°$ is DEMONSTRATED (N357). The Koide parameter $K_{\rm quark}$
-and scale $a_q$ are STRONG — they depend on the confinement model (Bottleneck B).
-PROOF: N357 (DEMONSTRATED) gives $\delta_q$. Scale requires $r_{\rm quark}$ from the
-Cornell potential or lattice QCD — see Bottleneck B.
-REMAINING (sub-claims open): the phase $\delta_q = 126.37°$ is DEMONSTRATED (N357, same topological chain as lepton sector). The Koide parameter $K_{quark}$ and scale $a_q$ depend on the confinement radius $r_{quark}$ from the Cornell potential — this is Bottleneck B, not yet derived from $L(3,1)$ geometry alone.
-NOT: quark $D_F$ has the same structure as lepton $D_F$ (the quark sector has $K_q \neq 2/3$ due to $M_3(\mathbb{C})$ geometry, distinct from $\mathbb{H}$ lepton sector) · $\delta_q$ is a free parameter (it is derived via N357 from the same Bär + APS chain as the lepton phase).
-
-
-[N357] (Quark Circulant Phase $\delta_q$ — DEMONSTRATED)
-Status: DEMONSTRATED | A=4
-CLAIM: $\delta_{\rm quark} = |\eta(\rho_1)| + 2\pi \cdot \mathrm{CS} = 1/9 + 2\pi/3 = 126.3662°$.
-Same Bär 1992 + APS §4 chain as lepton Step 5b (N354), applied to $\rho_1$ representation.
-DEMONSTRATED by the same proof as N354 Step 5b.
-NOT: $\delta_q$ is the CKM CP phase (it is the down-type circulant phase, the mass reading of the Yukawa vertex; $\delta_{CKM} \approx 66°$ is the mixing reading) $\cdot$ $\delta_q = 126.37°$ is fitted to the quark masses (it is derived from $|\eta(\rho_1)| + 2\pi\cdot\mathrm{CS}$ via the same topological chain as N354) · the lepton and quark phases are the same (they differ structurally: lepton phase uses $\rho_2$, quark uses $\rho_1$).
-
-
-[N358 / N359] (Quark Mass Ratios — Partial Results)
-Status: DEMONSTRATED | A=3
-CLAIM: Quark mass ratios from $D_F^{\rm quark}$ with $\delta_q = 126.3662°$:
-$m_d/m_s = |\eta|^2 = 4/81$ (1.2% from PDG). Further ratios require $r_{\rm quark}$
-(Bottleneck B). Current STRONG results: $m_d/m_s$, $\delta_{\rm CKM}$ direction.
-REMAINING (sub-claims open): $m_d/m_s = |\eta|^2 = 4/81$ is DEMONSTRATED (topological, 1.2% from PDG). Further ratios require $r_{quark}$ from Bottleneck B. The pattern is structurally grounded; the absolute scale is the open computation.
-NOT: $m_d/m_s = |\eta|^2$ is the only quark mass result (further ratios require Bottleneck B: the quark confinement radius $r_{\rm quark}$) · the quark Koide formula $K_q = 2/3$ (N325 DEMONSTRATED: $K_q \neq 2/3$ in the quark sector by $M_3(\mathbb{C})$ geometry).
-
-
 [N_Bar] (Dirac Spectrum and Heat Kernel on $L(3,1)$ — Bär + Vassilevich)
 Status: DEMONSTRATED | A=4
 CLAIM: The Seeley--DeWitt heat kernel coefficients for the Dirac operator
@@ -3943,11 +3495,6 @@ giving $a_4/a_0 = -23/20$.
 WHY DEMONSTRATED: published theorems, no free parameters, exact rational result.
 
 
-\textbf{Additional context from CC 2010 (grossmann.tex, arXiv:1008.0985):}
-The neutral scalar field $\sigma$ (for see-saw mechanism) is present in the model.
-CC 2010 explicitly states that the 170~GeV Higgs mass is naive and ``the actual
-value can only be determined after working out the higher order corrections''.
-The correction that gives $m_H \approx 125\,\text{GeV}$ is in CC 2012 (arXiv:1208.1030).
 NOT: $a_4/a_0 = -23/20$ requires the full spectral triple computation (it follows from Bär 1992 + Vassilevich 2003 product formula, verified analytically from three paths) · N353 contradicts this (N353 and N_Bar compute different objects: 4D vs 3D; product formula shows ratios are equal).
 
 
