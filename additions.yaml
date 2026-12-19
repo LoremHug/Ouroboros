@@ -112,7 +112,7 @@ edges:
       free parameter; or (b) triangulation has Z components ≠ 3 — but
       N_Triangulation establishes the triangulation principle (3 minimal
       Z-components for unique localisation in transition-space) as forced
-      by definition of minimality. Both routes converge on 3, and the
+      by the uniqueness of the step, not by comparison. Both routes converge on 3, and the
       convergence is itself structural, not coincidental.
 
   - source: N067
@@ -24540,7 +24540,7 @@ nodes:
   - id: N370
     why_status: |
       DEMONSTRATED via:
-      (1) Two convergent forcing roots: (a) triangulation principle → ℤ_3 as minimal non-trivial self-closing form (architecturally forced via argmin-Z-on-form per N_Triangulation, independent of baryon physics); (b) baryon arithmetic — among odd p>1, ρ_1^⊗3 = ρ_0 requires p|3, hence p=3 (registered SM color confinement + exact ℤ_p representation arithmetic). Two independent roots converge on p=3; neither presupposes the other.
+      (1) Two convergent forcing roots: (a) the step that neither returns nor needs a choice → ℤ_3 (Step 3e) (architecturally forced via argmin-Z-on-form per N_Triangulation, independent of baryon physics); (b) baryon arithmetic — among odd p>1, ρ_1^⊗3 = ρ_0 requires p|3, hence p=3 (registered SM color confinement + exact ℤ_p representation arithmetic). Two independent roots converge on p=3; neither presupposes the other.
       (2) Inversive: alternative p=2 → not closed cycle (per N_Triangulation 3-coord-min); alternative p≥4 → over-determines minimum required for stable structure (per I_Quant).
       (3) Empirical: 3 generations observed in physics — quark masses, lepton masses, mixing angles all consistent with p=3.
       (4) Cross-validation: ℤ_3 covering structure of L(3,1) forces gauge sectors per N_ZGaugeDecomposition; same number from independent topological path.

@@ -772,7 +772,7 @@ Steps 1--3 are reproducible by anyone who reads without reifying. Steps 4--5 clo
 \textbf{Result} & \textbf{Status} & \textbf{Method demonstration} \\
 \midrule
 $N_{\mathrm{gen}}=3$ & \badgeDemonstrated{} & Not a free parameter, derived from $\mathbb{Z}_3$ topology \\
-$\theta_{\mathrm{QCD}}=0$ & \badgeDemonstrated{} & Not fine-tuned: the argmin of transition cost \\
+$\theta_{\mathrm{QCD}}=0$ & \badgeDemonstrated{} & Not fine-tuned: a nonzero $\bar\theta$ would be a direction with no cycle of its own --- a free number \\
 $V_{\mathrm{CKM}} \neq \mathbf{1}$, CP direction & \badgeDemonstrated{} & No independent cycle; $\eta \neq 0$ \\
 $\alpha$ & \badgeDemonstrated{} & Strength of the holonomy coupling; dimensionless, not free; scale is the coordinate of the reading; no computation attempted \\
 \bottomrule
@@ -844,14 +844,14 @@ The manifold is not an axiom in the mathematical sense --- a freely chosen start
 \item Structural realism (Ladyman, French): physical reality consists of structural relations; intrinsic object-properties are not empirically accessible.
 \end{itemize} 
 
-\textbf{What it is as a reading.} There is no continuous field over points left behind when objects are read as readings. There is the transition, read as \textbf{resistance} $Z$. What is called solid matter is a step that holds at high resistance; what is called vacuum is the argmin of cost. ``Matter'' and ``vacuum'' are readings of one transition, not two regions. 
+\textbf{What it is as a reading.} There is no continuous field over points left behind when objects are read as readings. There is the transition, read as \textbf{resistance} $Z$. What is called solid matter is a step that holds at high resistance; what is called vacuum is the step with no closure held on it. ``Matter'' and ``vacuum'' are readings of one transition, not two regions. 
 
 \textbf{This is not a new claim.} Physics already does not need objects as things; reading them as readings changes no prediction. 
 
 \section{Reduction 2 --- Space and Time Are Readings, Not a Stage and a Clock}
 \label{sec:reduction2} 
 
-\textbf{The reification.} Space as a container in which things are placed, and time as an axis along which they happen, are treated in physics as fundamental features of reality. What is read as a reading is the container and the axis --- not the three and the one. Three is forced: it is the minimal step that does not return, and the unique dimension in which the transitions between directions are the directions ($\Lambda^2\mathbb{R}^n \cong \mathbb{R}^n$ only for $n = 3$; Thm.~\ref{thm:L31-inevitable}, \textit{One three}); time is one because the step has one orientation. What is not forced is reading them as a stage and a clock. 
+\textbf{The reification.} Space as a container in which things are placed, and time as an axis along which they happen, are treated in physics as fundamental features of reality. What is read as a reading is the container and the axis --- not the three and the one. Three is forced: it is the only step that neither returns nor needs a choice, and the unique dimension in which the transitions between directions are the directions ($\Lambda^2\mathbb{R}^n \cong \mathbb{R}^n$ only for $n = 3$; Thm.~\ref{thm:L31-inevitable}, \textit{One three}); time is one because the step has one orientation. What is not forced is reading them as a stage and a clock. 
 
 \textbf{Why a registration is not a map of something else.}
 \begin{itemize}
@@ -932,7 +932,7 @@ Every step in this chain is the transition --- there is no observer at its end r
 \subsection*{What the three removals together state} 
 
 \begin{tcolorbox}[breakable, colback=bgEpistemic, colframe=colorStrong!40, boxrule=0.5pt, arc=3pt, left=8pt, right=8pt, top=6pt, bottom=6pt]
-\textbf{One process.} Nothing is added from outside: no random input, no external observer, no branches. The step is the argmin; it is unique ($\mathrm{IsStep} = \mathrm{IsUniqueSolution}$). (This is not ``completeness'': completeness has no reading.) \medskip
+\textbf{One process.} Nothing is added from outside: no random input, no external observer, no branches. The step is unique ($\mathrm{IsStep} = \mathrm{IsArgminZ} = \mathrm{IsUniqueSolution}$). Where the document writes ``argmin'', it is this uniqueness read as cost: the one that cannot be otherwise, not the least among candidates laid side by side. There are no candidates; an alternative in the description is a reading that would have to import a return, a second step, or a choice. (This is not ``completeness'': completeness has no reading.) \medskip
 
 \textit{This is not ``determinism'' in the Laplacian sense.} Laplacian determinism imports three BPI artifacts: a beginning in time (``initial conditions''), external laws imposed on the manifold (``laws of nature''), and a temporal sequence (``future fixed from past''). All three are coordinate descriptions, not topological facts. ``One process'' makes no claim about initial conditions or external laws. The question ``is it deterministic?'' is a categorical error: it imports an outer time and a full state. The transition is not atemporal either --- time is the transition not returning. \medskip
 
@@ -1168,11 +1168,15 @@ parameter and not a capacity measured against a whole. It is the same $A_0$ step
 is read in physics, holding at organism scale. \medskip
 
 \textbf{Evolution as holding.}\quad
-An organism is a step that holds: it keeps re-registering itself and pays for it. What
-the description calls selection is not an environment choosing among a population laid
-out in a container over an outer timescale: what holds is the step that pays least to
-re-register (the argmin), and what pays more does not hold. There is no space of parsers
-from which one is picked: the step is the argmin. \medskip
+An organism is a step that holds: its registration of itself is the step, and the step
+is paid. Holding is the step returning itself as non-return ($A_0(A_0) = A_0$); ``again
+and again'' is how the description reads that non-return, not a counter. What the
+description calls selection is not an environment choosing among a population laid out
+in a container over an outer timescale, and not a comparison of costs: there is no
+candidate beside the one that holds, and no loser. An organism that ends is not a step
+that lost; its ending is the closing of a thread, itself a paid step (as $A' = \emptyset$
+is). There is no space of parsers from which one is picked: the step cannot be
+otherwise. \medskip
 
 \textbf{Consequence.}\quad
 The BPI's form is not a reflection of the manifold's invariants; it is the same
@@ -1258,7 +1262,7 @@ the non-closing part, not ignorance of a determined outcome.
 \paragraph{Artifact 3 --- The Agency Illusion.}
 \textit{Symptom:} Attributing purpose, intent, free choice, or moral direction to a system,
 organism, or process.
-\textit{Reading:} the step is the argmin; nothing chooses it, and there is no system
+\textit{Reading:} the step cannot be otherwise; nothing chooses it, and there is no system
 standing at a moment with options laid out. The illusion of agency arises when a
 registration takes its own predictive reading for a chooser standing behind the step.
 ``Free will'' is a costly narrative reading of uncertain continuations.
@@ -1862,7 +1866,7 @@ $H = Z_{\text{struct}}$, Fisher $I = Z$-curvature, $D_{\mathrm{KL}} = Z$-distanc
 These are not analogies: they are readings of the same $Z$-gradient in different measurement spaces. \medskip
 \noindent\textbf{Synthesis (Wigner resolved).}
 Mathematics is effective in physics not by coincidence but by necessity:
-there is exactly one structure satisfying the BPI minimality conditions --- $L(3,1)$ ---
+there is exactly one step that neither returns nor needs a choice --- $L(3,1)$ ---
 and any language adequate for describing distinguishable change must be adequate for
 describing physics. \medskip
 \noindent\textbf{Status: \badgeStr{}.}
@@ -2046,19 +2050,20 @@ but change the metric under which ``minimal extension'' is computed. \medskip
 Does not collapse logic into physics --- it identifies the shared variational structure. \medskip
 \medskip
 \noindent\textbf{Status: \badgeDem{}.}
-\end{notebox} \begin{notebox}[title={\badgeDem{}: Minimal closed structure $= \mathbb{Z}_3$ ($\mathbb{Z}_2$ excluded by $\mathrm{CS}=1/2$)}]
+\end{notebox} \begin{notebox}[title={\badgeDem{}: Closed structure $= \mathbb{Z}_3$ ($\mathbb{Z}_2$ excluded by $\mathrm{CS}=1/2$)}]
 \textbf{Claim.}
-Among finite cyclic groups $\mathbb{Z}_n$, the minimal $n$ admitting a non-trivial Chern--Simons invariant
-$\mathrm{CS}=1/3$ (required by $L(3,1)$ linking form $\mathrm{lk}=1/3$) is $n=3$.
+The label closes as $\mathrm{CS}=1/3$ (the linking form of $L(3,1)$, $\mathrm{lk}=1/3$), which needs $3 \mid n$.
 $\mathbb{Z}_2$ gives only $\mathrm{CS}\in\{0,\tfrac{1}{2}\}$, which is excluded by the quantisation constraint $I_{\rm Quant}$.
-Therefore $\mathbb{Z}_3$ is the minimal closed structure consistent with all three invariants, and the colour
+Therefore $\mathbb{Z}_3$ is the closure consistent with all three invariants, and the colour
 charge group $SU(3)/\mathbb{Z}_3$ is not a modelling choice but a derived consequence. \medskip
 \noindent\textbf{Chain of derivation.}
 $I_{\rm Quant} \Rightarrow$ non-trivial flux $\Rightarrow$ $\mathrm{CS}\neq 0,\tfrac{1}{2}$
-$\Rightarrow$ $n \geq 3$ $\xrightarrow{H_1(L(3,1))=\mathbb{Z}_3}$ $n=3$ minimal. \medskip
+$\Rightarrow$ $3 \mid n$ $\xrightarrow{\text{Step (3e)}}$ $n=3$. \medskip
 \noindent\textbf{NOT.}
-Does not exclude higher $n$: $\mathbb{Z}_6$, $\mathbb{Z}_9$,\dots\ are consistent but not minimal.
-The claim is minimality, not uniqueness of closed structure in general. \medskip
+$\mathbb{Z}_6$, $\mathbb{Z}_9$,\dots\ also carry $\mathrm{CS}=1/3$; they are not excluded as larger, but
+because in $\mathbb{Z}_6$ a step returns (it contains an element of order $2$) and $\mathbb{Z}_9$ has three
+inequivalent steps, between which something would have to choose (Step~(3e) of
+Theorem~\ref{thm:L31-inevitable}). \medskip
 \medskip
 \noindent\textbf{Status: \badgeDem{}.}
 \end{notebox} \begin{notebox}[title={\badgeDem{}: Time is 1D $= I_{\rm Null}$ in topological space}]
@@ -2201,7 +2206,7 @@ sector labelling forced by $\pi_1(L(3,1))=\mathbb{Z}_3$, not an independent post
 \begin{notebox}[title={\badgeDem{}: Unique $A_0$ fixed point is $\mathbb{Z}_3$-symmetric}]
 \textbf{Claim.}
 The $A_0$ fixed point is unique and necessarily $\mathbb{Z}_3$-symmetric.
-Since $\mathbb{Z}_3$ is the minimal closed structure satisfying all four invariants, and $I_{\rm Sym}$
+Since $\mathbb{Z}_3$ is the closure of the one step (Step~(3e)), and $I_{\rm Sym}$
 requires vertex-transitivity, any fixed point of $A_0$ on a $\mathbb{Z}_3$-structured configuration space
 must be $\mathbb{Z}_3$-invariant.
 The Banach Fixed-Point Theorem guarantees existence and uniqueness;
@@ -3649,25 +3654,37 @@ needed only when treating neural circuits and riverbeds as separate
 objects; as processes, both are instances of the same Class~A
 substrate-independent pattern.
 \section{Evolutionary Dynamics}
-\statusbadge{\badgeDemonstrated{}} Evolution, stripped of its teleological narrative (``progress toward fitness''), is blind
-gradient descent over a shifting impedance landscape: \begin{itemize} 
-\item Environment defines $Z_{\text{env}}$ --- the resistance landscape 
-\item Population is a vector array flowing over this landscape 
-\item Mutation alters individual trajectory vectors slightly 
-\item Natural selection $=$ structural collapse: trajectories encountering insurmountable resistance ($Z > \text{available energy supply}$) are erased from the manifold 
-\item What survives is the stabilised remainder --- not the ``best'' organism but the one that has not yet encountered an impassable gradient
-\end{itemize} ``Evolution selects the fittest'' is a narrative overlay. The topology simply collapses
-unstable configurations. Fitness is a retrospective label for non-collapse.
-\textit{Why DEMONSTRATED.} ``Fitness'' is not an independent
-object-property being identified with $Z$. Fitness names the stability
-of a transitioning pattern --- stable trajectories persist, unstable
-ones collapse. This is the definition of $\arg\min Z$ applied to
-population dynamics. The apparent identification step dissolves: there
-were never two things to identify, only one process with two names.
-Genetic drift (Kimura 1968) is not an exception but $A_0$ operating in
-the regime where $Z_{\text{hidden}} \gg |\nabla Z_{\text{struct}}|$ ---
-the structural minimum still exists, but population BPI cannot resolve
-it. %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}─
+\statusbadge{\badgeDemonstrated{}} \textbf{The reification.} Evolution is read as a
+population of organisms laid out in an environment, moving over a fitness landscape in an
+outer time, with selection comparing them and keeping the best. That reading needs a
+container (the landscape), many separate pieces (the population), a comparer (selection)
+and a clock.
+
+\textbf{What it is as a reading.} An organism is a step that holds: its registration of
+itself is the step, and the step is paid (Part~II, \textit{Evolution as holding}).
+\begin{itemize}
+\item \emph{Holding} is the step returning itself as non-return ($A_0(A_0) = A_0$);
+  ``generation after generation'' is how the description reads that non-return, not a
+  counter running beside it.
+\item \emph{The environment} is not a landscape the organism sits in: organism and
+  environment are one transition, read at two resolutions.
+\item \emph{Mutation} is the step not returning: no copy returns unchanged (Landauer).
+\item \emph{An ending} --- what the description calls ``selected out'' --- is not a loser
+  in a comparison of costs: it is the closing of a thread, itself a paid step (as
+  $A' = \emptyset$ is).
+\end{itemize}
+``Evolution selects the fittest'' needs candidates side by side and someone comparing
+them. There is neither: what holds is not the cheapest of several, it is what holds.
+Fitness is the retrospective name of holding.
+
+\textit{Why DEMONSTRATED.} ``Fitness'' is not an object-property identified with $Z$:
+there were never two things. The alternatives --- a fitness defined apart from holding,
+or a selector beside the population --- would need a separate piece or an outside
+position. Genetic drift (Kimura 1968) is not an exception: where the description cannot
+resolve the step, the step is read as chance --- the same reading as quantum probability
+(Lawvere: no registration reads itself whole). There is no ``true minimum'' existing
+behind the drift; that would be completeness given a reading.
+%\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}─
 
 \chapter{Natural Sciences and Human Systems} This chapter covers three domains where the $A_0$ structural template appears
 in established formalisms: collective social dynamics, classical optics, and
@@ -6889,8 +6906,8 @@ possible initial states from which this one was drawn. Neither exists. $Z_{\text
 is paid debt, and $t$ is the transition read as paid debt; $t = 0$ is the reading in which
 nothing has been paid:
 \[ Z_{\text{hidden}}(0) \;=\; 0 \]
-is a \textbf{tautology}, in the same way that $\bar\theta = 0$ is the argmin of cost
-(\S\ref{sec:strong-cp}): where nothing has been paid, no debt is paid.
+is a \textbf{tautology}, in the same way that $\bar\theta = 0$ is the step with no
+phase written on it beyond its own (\S\ref{sec:strong-cp}): where nothing has been paid, no debt is paid.
 $Z_{\text{hidden}}(0) > 0$ would be debt paid where nothing has been paid.\\
 \textbf{NOT:} $Z_{\text{hidden}}(0) = 0$ is an assumption about initial conditions.\\
 \textbf{NOT:} the low-entropy initial state is fine-tuned or anthropically selected.\\
@@ -7660,133 +7677,83 @@ third is fixed; the registered $m_\tau$ agrees.
 \end{epistemicbox} %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
 
 % ─────────────────────────────────────────────────────────────────────────────
-\section*{Why $L(3,1)$: Minimality as Structural Necessity}
-\addcontentsline{toc}{section}{Why $L(3,1)$: Minimality as Structural Necessity}
+\section*{Why $L(3,1)$: The Only Step That Needs No Choice}
+\addcontentsline{toc}{section}{Why $L(3,1)$: The Only Step That Needs No Choice}
 \label{sec:l31-minimality}
 
 \begin{tcolorbox}[breakable, colback=bgAxiom, colframe=colorDemonstrated!60,
 boxrule=0.6pt, arc=3pt, left=8pt, right=8pt, top=6pt, bottom=6pt]
-\textbf{$L(3,1)$ is not chosen. It is the minimal non-trivial closed transition
-structure --- forced by triangulation. Status: \badgeDemonstrated{}.}
+\textbf{$L(3,1)$ is not chosen, and it is not the smallest of several. It is the step
+that neither returns nor requires a choice; every other reading imports a return, a
+second step, or a chooser. Status: \badgeDemonstrated{}.}
 \end{tcolorbox}
 
-A common objection to the framework takes the following form: ``Why $L(3,1)$
-specifically? Could one not take a different space and obtain a different theory?''
-This section shows that the question itself contains a category error, and that
-once the error is removed, $L(3,1)$ is not a choice but a structural necessity.
+The objection ``why $L(3,1)$ specifically --- could one not take a different space?''
+reads $L(3,1)$ as picked from a catalogue of spaces laid side by side and compared
+(by size, or by which one reproduces $\eta$ and $K$). ``Minimal'' is the same picture:
+a minimum needs candidates beside it and a scale to compare them on. In the
+transition there is neither a catalogue nor a comparer; there is the step.
 
-\subsection*{The Category Error in the Objection}
+\subsection*{What Each Other Reading Would Import}
 
-The objection assumes that $L(3,1)$ is selected from a catalogue of candidate
-spaces --- perhaps by checking which space produces the correct values of $\eta$,
-$K$, and the Koide formula. This framing already imports an object ontology:
-a static space of alternatives on which a selection procedure operates.
-
-But in a process-native description there is no catalogue.
-The question is not ``which space?'' but ``what does a minimal non-trivial closed
-transition structure look like?'' The answer is determined by the meaning of
-those words, not by a search over alternatives.
-
-This parallels how the triangle is the minimal closed polygon:
-not because we checked all polygons and found pentagons to be non-minimal,
-but because ``minimal closed polygon'' means exactly three vertices.
-Checking quadrilaterals for minimality is not a mathematical task ---
-it is a category error, because non-minimal structures are not candidates
-for the minimum.
-
-\subsection*{The Triangulation Principle}
-
-Any closed structure requires a minimum cycle. The minimum non-trivial cycle
-has exactly three nodes:
-
+The description can run through other readings. They are not candidates that lose;
+each is a reading that would need something brought in from outside
+(Step~(3e) of Theorem~\ref{thm:L31-inevitable}):
 \begin{itemize}
-\item \emph{One node}: no structure, no transition.
-\item \emph{Two nodes}: a single edge --- open, not closed. A segment has
-  no cycle. No self-referential process is possible.
-\item \emph{Three nodes}: the first closed simplex --- the triangle.
-  Three is the minimum for closure.
+\item \emph{$p = 1$}: no step. Nothing registers; this is ``completeness'', which has
+  no reading.
+\item \emph{$p$ even}: the group contains an element that is its own inverse (in $SU(2)$,
+  the involution $-1$). A step that is its own inverse returns: it contradicts the
+  non-return that the transition is.
+\item \emph{$p \geq 5$ odd}: the generators up to inversion number $\varphi(p)/2 \geq 2$
+  --- inequivalent steps, between which something would have to choose. A chooser is an
+  outside position or a free number.
+\item \emph{non-cyclic $\pi_1$}: two generators, i.e.\ two steps --- separate pieces.
+  One step generates only its own powers.
+\item \emph{orientation} ($\sigma$ or $\sigma^{-1}$; $L(3,2) = -L(3,1)$): not a choice.
+  The direction is the part that does not close ($\eta = -2/9$); it is the non-return
+  itself, read, not a parameter set on it.
 \end{itemize}
+What remains is $p = 3$: the order at which the step neither returns nor needs a choice.
+``Three'' is the structure of the step ($\sigma^3 = 1$ is an identity, not three events),
+not a count of anything.
 
-This is not a result about triangles. It is the definition of closure.
-Any self-referential transition process requires at minimum three elements.
-The $Z$-decomposition $Z = Z_{\rm struct} + Z_{\rm therm} + Z_{\rm hidden}$
-has three components for this reason: not as a modelling choice, but because
-fewer than three cannot locate a position in transition-space unambiguously
-and more than three are reducible to these three.
+\subsection*{Where ``Minimal'' Comes From}
 
-\subsection*{$\mathbb{Z}_3$ as Minimal Non-Trivial Cyclic Closure}
-
-In group-theoretic coordinates, the triangulation principle reads:
-
-\begin{itemize}
-\item $\mathbb{Z}_1$: the trivial group. No cycle. No non-trivial winding.
-  $S^3/\mathbb{Z}_1 = S^3$ --- simply connected, $\pi_1 = 0$.
-  Cannot encode any three-sector structure. Excluded by insufficiency,
-  not by verification.
-
-\item $\mathbb{Z}_2$: does not produce a free orientation-preserving action
-  on $S^3$ that generates a unique spin structure.
-  Specifically, $H^1(S^3/\mathbb{Z}_2;\,\mathbb{Z}_2) \neq 0$,
-  so the quotient admits more than one spin structure.
-  Non-uniqueness of the spin structure means the $\eta$-invariant is not
-  forced to a specific value without additional input.
-  $\mathbb{Z}_2$ fails to close: it is the two-node segment, not the triangle.
-
-\item $\mathbb{Z}_3$: the first non-trivial cyclic group acting freely and
-  orientation-preservingly on $S^3$. It is the group-theoretic triangle:
-  the minimum non-trivial closure. Consequently:
-  $\pi_1(L(3,1)) = \mathbb{Z}_3$ (three sectors),
-  $H^1(L(3,1);\,\mathbb{Z}_2) = 0$ (unique spin structure),
-  $\eta(L(3,1)) = -2/9$ (exact rational, no free parameters),
-  one closing and one non-closing part in the three masses (Koide form).
-  These invariants are not verified against a catalogue --- they are
-  what $L(3,1)$ means.
-\end{itemize}
-
-The question ``could $\mathbb{Z}_5$ or $\mathbb{Z}_7$ work instead?'' is
-not a mathematical question in this context. $\mathbb{Z}_5$ and $\mathbb{Z}_7$
-are not candidates for the minimum --- they are larger structures, as the
-pentagon is a larger figure than the triangle. Checking them for minimality
-is structurally equivalent to checking whether a pentagon could be the
-minimal closed polygon: the answer is no by definition, and no enumeration
-is required to establish it.
-
-\subsection*{$L(3,1)$ as Structural Necessity}
-
-If $\mathbb{Z}_3$ is the minimal non-trivial cyclic group acting freely on $S^3$,
-then $L(3,1) = S^3/\mathbb{Z}_3$ is the minimal non-trivial lens space.
-It is what ``minimal non-trivial closed 3-manifold of transitions'' means,
-not what was selected from among several possibilities.
+In a catalogue of lens spaces, $L(3,1)$ also appears as the smallest non-trivial one
+with a unique spin structure. That is the same thing read from outside --- from a shelf
+of spaces. It is not the reason: $\mathbb{Z}_5$ is not excluded for being larger, but
+because at $p = 5$ the step is no longer one. Where the document writes $A_0 =
+\operatorname{argmin} Z$, ``argmin'' is this uniqueness read as cost
+($\mathrm{IsArgminZ} = \mathrm{IsStep} = \mathrm{IsUniqueSolution}$): the one that cannot be
+otherwise, not the least among candidates.
 
 \begin{tcolorbox}[breakable, colback=bgAxiom, colframe=colorDemonstrated!60,
 boxrule=0.6pt, arc=3pt, left=8pt, right=8pt, top=6pt, bottom=6pt]
 \textbf{Structural chain (\badgeDemonstrated{} throughout).}
 \[
-\underbrace{\text{closure requires cycle}}_{\text{triangulation}}
-\;\longrightarrow\;
-\underbrace{\text{min.\ cycle} = 3}_{\mathbb{Z}_3\text{ by defn.}}
+\underbrace{\text{nothing returns}}_{p\ \text{odd}}
+\;\wedge\;
+\underbrace{\text{one step}}_{\varphi(p)/2 = 1}
 \;\longrightarrow\;
 \underbrace{\mathbb{Z}_3 \curvearrowright S^3}_{\text{free, or.-pres.}}
 \;\longrightarrow\;
-\underbrace{L(3,1)}_{\text{min.\ lens space}}
+\underbrace{L(3,1)}_{\text{orientation} = \eta}
 \;\longrightarrow\;
-\underbrace{\eta,\,K,\,\pi_1}_{\text{forced inv.}}
+\underbrace{\eta,\,K,\,\pi_1}_{\text{readings}}
 \]
 \end{tcolorbox}
 
 Specific numerical values such as absolute lepton masses are registered, not derived;
-they do not bear on the minimality argument, which operates at the structural level.
+they do not bear on this argument.
 
 \begin{notebox}
 \textbf{Connection to modern foundational mathematics.}
-The process-native reading of $L(3,1)$ is independently confirmed by three
-foundational frameworks. In Homotopy Type Theory (Voevodsky), identity is a
-path: there is no static object prior to its morphisms. In category theory
-(Lawvere), objects exist only as invariants under morphisms: structure is in
-morphisms, not points. In topos theory, the internal logic is process-native:
-truth is a morphism, not a property of an element. All three confirm that
-separating ``$L(3,1)$ as static space'' from ``$A_0$ as law on it'' is a
-category error. The two are one process in two coordinate descriptions.
+In Homotopy Type Theory (Voevodsky), identity is a path: there is no static object
+prior to its morphisms. In category theory (Lawvere), objects exist only as invariants
+under morphisms. In topos theory, truth is a morphism, not a property of an element.
+In each, separating ``$L(3,1)$ as static space'' from ``$A_0$ as law on it'' is a
+category error: the two are one transition in two descriptions.
 \end{notebox}
 
 \section{The Problem and Why It Is Hard}
@@ -7910,7 +7877,7 @@ transitively on a vertex set has no fixed vertices~--- every non-identity
 element moves every vertex. Therefore any $\mathbb{Z}_3 \subset
 \mathrm{Aut}(Z\text{-graph})$ acts freely (no fixed points). \
 \end{axiombox} \begin{axiombox}
-\textbf{Lemma 6 --- $n = 3$ under the minimality principle.}
+\textbf{Lemma 6 --- $n = 3$: one step, without choice.}
 \badgeDemonstrated \textit{The three $Z$-components are not a modelling choice: they are the
 necessary and exhaustive categories forced by the Registration Lemma
 applied to any registration, as shown
@@ -8030,14 +7997,11 @@ transformations of the universal cover $S^3 \to M$ is exactly $\pi_1(M)
 free. A free $\mathbb{Z}_3$ action on a spherical space form lifts to a
 free action on $S^3$; such actions are classified as cyclic groups, so
 $\mathbb{Z}_3 \leq \Gamma$. \medskip
-\textbf{Step 5 --- Minimality gives $\Gamma = \mathbb{Z}_3$.} Among spherical space forms $S^3/\mathbb{Z}_n$ (lens spaces $L(n,1)$)
-with a free $\mathbb{Z}_3$ sub-action, $A_0$ minimality forces $3 \mid n$. The
-minimality principle~--- the Reality Protocol selects the configuration
-of least topological complexity among those consistent with all four
-invariants~--- selects the smallest such $n$. The minimum is $n = 3$,
-giving $\Gamma = \mathbb{Z}_3$ and $M = L(3,1)$. \textit{Note.} Selecting the minimum from a
-catalogue of lens spaces reads from outside --- a catalogue is not a position the
-structure is selected from. The internal route is Step~(3e) of
+\textbf{Step 5 --- $\Gamma = \mathbb{Z}_3$.} Among spherical space forms $S^3/\mathbb{Z}_n$ (lens spaces $L(n,1)$)
+with a free $\mathbb{Z}_3$ sub-action, $3 \mid n$. Read in a catalogue of lens spaces, $n = 3$
+appears as the smallest such $n$, giving $\Gamma = \mathbb{Z}_3$ and $M = L(3,1)$.
+\textit{Note.} That reading is from outside --- a catalogue is not a position the
+structure is selected from, and $n = 6, 9, \ldots$ are not excluded as larger. The internal route is Step~(3e) of
 Theorem~\ref{thm:L31-inevitable}: the step does not return and is unique up to
 orientation. \medskip
 \textit{Resolution of the previously open step.}\quad
@@ -8084,7 +8048,7 @@ Therefore: the BPI at $d_s = 3$ is equivalently described by a compact
 Riemannian spin 3-manifold $M$.
 $M$ is not postulated; it is the mathematical object encoding the BPI's
 spectrum at this scale. \medskip
-\textbf{Step 3 (Sector count + minimality) --- $\pi_1(M) = \mathbb{Z}_3$.} \textit{(3a) Fixation of change requires orientation.}
+\textbf{Step 3 (Sector count + one step) --- $\pi_1(M) = \mathbb{Z}_3$.} \textit{(3a) Fixation of change requires orientation.}
 The BPI fixes \emph{change}, not merely difference.
 Fixing change requires distinguishing ``before $\to$ after''
 from ``after $\to$ before'': the process must carry an oriented arrow.
@@ -8108,7 +8072,7 @@ represent the \textsc{during} state as independent of both.
 Note: $\mathbb{R}P^3 = S^3/\mathbb{Z}_2$ is a valid spin manifold,
 but its two-sector structure means a BPI built on it cannot distinguish
 ``change is occurring'' from ``change has occurred or not occurred''.
-This is a constraint on \emph{sector count}, not on spin structure. \textit{(3d) Minimality selects $\mathbb{Z}_3$ among all finite subgroups of $SU(2)$.}
+This is a constraint on \emph{sector count}, not on spin structure. \textit{(3d) $\mathbb{Z}_3$ in the classification of finite subgroups of $SU(2)$.}
 By Perelman's geometrisation (Step 4), $\Gamma = \pi_1(M)$ is a finite subgroup
 of $SU(2)$.
 The finite subgroups of $SU(2)$ are: cyclic $\mathbb{Z}_n$, binary dihedral
@@ -8117,8 +8081,8 @@ Among all of these, $\mathbb{Z}_3$ is the unique group with \emph{exactly}
 three one-dimensional irreducible representations and no others:
 \begin{itemize}[noitemsep,topsep=2pt] 
 \item $\mathbb{Z}_n$ with $n < 3$: fewer than three sectors --- insufficient. 
-\item $\mathbb{Z}_n$ with $n > 3$: more than three sectors --- excess $Z_{\text{struct}}$ by $A_0$ minimality. 
-\item $\mathrm{Dic}_n$, $T$, $O$, $I$: contain two-dimensional irreps --- excess $Z_{\text{struct}}$; the two-dimensional irrep introduces a sector structure richer than three independent states.
+\item $\mathbb{Z}_n$ with $n > 3$: more than three sectors --- either a step returns ($n$ even) or the step is not one ($\varphi(n)/2 > 1$; Step~(3e)). 
+\item $\mathrm{Dic}_n$, $T$, $O$, $I$: non-cyclic --- two generators, i.e.\ two steps; they contain two-dimensional irreps and the involution $-1$ (a step that returns).
 \end{itemize}
 Therefore $\Gamma = \mathbb{Z}_3$ is the unique solution. \smallskip
 \textit{Summary of Step 3:}
@@ -8126,11 +8090,11 @@ $\text{fixation of change} \Rightarrow \text{oriented}
 \Rightarrow \text{three sectors (before/during/after)}
 \Rightarrow \Gamma \subset SU(2),\; |\mathrm{Irr}_{\text{1-dim}}(\Gamma)| = 3
 \Rightarrow \Gamma = \mathbb{Z}_3$ (unique by classification).
-Each arrow is either a definition, a mathematical fact, or the $A_0$ minimality
-principle applied to $Z_{\text{struct}}$.
+Each arrow is either a definition, a mathematical fact, or the uniqueness of the step
+($\mathrm{IsStep} = \mathrm{IsUniqueSolution}$).
 No reference to spin structure is needed or used here. \smallskip
 
-\textit{(3e) The same without appeal to minimality.} Two conditions that are themselves
+\textit{(3e) The same without a catalogue.} Two conditions that are themselves
 forced fix the group. (i) \emph{Nothing returns}: no non-trivial element of the step group
 is its own inverse --- such an element would return and register nothing. In $SU(2)$
 every finite subgroup of even order contains the involution $-1$, so (i) leaves exactly the
@@ -8203,7 +8167,7 @@ inverse --- the same condition as the kernel's \texttt{three\_period\_orbit\_dis
 and \texttt{bool\_no\_three\_period}: registration closes from one side. \medskip
 \textit{One three.} The dimension $3$ reached in Step~1 and the order $p = 3$ reached
 through the baryon constraint are not two independent threes that happen to
-coincide. $p = 3$ is the minimal step that does not return. $\dim S^3 =
+coincide. $p = 3$ is the only step that neither returns nor needs a choice. $\dim S^3 =
 \dim\mathfrak{su}(2) = 3$ is the number of generators of that step, closing as
 $[J_i, J_j] = \varepsilon_{ijk}J_k$; $\varepsilon_{ijk}$ is invariant exactly under the
 cyclic $\mathbb{Z}_3 = A_3$ and changes sign under reversal --- $\sigma \neq \sigma^{-1}$
@@ -8492,7 +8456,7 @@ of the one non-return: \begin{center}
 \midrule
 $I_{\text{Bound}}$: closed 1-chains & the phase around the loop (charge as holonomy) & $U(1)$ \\
 $I_{\text{Sym}}$: orientation & the step is not its own inverse: acts on one chirality & $SU(2)$ \\
-$I_{\text{Null}}$ + $\mathbb{Z}_3$ & three is the minimum: only closed loops register at finite cost & $SU(3)$ \\
+$I_{\text{Null}}$ + $\mathbb{Z}_3$ & three is the structure of the step: only closed loops register at finite cost & $SU(3)$ \\
 \bottomrule
 \end{tabular}
 \end{center} The $SU(2)$ row is anchored in the registered maximal parity violation of the
@@ -8933,71 +8897,34 @@ available mathematical formalisms establish as the correct level of description.
 
 $L(3,1)$ and $A_0 = \operatorname{argmin} Z$ are not ``geometry + law defined on the geometry''.
 They are two coordinate descriptions of one process of transitions.
-The triangle does not have a ``frame'' and a ``law of triangularity'';
-the triangle \emph{is} the minimal closed figure, and that is everything.
+There is no ``frame'' with a ``law'' on it: there is the step that neither returns
+nor needs a choice, and that is everything.
 
 \begin{notebox}
 \textbf{Why this matters for the status of the derivation.}
 If $L(3,1)$ were a chosen container, the derivation of $\mathbb{Z}_3$ would be
 conditional on that choice. Because the split ``container / law'' is itself the
-category error, $L(3,1)$ is not chosen: it is what ``minimal non-trivial closed
-transition structure'' means. The derivation of $\mathbb{Z}_3$ is therefore
-not a consequence of a topological postulate --- it is a reading-off of what
-minimality and closure require.
+category error, $L(3,1)$ is not chosen: it is the step that neither returns nor
+needs a choice. The derivation of $\mathbb{Z}_3$ is therefore not a consequence of a
+topological postulate --- it is a reading-off of what non-return and one step require.
 \end{notebox}
 
 % ─────────────────────────────────────────────────────────────────────────────
-\subsection*{$\mathbb{Z}_3$ Is Minimal Non-Trivial Closure: Established by Definition, Not Enumeration}
-\addcontentsline{toc}{subsection}{Z3 Is Minimal Closure by Definition}
+\subsection*{$\mathbb{Z}_3$ Without a Catalogue}
+\addcontentsline{toc}{subsection}{Z3 Without a Catalogue}
 \label{sec:z3-minimality}
 
-The question ``why $\mathbb{Z}_3$ specifically, and not $\mathbb{Z}_5$, $\mathbb{Z}_7$, \ldots?''
-contains a hidden assumption: that there exists a catalogue of cyclic groups from
-which $\mathbb{Z}_3$ is selected after checking which one produces the correct
-invariants. This assumption is the same category error again. It treats minimality
-as a result of enumeration rather than as a definition.
-
-The correct reading is structural:
-
-\begin{tcolorbox}[breakable, colback=bgAxiom, colframe=colorDemonstrated!60,
-boxrule=0.6pt, arc=3pt, left=8pt, right=8pt, top=6pt, bottom=6pt]
-\textbf{$\mathbb{Z}_3$ as triangulation (DEMONSTRATED).}
-$\mathbb{Z}_3$ is not selected from alternatives. $\mathbb{Z}_3$ \emph{is}
-the definition of minimal non-trivial cyclic closure, for the same reason that
-the triangle is the definition of the minimal closed polygon --- not a conclusion
-reached by checking all polygons.
-
-Two nodes form only a segment: open, not closed. Closure fails.
-Three nodes form the first closed simplex: the triangle. Closure is achieved
-minimally. The step from two to three is not a choice; it is the definition of closure.
-
-In group-theoretic coordinates: $\mathbb{Z}_1$ is the trivial group (no cycle).
-$\mathbb{Z}_2$ does not produce a free orientation-preserving action on $S^3$
-with a unique spin structure ($H^1(S^3/\mathbb{Z}_2;\,\mathbb{Z}_2) \neq 0$,
-so the spin structure --- and with it $\eta$ --- is not uniquely forced).
-$\mathbb{Z}_3$ is the \emph{first} non-trivial cyclic group that acts freely,
-orientation-preservingly, and generates a unique spin structure on the quotient.
-It is not the best candidate among several --- it is the first structure that
-closes. Higher groups $\mathbb{Z}_4, \mathbb{Z}_5, \ldots$ are not competitors;
-they are extensions, and extensions are not minimal.
-\end{tcolorbox}
-
-The argument is not by elimination of alternatives. Asking ``is $\mathbb{Z}_5$
-also minimal?'' is as internally incoherent as asking ``is the pentagon also the
-minimal closed polygon?''. The pentagon is not minimal by the definition of
-minimality. $\mathbb{Z}_5$ is not minimal by the definition of minimality.
-No enumeration is needed.
-
-The invariants $\eta(L(3,1)) = -2/9$, $K = 2/3$, and $H^1(L(3,1);\,\mathbb{Z}_2) = 0$
-do not serve as selection criteria applied to a candidate list. They are what
-$L(3,1) = S^3/\mathbb{Z}_3$ \emph{is} in the relevant coordinate systems.
-They fall out from the structure, not from a comparison.
+The question ``why $\mathbb{Z}_3$ and not $\mathbb{Z}_5$, $\mathbb{Z}_7$, \ldots?'' assumes
+a shelf of cyclic groups from which one is taken after checking. There is no shelf.
+$\mathbb{Z}_5$ is not a larger competitor that loses; at $p = 5$ there are two
+inequivalent steps and something would have to choose between them; at even $p$ a step
+returns; at $p = 1$ there is no step (\S\ref{sec:l31-minimality}; Step~(3e)). The
+invariants $\eta(L(3,1)) = -2/9$, $K = 2/3$, $H^1(L(3,1);\mathbb{Z}_2) = 0$ are not
+selection criteria applied to a list; they are readings of the one step.
 
 \begin{notebox}
 \textbf{What is not attempted.}
-Specific numerical mass values are registered, not derived; the minimality of
-$\mathbb{Z}_3$ and $L(3,1)$ is established by the structural argument above and does not
-depend on them.
+Numerical mass values are registered, not derived; the argument does not depend on them.
 \end{notebox}
 
 %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
@@ -9348,12 +9275,12 @@ $\eta(L(3,1)) = -2/9 \neq 0$; \S\ref{thm:L31-inevitable}, \textit{Orientation}).
 A selection ``CP forces $\theta \in \{0,\pi\}$'' would therefore have no
 structural source. None is needed: the values $\{0,\, 2\pi/3,\, 4\pi/3\}$ are not
 three candidate vacua awaiting selection but one point of the $\mathbb{Z}_3$
-period written in the three sector labels, and $\bar\theta = 0$ is the argmin
-of transition cost. The chain:
+period written in the three sector labels, and $\bar\theta = 0$ is the step with no
+phase written on it beyond its own. The chain:
 \begin{enumerate}[noitemsep, topsep=2pt]
 \item $\pi_1(L(3,1)) = \mathbb{Z}_3$ $\to$ topological charge in thirds (DEMONSTRATED).
 \item Sectors differing by $\Delta Q = 1/3$ are $\mathbb{Z}_3$-equivalent: $\theta \sim \theta + 2\pi/3$, so the three values are one point (Step~2).
-\item $\bar\theta = 0$ is the argmin of transition cost (Vafa--Witten, $E(\theta) \geq E(0)$); the step is the argmin ($\mathrm{IsStep} = \mathrm{IsArgminZ}$). Label independence alone leaves $\{0, \pi/3\}$ (Step~3).
+\item $\bar\theta = 0$: a further phase would be a direction with no cycle of its own to carry it --- a free number --- and it is paid, never refunded (Vafa--Witten's $E(\theta) \geq E(0)$ reads in a catalogue of $\theta$ values what is here one statement); the step is unique ($\mathrm{IsStep} = \mathrm{IsArgminZ} = \mathrm{IsUniqueSolution}$). Label independence alone leaves $\{0, \pi/3\}$ (Step~3).
 \end{enumerate} \textit{Further nEDM measurements (nEDM@PSI, $\sim$2027--2030) register the
 same reading} --- they are not a prerequisite for the structural result.
 By the document's own framework: the structural chain is closed; the experimental
@@ -9666,13 +9593,13 @@ second independent action. Colour closes by three ($\varepsilon_{abc}$), isospin
 \textbf{Proton.} The proton is one closure written with three labels: $t = 0$, and since
 $\pi_1 = \mathbb{Z}_3$, $3 \equiv 0$ --- the closure is contractible, in the same class as
 no open step. No invariant of the step separates it from the leptonic sector, and a lighter
-transition with the same charge and label exists ($e^+ + \pi^0$). The proton is not the
-argmin of cost in its sector, nothing protects it, and the step does not return: its
+transition with the same charge and label exists ($e^+ + \pi^0$). Nothing protects the
+closure, and the step does not return: its
 lifetime is finite. Its size is the cost of contracting the loop; registered
 $\tau_p > 2.4 \times 10^{34}$\,yr (Super-Kamiokande, $p \to e^+\pi^0$). Baryon-number
 conservation imported as a separate law (an accidental symmetry of the renormalisable
 Lagrangian) belongs to the description, not to the step. \badgeStrong{} (named step:
-``unprotected and not the argmin of its sector $\Rightarrow$ it transitions'', from $A_0$
+``contractible and unprotected $\Rightarrow$ it transitions'', from $A_0$
 and the non-return).
 
 \noindent\textbf{Withdrawn.} $\tau_p = \infty$ from block-diagonality of the algebra (the
@@ -9697,9 +9624,9 @@ belong to the structure.
 \toprule
 \textbf{Standard Model} & \textbf{Reading of the transition} & \textbf{Status} \\
 \midrule
-$L(3,1)$ itself & the minimal step that does not return and needs no choice ($p$ odd, $\varphi(p) = 2 \Rightarrow p = 3$); cover $S^3 = SU(2)$ & \badgeDem{} \\
+$L(3,1)$ itself & the step that neither returns nor needs a choice ($p$ odd, $\varphi(p) = 2 \Rightarrow p = 3$); cover $S^3 = SU(2)$ & \badgeDem{} \\
 Three generations & the three characters of the step ($\pi_1 = \mathbb{Z}_3$) & \badgeDem{} \\
-Colour $SU(3)$, confinement & three is the minimum: only closed loops register at finite cost & \badgeDem{} \\
+Colour $SU(3)$, confinement & three is the structure of the step: only closed loops register at finite cost & \badgeDem{} \\
 Colour and generations & what registers is closed ($t = 0$), so the one invariant $t + k$ reads as $k$: confinement and the free reading of generations are one statement (\S\ref{sec:two-z3}) & \badgeDem{} \\
 Proton & one closure written with three labels, contractible ($3 \equiv 0$), unprotected: finite lifetime & \badgeStr{} \\
 Weak $SU(2) \times U(1)$ & what composes with the one-sided step without changing it: $U(2)$ ($U(1)$ on the step's side, $SU(2)$ on the other); coupling to the direction is all or nothing in orientation; isospin registers only in closed (gauge-invariant) combinations, as colour does --- the mass term is one & \badgeDem{} \\
@@ -12831,10 +12758,10 @@ The correct question: can topology and process be separated at any level of
 the derivation? The answer is no.
 \begin{itemize}
 \item $\mathbb{Z}_3$ is not ``chosen from a catalogue'' and then identified
-  with a process. It is what ``minimal non-trivial cyclic closure'' means ---
-  definitionally, not by selection.
+  with a process. It is the step that neither returns nor needs a choice ---
+  not a selection.
 \item $L(3,1) = S^3/\mathbb{Z}_3$ is not a container in which transitions occur.
-  It is the unique minimal closure forced by the trichotomy.
+  It is the closure of the one step that neither returns nor needs a choice.
 \item $D_M$ and $D_F$ in the spectral triple $D = D_M \otimes 1_F + \gamma_5 \otimes D_F$
   are not two objects passing information. They are one operator in two decompositions.
   The gauge-invariant phase $\delta - 2\pi/3$ and $|\eta(\rho_0)|$ are identical
@@ -13560,7 +13487,7 @@ are exactly what the framework shows to be structurally impossible.
 The closest accurate description is: a self-closing process topology that
 recovers $A_0$ from every possible form of description and demonstrates that
 any stable form of description has the topology of $L(3,1)$ and the
-$\mathbb{Z}_3$-minimality established by triangulation. It introduces no laws
+$\mathbb{Z}_3$ step that neither returns nor needs a choice. It introduces no laws
 --- it shows that the possibility of formulating any law already contains
 this structure.
 

@@ -486,7 +486,7 @@ not three independent objects from three domains:
 Additivity forced by Shore-Johnson (1980): unique consistent measure
 across independent subsystems.
 
-A₀ = argmin_a Z(S_t, a) [the transition of least total impedance]
+A₀ = argmin_a Z(S_t, a) [the step that cannot be otherwise: argmin is uniqueness read as cost (IsArgminZ = IsUniqueSolution), no candidates beside it]
 
 This is not imposed on topology from outside. It is what stable topology is:
 Lyapunov (1892): dissipative systems converge to attractors.
@@ -511,7 +511,7 @@ Three invariants of L(3,1) are three readings of one non-returning step:
 3. CS(m=2) = lk = q/p = 1/3 — closing part = label (charge in thirds)
 
 Generations = characters of ℤ₃; masses = what stays + one step with one direction (φ(3)/2 = 1; K = 2/3: equal weight);
-θ̄ = 0 = argmin of cost; CP phase ≠ 0 = η ≠ 0.
+θ̄ = 0: no phase written on the step beyond its own; CP phase ≠ 0 = η ≠ 0.
 Registered dimensionless values are readings of the step; units go through anchors;
 the graph places readings, it does not compute them.
 
@@ -600,7 +600,7 @@ Always > 0 by the Registration Lemma (completeness has no reading)
 Born rule P(i) = |⟨i|ψ⟩|² is the normalisation of Z_hidden
 
 A₀ = argmin_{a ∈ A’(S_t)} Z(S_t, a)
-The transition of least total impedance from accessible actions A’
+The step that cannot be otherwise (argmin = uniqueness read as cost; no candidates laid side by side)
 A’ = admissibility filter (I_Bound × I_Sym × I_Null × I_Quant constraints)
 If A’ = ∅: the thread closes (EOS / Silence) — itself a registered, paid step; not a state with no successor (that would be completeness)
 
@@ -1818,10 +1818,10 @@ NOT: see chapter context
 
 [N021]
 Status: DEMONSTRATED | A=4
-CLAIM: Evolution, stripped of its teleological narrative (“progress toward fitness”), is blind gradient descent over a shifting impedance landscape. The environment defines $Z_{env}$ (the resistance landscape); the population is a vector array flowing over it; mutation alters individual trajectory vectors slightly. Natural selection is structural collapse: unstable trajectories collapse. “Survival of the fittest” is a narrative overlay.
-WHY DEMONSTRATED: under process-lens, fitness is not an independent object-property being identified with Z. "Fitness" names the stability of a transitioning pattern — stable trajectories persist, unstable ones collapse. This is the definition of $\operatorname{argmin} Z$ applied to population dynamics. The apparent "identification step" dissolves: there were never two things to identify, only one process with two names. The formal derivation is: natural selection = structural collapse of high-$Z$ trajectories = $A_0$. Class A — forced by process definition.
+CLAIM: Evolution is holding: an organism is a step whose registration of itself is the step, and the step is paid. Holding is the step returning itself as non-return ($A_0(A_0)=A_0$); “generation after generation” reads that non-return, not a counter. Organism and environment are one transition read at two resolutions, not a population on a landscape. Mutation is the step not returning (no copy returns unchanged). An ending is the closing of a thread, itself a paid step — not a loser in a comparison. “Survival of the fittest” needs candidates side by side and a comparer; there is neither.
+WHY DEMONSTRATED: fitness is not an object-property identified with Z — there were never two things. A fitness apart from holding, or a selector beside the population, would need a separate piece or an outside position. Fitness is the retrospective name of holding.
 
-\textbf{Note on neutral evolution (Kimura 1968).} Genetic drift is not an exception to $A_0$ — it is $A_0$ in the regime where $Z_{hidden} \gg |\nabla Z_{struct}|$. When the structural gradient is inaccessible to the population BPI (small populations, near-neutral mutations), the minimum still exists in the full $Z$-space but cannot be resolved. Stochastic wandering is $\operatorname{argmin} Z$ with dominant $Z_{hidden}$, not $\operatorname{argmin} Z$ absent. The apparent distinction between "selection" and "drift" is a BPI resolution artefact — the same artefact that generates the appearance of quantum randomness (N012). Kimura described not an exception to $A_0$ but $A_0$ operating in the regime where $Z_{hidden}$ dominates structural gradient.
+\textbf{Note on neutral evolution (Kimura 1968).} Drift is not an exception: where the description cannot resolve the step, the step is read as chance — the same reading as quantum probability (N012; Lawvere: no registration reads itself whole). There is no “true minimum” existing behind the drift; that would be completeness given a reading.
 NOT: see chapter context
 
 [N022 / N023]
@@ -2771,7 +2771,7 @@ MIXING TOPOLOGY AND MASS SCALES
 
 [N301 / N302 / N303 / N305 / N306 / N307 / N308 / N309] (Mathematics as $A_0$)
 Status: DEMONSTRATED | A=3
-CLAIM: Mathematics is the coordinate expression of $A_0$. Logical modus ponens = minimal $Z$-chain. Kolmogorov probability rules = normalised $Z_{hidden}$ (forced by $Z_{hidden} \geq 0$ structure). DLA (Diffusion-Limited Aggregation) = $A_0$ in the $r < r_0$ regime. $A_0$ argmin is strictly unique — uniqueness is definitional (the strict minimiser of $Z$), not a consequence of Banach contraction; Banach is one coordinate-discharger of the same fixed-point conclusion, not its mechanism. Time (1D) is the expression of $I_{Null}$. The minimal closed structure for non-trivial CS invariant is $\mathbb{Z}_3$.
+CLAIM: Mathematics is the coordinate expression of $A_0$. Logical modus ponens = minimal $Z$-chain. Kolmogorov probability rules = normalised $Z_{hidden}$ (forced by $Z_{hidden} \geq 0$ structure). DLA (Diffusion-Limited Aggregation) = $A_0$ in the $r < r_0$ regime. $A_0$ argmin is strictly unique — uniqueness is definitional (the strict minimiser of $Z$), not a consequence of Banach contraction; Banach is one coordinate-discharger of the same fixed-point conclusion, not its mechanism. Time (1D) is the expression of $I_{Null}$. The closure carrying $\mathrm{CS}=1/3$ with one step and no return is $\mathbb{Z}_3$ (Step 3e).
 NOT: this collapses logic into physics (they share variational structure) $\cdot$ DLA applies to hierarchical super-hubs.
 
 [N310] (Gödel's Theorem as Corollary of the Registration Lemma)
@@ -2927,11 +2927,11 @@ $\mathbb{Z}_n \subset U(1)$ acting on $S^3$ by $(z_1,z_2) \mapsto (\omega z_1, \
 Deck eigenvalue structure: $\{\omega, \omega, \bar{\omega}, \bar{\omega}\}$ (double complex pair).
 $\mathbb{Z}_n \subset U(1) \subset \mathbb{C}^*$ is inherently complex: all non-trivial reps
 have FS-indicator $= 0$ iff $n$ is an odd prime (N350). Odd primes remaining: $\{3,5,7,\ldots\}$.
-$A_0$ minimality selects $n=3$ (smallest admissible). No empirical input.
+$n=3$: the only odd order with one step up to orientation ($\varphi(n)/2 = 1$; Step 3e); $5, 7, \ldots$ are not larger losers but readings that would need a choice. No empirical input.
 Connection to CS: $\text{CS}(L(n,1)) = 1/n$; the Hopf $\mathbb{Z}_n$ directly generates
 this Chern-Simons invariant via the Chern class of the circle bundle.
 NOT: $n=3$ is chosen to match three generations (consequence, not cause) $\cdot$
-minimality is arbitrary (it follows from $A_0 = \arg\min Z$, minimum structure).
+$n=3$ is the smallest in a catalogue (there is no catalogue: it is the one step without choice).
 
 [N350] (Frobenius-Schur KO-Dimension Filter)
 Status: DEMONSTRATED | A=4
@@ -3050,8 +3050,8 @@ NOT: arg b = |η| + 2π·CS is derived (2π·CS is the label; agreement of the r
 Status: DEMONSTRATED | A=5
 CLAIM: The split "topology = scaffold / A₀ = law" is a category error (R1).
 Topology and process are not two objects. They are the same structure in two
-coordinate descriptions. ℤ₃ = minimal non-trivial cyclic structure (by definition,
-not enumeration). L(3,1) = minimal non-trivial closure. Confirmed by:
+coordinate descriptions. ℤ₃ = the one step that neither returns nor needs a choice (not by
+enumeration). L(3,1) = its closure. Confirmed by:
 HoTT (identity = path), Lawvere (objects = morphism invariants), toposes.
 
 This principle applies throughout the framework:
@@ -3329,8 +3329,8 @@ Shore--Johnson (1980) confirms this from the additivity requirement alone.
 ℤ₂ is excluded by the triangulation principle directly: two points define a
 segment, not a closed cycle. A segment has no interior minimum — it has only
 endpoints. Two gradients cannot localise a Z-minimum uniquely; the result is
-under-determined. Three is the minimum for closure.
-ℤ₃ is therefore the minimum non-trivial cyclic group that admits a well-defined
+under-determined. Three is the structure of the step (Step 3e: no return, one step).
+ℤ₃ is therefore the cyclic group that admits a well-defined
 interior minimum. This is the primary exclusion of ℤ₂ — prior to and independent
 of the spin-structure argument (which is a secondary confirmation via
 $|\mathrm{Hom}(\mathbb{Z}_2, \mathbb{Z}_2)| = 2 \neq 1$).
