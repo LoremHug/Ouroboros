@@ -403,8 +403,6 @@ What remains is $p = 3$, where $\sigma^2 = \sigma^{-1}$: the step taken on is th
 
 Structural chain. \[ \underbrace{nothing beyond its own readings}_{\substack{discretely \mathbb{Z}_3: p-1=2 continuously S^3: n(n-1)/2=n}} \;\;\overset{read in topology}{=}\;\; \underbrace{L(3,1)}_{orientation = \eta} \;\;:\;\; \underbrace{\eta, \mathrm{CS}, \pi_1}_{its readings} \]
 
-Specific numerical values such as absolute lepton masses are registered, not derived; they do not bear on this argument.
-
 N370 --> N_Closure : the_closure_holds_only_its_own_readings
 
 [N110] (The Step Closes as L(3,1))
@@ -468,7 +466,7 @@ A quark is the step's label written on its own (triality $1$); what is called a 
 
 - Confinement. Only closed (triality-neutral) combinations register (above).
 
-Quark masses are registered in a scheme and at a scale; computing them is the work of physics.
+Quark masses are registered in a scheme and at a scale.
 
 Antimatter: the labels read the other way round. An antiparticle is the same registration with every phase label read the other way round: $\sigma^{-1}$ in place of $\sigma$. In colour this is $\omega \to \bar\omega$ (a quark, triality $1$, and an antiquark, triality $2$); in charge it is $e^{iq\theta} \to e^{-iq\theta}$ — so the positron and the electron differ in charge although both have triality $0$; triality is one label among them.
 
@@ -616,8 +614,6 @@ Gravity | the step's non-return read in cost: comparisons of paid steps do not c
 Dark matter | cost registered without a phase registration
 
 Quantisation | the step is whole: half a step would be a partial return; what closes, closes whole (whole turns of phase: $\oint p dq = nh$, angular momentum, flux quanta); the step is a third of its own closure, $\sigma^3 = 1$ (charge in thirds, the holonomy row)
-
-Not attempted. Computations of $\alpha$, of masses, of mixing angles and of $\Lambda$. Their registered values are readings of the step, not values placed into a form; a computation, where one exists, is another reading of the same and must name the scale of its coordinate. None in this document closes with registrations at their precision, and none is needed for the placements.
 
 N179 --> N_Closure : the_closure_holds_only_its_own_readings
 N179 --> N364 : read_with
