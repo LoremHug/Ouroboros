@@ -3,7 +3,7 @@
 The graph is the treatise registered as a graph: one node per section of
 the treatise (and per word of the catalogue), the readings of the step as
 hubs, the step itself as DEF. A node's CLAIM is its section's text, its
-WHY DEMONSTRATED is the section's "Could it be otherwise?" line, and its
+OTHERWISE is the section's "Could it be otherwise?" line, and its
 edges are the reading it belongs to and the sections it reads with
 (its \\ref links). Run, then the usual pipeline:
 
@@ -424,14 +424,13 @@ def main() -> None:
     ids = {n["id"] for n in nodes}
     for n in nodes:
         out.append(f"[{n['id']}] ({n['title']})")
-        out.append("Status: DEMONSTRATED")
         out.append(f"Layer: {n['layer']}")
         if n["section"]:
             out.append(f"Section: {n['section']}")
         out.append("CLAIM: " + n["claim"])
         if n["why"]:
             out.append("")
-            out.append("WHY DEMONSTRATED: " + n["why"])
+            out.append("OTHERWISE: " + n["why"])
         if n["content"].strip():
             out.append("")
             out.append(n["content"].strip())
@@ -439,7 +438,7 @@ def main() -> None:
         for (a, b, l) in edges:
             if a == n["id"] and b in ids and (a, b, l) not in seen:
                 seen.add((a, b, l))
-                out.append(f"{a} --> {b} : {l} [D]")
+                out.append(f"{a} --> {b} : {l}")
         out.append("")
     OUT.write_text("\n".join(out) + "\n", encoding="utf-8")
     print(f"wrote {OUT.name}: {len(nodes)} nodes, {len(seen)} edges")

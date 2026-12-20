@@ -4,7 +4,6 @@ Usage:
     python -m scripts.query 'MATCH (n:Node) WHERE n.layer = "core" RETURN n.id'
     python -m scripts.query --neighbors N_BPIEngagement
     python -m scripts.query --class-a N_TraceDeepensBasin  # undirected, structurally
-    python -m scripts.query --status CONDITIONAL
     python -m scripts.query --orphans
 
 Class A queries enforce undirected traversal at tool level — Class A
@@ -37,24 +36,13 @@ def neighbors(node_id: str, depth: int = 1) -> None:
     db, conn = connect()
     cy = f"""
         MATCH (a:Node {{id: $nid}})-[e:Edge*1..{depth}]-(b:Node)
-        RETURN DISTINCT b.id, b.layer, b.status, b.title
+        RETURN DISTINCT b.id, b.layer, b.title
     """
     res = conn.execute(cy, {"nid": node_id})
     print(f"Neighbors of {node_id} (depth ≤ {depth}):")
     while res.has_next():
         row = res.get_next()
-        print(f"  {row[0]:<30} [{row[1]:<10}] {row[2]:<14} {row[3][:60]}")
-
-
-def by_status(status: str) -> None:
-    db, conn = connect()
-    res = conn.execute("""
-        MATCH (n:Node) WHERE n.status = $st
-        RETURN n.id, n.layer, n.title
-    """, {"st": status})
-    while res.has_next():
-        row = res.get_next()
-        print(f"  {row[0]:<30} [{row[1]:<10}] {row[2][:80]}")
+        print(f"  {row[0]:<30} [{row[1]:<10}] {row[2][:60]}")
 
 
 def orphans() -> None:
@@ -65,13 +53,13 @@ def orphans() -> None:
         MATCH (n:Node)
         WHERE n.id <> 'DEF'
           AND NOT EXISTS { MATCH (n)-[:Edge*]-(:Node {id: 'DEF'}) }
-        RETURN n.id, n.layer, n.status
+        RETURN n.id, n.layer
     """)
     print("Nodes with no path to DEF:")
     found = False
     while res.has_next():
         row = res.get_next()
-        print(f"  {row[0]:<30} [{row[1]}] {row[2]}")
+        print(f"  {row[0]:<30} [{row[1]}]")
         found = True
     if not found:
         print("  (none — all nodes connect to DEF)")
@@ -106,7 +94,7 @@ def class_a_neighbors(node_id: str, depth: int = 2) -> None:
     cy = f"""
         MATCH (a:Node {{id: $nid}})-[e:Edge*1..{depth}]-(b:Node)
         WHERE b.id <> $nid
-        RETURN DISTINCT b.id, b.layer, b.status, b.title
+        RETURN DISTINCT b.id, b.layer, b.title
     """
     res = conn.execute(cy, {"nid": node_id})
     rows = []
@@ -133,15 +121,15 @@ def class_a_neighbors(node_id: str, depth: int = 2) -> None:
 
     # For depth-1, show only Class A direct; for deeper, show all reachable
     if depth == 1:
-        for nid, layer, status, title in rows:
+        for nid, layer, title in rows:
             if nid in direct_class_a:
-                print(f"  {nid:<30} [{layer or '?':<10}] [{status or '?':<14}] {(title or '')[:55]}")
+                print(f"  {nid:<30} [{layer or '?':<10}] {(title or '')[:55]}")
     else:
         print(f"  Direct Class A: {len(direct_class_a)} nodes")
         print(f"  Total reachable in {depth} hops: {len(rows)} nodes")
-        for nid, layer, status, title in rows:
+        for nid, layer, title in rows:
             marker = "★" if nid in direct_class_a else " "
-            print(f"  {marker} {nid:<30} [{layer or '?':<10}] [{status or '?':<14}] {(title or '')[:50]}")
+            print(f"  {marker} {nid:<30} [{layer or '?':<10}] {(title or '')[:50]}")
 
 
 def main() -> None:
@@ -151,7 +139,6 @@ def main() -> None:
     g.add_argument("--neighbors", metavar="ID", help="show neighbors of node (all edges)")
     g.add_argument("--class-a", metavar="ID", dest="class_a",
                    help="show Class-A-like neighbors (undirected, structural symmetry enforced)")
-    g.add_argument("--status", metavar="STATUS", help="list nodes by status")
     g.add_argument("--orphans", action="store_true", help="find nodes not reaching DEF")
     p.add_argument("--depth", type=int, default=1,
                    help="depth for --neighbors / --class-a (default 1)")
@@ -161,8 +148,6 @@ def main() -> None:
         neighbors(args.neighbors, args.depth)
     elif args.class_a:
         class_a_neighbors(args.class_a, args.depth)
-    elif args.status:
-        by_status(args.status)
     elif args.orphans:
         orphans()
     elif args.cypher:

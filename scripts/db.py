@@ -21,11 +21,10 @@ def bootstrap_schema(conn: kuzu.Connection) -> None:
             id STRING PRIMARY KEY,
             title STRING,
             layer STRING,
-            status STRING,
             anchors INT64,
             a_infinity BOOLEAN,
             summary STRING,
-            why_status STRING,
+            otherwise STRING,
             content STRING,
             z_struct DOUBLE,
             z_therm DOUBLE,
@@ -39,7 +38,6 @@ def bootstrap_schema(conn: kuzu.Connection) -> None:
         CREATE REL TABLE IF NOT EXISTS Edge(
             FROM Node TO Node,
             label STRING,
-            edge_status STRING,
             justification STRING,
             why_forced STRING
         )

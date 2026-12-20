@@ -86,13 +86,13 @@ artifacts in `core/compiled/`.
 `scripts/build_graph_from_tex.py`: one node per section of the treatise
 and per word of the catalogue, the six readings of the step as hubs,
 the step itself as `DEF`. A node's CLAIM is its section's text, its
-WHY DEMONSTRATED is the section's "Could it be otherwise?" line; its
+OTHERWISE is the section's "Could it be otherwise?" line; its
 edges are the reading it belongs to and the sections it reads with.
 Layers are the readings. `manifold.kuzu` is built from it (plus any
 `additions.yaml`), rendered via `web/index.html` (human visual) and
 `graph.min.txt` (merged dump for AI).
 
-81 nodes, 121 edges, all DEMONSTRATED.
+81 nodes, 121 edges.
 
 Before deriving anything: check whether the structure is already in
 the graph. If yes — use it. If no — apply IT and (if it closes) add
