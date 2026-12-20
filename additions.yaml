@@ -1277,7 +1277,7 @@ edges:
     edge_status: D
     justification: |
       N311 grounds N276's structural derivation as cited in N276's
-      content: "Antimatter = Z_3 inversion. Output of N313b (alias of N311)".
+      content: "Antimatter = the labels read the other way round (σ⁻¹ = σ² in the closure). Output of N313b (alias of N311)".
     why_forced: |
       Explicit citation in N276's claim/content identifies N311 as
       structural input. Removing N311 dissolves the derivation chain

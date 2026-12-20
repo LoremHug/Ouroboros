@@ -1037,9 +1037,9 @@ Status: DEMONSTRATED | A=3
 CLAIM: CP structure = $\mathbb{Z}_3$ coordinate reflection: the inversion $\omega \mapsto \bar\omega$ is a relabeling, realised on $L(3,1)$ by an orientation-preserving map (conjugation of both coordinates of $S^3 \subset \mathbb{C}^2$) — not a mirror; $L(3,1)$ is chiral. $\bar\theta = 0$ is read in N178: the one non-return is registered as CP violation, a further phase would be a second step or a free number. Output of N313b.
 
 
-[N276] (Antimatter as ℤ₃ Inversion x → −x)
+[N276] (Antimatter — the Labels Read the Other Way Round)
 Status: DEMONSTRATED | A=3
-CLAIM: Antimatter = $\mathbb{Z}_3$ inversion $x \to -x$. Output of N313b.
+CLAIM: An antiparticle is the same registration with every phase label read the other way round (σ⁻¹ for σ): colour ω → ω̄, charge e^{iqθ} → e^{−iqθ}; triality alone is one label, not the definition (electron and positron both have t = 0). Not a return: in ℤ₃ σ⁻¹ = σ², "back" is "on" round the closure; "backwards in time" brings in an axis. Antiparticles cannot not be: σ⁻¹ = σ² is already in the closure. Equal mass: σ and σ⁻¹ are the one step up to orientation and mass is cost, not label (the condition fixing p = 3 read in cost). Annihilation and pair creation are closure (σσ⁻¹ = 1, the cost remains without label); a registration with all labels closed is its own antiparticle. The asymmetry is not which is called σ (a naming) but that the closure runs one way (η ≠ 0).
 
 
 
