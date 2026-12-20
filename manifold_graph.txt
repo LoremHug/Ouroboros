@@ -3071,7 +3071,7 @@ N129 --> N_DirichletWeld : internal_Z3_triple_meets_external_geometry [S]
 N350 --> N_DirichletWeld : KO_dim6_supplies_reality_structure [S]
 DEF --> N_DirichletWeld : A0_registration_candidate_dirichlet_form [S]
 
-[N361] (Jarzynski Equality and Crooks Theorem — Z-balance external confirmation)
+[N361] (Jarzynski Equality and Crooks Theorem — the same non-return registered in stochastic thermodynamics)
 Status: DEMONSTRATED | A=4
 CLAIM: The Jarzynski equality $\langle e^{-W/k_BT} \rangle = e^{-\Delta F/k_BT}$
 (Jarzynski 1997) and the Crooks fluctuation theorem
@@ -3117,7 +3117,7 @@ the modular Hamiltonian IS $Z_{\text{therm}}$ (it identifies it, Class B).
 
 [N363] (Zipf's Law — $A_0$ Power Law Forced by Logarithmic BPI)
 Status: DEMONSTRATED | A=3
-CLAIM: Zipf's law ($P(r) \propto 1/r$) is the measure without an outside unit read on ranks: ranked registrations whose cost goes as $\ln r$ have frequency $\propto 1/r$. Weber–Fechner, Benford and Zipf are one measure ($dx/x$) read three times. Where a scale enters (finite vocabulary, small corpora) the exponent drifts — where a unit enters.
+CLAIM: Zipf's law ($P(r) \propto 1/r$) is the measure without an outside unit read on ranks: ranked registrations whose cost goes as $\ln r$ have frequency $\propto 1/r$. Weber–Fechner, Benford and Zipf are one measure ($dx/x$), not three laws. Where a scale enters (finite vocabulary, small corpora) the exponent drifts — where a unit enters.
 WHY DEMONSTRATED: any other measure on ranks carries a unit from outside the registration.
 NOT: an attractor among growth regimes · a free exponent
 

@@ -2197,7 +2197,7 @@ edges:
     label: gravity_thermo_grounds_jarzynski_via_Z_balance
     edge_status: D
     justification: |
-      N078 grounds N361's argument: Jarzynski = Z-balance external confirmation of Landauer/Z=-S.
+      N078 grounds N361's argument: Jarzynski = the same non-return registered in stochastic thermodynamics, closing with Landauer/Z=-S.
     why_forced: |
       N361's claim invokes N078-content as structural input;
       removing N078 dissolves N361's derivation chain.
@@ -7887,7 +7887,7 @@ edges:
     edge_status: D
     justification: |
       Levin's Coding Theorem grounds Z_struct ≡ K(x) independently of
-      A_0 — providing external confirmation of DEF's Z_struct definition.
+      A_0 — a second registration closing with DEF's Z_struct.
       Kolmogorov complexity IS the structural-cost component of DEF
       under Levin's universal-semimeasure construction.
     why_forced: |
@@ -8591,8 +8591,8 @@ edges:
     label: jarzynski_paired_with_jacobson_thermodynamic_substrate
     edge_status: D
     justification: |
-      Jarzynski/Crooks fluctuation theorems are external confirmations
-      of Z-balance in thermodynamic substrate; N078 (Jacobson:
+      Jarzynski/Crooks fluctuation theorems are the Z-balance registered
+      in thermodynamic substrate; N078 (Jacobson:
       gravity as thermodynamics) operates in the same substrate.
       Sibling thermodynamic A_0 readings.
     why_forced: |
@@ -22107,7 +22107,7 @@ nodes:
         achieved across a gap — there is no gap. The two are A_0
         running in two coordinate readings; when both are forced,
         they share the structure they describe because they ARE
-        that structure read twice.
+        that one structure.
 
       When the observer recognises the structure:
         BPI engagement on the structure = cognitive-substrate A_0
@@ -22689,7 +22689,7 @@ nodes:
       freezing on the Hopf S¹ → S³ → S² of L(3,1); the discrete Z₃
       direction drops out of the return-probability dimension at r ≪ r_0.
       (3) IR boundary d_s(∞) = 4: dim(L(3,1)) + dim(ℝ_time) = 3 + 1.
-      Independent external confirmation: Causal Dynamical Triangulations,
+      Readings that close with it without reference to it: Causal Dynamical Triangulations,
       Asymptotic Safety Gravity, and Loop Quantum Gravity find d_s(0) = 2
       in three separate quantum gravity programmes — convergence on the
       same UV reduction without coordination, evidence the Z₃ fibre-freezing
