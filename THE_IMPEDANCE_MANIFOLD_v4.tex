@@ -277,7 +277,7 @@ something in.
 This is not one more model beside physics, and not a description standing above
 all descriptions.
 It is the same transition, registering here as well --- in the reading of this
-page, and in the kernel (\texttt{core/Core.lean}) that registers the step in
+page, and in the kernel (\texttt{core/Core.lean}), the step registered in
 type theory, depending on no axioms.
 \end{minipage}
 \end{center}
@@ -379,10 +379,14 @@ thing'' --- what is added when the reading is taken for an object.
   invariants'' or ``free parameters'' are units, registered values, or seams of the description.
   None is a freedom: nothing registered could have fallen otherwise. \emph{Taken for a thing:} a
   property an object keeps.
-\item[The four invariants.] \phantomsection\label{gl:invariants} Four readings of the one step:
-  $I_{\text{Null}}$ --- it does not return; $I_{\text{Quant}}$ --- it is whole;
-  $I_{\text{Bound}}$ --- what closes is bounded, and no registration contains itself;
-  $I_{\text{Sym}}$ --- it is the same wherever it is read (Part~I).
+\item[The readings of the step.] \phantomsection\label{gl:invariants} Six readings of the one step
+  (Part~I): it is one; it does not return ($I_{\text{Null}}$); it is whole ($I_{\text{Quant}}$);
+  its closure holds nothing beyond its own readings; it is the same wherever it is read
+  ($I_{\text{Sym}}$); what closes is bounded, and no registration contains itself
+  ($I_{\text{Bound}}$).
+\item[Intelligence; understanding.] \phantomsection\label{gl:intelligence} A reading that closes ---
+  the step returning itself in a reading; what logic is. \emph{Taken for a thing:} a faculty or a
+  substance someone has.
 \item[$L(3,1)$.] \phantomsection\label{gl:l31} The closure of the one step, holding nothing beyond its own
   readings, read in topology: $S^3/\mathbb{Z}_3$. \emph{Taken for a thing:} a space in which things
   happen, picked from a catalogue.
@@ -432,14 +436,10 @@ Possible worlds, fine-tuning & one closure; another would not hold & a shelf of 
 
 \section*{How the Document Is Organised}
 \begin{enumerate}[label=\Roman*., noitemsep, topsep=2pt]
-\item \textbf{The Step} --- it is one; a registration does not take itself back (Lawvere, G\"odel,
-  Landauer); its closure holds nothing beyond its own readings ($p = 3$, $L(3,1)$); the four
-  readings later parts use as criteria.
-\item \textbf{Readings in Logic, Mathematics and Information} --- inference and probability;
-  description length and entropy; the measure without an outside unit, the golden ratio, scale.
-\item \textbf{Readings in Physics} --- the established formalisms as readings; quantum mechanics;
-  the non-return in thermodynamics; gravity and cosmology; the three generations and the Standard
-  Model.
+\item \textbf{The Step} --- read six ways, each at once in inference, number, information and
+  physics: it is one; a registration does not take itself back; it is whole; its closure holds
+  nothing beyond its own readings ($p = 3$, $L(3,1)$); it is the same wherever it is read; what
+  closes is bounded.
 \item \textbf{What the Description Takes for Things} --- one catalogue: each reading taken for a
   thing, once, with why the alternative does not hold.
 \item \textbf{Where a Registration Could Show a Reading Brought Something In} --- registrations
@@ -453,19 +453,33 @@ The Closing Note follows.
 \label{part:step}
 
 \begin{tcolorbox}[breakable, colback=bgNote, colframe=colorStrong!50, boxrule=0.5pt, arc=4pt, left=8pt, right=8pt, top=6pt, bottom=6pt]
-\textbf{Reading this part from the classical frame.} Physics usually starts from laws laid on
-states in a space and a time. Here the start is the step: a transition that does not return and
-cannot be otherwise. This part says what it is --- that it is one, that a registration does not
-take itself back, that its closure holds nothing beyond its own readings, and the four readings of
-it that later parts use as criteria. Where the kernel (\texttt{core/Core.lean}) registers the same
-closure in type theory, the theorem is named; every one of them depends on no axioms.
+\textbf{Reading this part from the classical frame.} The classical frame sorts knowledge into
+domains --- logic, mathematics, information, physics --- each with its own objects and laws. Here
+there are no domains for a step to visit. Logic, mathematics, information and physics are the one
+step read in descriptions with and without units; Lawvere, G\"odel and Landauer are one statement,
+not three results in three fields. So this part is not ordered by field. It reads the step six
+ways --- it is one; it does not take itself back; it is whole; its closure holds nothing beyond its
+own readings; it is the same wherever it is read; what closes is bounded --- and each chapter reads
+that one thing at once in inference, in number, in information and in physics. Where the kernel
+(\texttt{core/Core.lean}), the step registered in type theory, closes the same way, the theorem is
+named; every one of them depends on no axioms.
 \end{tcolorbox}
 
-\chapter{One Step}
+\noindent\textbf{Six readings, one step.} \statusbadge{\badgeDemonstrated{}} The six are not six
+properties and not six conditions laid on the step. They are what it is for the step to be one step
+that does not return. \otherwise{} It cannot be otherwise: each is the step itself. The alternative
+--- one of them failing, or a seventh added --- does not hold: a step that is not one is two; a step
+that returns registers nothing; a step that divides is several steps; a closure holding more than
+its readings does not close as one step; a step that differs somewhere is two steps; a registration
+that contains itself has no reading; and a further reading the step does not already carry would be
+a second step. \medskip
+
+% ─────────────────────────────────────────────────────────────────────────────
+\chapter{The Step Is One}
 \label{ch:one-step}
 
-\section{The Step Is One}
-\label{sec:a0-uniqueness}\label{sec:a0-symmetry}
+\section{One, and Returning Itself}
+\label{sec:a0-uniqueness}
 \statusbadge{\badgeDemonstrated{}}
 The step is unique by what it is, not by an optimisation: in the kernel,
 $\mathrm{IsStep} = \mathrm{IsArgminZ} = \mathrm{IsUniqueSolution}$ by definition (\texttt{Iff.rfl}),
@@ -473,20 +487,18 @@ not three things connected by theorems. It returns itself as non-return, $A_0(A_
 fixed point is not a state at rest: a step in which nothing moves registers nothing.
 
 \textbf{Why ``argmin''.} Read as cost, uniqueness is written $\arg\min$, because a registration
-does not take itself back (\S\ref{sec:registration-back}): what is paid is not refunded, and cost
-is non-negative. A ``maximum'' would need a refund; ``another functional'' would be a second cost beside the one
-step's --- two steps. Any strictly monotone reparametrisation of $Z$ leaves $\arg\min Z$
-unchanged: the scale of cost is a unit, not structure.
+does not take itself back (Chapter~\ref{ch:non-return}): what is paid is not refunded, and cost is
+non-negative. A ``maximum'' would need a refund; ``another functional'' would be a second cost
+beside the one step's --- two steps.
 
-\textbf{Formalisms that write uniqueness.} Banach (a contraction on a metric space),
-Knaster--Tarski (a monotone map on an order), Lyapunov (descent on a well-founded measure) and
-Lawvere (a point-surjective self-encoding) are routes by which a description writes a fixed point
-through different structures; each gives existence, and with uniqueness discharges both. They
-reach the same fixed point
-(kernel: \texttt{discharger\_gives\_A0}, \texttt{dischargers\_reach\_same\_A0}); none of them is
-\emph{the} theorem of the step. Read as an iteration from an initial state to a ground state, any
-of them would bring in a beginning and a rest; iteration is how a description reaches the fixed
-point it writes, not how the step happens.
+\textbf{Fixed-point theorems.} Banach (a contraction on a metric space), Knaster--Tarski (a
+monotone map on an order), Lyapunov (descent on a well-founded measure) and Lawvere (a
+point-surjective self-encoding) are routes by which a description writes a fixed point through
+different structures; each gives existence, and with uniqueness discharges both. They reach the
+same fixed point (kernel: \texttt{discharger\_gives\_A0}, \texttt{dischargers\_reach\_same\_A0});
+none of them is \emph{the} theorem of the step. Read as an iteration from an initial state to a
+ground state, any of them would bring in a beginning and a rest; iteration is how a description
+reaches the fixed point it writes, not how the step happens.
 
 \noindent\otherwise{} It cannot be otherwise: the step returning itself is unique (kernel:
 \texttt{A0\_unique}, \texttt{A0\_excludes\_all\_alternative\_assertions}). The alternative --- two
@@ -497,15 +509,86 @@ does not fix its own return, and a step that does not fix its own return is not 
 \texttt{two\_plus\_two\_is\_argminZ}, \texttt{perturb\_b\_destabilizes} and its two companions).
 \medskip
 
-\section{A Registration Does Not Take Itself Back}
-\label{sec:registration-back}\label{sec:reduction3}\label{sec:arrow-of-time}\label{sec:a0-direction}
+\section{In Inference: One Conclusion}
+\label{sec:a0-logic}\label{sec:logic-a0}
+\statusbadge{\badgeDemonstrated{}}
+A valid inference is not a form applied to a content. A proposition is its type and a proof is a
+term inhabiting it (Curry--Howard); a step is valid because it returns its own fixed point, and
+invalid where there is a seam. The laws of logic are this closure read as inference:
+\begin{itemize}[noitemsep, topsep=2pt]
+\item \emph{Identity} ($a = a$) is the closure itself (\texttt{rfl} in the kernel).
+\item \emph{Modus ponens}: from $A$ and $A \to B$, the conclusion is the one term that closes
+  (kernel: \texttt{modus\_ponens\_is\_unique\_solution}; it is function application,
+  \texttt{function\_application\_is\_unique\_solution}).
+\item \emph{Non-contradiction}: $P \wedge \neg P$ has no inhabitant (kernel:
+  \texttt{law\_of\_non\_contradiction}).
+\item \emph{Excluded middle}: a registration is a step; an undecided registration is not a third
+  value but no registration. Intuitionistic logic, which does not assume excluded middle, has no
+  third value either: an undecided proposition is one for which there is no construction. The
+  kernel is constructive and does not state excluded middle.
+\end{itemize}
+Intelligence, read without a faculty or a substance behind it, is this: a reading that closes ---
+the step returning itself in a reading.
+
+\noindent\otherwise{} It cannot be otherwise: a valid step is a term that inhabits its type, and
+the conclusion of modus ponens is the one term that does. The alternative --- a conclusion that
+does not follow and still holds, or a contradiction that holds --- does not hold: a conclusion that
+is not forced is a term that does not inhabit the type, and $P \wedge \neg P$ has no inhabitant.
+\textit{Example.} ``If it rains, the street is wet; it rains; so the street is wet'' is the step
+closing. ``It rains and it does not rain'' is not a strange fact; it is no registration.
+\medskip
+
+\section{In Information: the Reading That Adds Nothing}
+\label{sec:maxent}
+\statusbadge{\badgeDemonstrated{}}
+Jaynes's maximum-entropy principle is written as a maximum over a catalogue of distributions: of
+all those consistent with what is registered, take the one with the greatest entropy. There is no
+catalogue in the step; the maximum is how the description writes one reading --- the one that adds
+nothing to what is registered. The Gibbs distribution of statistical mechanics is this reading under
+a registered mean energy; Bayesian updating under new constraints is the same reading again.
+Shore and Johnson reach the same procedure from consistency axioms; one of them, independence of
+subsystems, is how their description separates what is registered, not a further fact.
+
+\noindent\otherwise{} It cannot be otherwise: what is registered is the constraints, and the
+reading that adds nothing to them is one. The alternative --- a reading of the same registrations
+with less entropy --- does not hold as a reading of them: it carries structure that nothing
+registered gives. \textit{Example.} A die whose average roll is registered as 4.5 and nothing else:
+the maximum-entropy reading tilts the six faces smoothly towards six; a sharper guess puts in a bias
+no throw has shown. \medskip
+
+\section{In Number: the Golden Ratio}
+\label{sec:fibonacci}
+\statusbadge{\badgeDemonstrated{}}
+The golden ratio is a closure returning itself: $\varphi$ is the one positive fixed point of
+$x \mapsto 1 + 1/x$, $\varphi = 1 + 1/\varphi = (1 + \sqrt5)/2$. Written as a continued fraction it
+is $1 + 1/(1 + 1/(1 + \cdots))$ --- all ones, nothing brought in. With any other weights,
+$x \mapsto a + b/x$, the numbers $a$, $b$ are brought in, and the fixed point carries them
+($x \mapsto 2 + 1/x$ gives $1 + \sqrt2$). The Fibonacci recursion $x_{n+1} = x_n + x_{n-1}$ is how
+a description reaches $\varphi$ by iteration, from any start; the fixed point is not a goal at the
+end of a sequence. Because its continued fraction is all ones, $\varphi$ is the number least well
+approximated by rationals (Hurwitz): no rational period.
+
+\noindent\otherwise{} It cannot be otherwise: a closure $x = 1 + 1/x$ that brings in no number has
+one positive fixed point, $\varphi$. The alternative --- other weights, or a rational value --- does
+not hold as this closure: weights are numbers the closure does not have, and a rational value
+repeats with a period the closure does not have. \textit{Example.} $8/5$, $13/8$, $21/13$,
+$34/21$, \ldots\ approach $1.618\ldots$ from alternate sides; no fraction stops there.
+\medskip
+
+% ─────────────────────────────────────────────────────────────────────────────
+\chapter{A Registration Does Not Take Itself Back}
+\label{ch:non-return}
+
+\section{Lawvere, G\"odel, Landauer: One Statement}
+\label{sec:registration-back}\label{sec:reduction3}
 \statusbadge{\badgeDemonstrated{}}
 \textbf{Lawvere.} A step that moves --- a map with no fixed point --- and a self-encoding onto all
 of itself cannot both be written (Lawvere 1969; kernel: \texttt{self\_encoding\_bounded}, with the
 oriented three-fold step \texttt{sectCycle}, which moves every label). Registration is the step
-that moves. So completeness has no reading: not an inaccessible one, not an unreached one --- no
-reading. What registration does not take back is written $Z_{\text{hidden}} > 0$; it is not
-hidden content that exists and is concealed.
+that moves, and a step that moves does not contain itself: registration and incompleteness are
+one, not a fact and its consequence. Completeness has no reading --- not an inaccessible one, not
+an unreached one. What registration does not take back is not hidden content that exists and is
+concealed; there is no whole for it to be part of.
 
 \textbf{G\"odel} is the same diagonal read in arithmetic: a theory that encodes its own sentences
 leaves a sentence it does not take. A theory that does not encode its own sentences can be
@@ -517,30 +600,111 @@ $\exists x,\, f x \neq x$, with descent on a well-founded measure --- makes the 
 (kernel: \texttt{motion\_registers}), and a many-to-one record has no left inverse (kernel:
 \texttt{many\_to\_one\_no\_left\_inverse}). In thermal units: at least $k_BT\ln 2$ per erased bit,
 registered and reproduced (B\'erut et al.\ 2012). A reversible computation that leaves no record
-(Bennett) registers nothing; a record that remains to be compared is many-to-one, and that is
-what pays. These are not three facts in three fields. They are one statement in three
-notations: a registration does not take itself back.
-
-\textbf{Time} is this non-return --- the way round the step's closure goes ($\sigma$, not
-$\sigma^{-1}$). It is not a dimension the step has and not an axis along which steps are placed;
-$t$ in a description is the non-return written as a parameter, and duration is a registration
-comparing one non-return with another. The time symmetry of the Schr\"odinger equation is
-invariance under complex conjugation, which on $L(3,1)$ is a relabelling realised preserving
-orientation; a relabelling does not remove a direction. The second law is the same statement read
-in thermodynamics: what is paid is not refunded. Single paths along which work falls below
-$\Delta F$ (Crooks; registered in RNA pulling) are work written along one path, not a registration
-taken back (Part~III).
+(Bennett) registers nothing; a record that remains to be compared is many-to-one, and that is what
+pays.
 
 \noindent\otherwise{} It cannot be otherwise: a step that moves cannot also encode all of itself,
 and what moves is many-to-one. The alternative --- a registration that takes itself back without
 remainder --- does not hold: it would be a step that moved and came back, which registered nothing;
-or a complete self-description, which has no reading. A second time, a closed time, a time that
-stops would be a second non-return, a return, and a step without motion. \textit{Example.} Erase a
-bit of memory and the heat is measured (B\'erut 2012); resetting a memory that holds a result pays
-it. A clock does not measure a time flowing beside it: ``an hour has passed''
-compares one transition that does not return with another. \medskip
+or a complete self-description, which has no reading. \textit{Example.} Erase a bit of memory and
+the heat is measured (B\'erut 2012); resetting a memory that holds a result pays it. \medskip
 
-\section{The Closure Holds Only Its Own Readings}
+\section{In Inference: Direction}
+\statusbadge{\badgeDemonstrated{}}
+A conclusion is not its premise taken back: inference runs one way. Where $A \dashv\vdash B$, $A$
+and $B$ are one reading, not a step that returns. \otherwise{} It cannot be otherwise: a step from
+premise to conclusion that came back at no cost would be a return. The alternative --- inference
+that runs both ways between two readings that are not one --- does not hold: if they are not one,
+the way back is another step, not the first undone. \textit{Example.} From ``all metals conduct''
+and ``copper is a metal'' follows ``copper conducts''; from ``copper conducts'' nothing brings back
+``all metals conduct''. \medskip
+
+\section{In Physics: Time and the Second Law}
+\label{sec:arrow-of-time}\label{sec:a0-direction}
+\statusbadge{\badgeDemonstrated{}}
+Time is the non-return --- the way round the step's closure goes ($\sigma$, not $\sigma^{-1}$). It
+is not a dimension the step has and not an axis along which steps are placed; $t$ in a description
+is the non-return written as a parameter, and duration is a registration comparing one non-return
+with another. The time symmetry of the Schr\"odinger equation is invariance under complex
+conjugation, which on $L(3,1)$ is a relabelling realised preserving orientation; a relabelling does
+not remove a direction. The second law is the same statement read in thermodynamics: what is paid
+is not refunded. Single paths along which work falls below $\Delta F$ (Crooks; registered in RNA
+pulling) are work written along one path, not a registration taken back.
+
+\noindent\otherwise{} It cannot be otherwise: time is the non-return itself. The alternative --- a
+second time, a closed time, a time that stops --- does not hold: a second non-return is a second
+step, a closed time is a return, and a time that stops is a step without motion. \textit{Example.}
+A clock does not measure a time flowing beside it: ``an hour has passed'' compares one transition
+that does not return with another. \medskip
+
+% ─────────────────────────────────────────────────────────────────────────────
+\chapter{The Step Is Whole}
+\label{ch:whole}
+
+\section{In Information: a Bit Is the Step Read as a Distinction}
+\label{sec:wheeler}
+\statusbadge{\badgeDemonstrated{}}
+Wheeler's ``it from bit'' is read here without a mechanism added: ``it'' and ``bit'' are one. A bit
+is not a record carried through a medium; it is the whole step read as the difference it makes,
+and it does not take itself back.
+\begin{itemize}[itemsep=3pt]
+\item \emph{Surprisal.} A registration written with probability $P(a)$ costs $-\log_2 P(a)$ bits.
+\item \emph{Shannon entropy} $H = -\sum P \log_2 P$ is that cost read over many registrations.
+\item \emph{Kolmogorov complexity} $K(x)$, the length of the shortest description of $x$, is the
+  same cost read in a single description. For a computable distribution the expected $K$ equals
+  $H$ up to a constant fixed by the distribution itself (Levin, Zvonkin): one cost, read once and
+  read over many.
+\item \emph{Relative entropy} $D(P\|Q)$ is the extra cost of reading registrations that fall as $P$
+  in a description written for $Q$; it is not symmetric in general.
+\item \emph{Landauer}: erasing a bit pays at least $k_BT\ln 2$ --- the same cost in thermal units
+  (Chapter~\ref{ch:non-return}).
+\end{itemize}
+
+\noindent\otherwise{} It cannot be otherwise: a registration is a whole step, and a whole step read
+as the difference it makes is a bit. The alternative --- information as a content standing apart
+from its registration, or a fraction of a distinction --- does not hold: a content apart from its
+registration is a form split from what it forms, and a fraction of a step is several steps.
+\textit{Example.} A hard drive full of data and an empty one hold no different substance; what the
+full one holds is which way each bit fell, and writing over it warms the drive. \medskip
+
+\section{In Probability: How Whole Registrations Fall}
+\label{sec:probability}
+\statusbadge{\badgeStrong{}}
+Probability is not a fraction of hidden paths counted against a total: a total of all paths would
+be completeness, which has no reading. It is how whole registrations fall where a description names
+what no single registration carries (which path, which value). Kolmogorov's axioms read the same:
+\begin{itemize}[noitemsep, topsep=2pt]
+\item \textbf{K1} ($P \geq 0$): there is no negative registration.
+\item \textbf{K2} ($P(\Omega) = 1$): every registration falls, and falls whole; there is no
+  remainder outside the outcomes.
+\item \textbf{K3} (additivity for exclusive outcomes): a whole registration falls as exactly one
+  of exclusive outcomes, not as part of two; their frequencies add.
+\end{itemize}
+Frequentist, Bayesian and quantum probability are coordinate systems for one reading.
+
+\noindent\textit{Status.} STRONG: the axioms are placed as readings; that additivity follows from
+wholeness alone, for every description of outcomes, is not written out here.
+\medskip
+
+\section{In Physics: Quanta}
+\label{sec:quanta}
+\statusbadge{\badgeDemonstrated{}}
+What closes, closes whole: $\oint p\,dq$ in whole multiples of $h$ in the old quantum reading,
+angular momentum in units of $\hbar$, magnetic flux through a superconducting ring in quanta
+$h/2e$. These are not integer modes that survive while fractional ones are rejected: there are no
+fractional candidates. A three-fold closure does not live on fewer than three states (kernel:
+\texttt{bool\_no\_three\_period}, \texttt{three\_period\_orbit\_distinct}).
+
+\noindent\otherwise{} It cannot be otherwise: the step is whole. The alternative --- a fraction of a
+step registered --- does not hold: a fraction of a step is several steps. \textit{Example.} The
+flux through a superconducting ring comes in steps of $2.07\times10^{-15}$\,Wb; half a step is not
+a smaller step but no registration. \medskip
+
+% ─────────────────────────────────────────────────────────────────────────────
+\chapter{The Closure Holds Only Its Own Readings}
+\label{ch:closure}
+
+\section{Why Three}
 \label{sec:l31-minimality}
 
 \begin{tcolorbox}[breakable, colback=bgAxiom, colframe=colorDemonstrated!60,
@@ -707,213 +871,77 @@ step; $\mathbb{Z}_2$ does not carry $1/3$, and larger $n$ with $3 \mid n$ hold m
 
 
 
-\section{Four Readings of the Step}
-\label{ch:four-invariants}
+
+% ─────────────────────────────────────────────────────────────────────────────
+\chapter{The Step Is the Same Wherever It Is Read}
+\label{ch:same}
+
+\section{No Reading Is Privileged}
+\label{sec:a0-symmetry}
 \statusbadge{\badgeDemonstrated{}}
-A reading of a law that does not carry all four has brought something in. They are not conditions laid on the step from outside and not properties of shapes that survive a
-selection. They are four readings of one step that does not return and is one step.
+No reading is privileged: label independence, the same law in every inertial frame, the same
+cost of the same transition wherever it is read (kernel: \texttt{invariant\_symmetric\_witness}).
+The orientation of the step is part of what is the same everywhere; this is not mirror symmetry
+--- $L(3,1)$ is chiral and the step is not its own inverse. Read as cost: any strictly monotone
+reparametrisation of $Z$ leaves $\arg\min Z$ unchanged; the scale of cost is a unit, not
+structure.
 
-\begin{description}[leftmargin=1em, itemsep=3pt]
-\item[$I_{\text{Null}}$ --- the step does not return.] There is no reverse at zero cost: the arrow
-  of time, the direction of inference, a record that is not undone (kernel:
-  \texttt{many\_to\_one\_no\_left\_inverse}, \texttt{motion\_registers}).\\
-  \emph{Not} a still centre or a state of zero motion: rest registers nothing.
-\item[$I_{\text{Quant}}$ --- the step is whole.] What closes, closes whole: $\oint p\,dq = nh$,
-  angular momentum in units of $\hbar$, flux in quanta. A three-fold closure does not live on fewer
-  than three states (kernel: \texttt{bool\_no\_three\_period}, \texttt{three\_period\_orbit\_distinct}).\\
-  \emph{Not} integer modes that survive while fractional ones are rejected: there are no
-  fractional candidates. Charge in thirds is not a fractional step; it is the step's share of its
-  closure ($\sigma^3 = 1$).
-\item[$I_{\text{Bound}}$ --- what closes is bounded.] What closes, closes as a finite loop, and no
-  registration contains itself whole (kernel: \texttt{self\_encoding\_bounded}).\\
-  \emph{Not} a wall around a system or a limit set from outside: the boundary is the closure
-  itself, and a loop has no outside.
-\item[$I_{\text{Sym}}$ --- the step is the same wherever it is read.] No reading is privileged:
-  Lorentz invariance, label independence (kernel: \texttt{invariant\_symmetric\_witness}). The
-  orientation of the step is part of what is the same everywhere.\\
-  \emph{Not} mirror symmetry --- $L(3,1)$ is chiral and the step is not its own inverse.
-\end{description}
+\noindent\otherwise{} It cannot be otherwise: the step is one, and so it is the same wherever it is
+read. The alternative --- a privileged reading, or a step that differs somewhere --- does not hold:
+a step that differs somewhere is two steps. \textit{Example.} A spinning top: its law is the same in
+every orientation, and the same in a moving train as on the platform. \medskip
 
-\noindent\otherwise{} It cannot be otherwise: the four are what it is for the step to be one step
-that does not return. The alternative --- one of them failing, or a fifth added --- does not hold:
-without $I_{\text{Null}}$ the step returns and registers nothing; without $I_{\text{Quant}}$ the step
-divides into several steps; without $I_{\text{Bound}}$ the closure does not close, or a registration
-contains itself, which has no reading; without $I_{\text{Sym}}$ the step differs somewhere, which is
-two steps; a fifth independent invariant would be a condition the step does not already carry --- a
-second step. \textit{Example.} A spinning top: its angular momentum comes in whole units of $\hbar$, it slows
-only by paying (friction, heat), its spin closes as a loop, and its law is the same in every
-orientation.
-\medskip
-
-% ══════════════════════════════════════════════════════════════════════════════
-\part{Readings in Logic, Mathematics and Information}
-\label{part:logic-math-info}
-
-\begin{tcolorbox}[breakable, colback=bgNote, colframe=colorStrong!50, boxrule=0.5pt, arc=4pt, left=8pt, right=8pt, top=6pt, bottom=6pt]
-\textbf{Reading this part from the classical frame.} Logic is usually taken as a set of rules
-standing before any world, mathematics as a realm of objects, and information as content carried
-from one place to another. Here each is the one step read in a description without physical
-units: inference is the step closing, probability is how whole registrations fall, a bit is the
-step read as a distinction. Each section says what the familiar law is as a reading and why the
-alternative does not hold.
-\end{tcolorbox}
-
-\chapter{Logic and Probability}
-\label{ch:logic}
-
-\section{Inference Is the Step Closing}
-\label{sec:a0-logic}\label{sec:logic-a0}
+\section{In Number: the Measure Without an Outside Unit}
+\label{sec:weber-fechner}\label{sec:benford}\label{sec:zipf}
 \statusbadge{\badgeDemonstrated{}}
-A valid inference is not a form applied to a content. A proposition is its type and a proof is a
-term inhabiting it (Curry--Howard); a step is valid because it returns its own fixed point, and
-invalid where there is a seam. The laws of logic are this closure read as inference:
-\begin{itemize}[noitemsep, topsep=2pt]
-\item \emph{Identity} ($a = a$) is the closure itself (\texttt{rfl} in the kernel).
-\item \emph{Modus ponens}: from $A$ and $A \to B$, the conclusion is the one term that closes
-  (kernel: \texttt{modus\_ponens\_is\_unique\_solution}; it is function application,
-  \texttt{function\_application\_is\_unique\_solution}).
-\item \emph{Non-contradiction}: $P \wedge \neg P$ has no inhabitant (kernel:
-  \texttt{law\_of\_non\_contradiction}).
-\item \emph{Excluded middle}: a registration is a step; an undecided registration is not a third
-  value but no registration. Intuitionistic logic, which does not assume excluded middle, has no
-  third value either: an undecided proposition is one for which there is no construction. The
-  kernel is constructive and does not state excluded middle.
-\end{itemize}
-Inference has a direction: a conclusion is not its premise taken back. Where $A \dashv\vdash B$,
-$A$ and $B$ are one reading, not a step that returns. Incompleteness --- a theory that encodes its
-own sentences leaves one it does not take --- is the same statement as Lawvere's and Landauer's
-(\S\ref{sec:registration-back}).
+A measure that no unit can rescale is $p(x)\,dx \propto dx/x$: it is the only measure invariant
+under $x \to \lambda x$. Benford's law is this measure read in written digits: quantities spread
+over many orders of magnitude, written in base 10, have first digit $d$ with probability
+$\log_{10}(1 + 1/d)$ --- $30\%$ ones, $4.6\%$ nines --- the same in any unit and, with its own
+logarithm, in any base. Where a scale enters --- a finite range --- the law bends exactly there:
+quantities confined to one decade do not follow it.
 
-\noindent\otherwise{} It cannot be otherwise: a valid step is a term that inhabits its type, and
-the conclusion of modus ponens is the one term that does. The alternative --- a conclusion that
-does not follow and still holds, or a contradiction that holds --- does not hold: a conclusion that
-is not forced is a term that does not inhabit the type, and $P \wedge \neg P$ has no inhabitant.
-\textit{Example.} ``If it rains, the street is wet; it rains; so the street is wet'' is the step
-closing. ``It rains and it does not rain'' is not a strange fact; it is no registration.
-\medskip
+\noindent\otherwise{} It cannot be otherwise: a measure that carries no unit is the one invariant
+under rescaling, and that is $dx/x$. The alternative --- a scale-free measure other than $dx/x$ ---
+does not hold: any other measure changes under rescaling, so it carries a unit. \textit{Example.}
+Look up the lengths of the world's rivers: about three in ten start with a 1, whether you measure
+in kilometres or in miles. \medskip
 
-\section{Probability Is How Whole Registrations Fall}
-\label{sec:probability}
-\statusbadge{\badgeStrong{}}
-Probability is not a fraction of hidden paths counted against a total: a total of all paths would
-be completeness, which has no reading. It is how whole registrations fall when what is asked
-(which path, which value) is not among what they register. Kolmogorov's axioms read the same:
-\begin{itemize}[noitemsep, topsep=2pt]
-\item \textbf{K1} ($P \geq 0$): registrations are counted; there is no negative registration.
-\item \textbf{K2} ($P(\Omega) = 1$): every registration falls, and falls whole; there is no
-  remainder outside the outcomes.
-\item \textbf{K3} (additivity for exclusive outcomes): a whole registration falls as exactly one
-  of exclusive outcomes, not as part of two; their frequencies add.
-\end{itemize}
-Frequentist, Bayesian and quantum probability are coordinate systems for one reading. The quantum
-form, $P(i) = |\langle i|\psi\rangle|^2$ by Gleason's theorem, is read in Part~III.
-
-\noindent\textit{Status.} STRONG: the axioms are placed as readings; that additivity follows from
-wholeness alone, for every description of outcomes, is not written out here.
-\medskip
-
-\chapter{Information}
-\label{ch:information}
-
-\section{A Bit Is the Step Read as a Distinction}
-\label{sec:wheeler}
-\statusbadge{\badgeDemonstrated{}}
-Wheeler's ``it from bit'' is read here without a mechanism added: ``it'' and ``bit'' are one. A bit
-is not a record carried through a medium from one place to another; it is the whole step read as
-the difference it makes, and it does not take itself back (\S\ref{sec:registration-back}).
-\begin{itemize}[itemsep=3pt]
-\item \emph{Surprisal.} Where the description assigns a probability $P(a)$ to a registration, its
-  cost read in bits is $-\log_2 P(a)$.
-\item \emph{Shannon entropy} $H = -\sum P \log_2 P$ is that cost read over many registrations.
-\item \emph{Kolmogorov complexity} $K(x)$, the length of the shortest description of $x$, is the
-  same cost read in a single description. For a computable distribution the expected $K$ equals
-  $H$ up to a constant fixed by the distribution itself (Levin, Zvonkin): one cost, read once and
-  read over many. $K$ is not computable (Kolmogorov, Chaitin) --- the same diagonal as Lawvere's: no
-  description computes its own completeness.
-\item \emph{Relative entropy} $D(P\|Q)$ is the extra cost of reading registrations that fall as $P$
-  in a description written for $Q$; it is not symmetric in general.
-\item \emph{Landauer}: erasing a bit pays at least $k_BT\ln 2$ --- the same cost in thermal units
-  (\S\ref{sec:registration-back}).
-\end{itemize}
-
-\noindent\otherwise{} It cannot be otherwise: a registration is a whole step, and a step read as
-the difference it makes is a bit; it does not take itself back, so it costs. The alternative ---
-information as a content standing apart from its registration, or information that costs nothing
---- does not hold: a content apart from its registration is a form split from what it forms, and a
-distinction that costs nothing is a step that returns. \textit{Example.} A hard drive full of data
-and an empty one weigh the same; what the full one holds is not a substance but which way each bit
-fell, and writing over it warms the drive.
-\medskip
-
-\section{Maximum Entropy}
-\label{sec:maxent}
-\statusbadge{\badgeDemonstrated{}}
-Jaynes's principle --- of all distributions consistent with what is registered (the constraints),
-read the one with the greatest entropy --- is the reading that adds nothing to what is registered.
-The Gibbs distribution of statistical mechanics is this reading under a registered mean energy;
-Bayesian updating under new constraints is the same reading again. Shore and Johnson reach the
-same procedure from consistency axioms; one of them, independence of subsystems, is how their
-description separates what is registered, not a further fact.
-
-\noindent\otherwise{} It cannot be otherwise: what is registered is the constraints, and a reading
-that adds nothing to them has the greatest entropy among those consistent with them. The
-alternative --- a distribution with lower entropy under the same constraints --- does not hold as a
-reading of what is registered: it carries structure that nothing registered gives, a number from
-nowhere. \textit{Example.} A die whose average roll is registered as 4.5 and nothing else: the
-maximum-entropy reading tilts the six faces smoothly towards six; any sharper guess puts in a bias
-no throw has shown.
-\medskip
-
-\chapter{Mathematics}
-\label{ch:mathematics}
-
-\section{Mathematics Is the Step Without Units}
+\section{With and Without Units: Mathematics and Physics}
 \label{sec:n301-math-language}
 \statusbadge{\badgeStrong{}}
 Mathematics is the step read without cost in physical units; physics reads the same step with
-them, through anchors. Its effectiveness in physics (Wigner) is then not a coincidence between two
-realms: there is one transition, and a description of distinguishable change that closes is
-already a reading of what physics reads with units. Fixed-point theorems are such readings
-(\S\ref{sec:a0-uniqueness}); so are the measure without an outside unit and the golden ratio below.
+them, through anchors --- a unit is a comparison with a registration chosen as an anchor, and a
+dimensionless value is where the transition fell. The effectiveness of mathematics in physics
+(Wigner) is then not a coincidence between two realms: there is one transition, and a description
+of distinguishable change that closes is already a reading of what physics reads with units.
 
 \noindent\textit{Status.} STRONG: that every structure physics uses is a reading of the one step
 is placed here; the composition for each structure is not written out.
 \medskip
 
-\section{The Measure Without an Outside Unit: Benford}
-\label{sec:weber-fechner}\label{sec:benford}\label{sec:zipf}
+% ─────────────────────────────────────────────────────────────────────────────
+\chapter{What Closes Is Bounded}
+\label{ch:bounded}
+
+\section{No Registration Contains Itself}
+\label{sec:bounded}
 \statusbadge{\badgeDemonstrated{}}
-A measure that no unit from outside can rescale is $p(x)\,dx \propto dx/x$: it is the only
-measure invariant under $x \to \lambda x$. Benford's law is this measure read in written digits:
-quantities spread over many orders of magnitude, written in base 10, have first digit $d$ with
-probability $\log_{10}(1 + 1/d)$ --- $30\%$ ones, $4.6\%$ nines --- and the same holds in any unit
-and, with its own logarithm, in any base. Where a scale enters --- a finite range --- the law bends
-exactly there: quantities confined to one decade do not follow it.
+What closes, closes as a finite loop, and no registration contains itself whole (kernel:
+\texttt{self\_encoding\_bounded}; Chapter~\ref{ch:non-return}). The boundary is not a wall around a
+system or a limit set from outside: it is the closure itself, and a loop has no outside. Read in
+information: Kolmogorov complexity is not computable (Kolmogorov, Chaitin) --- no description
+computes its own completeness, by the same diagonal. Read in arithmetic: G\"odel. Read in a
+description of maps: a perfect map of a country drawn inside it would contain itself without end.
 
-\noindent\otherwise{} It cannot be otherwise: a measure that carries no unit is the one invariant
-under rescaling, and that is $dx/x$. An alternative would need a scale-free measure other than
-$dx/x$; any other measure changes under rescaling, so it carries a unit. \textit{Example.} Look up
-the lengths of the world's rivers: about three in ten start with a 1, whether you measure in
-kilometres or in miles. \medskip
+\noindent\otherwise{} It cannot be otherwise: a registration is the step that moves, and a step
+that moves does not contain itself. The alternative --- a registration that contains itself whole,
+or a closure that never closes --- does not hold: the first has no reading (Lawvere), and the second
+registers nothing. \textit{Example.} No program computes, for every string, the length of its
+shortest description; any program that claimed to would itself be such a description, shorter
+than the strings it names. \medskip
 
-\section{The Golden Ratio}
-\label{sec:fibonacci}
-\statusbadge{\badgeDemonstrated{}}
-A step that carries only its two previous registrations, each once, closes as
-$x_{n+1} = x_n + x_{n-1}$. Whatever the first two registrations are, the ratio of successive
-terms goes to the only positive root of $x^2 = x + 1$: $\varphi = (1+\sqrt5)/2$. Weighting either
-previous registration by a number other than one brings that number in ($x_{n+1} = 2x_n + x_{n-1}$
-goes to $1 + \sqrt2$). $\varphi$ is also the number least well approximated by rationals
-(Hurwitz): its continued fraction is $1, 1, 1, \ldots$ --- a two-memory closure carries no rational
-period.
-
-\noindent\otherwise{} It cannot be otherwise: with each of the two previous registrations taken
-once, the recursion forces the tail $1, 1, 1, \ldots$. An alternative would need weights other than
-one --- numbers brought in --- or a rational ratio, a period the closure does not have.
-\textit{Example.} $8/5$, $13/8$, $21/13$, $34/21$, \ldots\ approach $1.618\ldots$ from alternate
-sides; no fraction stops there. \medskip
-
-
-\begin{center}\itshape [Parts III--V are being rebuilt.]\end{center}
+\begin{center}\itshape [Physics readings, the catalogue of readings taken for things, and the
+registrations that would show an import are being rebuilt.]\end{center}
 
 \end{document}
