@@ -656,7 +656,7 @@ READINGS OF THE ONE STEP (what is what, not numerical outputs)
 η = −2/9                non-closing loop phase = direction (θ̄ = 0, CP phase ≠ 0)
 CS = lk = 1/3           closing part = label (charge in thirds, triality)
 ε_ijk                   the closure written three ways: colour (ε_abc), generations (mixing rows), the readings of the cover
-Koide                   the cost read round the three generations: one line, one plane (φ(3)/2 = 1); K = 2/3, δ registered, not derived
+Koide                   the cost read round the three generations: one line, one plane ((p−1)/2 = 1); K = 2/3, δ registered, not derived
 Λ²ℝ³ ≅ ℝ³               the closure written three ways; vortex stretching
 the step is whole       quantisation (what closes, closes whole: ∮p dq = nh, ℓ, flux quanta; the step is a third of its closure)
 Landauer cost           time, distance, mass, gravity (one cost in two readings)
@@ -788,9 +788,10 @@ it is what a forced identification looks like from every coordinate.
 \textbf{Observer (BPI).} Any sub-process $\omega \subset \Omega$ that measures $Z$.
 By definition $K(\omega) < K(\Omega)$, so $Z_{\text{hidden}}(\omega) > 0$ always.
 
-\textbf{Geometry.} The step closes as $L(3,1) = S^3/\mathbb{Z}_3$ (Step 3e): nothing returns
-(odd order) and the step is one up to orientation ($\varphi(p)/2 = 1$), so $p = 3$; the cover is
-the group of the step ($S^3 = SU(2)$, Poincaré--Perelman). Not chosen, not minimal.
+\textbf{Geometry.} The step closes as $L(3,1) = S^3/\mathbb{Z}_3$ (Step 3e): its closure holds
+only its own readings --- the closing, the step and the step the other way round, distinct ---
+so $p - 1 = 2$, $p = 3$; read continuously the same three is $S^3 = SU(2)$ with
+$[J_i,J_j] = \varepsilon_{ijk}J_k$ (Poincaré--Perelman). Not chosen, not minimal.
 
 \textbf{Knowledge graph $G$.} The graph is a description of the step: a registration, not the
 limit of an iteration from a starting description. Its holding is the step returning itself
@@ -2106,7 +2107,7 @@ NOT: see chapter context.
 [N103 / N104]
 Status: DEMONSTRATED | A=3 
 CLAIM: Complex Hilbert space is structurally forced: on its non-closing part the step satisfies $\sigma^2+\sigma+1=0$, i.e. acts as $\omega$; the commutant is $\mathbb{C}$ (not $\mathbb{R}$, not $\mathbb{H}$). The complex structure is the step itself. (The impedance-trichotomy route to $n = 3$ reads observer-side categories of $Z$ and is a parallel description, not the forcing; the internal route is Step 3e.)
-NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: non-return and a unique step up to orientation force $p=3$ (Step 3e); the step as a third of its closure (N370) agrees] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
+NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: a closure holding only its own readings forces $p=3$ (Step 3e); the step as a third of its closure (N370) agrees] $\cdot$ 3 generations is no longer a free parameter [the closure written three ways, read through cost] $\cdot$ sector count = spin structure argument [confirmed by N370].
 
 [N107 / N108 / N109]
 Status: DEMONSTRATED | A=4
@@ -2119,45 +2120,45 @@ NOT: $n = 3$ is selected empirically $\cdot$ $L(3,1)$ was an assumed input [now 
 
 [N110 / N111 / N113 / N115 / N116] (Inevitability Theorem for $L(3,1)$)
 Status: DEMONSTRATED | A=3
-CLAIM: The step closes as $L(3,1)$ (Step 3e): nothing returns ⇒ the group of the step has odd order (every even-order finite subgroup of SU(2) contains −1); the step is one up to orientation ⇒ φ(p)/2 = 1 ⇒ p = 3. The cover is the group of the step, S³ = SU(2); a free cyclic action on S³ is linear (elliptisation, Perelman), and L(3,q) ≅ L(3,q′) iff q′ ≡ ±q mod 3, so M = L(3,1), chiral (η = −2/9 ≠ 0). No registered input is used. Not chosen from a catalogue and not minimal: every other order imports a return, a second step or a choice.
-NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: non-return and a unique step up to orientation force $p=3$ (Step 3e); the step as a third of its closure (N370) agrees] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
+CLAIM: The step closes as $L(3,1)$ (Step 3e): its closure holds only its own readings — the closing, the step and the step the other way round, these two distinct — so p − 1 = 2, p = 3 (σ² = σ⁻¹). For p = 2 the step returns; for p ≥ 4 the closure holds elements that are neither the step nor its other way round (reading them needs a sequence — a time axis — or a second step). Read continuously the same three is S³ = SU(2), [J_i,J_j] = ε_ijk J_k, n(n−1)/2 = n — one three, not a cover from which three is derived; a free cyclic action on S³ is linear (elliptisation, Perelman), and L(3,q) ≅ L(3,q′) iff q′ ≡ ±q mod 3, so M = L(3,1), chiral (η = −2/9 ≠ 0). No registered input is used. Not chosen from a catalogue and not minimal: every other form of closure holds something beyond the step's readings and does not close as one step.
+NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: a closure holding only its own readings forces $p=3$ (Step 3e); the step as a third of its closure (N370) agrees] $\cdot$ 3 generations is no longer a free parameter [the closure written three ways, read through cost] $\cdot$ sector count = spin structure argument [confirmed by N370].
 
 MANIFOLD ALGEBRA, FERMION GENERATIONS AND THE STANDARD MODEL
 
 [N117 / N118]
 Status: DEMONSTRATED | A=3
 CLAIM: Prerequisites (definitions, not postulates): $Z$ is the minimal condition for any change to be registered; the $A_0$ transition selects the path of least $Z$. A BPI is a sub-process that measures $Z$ via a spectral triple. The geometric constraint $H_1(L(3,1)) = \mathbb{Z}_3$ strictly implies that the space of matter fields decomposes into exactly three irreducible $\mathbb{Z}_3$-sectors ($H = H^{(0)} \oplus H^{(1)} \oplus H^{(2)}$), where the unitary generator of $\mathbb{Z}_3$ acts on $H^{(k)}$ by multiplication by $\omega^k$.
-NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: non-return and a unique step up to orientation force $p=3$ (Step 3e); the step as a third of its closure (N370) agrees] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
+NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: a closure holding only its own readings forces $p=3$ (Step 3e); the step as a third of its closure (N370) agrees] $\cdot$ 3 generations is no longer a free parameter [the closure written three ways, read through cost] $\cdot$ sector count = spin structure argument [confirmed by N370].
 
 [N119 / N120 / N121 / N122]
 Status: DEMONSTRATED | A=3
 CLAIM: The matter field space decomposes into exactly three topologically distinct sectors. All three sectors carry identical gauge quantum numbers. A fourth sector does not exist because the winding number $w = 3 \equiv 0 \pmod 3$ returns to the base state. These three topological sectors are structurally identical to the three particle generations of the Standard Model.
-NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: non-return and a unique step up to orientation force $p=3$ (Step 3e); the step as a third of its closure (N370) agrees] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
+NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: a closure holding only its own readings forces $p=3$ (Step 3e); the step as a third of its closure (N370) agrees] $\cdot$ 3 generations is no longer a free parameter [the closure written three ways, read through cost] $\cdot$ sector count = spin structure argument [confirmed by N370].
 
 [N123 / N124 / N125 / N126 / N127 / N128] (Generation Problem)
 Status: DEMONSTRATED | A=3 
 CLAIM: The Generation Problem is resolved: the generation count is not a free parameter, it is structurally forced by $\pi_1(L(3,1)) = \mathbb{Z}_3$. The formal derivation of the three sectors is geometrically DEMONSTRATED. The identification of these three topological sectors with the three particle generations of the Standard Model retains a STRONG status, as it involves a physical interpretation step mapping the geometry to SM phenomenology rather than a gap in the formal chain.
-NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: non-return and a unique step up to orientation force $p=3$ (Step 3e); the step as a third of its closure (N370) agrees] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
+NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: a closure holding only its own readings forces $p=3$ (Step 3e); the step as a third of its closure (N370) agrees] $\cdot$ 3 generations is no longer a free parameter [the closure written three ways, read through cost] $\cdot$ sector count = spin structure argument [confirmed by N370].
 
 [N129 / N130 / N131 / N132] (Spectral Triple Algebra)
 Status: DEMONSTRATED | A=3 
 CLAIM: Connes-Lott and Chamseddine-Connes (1996) showed that the full Standard Model Lagrangian emerges from the Spectral Action on a finite spectral triple with algebra $\mathcal{A}_F = \mathbb{C} \oplus \mathbb{H} \oplus M_3(\mathbb{C})$. In this framework, this algebra is not postulated. $L(3,1) = S^3/\mathbb{Z}_3$ carries a free $\mathbb{Z}_3$-action and contributes KO-dimension 3; the $\mathbb{Z}_3$ deck structure adds 3, yielding total KO-dimension 6. Applying the Krajewski classification (1998) and Wedderburn’s theorem to the $\mathbb{Z}_3$-graded triality of $H_F$ uniquely eliminates all other real $C^*$-algebras, forcing exactly $\mathcal{A}_F = \mathbb{C} \oplus \mathbb{H} \oplus M_3(\mathbb{C})$.
-NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: non-return and a unique step up to orientation force $p=3$ (Step 3e); the step as a third of its closure (N370) agrees] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
+NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: a closure holding only its own readings forces $p=3$ (Step 3e); the step as a third of its closure (N370) agrees] $\cdot$ 3 generations is no longer a free parameter [the closure written three ways, read through cost] $\cdot$ sector count = spin structure argument [confirmed by N370].
 
 [N133 / N134]
 Status: DEMONSTRATED | A=3 
 CLAIM: One generation of SM fermions (including right-handed neutrinos) emerges structurally from the representation of $\mathcal{A}_F$ on $H_F$. In the $\mathbb{Z}_3$-sector basis, the transition operator $D_Z$ takes a $3 \times 3$ block-matrix form $D_{kj}$ that encodes intra- and inter-generation mixing.
-NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: non-return and a unique step up to orientation force $p=3$ (Step 3e); the step as a third of its closure (N370) agrees] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
+NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: a closure holding only its own readings forces $p=3$ (Step 3e); the step as a third of its closure (N370) agrees] $\cdot$ 3 generations is no longer a free parameter [the closure written three ways, read through cost] $\cdot$ sector count = spin structure argument [confirmed by N370].
 
 [N138 / N139] (4D Completion and Gauge Constants)
 Status: DEMONSTRATED | A=3 
 CLAIM: The 4D completion $M_4 = L(3,1) \times S^1_\beta$ integrates the spatial 3-manifold with a thermal/time loop. The Spectral Action on this 4D geometry produces the Yang-Mills gauge kinetic terms and fixes the gauge-coupling ratios at the unification scale, deriving the Weinberg angle constraint $\sin^2\theta_W = 3/8$ directly from the algebra $\mathcal{A}_F$.
-NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: non-return and a unique step up to orientation force $p=3$ (Step 3e); the step as a third of its closure (N370) agrees] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
+NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: a closure holding only its own readings forces $p=3$ (Step 3e); the step as a third of its closure (N370) agrees] $\cdot$ 3 generations is no longer a free parameter [the closure written three ways, read through cost] $\cdot$ sector count = spin structure argument [confirmed by N370].
 
 [N145 / N146 / N147 / N148 / N149] (Koide — Three Generations Read in Mass)
 Status: DEMONSTRATED | A=3
 CLAIM: The registered charged-lepton masses written in the coordinate √m (why √m — not shown) are the closure's cost read in the three generations: in the coordinate round the three (a discrete Fourier transform, writable for any three numbers) the real three split as one line (the step read as returning) and one plane (the step read as not returning) — one plane because the step is one up to orientation (Step 3e). √m_k = A(1 + r cos(δ + 2πk/3)) is a change of coordinates: A, r, δ are three numbers as the masses are; structural is only the single plane. K = 1/3 + r²/6; K = 2/3 (registered 0.666665(5)) reads equal weight of the two readings — a registered value the reading places; it could not have been otherwise — what is missing is the composition written out (a seam of the description, not a freedom of the value). δ ≈ 2/9 agrees with |η| — registered, not derived. Quarks give no registered triple: a quark is the step's label written on its own; a quark mass is a cost a description writes on one label (scheme- and scale-dependent), a coordinate, not a datum.
-WHY DEMONSTRATED (form): a second plane ⟹ φ(p)/2 > 1 (a choice); ρ₁, ρ₂ as two independent parts ⟹ for a real cost one plane in two orientations; no returning reading ⟹ Σ√m = 0, no transition. Values: registered.
+WHY DEMONSTRATED (form): a second plane ⟹ (p−1)/2 > 1 (the closure holds more than the step and its other way round); ρ₁, ρ₂ as two independent parts ⟹ for a real cost one plane in two orientations; no returning reading ⟹ Σ√m = 0, no transition. Values: registered.
 NOT: three masses are 'not three independent numbers' (the decomposition is a change of coordinates) · K = 2/3 follows from the step being one · mass = amplitude² as in the Born rule · quarks are bound objects that 'escape' the relation
 
 [N150 / N151 / N152 / N153 / N154 / N155 / N156] (Shore-Johnson Theorem)
@@ -2170,7 +2171,7 @@ MASS PREDICTIONS, ERGODICITY AND MIXING ANALYSIS
 [N168 / N169 / N170] (Dirac Operator and Mass Ratios)
 Status: STRONG | A=3
 CLAIM: The Dirac operator on $L(3,1)$ writes the cost of the step round the three (eigenvalues in the three $\mathbb{Z}_3$ sectors). The three-generation form of the masses is the closure's cost read in the three (N145); the values are registered.
-NOT: mass ratios are outputs of a topological computation · $L(3,1)$ is an assumed input (it is the closure of the step that neither returns nor needs a choice, Step 3e)
+NOT: mass ratios are outputs of a topological computation · $L(3,1)$ is an assumed input (it is the closure of the step closing as itself, Step 3e)
 
 [N175 / N176 / N177] (CKM Matrix and CP Violation)
 Status: DEMONSTRATED | A=4
@@ -2189,7 +2190,7 @@ Status: DEMONSTRATED | A=4
 CLAIM: The Pauli exclusion principle and fermionic anticommutation relations (${c_i, c_j^\dagger} = \delta_{ij}$) are not imported from the Standard Model. They follow structurally from the $\mathbb{Z}_3$-sector decomposition of $L(3,1)$ together with the spin-statistics representation. Explicit identification of the $\mathbb{Z}_3$ embedding into $SU(2)$ forces the anti-commutator algebra.
 PROOF (forced chain): N350 (KO-dimension=6, DEMONSTRATED via Frobenius-Schur) → Atiyah-Bott-Shapiro theorem (math): KO-dim 6 → Clifford algebra Cl(0,6) → generators satisfy {γ_i,γ_j}=2δ_ij → fermionic anticommutation {c_i,c_j†}=δ_ij. No identification step: pure representation theory.
 
-NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: non-return and a unique step up to orientation force $p=3$ (Step 3e); the step as a third of its closure (N370) agrees] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
+NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: a closure holding only its own readings forces $p=3$ (Step 3e); the step as a third of its closure (N370) agrees] $\cdot$ 3 generations is no longer a free parameter [the closure written three ways, read through cost] $\cdot$ sector count = spin structure argument [confirmed by N370].
 
 [N182] (Path Integral)
 Status: DEMONSTRATED | A=3 
@@ -2472,7 +2473,7 @@ NOT: the $10^{120}$ gap is a ratio of irreversible to all oscillations (a total 
 [N206]
 Status: DEMONSTRATED | A=3
 CLAIM: The folk theorem of quantum gravity states that global symmetries are not exact in any ultraviolet-complete quantum theory of gravity (due to virtual wormholes/black hole evaporation). In the $A_0$ framework, exact global symmetries correspond to exact topological invariants of $L(3,1)$, which are fundamentally conserved because the manifold itself is the UV completion.
-NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: non-return and a unique step up to orientation force $p=3$ (Step 3e); the step as a third of its closure (N370) agrees] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
+NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: a closure holding only its own readings forces $p=3$ (Step 3e); the step as a third of its closure (N370) agrees] $\cdot$ 3 generations is no longer a free parameter [the closure written three ways, read through cost] $\cdot$ sector count = spin structure argument [confirmed by N370].
 
 HIGGS MASS AND THE PETER-WEYL THEOREM
 
@@ -2772,15 +2773,15 @@ NOT: $a_4$ determines a coupling value (couplings run and are registered) $\cdot
 
 [N354] (Lepton $D_F$ — Circulant as Reading of the Step)
 Status: DEMONSTRATED | A=4
-CLAIM: the three generations are the closure written three ways (rows of the mixing give one another by ε; one oriented triangle); the ℤ₃-equivariant operator on the three amplitudes is circulant, circ(a, b, b*) = a·1 + b·σ + b*·σ² [Krajewski + Wedderburn]: a = what stays, b = the step, arg b = its direction. One plane, forced by φ(3)/2 = 1 (N145). Under cyclic relabelling arg b moves by 2π/3 (label, 2π·CS); beyond the label it is the direction δ (N232). K = 2/3 reads equal weight of a and the step.
-WHY DEMONSTRATED: circulant forced by ℤ₃-equivariance; one plane forced by φ(3)/2 = 1.
+CLAIM: the three generations are the closure written three ways (rows of the mixing give one another by ε; one oriented triangle); the ℤ₃-equivariant operator on the three amplitudes is circulant, circ(a, b, b*) = a·1 + b·σ + b*·σ² [Krajewski + Wedderburn]: a = what stays, b = the step, arg b = its direction. One plane: (p−1)/2 = 1 (N145). Under cyclic relabelling arg b moves by 2π/3 (label, 2π·CS); beyond the label it is the direction δ (N232). K = 2/3 reads equal weight of a and the step.
+WHY DEMONSTRATED: circulant forced by ℤ₃-equivariance; one plane: (p−1)/2 = 1.
 NOT: arg b = |η| + 2π·CS is derived (2π·CS is the label; agreement of the remainder with |η| is registered, not derived) · masses in MeV come from topology (they come through a dimensional anchor).
 
 [N_TopologyProcessIdentity] (Topology = Process Identity — One Object, Two Coordinates)
 Status: DEMONSTRATED | A=5
 CLAIM: The split "topology = scaffold / A₀ = law" is a category error (R1).
 Topology and process are not two objects. They are the same structure in two
-coordinate descriptions. ℤ₃ = the one step that neither returns nor needs a choice (not by
+coordinate descriptions. ℤ₃ = the one step whose closure holds only its own readings (not by
 enumeration). L(3,1) = its closure. Confirmed by:
 HoTT (identity = path), Lawvere (objects = morphism invariants), toposes.
 
