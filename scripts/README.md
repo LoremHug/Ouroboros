@@ -22,9 +22,9 @@ for approval; once approved, these tools become available:
 | `query` | raw Cypher (read-only by convention) |
 | `get_node` | full node details + edges + linked .tex sections in one call |
 | `get_section` | full body of a .tex section by label |
-| `list_stubs` | STUB / placeholder nodes with degree |
+| `list_stubs` | placeholder nodes with degree |
 | `find_jaccard_pairs` | candidate missing edges (high common-neighbour, no direct edge) |
-| `graph_stats` | counts: status, layer, placeholders, unjustified edges |
+| `graph_stats` | counts: layer, placeholders, unjustified edges |
 | `add_or_update_node` | upsert node into additions.yaml + DB |
 | `add_or_update_edge` | upsert edge into additions.yaml + DB |
 
@@ -34,6 +34,7 @@ mirroring to the live DB. Always commit `additions.yaml` after a session.
 ## Build / rebuild the database
 
 ```bash
+.venv/bin/python -m scripts.build_graph_from_tex  # v4 .tex → manifold_graph.txt
 .venv/bin/python -m scripts.migrate         # parse manifold_graph.txt → manifold.kuzu
 .venv/bin/python -m scripts.enrich_from_tex # add .tex sections + DESCRIBED_BY links
 .venv/bin/python -m scripts.generate_map    # write web/index.html
@@ -104,8 +105,9 @@ are candidate forced-identifications worth investigating.
 ```
 scripts/
   db.py              — Kuzu connection + schema bootstrap
+  build_graph_from_tex.py — THE_IMPEDANCE_MANIFOLD_v4.tex → manifold_graph.txt
   migrate.py         — manifold_graph.txt → manifold.kuzu
-  enrich_from_tex.py — THE_IMPEDANCE_MANIFOLD_v3_6.tex → Section nodes + links
+  enrich_from_tex.py — THE_IMPEDANCE_MANIFOLD_v4.tex → Section nodes + links
   generate_map.py    — Kuzu → web/index.html (self-contained)
   add_node.py        — upsert a node
   add_edge.py        — create or update an edge

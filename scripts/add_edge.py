@@ -1,11 +1,10 @@
 """Add an edge: persist to additions.yaml AND apply to local Kuzu DB.
 
 Usage:
-    python -m scripts.add_edge N_BPIEngagement N_Shannon \\
-        --label shannon_capacity_is_BPI_constraint \\
-        --status D \\
-        --justification "K(O)<K(F) and Shannon capacity are one structure" \\
-        --why-forced "Alternative requires two independent info-limit mechanisms"
+    python -m scripts.add_edge N310 N_NonReturn \\
+        --label a_registration_does_not_take_itself_back \\
+        --justification "Lawvere, Gödel and Landauer are one statement" \\
+        --why-forced "A registration that took itself back would register nothing"
 """
 from __future__ import annotations
 import argparse
@@ -13,7 +12,6 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from schema import EdgeStatus  # noqa: E402
 from scripts.db import connect  # noqa: E402
 from scripts import additions as additions_io  # noqa: E402
 
@@ -23,7 +21,6 @@ def main() -> None:
     p.add_argument("source")
     p.add_argument("target")
     p.add_argument("--label", required=True)
-    p.add_argument("--status", choices=[e.value for e in EdgeStatus], default="D")
     p.add_argument("--justification", default="")
     p.add_argument("--why-forced", default="")
     p.add_argument("--update", action="store_true", help="overwrite if (src,tgt,label) exists")
@@ -43,7 +40,6 @@ def main() -> None:
         "source": args.source,
         "target": args.target,
         "label": args.label,
-        "edge_status": args.status,
         "justification": args.justification,
         "why_forced": args.why_forced,
     }
@@ -71,17 +67,17 @@ def main() -> None:
         """
         MATCH (a:Node {id: $src}), (b:Node {id: $tgt})
         CREATE (a)-[:Edge {
-            label: $lbl, edge_status: $st,
+            label: $lbl,
             justification: $j, why_forced: $w
         }]->(b)
         """,
         {
             "src": args.source, "tgt": args.target, "lbl": args.label,
-            "st": args.status, "j": args.justification, "w": args.why_forced,
+            "j": args.justification, "w": args.why_forced,
         },
     )
     print(f"edge {action} and applied to DB:")
-    print(f"  {args.source} → {args.target}  :  {args.label}  [{args.status}]")
+    print(f"  {args.source} → {args.target}  :  {args.label}")
     print("→ remember to commit additions.yaml")
 
 

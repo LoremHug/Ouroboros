@@ -2,10 +2,10 @@
 
 Usage:
     python -m scripts.add_node N_NewName \\
-        --layer observers --status STRONG --anchors 3 \\
-        --title "Some Forced Identification" \\
-        --summary "One-line claim" \\
-        --why-status "Why DEMONSTRATED/STRONG/CONDITIONAL applies" \\
+        --layer closure \\
+        --title "Section title" \\
+        --summary "What the reading is" \\
+        --otherwise "Why it cannot be otherwise" \\
         --content "Full structural argument..."
 """
 from __future__ import annotations
@@ -14,7 +14,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from schema import Status, Layer, layer_of  # noqa: E402
+from schema import Layer, layer_of  # noqa: E402
 from scripts.db import connect  # noqa: E402
 from scripts import additions as additions_io  # noqa: E402
 
@@ -24,11 +24,10 @@ def main() -> None:
     p.add_argument("id")
     p.add_argument("--title")
     p.add_argument("--layer", choices=[l.value for l in Layer])
-    p.add_argument("--status", choices=[s.value for s in Status])
     p.add_argument("--anchors", type=int)
     p.add_argument("--a-infinity", action="store_true", default=None)
     p.add_argument("--summary")
-    p.add_argument("--why-status")
+    p.add_argument("--otherwise")
     p.add_argument("--content")
     p.add_argument("--z-struct", type=float)
     p.add_argument("--z-therm", type=float)
@@ -39,9 +38,9 @@ def main() -> None:
     args = p.parse_args()
 
     field_map = {
-        "title": args.title, "layer": args.layer, "status": args.status,
+        "title": args.title, "layer": args.layer,
         "anchors": args.anchors, "a_infinity": args.a_infinity,
-        "summary": args.summary, "why_status": args.why_status,
+        "summary": args.summary, "otherwise": args.otherwise,
         "content": args.content,
         "z_struct": args.z_struct, "z_therm": args.z_therm,
         "z_hidden": args.z_hidden, "level": args.level,
@@ -76,8 +75,8 @@ def main() -> None:
             print(f"no-op: {args.id} (no fields)")
     else:
         defaults = {
-            "title": "", "layer": layer_of(args.id).value, "status": Status.STUB.value,
-            "anchors": 0, "a_infinity": False, "summary": "", "why_status": "",
+            "title": "", "layer": layer_of(args.id).value,
+            "anchors": 0, "a_infinity": False, "summary": "", "otherwise": "",
             "content": "",
             "z_struct": 0.0, "z_therm": 0.0, "z_hidden": 0.0, "level": -1,
             "is_placeholder": False,
@@ -87,9 +86,9 @@ def main() -> None:
         conn.execute(
             """
             CREATE (n:Node {
-                id: $id, title: $title, layer: $layer, status: $status,
+                id: $id, title: $title, layer: $layer,
                 anchors: $anchors, a_infinity: $a_infinity,
-                summary: $summary, why_status: $why_status,
+                summary: $summary, otherwise: $otherwise,
                 content: $content,
                 z_struct: $z_struct, z_therm: $z_therm, z_hidden: $z_hidden,
                 level: $level, is_placeholder: $is_placeholder

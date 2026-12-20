@@ -1,5 +1,5 @@
-"""Parse THE_IMPEDANCE_MANIFOLD_v3_6.tex into sections, store as Section nodes,
-link to Node entries via DESCRIBED_BY.
+"""Parse THE_IMPEDANCE_MANIFOLD_v4.tex into sections, store as Section nodes,
+link each Node to the section named on its "Section:" line (DESCRIBED_BY).
 
 Run after migrate.py. Idempotent: drops Section/DESCRIBED_BY before refilling.
 Heuristic-matches sections to Nodes by name, prints unmatched for review.
@@ -13,98 +13,28 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from scripts.db import connect  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-TEX = ROOT / "THE_IMPEDANCE_MANIFOLD_v3_6.tex"
+TEX = ROOT / "THE_IMPEDANCE_MANIFOLD_v4.tex"
 
 SECTION_RE = re.compile(r"\\(chapter|section|subsection)\*?(?:\[[^\]]*\])?\{([^}]*)\}")
-LABEL_RE = re.compile(r"\\label\{(sec:[^}]+|chap:[^}]+|part:[^}]+)\}")
+LABEL_RE = re.compile(r"\\label\{(sec:[^}]+|chap:[^}]+|ch:[^}]+|part:[^}]+)\}")
 
-# Manual overrides — node_id → list of sec labels.
-# Anything not listed falls back to heuristic (substring match).
-MANUAL_MAP: dict[str, list[str]] = {
-    "DEF": ["sec:a0-method", "sec:epistemic-manifold"],
-    "N_Triangulation": ["sec:triangulation",
-                        "sec:l31-minimality", "sec:z3-minimality",
-                        "sec:SM-algebra-derivation", "sec:iso-fp"],
-    "N_BPIEngagement": ["sec:bpi-engagement"],
-    "N_DopaminePredictionError": ["sec:dopamine-prediction-error"],
-    "N_FEP": ["sec:hom-fep"],
-    "N_Logic": ["sec:logic-a0"],
-    "N_TopologyProcessIdentity": ["sec:topology-process-identity"],
-    "N_LeptonMassScale": ["sec:lepton-mass-scale"],
-    "N_AestheticEngagement": ["sec:aesthetic-engagement", "sec:aesthetic-measure"],
-    "N_EpistemicTraps": ["sec:traps56"],
-    "N_WylerStepG": ["sec:alpha-fixedpoint"],
-    "N_Bar": ["sec:koide", "sec:koide-45deg"],
-    "N304": ["sec:n304-llm-fractal"],
-    "N310": ["sec:iso-kolmogorov"],
-    "N371": ["sec:bpi-origin"],
-    "N370": ["sec:l31-minimality", "sec:z3-minimality"],
-    "N372": ["sec:sr2ruo4"],
-    "N373": ["sec:ute2"],
-    "N374": ["sec:upt3"],
-    "N375": ["sec:cuprates"],
-    "N376": ["sec:iron-sc"],
-    "N377": ["sec:sae-absorption"],
-    "N365": ["sec:taylor-relaxation"],
-    "N366": ["sec:fusion-z"],
-    "N367": ["sec:rotodiffusion"],
-    "N363": ["sec:zipf", "sec:benford"],
-    "N330": ["sec:hom-social"],
-    "N332": ["sec:hom-social"],
-    "N_PhiAttractor": ["sec:fibonacci"],
-    "N_EngagementArchitecture": [
-        "sec:adap-statement", "sec:adap-cross-substrate",
-        "sec:adap-primitives", "sec:adap-status",
-        "sec:adap-corpus", "sec:adap-algo1", "sec:adap-algo2",
-        "sec:adap-ai-validation", "sec:ai-adap-failures",
-        "sec:music-stability", "sec:music-production",
-        "sec:music-harmony", "sec:hom-music",
-    ],
-    # ─── Round 4: bulk link of unmatched sections (RP-gated forced links) ───
-    "N361": ["sec:iso-jarzynski"],
-    "N362": ["sec:iso-kms"],
-    "N334": ["sec:iso-nash"],
-    "N240": ["sec:iso-dirac", "sec:dirac-iso", "sec:mtau-prediction"],
-    "N135": ["sec:higgs-mass", "sec:higgs-rge"],
-    "N063": ["sec:ks-contextuality", "sec:ks-qutrit-explicit"],
-    "N178": ["sec:strong-cp"],
-    "N231": ["sec:proton-stability-open"],
-    "N187": ["sec:qualia"],
-    "N071": ["sec:cosmology-numerical"],
-    "N295": ["sec:fritzsch"],
-    "N370": ["sec:cp-violation", "sec:fermion-statistics", "sec:two-z3",
-             "sec:sm-translator", "part:topo-geometry",
-             "sec:l31-minimality", "sec:z3-minimality"],
-    "N129": ["sec:SM-algebra-derivation"],
-    "N165": ["sec:ergodicity", "sec:open-steps"],
-    "N182": ["sec:iso-pi"],
-    "N_FEP": ["sec:hom-fep", "sec:ai-fep"],
-    "N_LeptonMassScale": ["sec:lepton-mass-scale", "sec:hertault-geom",
-                          "sec:mass-hypothesis", "sec:open-b2"],
-    "N_ZGaugeDecomposition": ["sec:three-interactions"],
-    "N_NoSeparatePieces": ["sec:reduction1", "sec:reduction2",
-                           "sec:reduction3", "sec:reduction4",
-                           "sec:coordinate-theorem", "sec:scorecard",
-                           "sec:synthesis-results"],
-    # extend N067 (was just primary section before)
-    "N067": ["sec:spectral-dim-prob", "sec:formula-spectral",
-             "sec:scale-contact", "sec:classicality"],
-    "N304": ["sec:n304-llm-fractal", "sec:ai-hallucination", "sec:ai-one-process"],
-    "N371": ["sec:bpi-origin", "sec:ai-emergence"],
-    "N_GrammarTrap": ["sec:ai-deagent"],
-    "N_EpistemicTraps": ["sec:traps56", "sec:reduction-criticism"],
-    "N_InversiveTheory": ["sec:status-revision"],
-    "N_BPIEngagement": ["sec:bpi-engagement", "sec:cgp", "sec:two-levels"],
-    "DEF": [
-        "sec:a0-method", "sec:epistemic-manifold",
-        "sec:reality-protocol", "sec:gen-derivation",
-        "sec:formula-analysis", "sec:evolution-a0",
-        "sec:iso-action", "sec:iso-fp",
-    ],
-    "N327": ["sec:weber-fechner", "sec:weber-snr"],
-    "N_Math": ["sec:n301-math-language"],
-    "N_CommThm": ["sec:opt-comm"],
-}
+GRAPH = ROOT / "manifold_graph.txt"
+
+
+def section_map() -> dict[str, list[str]]:
+    """node_id → [section label], from the "Section:" line of each node block
+    (written by scripts/build_graph_from_tex.py)."""
+    out: dict[str, list[str]] = {}
+    cur = None
+    for line in GRAPH.read_text(encoding="utf-8").splitlines():
+        m = re.match(r"^\[([A-Za-z0-9_]+)", line)
+        if m:
+            cur = m.group(1)
+            continue
+        m = re.match(r"^Section:\s*(\S+)", line)
+        if m and cur:
+            out.setdefault(cur, []).append(m.group(1))
+    return out
 
 
 def _slugify(s: str) -> str:
@@ -131,20 +61,18 @@ def parse_tex_sections(tex: str, include_unlabeled: bool = True) -> list[dict]:
     for i, line in enumerate(lines):
         for m in SECTION_RE.finditer(line):
             kind, title = m.group(1), m.group(2).strip()
-            label = None
-            lm = LABEL_RE.search(line)
-            if lm:
-                label = lm.group(1)
-            else:
-                for j in range(i + 1, min(i + 4, n)):
-                    nlm = LABEL_RE.search(lines[j])
-                    if nlm:
-                        label = nlm.group(1)
-                        break
-            markers.append((i, kind, title, label))
+            # All labels on the heading line and the next three lines; the
+            # first is the section's label, the rest are its aliases.
+            found: list[str] = []
+            for j in range(i, min(i + 4, n)):
+                if j > i and SECTION_RE.search(lines[j]):
+                    break
+                found += LABEL_RE.findall(lines[j])
+            label = found[0] if found else None
+            markers.append((i, kind, title, label, found[1:]))
 
     seen_labels: set[str] = set()
-    for idx, (start, kind, title, label) in enumerate(markers):
+    for idx, (start, kind, title, label, aliases) in enumerate(markers):
         end = markers[idx + 1][0] if idx + 1 < len(markers) else n
         body_lines = lines[start + 1:end]
         body = "\n".join(body_lines).strip()
@@ -168,6 +96,7 @@ def parse_tex_sections(tex: str, include_unlabeled: bool = True) -> list[dict]:
             "kind": kind,
             "body": body[:8000],
             "auto_label": auto,
+            "aliases": aliases,
         })
     return sections
 
@@ -257,8 +186,8 @@ def main() -> None:
         print(f"error: {TEX} not found")
         sys.exit(1)
 
-    text = TEX.read_text(encoding="utf-8", errors="replace")
-    sections = parse_tex_sections(text, include_unlabeled=True)
+    from scripts.build_graph_from_tex import sections_for_db
+    sections = sections_for_db()
     auto_count = sum(1 for s in sections if s.get("auto_label"))
     print(f"parsed {len(sections)} sections from .tex ({auto_count} with auto-labels)")
 
@@ -290,18 +219,21 @@ def main() -> None:
 
     # Build mapping
     sec_labels = {s["label"] for s in sections}
+    alias_of = {a: s["label"] for s in sections for a in s.get("aliases", [])}
     res = conn.execute("MATCH (n:Node) RETURN n.id")
     node_ids: list[str] = []
     while res.has_next():
         node_ids.append(res.get_next()[0])
 
+    manual = section_map()
     linked = 0
     unmatched: list[str] = []
     for nid in node_ids:
-        labels = MANUAL_MAP.get(nid, [])
+        labels = manual.get(nid, [])
         if not labels:
             labels = heuristic_match(nid, sections)
-        # Filter to existing labels
+        # Resolve aliases, filter to existing labels, drop repeats
+        labels = list(dict.fromkeys(alias_of.get(l, l) for l in labels))
         labels = [l for l in labels if l in sec_labels]
         if not labels:
             unmatched.append(nid)

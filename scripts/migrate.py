@@ -2,7 +2,7 @@
 
 Idempotent: drops and recreates DB on each run.
 Parses node blocks ([N_xxx] ... fields ... edges).
-Extracts: CLAIM, WHY DEMONSTRATED/STRONG/CONDITIONAL/OPERATIONAL, NOT, edges.
+Extracts: CLAIM, OTHERWISE, Layer, edges.
 Filters spurious section markers (META, CONCL, NORM_SILENCE).
 Marks "Stub — Referenced in Edge Lists" entries as is_placeholder.
 """
@@ -13,7 +13,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from schema import Node, Edge, Status, EdgeStatus, Layer, layer_of  # noqa: E402
+from schema import Node, Edge, Layer, layer_of  # noqa: E402
 from scripts.db import connect, reset, DB_PATH  # noqa: E402
 from scripts import additions as additions_io  # noqa: E402
 
@@ -34,18 +34,14 @@ NODE_HEADER_RE = re.compile(
 )
 
 ALIAS_MAP_LINE_RE = re.compile(r"^(N\d+[a-z]?)\s*←\s*also:\s*(.+)$")
-STATUS_RE = re.compile(r"^Status:\s*(.+?)(?:\s*\|\s*A\s*=\s*(\S+))?\s*$")
+LAYER_LINE_RE = re.compile(r"^Layer:\s*(\w+)\s*$")
+SECTION_LINE_RE = re.compile(r"^Section:\s*(\S+)\s*$")
 
 # Field markers that begin multi-line node-level field bodies.
 # Each runs until the next marker, edge line, node header, or comment.
 FIELD_MARKERS = {
     "CLAIM": "summary",
-    "WHY DEMONSTRATED": "why_status",
-    "WHY STRONG": "why_status",
-    "WHY CONDITIONAL": "why_status",
-    "WHY OPERATIONAL": "why_status",
-    "WHY NOT DEMONSTRATED": "why_status",
-    "WHY NOT PURE DEMONSTRATED": "why_status",
+    "OTHERWISE": "otherwise",
 }
 FIELD_RE = re.compile(
     r"^(" + "|".join(re.escape(k) for k in FIELD_MARKERS) + r"):\s*(.*)$"
@@ -56,15 +52,6 @@ EDGE_RE = re.compile(
     r"(?::\s*([^\[\n]+?))?\s*"
     r"(?:\[([A-Z])\])?\s*$"
 )
-
-
-def parse_status(s: str) -> Status:
-    """First token of multi-status (e.g. 'DEMONSTRATED / STRONG' → DEMONSTRATED)."""
-    primary = s.strip().split("/")[0].strip().split("(")[0].strip()
-    try:
-        return Status(primary)
-    except ValueError:
-        return Status.STUB
 
 
 def parse_anchors(a: str | None) -> tuple[int, bool]:
@@ -148,12 +135,11 @@ def parse_graph(text: str) -> tuple[dict[str, Node], list[Edge]]:
         nodes[cur["id"]] = Node(
             id=cur["id"],
             title=title,
-            layer=layer_of(cur["id"]),
-            status=cur.get("status", Status.STUB),
+            layer=cur.get("layer", layer_of(cur["id"])),
             anchors=cur.get("anchors", 0),
             a_infinity=cur.get("a_infinity", False),
             summary=cur.get("summary", "")[:1000],
-            why_status=cur.get("why_status", ""),
+            otherwise=cur.get("otherwise", ""),
             content="\n".join(cur.get("content_lines", [])).strip(),
             is_placeholder=is_placeholder,
             aliases=aliases,
@@ -193,15 +179,19 @@ def parse_graph(text: str) -> tuple[dict[str, Node], list[Edge]]:
             i += 1
             continue
 
-        # Status (only valid in active node)
         if cur is not None:
-            sm = STATUS_RE.match(stripped)
-            if sm:
+
+            lm = LAYER_LINE_RE.match(stripped)
+            if lm:
                 commit_field()
-                cur["status"] = parse_status(sm.group(1))
-                anchors, a_inf = parse_anchors(sm.group(2))
-                cur["anchors"] = anchors
-                cur["a_infinity"] = a_inf
+                try:
+                    cur["layer"] = Layer(lm.group(1))
+                except ValueError:
+                    pass
+                i += 1
+                continue
+            if SECTION_LINE_RE.match(stripped):
+                commit_field()
                 i += 1
                 continue
 
@@ -222,16 +212,11 @@ def parse_graph(text: str) -> tuple[dict[str, Node], list[Edge]]:
         em = EDGE_RE.match(stripped)
         if em and "-->" in stripped:
             commit_field()
-            src, tgt, label, est = em.groups()
-            try:
-                edge_status = EdgeStatus(est) if est else EdgeStatus.D
-            except ValueError:
-                edge_status = EdgeStatus.D
+            src, tgt, label, _ = em.groups()
             edges.append(Edge(
                 source=src,
                 target=tgt,
                 label=(label or "").strip(),
-                edge_status=edge_status,
             ))
             i += 1
             continue
@@ -295,7 +280,6 @@ def parse_graph(text: str) -> tuple[dict[str, Node], list[Edge]]:
                 nodes[nid] = Node(
                     id=nid,
                     layer=layer_of(nid),
-                    status=Status.STUB,
                     summary="(referenced in edges, no block content)",
                     is_placeholder=True,
                 )
@@ -311,9 +295,9 @@ def write_to_kuzu(nodes: dict[str, Node], edges: list[Edge]) -> None:
         conn.execute(
             """
             CREATE (n:Node {
-                id: $id, title: $title, layer: $layer, status: $status,
+                id: $id, title: $title, layer: $layer,
                 anchors: $anchors, a_infinity: $a_inf,
-                summary: $summary, why_status: $why,
+                summary: $summary, otherwise: $why,
                 content: $content,
                 z_struct: $zs, z_therm: $zt, z_hidden: $zh, level: $lvl,
                 is_placeholder: $ph,
@@ -322,10 +306,10 @@ def write_to_kuzu(nodes: dict[str, Node], edges: list[Edge]) -> None:
             """,
             {
                 "id": n.id, "title": n.title, "layer": n.layer.value,
-                "status": n.status.value, "anchors": n.anchors,
+                "anchors": n.anchors,
                 "a_inf": n.a_infinity,
                 "summary": n.summary,
-                "why": n.why_status,
+                "why": n.otherwise,
                 "content": n.content,
                 "zs": n.z_struct, "zt": n.z_therm, "zh": n.z_hidden,
                 "lvl": n.level, "ph": n.is_placeholder,
@@ -343,13 +327,12 @@ def write_to_kuzu(nodes: dict[str, Node], edges: list[Edge]) -> None:
             """
             MATCH (a:Node {id: $src}), (b:Node {id: $tgt})
             CREATE (a)-[:Edge {
-                label: $label, edge_status: $st,
+                label: $label,
                 justification: $j, why_forced: $w
             }]->(b)
             """,
             {
                 "src": e.source, "tgt": e.target, "label": e.label,
-                "st": e.edge_status.value,
                 "j": e.justification, "w": e.why_forced,
             },
         )
@@ -366,11 +349,10 @@ def apply_additions(conn) -> tuple[int, int]:
     FIELD_MAP = {
         "title":                  ("title",     str),
         "layer":                  ("layer",     str),
-        "status":                 ("status",    str),
         "anchors":                ("anchors",   int),
         "a_infinity":             ("a_inf",     bool),
         "summary":                ("summary",   str),
-        "why_status":             ("why",       str),
+        "otherwise":             ("why",       str),
         "content":                ("content",   str),
         "z_struct":               ("zs",        float),
         "z_therm":                ("zt",        float),
@@ -410,11 +392,10 @@ def apply_additions(conn) -> tuple[int, int]:
             "id": nid,
             "title": nspec.get("title", ""),
             "layer": layer_value,
-            "status": nspec.get("status", "STUB"),
             "anchors": int(nspec.get("anchors", 0)),
             "a_inf": bool(nspec.get("a_infinity", False)),
             "summary": nspec.get("summary", ""),
-            "why": nspec.get("why_status", ""),
+            "why": nspec.get("otherwise", ""),
             "content": nspec.get("content", ""),
             "zs": float(nspec.get("z_struct", 0.0)),
             "zt": float(nspec.get("z_therm", 0.0)),
@@ -426,9 +407,9 @@ def apply_additions(conn) -> tuple[int, int]:
         conn.execute(
             """
             CREATE (n:Node {
-                id: $id, title: $title, layer: $layer, status: $status,
+                id: $id, title: $title, layer: $layer,
                 anchors: $anchors, a_infinity: $a_inf,
-                summary: $summary, why_status: $why,
+                summary: $summary, otherwise: $why,
                 content: $content,
                 z_struct: $zs, z_therm: $zt, z_hidden: $zh, level: $lvl,
                 is_placeholder: $ph,
@@ -472,9 +453,6 @@ def apply_additions(conn) -> tuple[int, int]:
                 "src": espec["source"], "tgt": espec["target"],
                 "lbl": espec.get("label", ""),
             }
-            if "edge_status" in espec:
-                sets.append("e.edge_status = $st")
-                params["st"] = espec["edge_status"]
             # Get full existing content to detect template signature
             r2 = conn.execute(
                 """
@@ -521,14 +499,13 @@ def apply_additions(conn) -> tuple[int, int]:
             """
             MATCH (a:Node {id: $src}), (b:Node {id: $tgt})
             CREATE (a)-[:Edge {
-                label: $lbl, edge_status: $st,
+                label: $lbl,
                 justification: $j, why_forced: $w
             }]->(b)
             """,
             {
                 "src": espec["source"], "tgt": espec["target"],
                 "lbl": espec.get("label", ""),
-                "st": espec.get("edge_status", "D"),
                 "j": espec.get("justification", "") or "",
                 "w": espec.get("why_forced", "") or "",
             },
@@ -543,21 +520,18 @@ def main() -> None:
     nodes, edges = parse_graph(text)
     print(f"parsed: {len(nodes)} nodes, {len(edges)} edges")
 
-    by_status: dict[str, int] = {}
     by_layer: dict[str, int] = {}
     placeholders = 0
     has_why = 0
     for n in nodes.values():
-        by_status[n.status.value] = by_status.get(n.status.value, 0) + 1
         by_layer[n.layer.value] = by_layer.get(n.layer.value, 0) + 1
         if n.is_placeholder:
             placeholders += 1
-        if n.why_status:
+        if n.otherwise:
             has_why += 1
-    print("status     :", by_status)
     print("layer      :", by_layer)
     print(f"placeholders: {placeholders}")
-    print(f"with why_status: {has_why}")
+    print(f"with otherwise: {has_why}")
 
     write_to_kuzu(nodes, edges)
     print(f"wrote → {DB_PATH}")

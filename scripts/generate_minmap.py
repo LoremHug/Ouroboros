@@ -3,7 +3,7 @@
 
 Not a human visual (that is web/index.html). This is the bare merged
 structure (manifold_graph.txt ⊕ additions.yaml, resolved through the DB):
-every node with status + one-line claim, every edge as adjacency, grouped
+every node with its one-line claim, every edge as adjacency, grouped
 by layer. One read = the whole graph at scale.
 
 Build artifact, regenerated from manifold.kuzu. Run after migrate.py.
@@ -18,9 +18,6 @@ sys.path.insert(0, str(ROOT))
 from scripts.db import connect  # noqa: E402
 
 OUT = ROOT / "graph.min.txt"
-ST = {"DEMONSTRATED": "D", "STRONG": "S", "CONDITIONAL": "C",
-      "OPERATIONAL": "O", "STUB": "·"}
-ES = {"D": "D", "S": "S"}
 SUMMARY_MAX = 78
 
 _REPL = {
@@ -72,13 +69,13 @@ def main() -> None:
 
     nodes: dict[str, dict] = {}
     r = conn.execute(
-        "MATCH (n:Node) RETURN n.id, n.layer, n.status, n.summary, "
+        "MATCH (n:Node) RETURN n.id, n.layer, n.summary, "
         "n.anchors, n.is_placeholder ORDER BY n.id"
     )
     while r.has_next():
-        nid, layer, status, summary, anchors, ph = r.get_next()
+        nid, layer, summary, anchors, ph = r.get_next()
         nodes[nid] = {
-            "layer": layer or "?", "status": status or "STUB",
+            "layer": layer or "?",
             "summary": squash(summary), "anchors": anchors or 0,
             "ph": bool(ph), "out": [],
         }
@@ -86,46 +83,41 @@ def main() -> None:
     n_edges = 0
     r = conn.execute(
         "MATCH (a:Node)-[e:Edge]->(b:Node) "
-        "RETURN a.id, b.id, e.label, e.edge_status ORDER BY a.id, b.id, e.label"
+        "RETURN a.id, b.id, e.label ORDER BY a.id, b.id, e.label"
     )
     while r.has_next():
-        src, tgt, label, est = r.get_next()
+        src, tgt, label = r.get_next()
         if src in nodes:
-            nodes[src]["out"].append((tgt, label or "", ES.get(est, est or "D")))
+            nodes[src]["out"].append((tgt, label or ""))
             n_edges += 1
 
-    # status / layer tallies
+    # layer tallies
     from collections import Counter
-    sc, lc = Counter(), Counter()
-    for d in nodes.values():
-        sc[d["status"]] += 1
-        lc[d["layer"]] += 1
+    lc = Counter(d["layer"] for d in nodes.values())
 
     lines: list[str] = []
     A = lines.append
     A("# OUROBOROS — minified graph (AI dump; bare merged structure, not a visual).")
     A(f"# nodes={len(nodes)} edges={n_edges}")
-    A("# status: D=DEMONSTRATED S=STRONG C=CONDITIONAL O=OPERATIONAL ·=STUB")
-    A("# counts: " + " ".join(f"{ST.get(k,k)}={v}" for k, v in sc.most_common()))
     A("# layers: " + " ".join(f"{k}={v}" for k, v in lc.most_common()))
-    A("# line:  ID[status] (A=anchors) summary  >>  tgt:label[edge_status] | ...")
+    A("# layers are the readings of the step; line: ID summary  >>  tgt:label | ...")
     A("#")
 
     # group by layer (stable order), nodes by id within
-    layer_order = [k for k, _ in lc.most_common()]
+    order = ["step", "key", "one", "non_return", "whole", "closure", "same", "bounded", "words", "closing"]
+    layer_order = [k for k in order if k in lc] + [k for k in lc if k not in order]
     for layer in layer_order:
         A(f"## {layer}")
         for nid in sorted(k for k, d in nodes.items() if d["layer"] == layer):
             d = nodes[nid]
-            st = ST.get(d["status"], "?")
-            tag = f"{nid}[{st}]"
+            tag = nid
             if d["anchors"]:
                 tag += f"(A{d['anchors']})"
             if d["ph"]:
                 tag += "(stub)"
             head = f"{tag} {d['summary']}".rstrip()
             if d["out"]:
-                edges = " | ".join(f"{t}:{lbl}[{es}]" for t, lbl, es in d["out"])
+                edges = " | ".join(f"{t}:{lbl}" for t, lbl in d["out"])
                 A(f"{head}  >>  {edges}")
             else:
                 A(head)

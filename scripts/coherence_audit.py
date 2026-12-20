@@ -22,7 +22,7 @@ for a, b, lbl in q("MATCH (a:Node)-[e:Edge]->(b:Node) RETURN a.id, b.id, e.label
     if a != b: adj[a].add(b); adj[b].add(a)
     edge_labels.append(lbl or '')
 all_nodes = [r[0] for r in q("MATCH (n:Node) RETURN n.id")]
-node_attrs = {r[0]: r for r in q("MATCH (n:Node) RETURN n.id, n.layer, n.status, n.title")}
+node_attrs = {r[0]: r for r in q("MATCH (n:Node) RETURN n.id, n.layer, n.title")}
 
 # 1
 hdr("1. BASIC COUNTS")
@@ -30,9 +30,6 @@ print(f"  Nodes: {len(all_nodes)}")
 print(f"  Edges (directed records): {len(edge_labels)}")
 u_edges = sum(len(s) for s in adj.values()) // 2
 print(f"  Edges (undirected unique): {u_edges}")
-print("\n  Status:")
-for k,v in Counter(node_attrs[n][2] for n in all_nodes).most_common():
-    print(f"    {k or 'null':<15} {v}")
 print("\n  Layer:")
 for k,v in Counter(node_attrs[n][1] for n in all_nodes).most_common():
     print(f"    {k or 'null':<15} {v}")
@@ -229,11 +226,8 @@ for k,v in patterns.most_common():
 
 # 11 — data integrity
 hdr("10. DATA INTEGRITY")
-nostat = [n for n in all_nodes if not node_attrs[n][2]]
-notitle = [n for n in all_nodes if not node_attrs[n][3]]
+notitle = [n for n in all_nodes if not node_attrs[n][2]]
 nolbl = sum(1 for l in edge_labels if not l)
-print(f"  Nodes with no status: {len(nostat)}")
-for n in nostat[:5]: print(f"    {n}")
 print(f"  Nodes with no title: {len(notitle)}")
 for n in notitle[:5]: print(f"    {n}")
 print(f"  Edges with no label: {nolbl}")

@@ -455,7 +455,6 @@ def lint_node_addition(
     new_id: str,
     new_neighbors: set[str],
     core_principle_ids: set[str],
-    statuses: dict[str, str] | None = None,
     layers: dict[str, str] | None = None,
     twin_jaccard: float = 0.7,
     twin_min_shared: int = 3,
@@ -471,7 +470,7 @@ def lint_node_addition(
       new_id: candidate node ID (may or may not exist)
       new_neighbors: proposed connections
       core_principle_ids: ids treated as principle stratum
-      statuses, layers: optional, used for cycle-substantivity filter
+      layers: optional, used for cycle-substantivity filter
       twin_jaccard: threshold for twin warning
       twin_min_shared: minimum shared for twin warning
 
@@ -751,7 +750,6 @@ def format_lint_report(report: dict[str, Any]) -> str:
 
 def measure_cycle_topology(
     adj: dict[str, set[str]],
-    statuses: dict[str, str] | None = None,
     layers: dict[str, str] | None = None,
     super_hub_degree: int = 50,
     lengths: tuple[int, ...] = (4, 5, 6, 7),
@@ -764,7 +762,7 @@ def measure_cycle_topology(
       - triangle_count (M1-class closures)
       - induced cycle counts at each length in `lengths`
       - substantive cycle counts (DEMONSTRATED, sub-hub, multi-layer)
-        if statuses + layers provided
+        if layers provided
     """
     V = len(adj)
     E = sum(len(v) for v in adj.values()) // 2
@@ -844,15 +842,13 @@ def measure_cycle_topology(
     for L in lengths:
         cycles = find_induced_cycles(L, enumerate_cap)
         cycle_counts[L] = len(cycles)
-        if statuses is not None and layers is not None:
+        if layers is not None:
             sub = []
             for c in cycles:
                 if any(deg.get(n, 0) > super_hub_degree for n in c):
                     continue
                 cy_layers = {layers.get(n, "?") for n in c}
                 if len(cy_layers) < 2:
-                    continue
-                if not all(statuses.get(n, "") == "DEMONSTRATED" for n in c):
                     continue
                 sub.append(list(c))
             substantive_counts[L] = len(sub)

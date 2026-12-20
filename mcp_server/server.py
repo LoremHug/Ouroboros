@@ -6,9 +6,9 @@ Tools exposed (all STRUCTURAL — graph queries, math algorithms, file I/O):
   get_section        — full body of a .tex section by label
   add_or_update_node — upsert via additions.yaml + DB
   add_or_update_edge — upsert via additions.yaml + DB
-  list_stubs         — STUB-status nodes
+  list_stubs         — placeholder nodes (referenced in edges, no block)
   find_jaccard_pairs — common-neighbor candidates for missing edges
-  graph_stats        — counts by status / layer / placeholders / unjustified edges
+  graph_stats        — counts by layer / placeholders / unjustified edges
   detect_motifs      — M1/M2/M3/M5/M6 motif enumeration (graph algorithms)
   structural_twin_check — Jaccard-based twin pair detection (set math)
   motif_lint         — pre-add structural lint (motif math + Jaccard)
@@ -30,7 +30,7 @@ sys.path.insert(0, str(ROOT))
 
 from mcp.server.fastmcp import FastMCP  # noqa: E402
 
-from schema import Status, Layer, EdgeStatus, layer_of  # noqa: E402
+from schema import Layer, layer_of  # noqa: E402
 from scripts.db import connect  # noqa: E402
 from scripts import additions as additions_io  # noqa: E402
 from mcp_server import motifs as _motifs  # noqa: E402
@@ -86,8 +86,8 @@ def get_node(node_id: str) -> str:
     res = conn.execute(
         """
         MATCH (n:Node {id: $id})
-        RETURN n.id, n.title, n.layer, n.status, n.anchors, n.a_infinity,
-               n.summary, n.why_status, n.content,
+        RETURN n.id, n.title, n.layer, n.anchors, n.a_infinity,
+               n.summary, n.otherwise, n.content,
                n.z_struct, n.z_therm, n.z_hidden, n.level, n.is_placeholder, n.aliases
         """,
         {"id": node_id},
@@ -106,23 +106,23 @@ def get_node(node_id: str) -> str:
         res = conn.execute(
             """
             MATCH (n:Node {id: $id})
-            RETURN n.id, n.title, n.layer, n.status, n.anchors, n.a_infinity,
-                   n.summary, n.why_status, n.content,
+            RETURN n.id, n.title, n.layer, n.anchors, n.a_infinity,
+                   n.summary, n.otherwise, n.content,
                    n.z_struct, n.z_therm, n.z_hidden, n.level, n.is_placeholder, n.aliases
             """,
             {"id": canonical},
         )
     row = res.get_next()
     try:
-        aliases = json.loads(row[15] or "[]")
+        aliases = json.loads(row[14] or "[]")
     except Exception:
         aliases = []
     node = {
-        "id": row[0], "title": row[1], "layer": row[2], "status": row[3],
-        "anchors": row[4], "a_infinity": row[5],
-        "summary": row[6], "why_status": row[7], "content": row[8],
-        "z_struct": row[9], "z_therm": row[10], "z_hidden": row[11],
-        "level": row[12], "is_placeholder": row[13],
+        "id": row[0], "title": row[1], "layer": row[2],
+        "anchors": row[3], "a_infinity": row[4],
+        "summary": row[5], "otherwise": row[6], "content": row[7],
+        "z_struct": row[8], "z_therm": row[9], "z_hidden": row[10],
+        "level": row[11], "is_placeholder": row[12],
         "aliases": aliases,
     }
     if resolved_from:
@@ -133,28 +133,28 @@ def get_node(node_id: str) -> str:
     res = conn.execute(
         """
         MATCH (a:Node {id: $id})-[e:Edge]->(b:Node)
-        RETURN b.id, e.label, e.edge_status, e.justification, e.why_forced
+        RETURN b.id, e.label, e.justification, e.why_forced
         """,
         {"id": canonical_id},
     )
     for r in _rows(res):
         out_edges.append({
-            "target": r[0], "label": r[1], "status": r[2],
-            "justification": r[3], "why_forced": r[4],
+            "target": r[0], "label": r[1],
+            "justification": r[2], "why_forced": r[3],
         })
 
     in_edges = []
     res = conn.execute(
         """
         MATCH (a:Node)-[e:Edge]->(b:Node {id: $id})
-        RETURN a.id, e.label, e.edge_status, e.justification, e.why_forced
+        RETURN a.id, e.label, e.justification, e.why_forced
         """,
         {"id": canonical_id},
     )
     for r in _rows(res):
         in_edges.append({
-            "source": r[0], "label": r[1], "status": r[2],
-            "justification": r[3], "why_forced": r[4],
+            "source": r[0], "label": r[1],
+            "justification": r[2], "why_forced": r[3],
         })
 
     sections = []
@@ -214,8 +214,7 @@ def get_section(label: str) -> str:
 
 @mcp.tool()
 def list_stubs() -> str:
-    """List all STUB-status nodes (no CLAIM body) and placeholder-flagged
-    nodes ('Stub — Referenced in Edge Lists' entries).
+    """List placeholder nodes (referenced in edges, with no block of their own).
 
     Returns JSON with degree to help prioritise cleanup.
     """
@@ -223,18 +222,18 @@ def list_stubs() -> str:
     res = conn.execute(
         """
         MATCH (n:Node)
-        WHERE n.status = 'STUB' OR n.is_placeholder = true
+        WHERE n.is_placeholder = true
         OPTIONAL MATCH (n)-[e:Edge]-()
         WITH n, count(e) AS deg
-        RETURN n.id, n.layer, n.status, n.is_placeholder, deg
+        RETURN n.id, n.layer, n.is_placeholder, deg
         ORDER BY deg DESC, n.id
         """
     )
     rows = []
     for r in _rows(res):
         rows.append({
-            "id": r[0], "layer": r[1], "status": r[2],
-            "is_placeholder": r[3], "degree": r[4],
+            "id": r[0], "layer": r[1],
+            "is_placeholder": r[2], "degree": r[3],
         })
     return json.dumps(rows, ensure_ascii=False, default=str)
 
@@ -281,7 +280,7 @@ def find_jaccard_pairs(threshold: float = 0.4, min_shared: int = 2) -> str:
 
 @mcp.tool()
 def graph_stats() -> str:
-    """Return counts: total nodes, total edges, by-status, by-layer,
+    """Return counts: total nodes, total edges, by-layer,
     placeholders, edges with empty why_forced/justification.
     """
     conn = _conn()
@@ -290,12 +289,6 @@ def graph_stats() -> str:
     out["nodes"] = res.get_next()[0]
     res = conn.execute("MATCH ()-[e:Edge]->() RETURN count(e)")
     out["edges"] = res.get_next()[0]
-
-    by_status = {}
-    res = conn.execute("MATCH (n:Node) RETURN n.status, count(n)")
-    for r in _rows(res):
-        by_status[r[0]] = r[1]
-    out["by_status"] = by_status
 
     by_layer = {}
     res = conn.execute("MATCH (n:Node) RETURN n.layer, count(n)")
@@ -397,7 +390,7 @@ def node_centrality(top_k: int = 25) -> str:
     """Rank nodes by degree centrality (in + out edges). Identifies the
     structural hubs of the manifold.
 
-    Returns top_k nodes with in-degree, out-degree, total, plus layer/status.
+    Returns top_k nodes with in-degree, out-degree, total, plus layer.
     Useful for prioritising bespoke justification work, Z-vector assignment,
     and stub-resolution targets.
     """
@@ -409,7 +402,7 @@ def node_centrality(top_k: int = 25) -> str:
         WITH n, count(out) AS out_deg
         OPTIONAL MATCH ()-[in_edge:Edge]->(n)
         WITH n, out_deg, count(in_edge) AS in_deg
-        RETURN n.id, n.title, n.layer, n.status, in_deg, out_deg,
+        RETURN n.id, n.title, n.layer, in_deg, out_deg,
                in_deg + out_deg AS total
         ORDER BY total DESC
         LIMIT $k
@@ -419,8 +412,8 @@ def node_centrality(top_k: int = 25) -> str:
     out = []
     for r in _rows(res):
         out.append({
-            "id": r[0], "title": r[1], "layer": r[2], "status": r[3],
-            "in_degree": r[4], "out_degree": r[5], "total_degree": r[6],
+            "id": r[0], "title": r[1], "layer": r[2],
+            "in_degree": r[3], "out_degree": r[4], "total_degree": r[5],
         })
     return json.dumps(out, ensure_ascii=False, default=str)
 
@@ -432,11 +425,10 @@ def add_or_update_node(
     id: str,
     title: str | None = None,
     layer: str | None = None,
-    status: str | None = None,
     anchors: int | None = None,
     a_infinity: bool | None = None,
     summary: str | None = None,
-    why_status: str | None = None,
+    otherwise: str | None = None,
     content: str | None = None,
     z_struct: float | None = None,
     z_therm: float | None = None,
@@ -450,13 +442,12 @@ def add_or_update_node(
     derived. Only fields you pass are updated; missing fields keep their
     current values.
 
-    layer values: core, structure, epistemics, observers, physics, comms, numeric
-    status values: DEMONSTRATED, STRONG, CONDITIONAL, OPERATIONAL, STUB
+    layer values: step, key, one, non_return, whole, closure, same, bounded, words, closing
     """
     field_map = {
-        "title": title, "layer": layer, "status": status,
+        "title": title, "layer": layer,
         "anchors": anchors, "a_infinity": a_infinity,
-        "summary": summary, "why_status": why_status,
+        "summary": summary, "otherwise": otherwise,
         "content": content,
         "z_struct": z_struct, "z_therm": z_therm, "z_hidden": z_hidden,
         "level": level, "is_placeholder": is_placeholder,
@@ -490,8 +481,8 @@ def add_or_update_node(
         return json.dumps({"action": "no-op", "id": id}, ensure_ascii=False)
 
     defaults = {
-        "title": "", "layer": layer_of(id).value, "status": Status.STUB.value,
-        "anchors": 0, "a_infinity": False, "summary": "", "why_status": "",
+        "title": "", "layer": layer_of(id).value,
+        "anchors": 0, "a_infinity": False, "summary": "", "otherwise": "",
         "content": "",
         "z_struct": 0.0, "z_therm": 0.0, "z_hidden": 0.0, "level": -1,
         "is_placeholder": False,
@@ -501,9 +492,9 @@ def add_or_update_node(
     conn.execute(
         """
         CREATE (n:Node {
-            id: $id, title: $title, layer: $layer, status: $status,
+            id: $id, title: $title, layer: $layer,
             anchors: $anchors, a_infinity: $a_infinity,
-            summary: $summary, why_status: $why_status,
+            summary: $summary, otherwise: $otherwise,
             content: $content,
             z_struct: $z_struct, z_therm: $z_therm, z_hidden: $z_hidden,
             level: $level, is_placeholder: $is_placeholder
@@ -519,7 +510,6 @@ def add_or_update_edge(
     source: str,
     target: str,
     label: str,
-    edge_status: str = "D",
     justification: str = "",
     why_forced: str = "",
 ) -> str:
@@ -528,8 +518,6 @@ def add_or_update_edge(
     Edges are keyed by (source, target, label). Re-applying with the same
     triple updates justification/why_forced. Both endpoints must exist;
     create them via add_or_update_node first if they don't.
-
-    edge_status: D (DEMONSTRATED) or S (STRONG)
     """
     conn = _conn()
     for nid in (source, target):
@@ -540,13 +528,8 @@ def add_or_update_edge(
                 "hint": "create it first via add_or_update_node",
             }, ensure_ascii=False)
 
-    if edge_status not in ("D", "S"):
-        return json.dumps({"error": "edge_status must be 'D' or 'S'"},
-                          ensure_ascii=False)
-
     spec = {
         "source": source, "target": target, "label": label,
-        "edge_status": edge_status,
         "justification": justification, "why_forced": why_forced,
     }
     additions_io.update_edge(spec)
@@ -564,16 +547,16 @@ def add_or_update_edge(
         """
         MATCH (a:Node {id: $src}), (b:Node {id: $tgt})
         CREATE (a)-[:Edge {
-            label: $lbl, edge_status: $st,
+            label: $lbl,
             justification: $j, why_forced: $w
         }]->(b)
         """,
-        {"src": source, "tgt": target, "lbl": label, "st": edge_status,
+        {"src": source, "tgt": target, "lbl": label,
          "j": justification, "w": why_forced},
     )
     return json.dumps({
         "action": "upserted",
-        "edge": f"{source} → {target} : {label} [{edge_status}]",
+        "edge": f"{source} → {target} : {label}",
         "note": "additions.yaml updated — commit it",
     }, ensure_ascii=False)
 
@@ -810,13 +793,10 @@ def motif_lint(
     edge_pairs = [(r[0], r[1]) for r in _rows(res)]
     adj = _motifs._build_adjacency(edge_pairs)
 
-    # Statuses + layers (used elsewhere; not needed for lint core)
-    statuses: dict[str, str] = {}
     layers: dict[str, str] = {}
-    res = conn.execute("MATCH (n:Node) RETURN n.id, n.status, n.layer")
+    res = conn.execute("MATCH (n:Node) RETURN n.id, n.layer")
     for r in _rows(res):
-        statuses[r[0]] = r[1] or ""
-        layers[r[0]] = r[2] or "unknown"
+        layers[r[0]] = r[1] or "unknown"
 
     extras = {x.strip() for x in extra_principle_ids_csv.split(",") if x.strip()}
     principle_ids = set(_CORE_PRINCIPLE_IDS) | extras
@@ -845,7 +825,6 @@ def motif_lint(
         new_id=node_id,
         new_neighbors=new_neighbors,
         core_principle_ids=principle_ids,
-        statuses=statuses,
         layers=layers,
         twin_jaccard=twin_jaccard,
         twin_min_shared=twin_min_shared,

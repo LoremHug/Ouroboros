@@ -2,7 +2,7 @@
 
 Heuristics:
 1. High common-neighbor pairs without direct edge (Jaccard ≥ threshold)
-2. Stub nodes (Status = STUB) needing content
+2. Placeholder nodes (referenced in edges, no block)
 3. Unjustified edges (no why_forced or justification recorded)
 4. Hub asymmetries (nodes with many in-edges but no out-edges to core, or vice versa)
 
@@ -84,12 +84,12 @@ def jaccard_pairs(threshold: float = 0.4, min_shared: int = 2) -> None:
 def stubs() -> None:
     db, conn = connect()
     res = conn.execute("""
-        MATCH (n:Node) WHERE n.status = 'STUB'
+        MATCH (n:Node) WHERE n.is_placeholder = true
         OPTIONAL MATCH (n)-[e:Edge]-()
         WITH n, count(e) AS deg
         RETURN n.id, n.layer, deg ORDER BY deg DESC
     """)
-    print("\nStub nodes (no CLAIM body) by degree:")
+    print("\nPlaceholder nodes (no block) by degree:")
     print("─" * 60)
     while res.has_next():
         row = res.get_next()

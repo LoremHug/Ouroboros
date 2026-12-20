@@ -1,9 +1,9 @@
 """Read/write additions.yaml — post-migration source of truth for new edges/nodes.
 
 Format (also documented at top of additions.yaml itself):
-    edges: [{source, target, label, edge_status, justification, why_forced}]
-    nodes: [{id, title, layer, status, anchors, a_infinity, summary,
-             why_status, is_placeholder, content}]
+    edges: [{source, target, label, justification, why_forced}]
+    nodes: [{id, title, layer, anchors, a_infinity, summary,
+             otherwise, is_placeholder, content}]
 """
 from __future__ import annotations
 from pathlib import Path

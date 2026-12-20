@@ -21,39 +21,38 @@ def fetch_data() -> dict:
     nodes = []
     res = conn.execute("""
         MATCH (n:Node)
-        RETURN n.id, n.title, n.layer, n.status, n.anchors, n.a_infinity,
-               n.summary, n.why_status,
+        RETURN n.id, n.title, n.layer, n.anchors, n.a_infinity,
+               n.summary, n.otherwise,
                n.content, n.z_struct, n.z_therm, n.z_hidden, n.level,
                n.is_placeholder, n.aliases
     """)
     while res.has_next():
         row = res.get_next()
         try:
-            aliases = json.loads(row[15] or "[]")
+            aliases = json.loads(row[14] or "[]")
         except Exception:
             aliases = []
         nodes.append({
             "id": row[0], "title": row[1], "layer": row[2],
-            "status": row[3], "anchors": row[4], "a_infinity": row[5],
-            "summary": row[6],
-            "why_status": row[7],
-            "content": row[8],
-            "z_struct": row[9], "z_therm": row[10], "z_hidden": row[11],
-            "level": row[12], "is_placeholder": row[13],
+            "anchors": row[3], "a_infinity": row[4],
+            "summary": row[5],
+            "otherwise": row[6],
+            "content": row[7],
+            "z_struct": row[8], "z_therm": row[9], "z_hidden": row[10],
+            "level": row[11], "is_placeholder": row[12],
             "aliases": aliases,
         })
 
     edges = []
     res = conn.execute("""
         MATCH (a:Node)-[e:Edge]->(b:Node)
-        RETURN a.id, b.id, e.label, e.edge_status, e.justification, e.why_forced
+        RETURN a.id, b.id, e.label, e.justification, e.why_forced
     """)
     while res.has_next():
         row = res.get_next()
         edges.append({
             "source": row[0], "target": row[1], "label": row[2],
-            "edge_status": row[3], "justification": row[4],
-            "why_forced": row[5],
+            "justification": row[3], "why_forced": row[4],
         })
 
     # Compute degree
@@ -110,9 +109,6 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   --core: #e8c547; --structure: #4fa3e0; --epistemics: #e05c4f;
   --observers: #6bcf8f; --physics: #a78bfa; --comms: #f59e42; --numeric: #64748b;
   --text: #e2e8f0; --muted: #64748b;
-  --status-DEMONSTRATED: #1B7F3A; --status-STRONG: #1A5E9E;
-  --status-CONDITIONAL: #B25A00; --status-OPERATIONAL: #5B4A9E;
-  --status-STUB: #4a4a4a;
 }
 * { margin: 0; padding: 0; box-sizing: border-box; }
 body {
@@ -267,7 +263,6 @@ line.link:hover { stroke-opacity: 1 !important; }
 
 <div id="legend">
   <h3>Layers</h3><div id="legend-items"></div>
-  <h3 style="margin-top:14px">Status</h3><div id="status-items"></div>
 </div>
 
 <div id="tooltip">
@@ -290,10 +285,11 @@ line.link:hover { stroke-opacity: 1 !important; }
 const DATA = __DATA__;
 
 const LAYER_COLORS = {
-  core: '#e8c547', structure: '#4fa3e0', epistemics: '#e05c4f',
-  observers: '#6bcf8f', physics: '#a78bfa', comms: '#f59e42', numeric: '#64748b',
+  step: '#e8c547', key: '#f5d98a', one: '#4fa3e0', non_return: '#e05c4f',
+  whole: '#6bcf8f', closure: '#a78bfa', same: '#f59e42', bounded: '#38bdf8',
+  words: '#94a3b8', closing: '#f472b6',
 };
-const LAYER_ORDER = ['core', 'structure', 'epistemics', 'observers', 'physics', 'comms', 'numeric'];
+const LAYER_ORDER = ['step', 'key', 'one', 'non_return', 'whole', 'closure', 'same', 'bounded', 'words', 'closing'];
 
 // Index lookups
 const nodeById = new Map(DATA.nodes.map(n => [n.id, n]));
@@ -318,8 +314,8 @@ fm.append('feMergeNode').attr('in', 'blur');
 fm.append('feMergeNode').attr('in', 'SourceGraphic');
 
 function nodeRadius(n) {
-  if (n.layer === 'core') return 14 + Math.min(n.degree, 12);
-  if (n.layer === 'numeric') return 5;
+  if (n.layer === 'step') return 14 + Math.min(n.degree, 12);
+  if (n.layer === 'words') return 5;
   return 8 + Math.min(n.degree * 0.6, 8);
 }
 
@@ -327,13 +323,13 @@ const sim = d3.forceSimulation(DATA.nodes)
   .force('link', d3.forceLink(DATA.edges).id(d => d.id).distance(d => {
     const sl = (typeof d.source === 'object' ? d.source.layer : nodeById.get(d.source).layer);
     const tl = (typeof d.target === 'object' ? d.target.layer : nodeById.get(d.target).layer);
-    if (sl === 'core' && tl === 'core') return 60;
-    if (sl === 'core' || tl === 'core') return 100;
-    if (sl === 'numeric' || tl === 'numeric') return 70;
+    if (sl === 'step' && tl === 'step') return 60;
+    if (sl === 'step' || tl === 'step') return 100;
+    if (sl === 'words' || tl === 'words') return 70;
     return 130;
   }).strength(0.4))
   .force('charge', d3.forceManyBody().strength(d =>
-    d.layer === 'core' ? -900 : d.layer === 'numeric' ? -90 : -350))
+    d.layer === 'step' ? -900 : d.layer === 'words' ? -90 : -350))
   .force('center', d3.forceCenter(W / 2, H / 2))
   .force('collision', d3.forceCollide().radius(d => nodeRadius(d) + 6));
 
@@ -343,12 +339,12 @@ const link = zoomG.append('g').selectAll('line')
   .attr('stroke', d => {
     const sl = nodeById.get(d.source.id || d.source).layer;
     const tl = nodeById.get(d.target.id || d.target).layer;
-    return (sl === 'core' || tl === 'core') ? 'rgba(255,255,255,0.18)' : 'rgba(255,255,255,0.06)';
+    return (sl === 'step' || tl === 'step') ? 'rgba(255,255,255,0.18)' : 'rgba(255,255,255,0.06)';
   })
   .attr('stroke-width', d => {
     const sl = nodeById.get(d.source.id || d.source).layer;
     const tl = nodeById.get(d.target.id || d.target).layer;
-    return (sl === 'core' && tl === 'core') ? 1.5 : 0.8;
+    return (sl === 'step' && tl === 'step') ? 1.5 : 0.8;
   })
   .on('click', (e, d) => { e.stopPropagation(); openEdgePanel(d); });
 
@@ -363,20 +359,20 @@ const node = zoomG.append('g').selectAll('g')
 
 node.append('circle')
   .attr('r', nodeRadius)
-  .attr('fill', d => d.is_placeholder ? 'transparent' : LAYER_COLORS[d.layer] + (d.layer === 'numeric' ? '55' : 'cc'))
+  .attr('fill', d => d.is_placeholder ? 'transparent' : LAYER_COLORS[d.layer] + (d.layer === 'words' ? '55' : 'cc'))
   .attr('stroke', d => LAYER_COLORS[d.layer])
-  .attr('stroke-width', d => d.layer === 'core' ? 2 : 1)
+  .attr('stroke-width', d => d.layer === 'step' ? 2 : 1)
   .attr('stroke-dasharray', d => d.is_placeholder ? '3,3' : null)
-  .attr('filter', d => d.layer === 'core' ? 'url(#glow)' : null);
+  .attr('filter', d => d.layer === 'step' ? 'url(#glow)' : null);
 
-node.filter(d => d.layer !== 'numeric' || d.id === 'DEF')
+node.filter(d => d.layer !== 'words' || d.id === 'N_Ontology')
   .append('text')
   .text(d => d.id.replace('N_', ''))
   .attr('dy', d => -nodeRadius(d) - 4)
   .attr('text-anchor', 'middle')
-  .attr('font-size', d => d.layer === 'core' ? 11 : 9)
-  .attr('font-weight', d => d.layer === 'core' ? 600 : 300)
-  .attr('fill', d => d.layer === 'core' ? LAYER_COLORS[d.layer] : LAYER_COLORS[d.layer] + 'cc')
+  .attr('font-size', d => d.layer === 'step' ? 11 : 9)
+  .attr('font-weight', d => d.layer === 'step' ? 600 : 300)
+  .attr('fill', d => d.layer === 'step' ? LAYER_COLORS[d.layer] : LAYER_COLORS[d.layer] + 'cc')
   .attr('letter-spacing', '0.04em');
 
 node.on('click', (e, d) => { e.stopPropagation(); openNodePanel(d); });
@@ -390,7 +386,7 @@ node.on('mouseover', (e, d) => {
   tName.textContent = d.id;
   tName.style.color = LAYER_COLORS[d.layer];
   const adj = edgesByNode.get(d.id)?.length || 0;
-  tMeta.textContent = `${d.layer.toUpperCase()} · ${d.status} · A=${d.a_infinity ? '∞' : d.anchors} · deg ${adj}`;
+  tMeta.textContent = `${d.layer.toUpperCase()} · deg ${adj}`;
   tooltip.style.left = (e.clientX + 14) + 'px';
   tooltip.style.top = (e.clientY - 10) + 'px';
   highlightConnected(d);
@@ -419,11 +415,6 @@ function resetHighlight() {
 // ─────────────────────────────────────────── PANEL
 const panel = document.getElementById('panel');
 const panelContent = document.getElementById('panel-content');
-
-function statusColor(s) {
-  return ({ DEMONSTRATED: '#1B7F3A', STRONG: '#1A5E9E', CONDITIONAL: '#B25A00',
-            OPERATIONAL: '#5B4A9E', STUB: '#4a4a4a' })[s] || '#4a4a4a';
-}
 
 function escapeHtml(s) {
   if (!s) return '';
@@ -454,7 +445,6 @@ function openNodePanel(d) {
   const adj = edgesByNode.get(d.id) || [];
   const out = adj.filter(e => (e.source.id || e.source) === d.id);
   const inE = adj.filter(e => (e.target.id || e.target) === d.id);
-  const sc = statusColor(d.status);
   const layerColor = LAYER_COLORS[d.layer];
 
   panelContent.innerHTML = `
@@ -462,15 +452,13 @@ function openNodePanel(d) {
     <div class="p-title">${escapeHtml(d.title || '—')}</div>
     <div class="badges">
       <span class="badge" style="color:${layerColor}">${d.layer}</span>
-      <span class="badge" style="color:${sc}">${d.status}</span>
-      <span class="badge" style="color:#64748b">A = ${d.a_infinity ? '∞' : d.anchors}</span>
       <span class="badge" style="color:#64748b">deg ${adj.length}</span>
       ${d.is_placeholder ? '<span class="badge" style="color:#B25A00">PLACEHOLDER</span>' : ''}
       ${d.aliases && d.aliases.length ? `<span class="badge" style="color:#64748b">aliases: ${d.aliases.join(', ')}</span>` : ''}
     </div>
     ${renderZBar(d)}
     ${d.summary ? `<div class="section"><div class="section-title">Claim</div><div class="content">${escapeHtml(d.summary)}</div></div>` : ''}
-    ${d.why_status ? `<div class="section"><div class="section-title">Why ${escapeHtml(d.status)}</div><div class="content">${escapeHtml(d.why_status)}</div></div>` : ''}
+    ${d.otherwise ? `<div class="section"><div class="section-title">Could it be otherwise?</div><div class="content">${escapeHtml(d.otherwise)}</div></div>` : ''}
     ${out.length ? `<div class="section"><div class="section-title">Outgoing → (${out.length})</div><div class="edge-list">${out.map(e => renderEdgeItem(e, 'out')).join('')}</div></div>` : ''}
     ${inE.length ? `<div class="section"><div class="section-title">← Incoming (${inE.length})</div><div class="edge-list">${inE.map(e => renderEdgeItem(e, 'in')).join('')}</div></div>` : ''}
     ${d.sections && d.sections.length ? `<div class="section"><div class="section-title">.tex sections (${d.sections.length})</div><div class="edge-list">${d.sections.map(s => `<div class="edge-item" onclick='openSectionPanel(${JSON.stringify(s.label)})'><span class="edge-arrow">§</span><span>${escapeHtml(s.title)}</span><span class="edge-label">${escapeHtml(s.label)}</span></div>`).join('')}</div></div>` : ''}
@@ -516,9 +504,6 @@ function openEdgePanel(e) {
   panelContent.innerHTML = `
     <div class="p-id">edge</div>
     <div class="p-title">${escapeHtml(e.label || '—')}</div>
-    <div class="badges">
-      <span class="badge" style="color:#64748b">[${e.edge_status}]</span>
-    </div>
     <div class="section">
       <div class="section-title">Source</div>
       <div class="edge-item" onclick='focusNode(${JSON.stringify(src.id)})'>
@@ -535,7 +520,6 @@ function openEdgePanel(e) {
     </div>
     ${e.justification ? `<div class="section"><div class="section-title">Justification</div><div class="content">${escapeHtml(e.justification)}</div></div>` : ''}
     ${e.why_forced ? `<div class="section"><div class="section-title">Why forced</div><div class="content">${escapeHtml(e.why_forced)}</div></div>` : ''}
-    ${(!e.justification && !e.why_forced) ? '<div class="section"><div class="content" style="color:#64748b">No justification recorded yet. This edge needs a why_forced argument.</div></div>' : ''}
   `;
   panel.classList.add('open');
 }
@@ -597,40 +581,12 @@ function toggleLayer(layer, el) {
   applyFilter();
 }
 
-const STATUS_COLORS = {
-  DEMONSTRATED: '#1B7F3A', STRONG: '#1A5E9E', CONDITIONAL: '#B25A00',
-  OPERATIONAL: '#5B4A9E', STUB: '#4a4a4a',
-};
-const statusItemsEl = document.getElementById('status-items');
-const statusCounts = {};
-DATA.nodes.forEach(n => statusCounts[n.status] = (statusCounts[n.status] || 0) + 1);
-const activeStatusFilters = new Set();
-['DEMONSTRATED', 'STRONG', 'CONDITIONAL', 'OPERATIONAL', 'STUB'].forEach(st => {
-  if (!statusCounts[st]) return;
-  const item = document.createElement('div');
-  item.className = 'legend-item';
-  item.innerHTML = `<div class="legend-left"><div class="legend-dot" style="background:${STATUS_COLORS[st]}"></div>${st.toLowerCase()}</div><span class="legend-count">${statusCounts[st]}</span>`;
-  item.onclick = () => toggleStatus(st, item);
-  statusItemsEl.appendChild(item);
-});
-function toggleStatus(st, el) {
-  if (activeStatusFilters.has(st)) {
-    activeStatusFilters.delete(st);
-    el.classList.remove('active');
-  } else {
-    activeStatusFilters.add(st);
-    el.classList.add('active');
-  }
-  applyFilter();
-}
-
 function nodePasses(d) {
   if (activeFilters.size > 0 && !activeFilters.has(d.layer)) return false;
-  if (activeStatusFilters.size > 0 && !activeStatusFilters.has(d.status)) return false;
   return true;
 }
 function applyFilter() {
-  if (activeFilters.size === 0 && activeStatusFilters.size === 0) {
+  if (activeFilters.size === 0) {
     node.style('display', null);
     link.style('display', null);
     return;
