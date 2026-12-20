@@ -510,7 +510,7 @@ Three invariants of L(3,1) are three readings of one non-returning step:
    η = -(1/p)·Σ cot(πk/p)·cot(πkq/p) = -(1/3)·(1/3+1/3) = -2/9
 3. CS(m=2) = lk = q/p = 1/3 — closing part = label (charge in thirds)
 
-Generations = characters of ℤ₃; masses = the one step in its three characters, read as returning and as not returning with one direction (φ(3)/2 = 1; K = 2/3: the two readings carry equal weight — they are one);
+Generations = characters of ℤ₃; masses = the one step in its three characters, read as returning and as not returning with one direction (φ(3)/2 = 1: one line and one plane; K = 2/3 and δ registered, placed by the reading, not derived);
 θ̄ = 0: no phase written on the step beyond its own; CP phase ≠ 0 = η ≠ 0.
 Registered dimensionless values are readings of the step; units go through anchors;
 the graph places readings, it does not compute them.
@@ -681,7 +681,7 @@ READINGS OF THE ONE STEP (what is what, not numerical outputs)
 η = −2/9                non-closing loop phase = direction (θ̄ = 0, CP phase ≠ 0)
 CS = lk = 1/3           closing part = label (charge in thirds, triality)
 characters of ℤ₃        three generations; complex amplitudes
-Koide                   the one step in three characters, read as returning / not returning with one direction (φ(p)/2 = 1); K = 2/3: equal weight
+Koide                   the one step in three characters: one line, one plane (φ(3)/2 = 1); K = 2/3, δ registered, not derived
 Λ²ℝ³ ≅ ℝ³               three directions; vortex stretching
 the step is whole       quantisation (what closes, closes whole: ∮p dq = nh, ℓ, flux quanta; the step is a third of its closure)
 Landauer cost           time, distance, mass, gravity (one cost in two readings)
@@ -1099,7 +1099,7 @@ CLAIM: Spectral dimension $d_s = 2$ at $r \to 0$ (UV regime of $L(3,1)$). Bidire
 
 [N275] (CP Structure as ℤ₃ Coordinate Reflection)
 Status: DEMONSTRATED | A=3
-CLAIM: CP structure = $\mathbb{Z}_3$ coordinate reflection: the inversion $\omega \mapsto \bar\omega$ is a relabeling, realised on $L(3,1)$ by an orientation-preserving map (conjugation of both coordinates of $S^3 \subset \mathbb{C}^2$) — not a mirror; $L(3,1)$ is chiral. On the period $2\pi/3$ the inversion $\theta \mapsto -\theta$ has two fixed points, $\{0, \pi/3\}$: label independence restricts $\bar\theta$ to these and does not by itself give $0$ — the argmin of cost does (N178). Output of N313b.
+CLAIM: CP structure = $\mathbb{Z}_3$ coordinate reflection: the inversion $\omega \mapsto \bar\omega$ is a relabeling, realised on $L(3,1)$ by an orientation-preserving map (conjugation of both coordinates of $S^3 \subset \mathbb{C}^2$) — not a mirror; $L(3,1)$ is chiral. $\bar\theta = 0$ is read in N178: the one non-return is registered as CP violation, a further phase would be a second step or a free number. Output of N313b.
 
 
 [N276] (Antimatter as ℤ₃ Inversion x → −x)
@@ -2234,9 +2234,9 @@ NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: non-return and a unique st
 
 [N145 / N146 / N147 / N148 / N149] (Koide — Three Generations Read in Mass)
 Status: DEMONSTRATED | A=3
-CLAIM: Mass is the cost of the step, cost = amplitude². The three amplitudes √m_k are one step read in its three characters; over ℝ, ℤ_p (p odd) splits ℝ^p into the trivial line (what stays) and (p−1)/2 = φ(p)/2 planes (the step). φ(p)/2 = 1 is condition (ii) forcing p = 3, so the three lepton masses are what stays (a, diagonal of the circulant), one step (|b|, off-diagonal) and its direction (δ = arg b): √m_k = A(1 + r cos(δ + 2πk/3)) — the registered triple in the coordinates of the step. K = Σm/(Σ√m)² = 1/3 + r²/6 reads the weight of the step against what stays; K = 2/3 (registered 0.666665(5)) reads: equal weight. Under the forced-test with registration as input no other K is coherent; given K = 2/3 and two masses the third follows (registered m_τ agrees). Pole masses; for running masses K shifts with scale (scale = coordinate of the reading).
-WHY DEMONSTRATED: more planes ⟹ φ(p)/2 > 1 (excluded with p = 3); ρ₁, ρ₂ as two independent parts ⟹ for a real cost they are one plane in two orientations; nothing staying ⟹ Σ√m = 0, no transition.
-NOT: the decomposition is an empty template filled by values (it is the registration in the step's coordinates) · K = 2/3 is a value admitted by a form among others · K = 2/3 derived from a Gibbs ensemble + equipartition (withdrawn: ensemble of one registered triple is an outside position; per-dof equipartition gives K = 1).
+CLAIM: The registered charged-lepton masses written in the coordinate √m (why √m — not shown) are the one step's cost read in its three characters: over ℝ the three characters give one line (the step read as returning) and one plane (the step read as not returning) — one plane because the step is one up to orientation (Step 3e). √m_k = A(1 + r cos(δ + 2πk/3)) is a change of coordinates: A, r, δ are three numbers as the masses are; structural is only the single plane. K = 1/3 + r²/6; K = 2/3 (registered 0.666665(5)) reads equal weight of the two readings — a registered value the reading places, not derives (no number follows from "one step"). δ ≈ 2/9 agrees with |η| — registered, not derived. Quarks give no registered triple: a quark is the step's label written on its own; a quark mass is a cost a description writes on one label (scheme- and scale-dependent), a coordinate, not a datum.
+WHY DEMONSTRATED (form): a second plane ⟹ φ(p)/2 > 1 (a choice); ρ₁, ρ₂ as two independent parts ⟹ for a real cost one plane in two orientations; no returning reading ⟹ Σ√m = 0, no transition. Values: registered.
+NOT: three masses are 'not three independent numbers' (the decomposition is a change of coordinates) · K = 2/3 follows from the step being one · mass = amplitude² as in the Born rule · quarks are bound objects that 'escape' the relation
 
 [N150 / N151 / N152 / N153 / N154 / N155 / N156] (Shore-Johnson Theorem)
 Status: DEMONSTRATED | A=3
@@ -2259,8 +2259,8 @@ NOT: the APS identification is a theorem — it is a normalisation convention $\
 
 [N178] (Strong CP Problem)
 Status: DEMONSTRATED | A=3
-CLAIM: The Strong CP problem asks why $\theta_{QCD} < 10^{-10}$ when the QCD Lagrangian permits any value. The manifold framework provides a geometric resolution: the $\mathbb{Z}_3$ topology of $L(3,1)$ makes $\theta$ periodic with period $2\pi/3$, so $\{0, 2\pi/3, 4\pi/3\}$ is one point in three sector labels, not a list of vacua. $\bar\theta = 0$ is the argmin of transition cost: $E(\theta) \geq E(0)$ (Vafa–Witten) and the step is the argmin (IsStep = IsArgminZ). "Vacuum" names this argmin — not an empty container, not a reference state against which transitions are read, not a loop that has come back ($\sigma^3 = 1$ on labels, loop phase $\neq 0$). Label independence restricts $\bar\theta$ to $\{0, \pi/3\}$ and does not by itself give $0$. The physical angle is $\bar\theta = \theta_{QCD} + \arg\det(Y_uY_d)$; $\theta$ and $\arg\det$ are coordinates exchanged by chiral rotation (anomaly / index theorem), so $\bar\theta = 0$ with no separate argument for $\arg\det M$. No mirror step: $L(3,1)$ is chiral.
-NOT: $\theta_{QCD} = 0$ is selected from three vacua — there is no list to select from $\cdot$ $\theta = 0$ rests on CP from amphichirality — $L(3,1)$ is chiral; $L(3,1) \cong L(3,2)$ holds only unoriented $\cdot$ $\theta$ is a dial set from outside that needs relaxation (axion) $\cdot$ $\arg\det M = 0$ needs its own proof $\cdot$ the vacuum is a configuration the step leaves unchanged, or a reference state transitions are read against $\cdot$ label independence alone gives $\theta = 0$ (it leaves $\{0, \pi/3\}$) $\cdot$ $L(3,1)$ was an assumed input [now DEMONSTRATED via N370].
+CLAIM: The Strong CP problem asks why $\bar\theta < 10^{-10}$. Read as the step: the step read as not returning is one direction ($\eta \neq 0$); it registers once in the quarks as CP violation ($J \neq 0$, kaon and B decays). $\bar\theta \neq 0$ would be a second non-return (a second step) or a dial set from outside (a free number, not an invariant) — neither names anything; so $\bar\theta = 0$. Vafa–Witten's $E(\theta) \geq E(0)$ writes the same in a catalogue of θ values. $\bar\theta = \theta_{QCD} + \arg\det(Y_uY_d)$; the two are coordinates exchanged by chiral rotation (anomaly / index theorem). Registered: no neutron EDM down to $1.8\times10^{-26}\,e\cdot$cm. No mirror step: $L(3,1)$ is chiral.
+NOT: θ is periodic with period 2π/3 (fractional charge would lengthen the period, not shorten it) · $\bar\theta$ and J are independent invariants (independent = free parameters of a description; an invariant either holds or is not one) · $L(3,1)$ is a space in which gauge fields are twisted · θ = 0 is selected from vacua · θ = 0 rests on CP from amphichirality · θ is a dial needing relaxation (axion)
 
 [N179 / N180 / N181] (Pauli Exclusion and Statistics)
 Status: DEMONSTRATED | A=4

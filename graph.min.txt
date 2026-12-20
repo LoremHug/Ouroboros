@@ -59,11 +59,11 @@ N119[D](A3) The matter field space decomposes into exactly three topologically d
 N123[D](A3) The Generation Problem is resolved: the generation count is not a free…  >>  N218:generation_problem_grounds_iso_theorem[D] | N370:generation_count_forced_by_L31_pi1[D]
 N133[D](A3) One generation of SM fermions (including right-handed neutrinos) emerges…  >>  N218:one_generation_paired_with_generation_isomorphism[D] | N370:one_generation_from_L31_representation[D]
 N138[D](A3) The 4D completion M_4 = L(3,1) x S^1_beta integrates the spatial 3-manifold…
-N145[D](A3) Mass is the cost of the step, cost = amplitude². The three amplitudes √m_k…  >>  N232:koide_grounds_brannen_phase_fit[D]
+N145[D](A3) The registered charged-lepton masses written in the coordinate √m (why √m —…  >>  N232:koide_grounds_brannen_phase_fit[D]
 N150[D](A3) Shore–Johnson (1980): Maximum Entropy is the unique inference procedure…  >>  DEF:shore_johnson_grounds_BPI_to_gibbs_inference[D] | N363:shore_johnson_maxent_grounds_zipf[D] | N_FEP:shore_johnson_grounds_FEP_max_entropy_foundation[D]
 N168[S](A3) The Dirac operator on L(3,1) writes the cost of the step in its three…  >>  DEF:dirac_op_realises_argmin_Z_in_spinor_substrate[D] | N_Bar:dirac_operator_grounds_in_Bar_spectrum_on_L31[D]
 N175[D](A4) The CP direction and the lepton-mass direction (N232) are one direction of…  >>  N370:CKM_CP_violation_grounds_in_L31_eta[D]
-N178[D](A3) The Strong CP problem asks why _QCD < 10^-10 when the QCD Lagrangian permits…  >>  N175:strong_CP_paired_with_CKM_CP[D] | N370:strong_CP_solution_via_Z3_vacuum_restriction[D] | N_InversiveTheory:strong_CP_dissolves_via_inversive_removal_of_free_theta[D]
+N178[D](A3) The Strong CP problem asks why < 10^-10. Read as the step: the step read as…  >>  N175:strong_CP_paired_with_CKM_CP[D] | N370:strong_CP_solution_via_Z3_vacuum_restriction[D] | N_InversiveTheory:strong_CP_dissolves_via_inversive_removal_of_free_theta[D]
 N179[D](A4) The Pauli exclusion principle and fermionic anticommutation relations (c_i,…  >>  N218:pauli_paired_with_generation_isomorphism[D] | N370:pauli_exclusion_via_Z3_sector_decomposition[D] | N_InversiveTheory:pauli_exclusion_is_inversive_removal_at_quantum_statistics[D]
 N182[D](A3) The Feynman path integral writes how whole registrations fall as a sum of…  >>  DEF:path_integral_grounds_in_argmin_S[D] | N_NoSeparatePieces:classical_quantum_two_coords_of_one_argmin[D]
 N197[D](A4) N197/N198: the vacuum is not an object with an energy density — "vacuum"…  >>  N078:cosmological_constant_grounds_in_jacobson_thermodynamics[D] | N_NoSeparatePieces:cosmological_constant_is_one_coord_of_unified_cosmology[D]
