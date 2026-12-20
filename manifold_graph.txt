@@ -211,7 +211,7 @@ Layer: non_return
 Section: sec:kms
 CLAIM: A thermal state in quantum field theory satisfies the KMS condition, and by Tomita–Takesaki the state itself fixes a flow — its modular flow — with modular Hamiltonian $K = -\ln\rho$; for a Gibbs state the flow is time translation with $K = \beta H$. Time here is read from the state. This is the non-return read in an algebra of observables.
 
-OTHERWISE: It cannot be otherwise: time is the non-return, and the state carries it. The alternative — a time parameter given from outside the state — does not hold here: the modular flow is fixed by the state alone.
+OTHERWISE: It cannot be otherwise: time is the non-return, and the state carries it. The alternative — a time parameter given from outside the state — does not hold: the modular flow is fixed by the state alone.
 
 Example. The temperature of a box of gas tells, through the modular flow, how fast its own correlations turn; no outside clock is needed to read it.
 
@@ -315,9 +315,9 @@ N070 --> N_Whole : the_step_is_whole
 [N061] (In Physics: the Born Rule)
 Layer: whole
 Section: sec:born
-CLAIM: The state $|\psi\rangle = \sum_i c_i|i\rangle$ is how a description writes the pattern of whole registrations. Gleason's theorem: in a Hilbert space of dimension $\geq 3$, the only assignment of frequencies to outcomes that is non-negative, normalised and additive over orthogonal outcomes is $P = \mathrm{Tr}(\rho P_i)$, so $P(i) = |c_i|^2$. These are the three readings of “The Step Is Whole”: no negative registration, every registration falls whole, a whole registration falls as one outcome. Gleason's premise is the Hilbert-space description.
+CLAIM: The state $|\psi\rangle = \sum_i c_i|i\rangle$ is how a description writes the pattern of whole registrations. Gleason's theorem: in a Hilbert space of dimension $\geq 3$, the only assignment of frequencies to outcomes that is non-negative, normalised and additive over orthogonal outcomes is $P = \mathrm{Tr}(\rho P_i)$, so $P(i) = |c_i|^2$. These are the three readings of “The Step Is Whole”: no negative registration, every registration falls whole, a whole registration falls as one outcome. Gleason's theorem is how the Hilbert-space description writes these three readings.
 
-OTHERWISE: It cannot be otherwise, given the Hilbert-space description: Gleason leaves no other consistent assignment. The alternative — frequencies fixed by a hidden state, or a rule that depends on how the phase is named — does not hold: the first is the state before registration above; the second would make the frequency depend on a name nothing registers.
+OTHERWISE: It cannot be otherwise: the frequency of a whole registration depends on nothing that is named, and written in Hilbert space Gleason leaves no other consistent assignment. The alternative — frequencies fixed by a hidden state, or a rule that depends on how the phase is named — does not hold: the first is the state before registration above; the second would make the frequency depend on a name nothing registers.
 
 Example. A photon meets a polariser at $30^\circ$ to its polarisation: it passes $\cos^2 30^\circ = 75\%$ of the time, and each photon passes whole or not at all.
 
@@ -677,7 +677,7 @@ Layer: same
 Section: sec:noether
 CLAIM: Noether's theorem pairs each continuous symmetry of the action with a conserved quantity: time homogeneity with energy, space homogeneity with momentum, isotropy with angular momentum. Read as the step: the step being the same along its non-return and what closes returning itself (“In Physics: the First and the Second Law”) are one reading.
 
-OTHERWISE: It cannot be otherwise: the step is the same wherever it is read, and what closes returns itself. The alternative — a sameness without a conserved quantity, or a conserved quantity without a sameness — does not hold within the description Noether writes: the theorem goes both ways.
+OTHERWISE: It cannot be otherwise: the step is the same wherever it is read, and what closes returns itself. The alternative — a sameness without a conserved quantity, or a conserved quantity without a sameness — does not hold: Noether's theorem writes sameness and conservation as one, both ways.
 
 Example. A skater pulling in her arms spins faster: angular momentum is kept because the law does not depend on which way she faces.
 
@@ -710,9 +710,9 @@ N087 --> N_Same : the_step_is_the_same_wherever_read
 [N078] (In Physics: How Gravity Closes)
 Layer: same
 Section: sec:einstein
-CLAIM: The boundary of a boundary is zero: in the geometric reading, the contracted Bianchi identity $\nabla_\mu G^{\mu\nu} \equiv 0$. Cost neither appears nor vanishes: $\nabla_\mu T^{\mu\nu} = 0$. The Einstein equations write these as one closure, \[ G_{\mu\nu} + \Lambda g_{\mu\nu} = 8\pi G T_{\mu\nu}. \] In a description that writes the comparison of cost with four coordinates, a metric and its first two derivatives, Lovelock's theorem leaves only $G_{\mu\nu} + \Lambda g_{\mu\nu}$; $\Lambda$ is part of the form, and its size is registered. Higher-derivative terms would be compositions — non-returns of non-returns — and their sizes registered values; none is registered. A description that adds a further field beside the metric adds a second reading of cost that the step does not carry.
+CLAIM: The boundary of a boundary is zero: in the geometric reading, the contracted Bianchi identity $\nabla_\mu G^{\mu\nu} \equiv 0$. Cost neither appears nor vanishes: $\nabla_\mu T^{\mu\nu} = 0$. The Einstein equations write these as one closure, \[ G_{\mu\nu} + \Lambda g_{\mu\nu} = 8\pi G T_{\mu\nu}. \] The comparison of cost is read in four readings — distance in the threefold closure, and time as the non-return — with a metric and its first two derivatives; there Lovelock's theorem leaves only $G_{\mu\nu} + \Lambda g_{\mu\nu}$; $\Lambda$ is part of the form, and its size is registered. Higher-derivative terms would be compositions — non-returns of non-returns — and their sizes registered values; none is registered. A description that adds a further field beside the metric adds a second reading of cost that the step does not carry.
 
-OTHERWISE: It cannot be otherwise, in that description: Lovelock leaves one form. The alternative — another symmetric, divergence-free tensor of the same order — does not exist there.
+OTHERWISE: It cannot be otherwise: in the four readings Lovelock leaves one form. The alternative — another symmetric, divergence-free tensor of the same order — does not exist.
 
 Example. Mercury's perihelion shift, the bending of starlight and the waveform of merging black holes are read from this one form.
 
@@ -1110,9 +1110,9 @@ N_Word_AFrameworkOneTheoryAmongOthers --> N_Word_ChooserSelectionLandscape : as_
 [N_Word_Falsifiability] (Falsifiability)
 Layer: words
 Section: ch:catalogue
-CLAIM: Holds as: every registration is a check, and logic, mathematics and physics are one check: an alternative form that does not close in inference is a registration that does not occur. An invariant does not hold in part, so a registration that does not close with a reading either names what that reading brought in — a premise of the description, such as four coordinates or a Hilbert space — or breaks the step. A theory that drops or adds a piece to absorb a registration has brought in a separate piece.
+CLAIM: Holds as: every registration is a check, and logic, mathematics and physics are one check: an alternative form that does not close in inference is a registration that does not occur. An invariant does not hold in part, so a registration that does not close with a reading either names what that reading brought in — one of the five — or breaks the step. A theory that drops or adds a piece to absorb a registration has brought in a separate piece.
 
-OTHERWISE: As a thing: data as a judge beside a theory held for now, with a core kept out of the check. The judge is a position outside (Observer), and a core kept out of the check is form split from content (Law laid on states). A theory that says nothing that could fail is empty; an invariant says what could fail in every registration, and holds.
+OTHERWISE: As a thing: data as a judge beside a theory held for now, with a core kept out of the check. The judge is a position outside (Observer), and a core kept out of the check is form split from content (Law laid on states). A theory that says nothing every registration checks is empty; an invariant is checked by every registration, and holds in every one.
 
 N_Word_Falsifiability --> N_Ontology : holds_as_a_reading
 N_Word_Falsifiability --> N001 : as_a_thing_rests_on
