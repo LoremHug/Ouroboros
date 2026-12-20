@@ -1,0 +1,751 @@
+\documentclass[12pt, a4paper, openany]{book}
+
+% ── Encoding & fonts ──────────────────────────────────────────────────────────
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+
+% ── Page geometry ─────────────────────────────────────────────────────────────
+\usepackage[top=2.5cm, bottom=2.5cm, left=3cm, right=3cm]{geometry}
+
+% ── Mathematics ───────────────────────────────────────────────────────────────
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{mathtools}
+\usepackage{slashed}
+\usepackage{textcomp}
+\usepackage{newunicodechar}
+\newunicodechar{°}{\ensuremath{^\circ}}
+\newunicodechar{→}{\ensuremath{\rightarrow}}
+\newunicodechar{η}{\ensuremath{\eta}}
+\newunicodechar{—}{---}
+\newunicodechar{§}{\S}
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[chapter]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+% ── Graphics & colour ─────────────────────────────────────────────────────────
+\usepackage[dvipsnames,table]{xcolor}
+\definecolor{colorDemonstrated}{HTML}{1B7F3A}
+\definecolor{colorStrong}{HTML}{1A5E9E}
+\definecolor{colorConditional}{HTML}{B25A00}
+\definecolor{colorSpeculative}{HTML}{9B1C1C}
+\definecolor{colorPhil}{HTML}{5B4A9E}
+\definecolor{bgEpistemic}{HTML}{F5F5F0}
+\definecolor{bgAxiom}{HTML}{EBF3FF}
+\definecolor{bgWarning}{HTML}{FFF8E7}
+\definecolor{bgNote}{HTML}{EDF4FF}
+
+% Uppercase aliases for tcolorbox compatibility
+\colorlet{COLORPHIL}{colorPhil}
+\colorlet{COLORDEMONSTRATED}{colorDemonstrated}
+\colorlet{COLORSTRONG}{colorStrong}
+\colorlet{COLORCONDITIONAL}{colorConditional}
+\colorlet{COLORSPECULATIVE}{colorSpeculative}
+\colorlet{BGEPISTEMIC}{bgEpistemic}
+\colorlet{BGAXIOM}{bgAxiom}
+\colorlet{BGWARNING}{bgWarning}
+\colorlet{BLACK}{black}
+\colorlet{GRAY}{gray}
+
+% ── Boxes ─────────────────────────────────────────────────────────────────────
+\usepackage[most]{tcolorbox}
+\tcbuselibrary{skins, breakable}
+
+% Epistemic status box (document header)
+\newtcolorbox{epistemicbox}{
+  enhanced, breakable, colback=bgEpistemic, colframe=gray!40,
+  boxrule=0.6pt, arc=4pt, left=8pt, right=8pt, top=6pt, bottom=6pt,
+  title={\textbf{Epistemic Status of This Document}},
+  fonttitle=\small\bfseries, coltitle=black!80,
+  attach boxed title to top left={yshift=-2mm, xshift=4mm},
+  boxed title style={colback=gray!15, colframe=gray!40, boxrule=0.4pt, coltitle=black!80}
+}
+
+% Base axiom declaration box
+\newtcolorbox{axiombox}{
+  enhanced, breakable, colback=bgAxiom, colframe=colorConditional!70,
+  boxrule=0.6pt, arc=3pt, left=6pt, right=6pt, top=4pt, bottom=4pt,
+}
+
+% Warning / scope note box
+\newtcolorbox{notebox}[1][]{
+  enhanced, breakable, colback=bgWarning, colframe=colorConditional!50,
+  boxrule=0.5pt, arc=3pt, left=6pt, right=6pt, top=4pt, bottom=4pt,
+  #1
+}
+
+\newtcolorbox{gapbox}{
+  colback=yellow!8, colframe=colorConditional!60,
+  boxrule=0.6pt, arc=3pt, left=6pt, right=6pt, top=4pt, bottom=4pt, breakable
+}
+
+% ── Confidence-level inline badges ────────────────────────────────────────────
+\newcommand{\badgeDemonstrated}{%
+  \colorbox{colorDemonstrated!15}{\color{colorDemonstrated}\scriptsize\bfseries[DEMONSTRATED]}}
+\newcommand{\badgeStrong}{%
+  \colorbox{colorStrong!15}{\color{colorStrong}\scriptsize\bfseries[STRONG]}}
+\newcommand{\badgeStr}{% short form for tables
+  \colorbox{colorStrong!15}{\color{colorStrong}\scriptsize\bfseries[STR]}}
+\newcommand{\badgeCond}{% short form for tables
+  \colorbox{colorConditional!15}{\color{colorConditional}\scriptsize\bfseries[COND]}}
+\newcommand{\badgeDem}{% short form for tables
+  \colorbox{colorDemonstrated!15}{\color{colorDemonstrated}\scriptsize\bfseries[DEMO]}}
+\newcommand{\badgeConditional}{%
+  \colorbox{colorConditional!15}{\color{colorConditional}\scriptsize\bfseries[CONDITIONAL]}}
+\newcommand{\badgeSpeculative}{%
+  \colorbox{colorSpeculative!15}{\color{colorSpeculative}\scriptsize\bfseries[SPECULATIVE]}}
+\newcommand{\badgeOpen}{%
+  \colorbox{gray!15}{\color{black!70}\scriptsize\bfseries[OPEN EMPIRICAL TEST]}}
+\newcommand{\badgeEngHyp}{%
+  \colorbox{gray!20}{\color{black!70}\scriptsize\bfseries[ENGINEERING HYPOTHESIS]}}
+\newcommand{\badgePhil}{%
+  \colorbox{colorPhil!12}{\color{colorPhil}\scriptsize\bfseries[STRUCTURAL PHILOSOPHICAL ARGUMENT]}}
+
+% ── Tables ────────────────────────────────────────────────────────────────────
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{array}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+
+% ── Lists ─────────────────────────────────────────────────────────────────────
+\usepackage{enumitem}
+\setlist[itemize]{noitemsep, topsep=4pt}
+
+% ── Page headers (fancyhdr with truncation) ──────────────────────────────────
+\usepackage{fancyhdr}
+\usepackage{truncate}
+\setlength{\headheight}{14pt}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\chaptermark}[1]{\markboth{\thechapter.\ #1}{}}
+\renewcommand{\sectionmark}[1]{\markright{\thesection\ \ #1}}
+% Even pages: page# | chapter title (truncated)
+\fancyhead[LE]{{\small\bfseries\thepage}\enspace\textbar\enspace {\small\bfseries\truncate{0.75\headwidth}{\leftmark}}}
+% Odd pages: section title (truncated) | page#
+\fancyhead[RO]{{\small\bfseries\truncate{0.75\headwidth}{\rightmark}}%
+  \enspace\textbar\enspace{\small\bfseries\thepage}}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\hyperref[ch:reading-key]{\scriptsize Reading key}}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{{\small\thepage}\enspace\textbar\enspace\hyperref[ch:reading-key]{\scriptsize Reading key}}\renewcommand{\headrulewidth}{0pt}}
+
+% ── Section formatting ────────────────────────────────────────────────────────
+\usepackage{titlesec}
+\titleformat{\part}[display]
+  {\centering\normalfont\large\bfseries}
+  {\centering\normalfont\normalsize\itshape Part~\thepart}{8pt}{\large\bfseries}
+\titlespacing*{\part}{0pt}{40pt}{20pt}
+
+\titleformat{\chapter}[block]
+  {\normalfont\large\bfseries}
+  {\thechapter.}{8pt}{\large}
+\titlespacing*{\chapter}{0pt}{24pt}{10pt}
+
+\titleformat{\section}
+  {\normalfont\normalsize\bfseries}
+  {\thesection}{6pt}{}
+\titlespacing*{\section}{0pt}{14pt}{4pt}
+
+\titleformat{\subsection}
+  {\normalfont\normalsize\itshape}
+  {\thesubsection}{6pt}{}
+\titlespacing*{\subsection}{0pt}{10pt}{3pt}
+
+% ── Table of Contents styling ─────────────────────────────────────────────────
+\usepackage{tocloft}
+\renewcommand{\contentsname}{Contents}
+\renewcommand{\cftdotsep}{5}
+
+% Parts
+\setlength{\cftbeforepartskip}{10pt}
+\renewcommand{\cftpartfont}{\normalsize\bfseries}
+\renewcommand{\cftpartpagefont}{\normalsize\bfseries}
+\renewcommand{\cftpartleader}{\normalsize\bfseries\cftdotfill{\cftpartdotsep}}
+\setlength{\cftpartindent}{0pt}
+\setlength{\cftpartnumwidth}{2.8em}
+
+% Chapters
+\setlength{\cftbeforechapskip}{5pt}
+\renewcommand{\cftchapfont}{\small\bfseries}
+\renewcommand{\cftchappagefont}{\small\bfseries}
+\renewcommand{\cftchapleader}{\small\cftdotfill{\cftchapdotsep}}
+\setlength{\cftchapindent}{0pt}
+\setlength{\cftchapnumwidth}{2.4em}
+
+% Sections
+\setlength{\cftbeforesecskip}{0pt}
+\renewcommand{\cftsecfont}{\footnotesize}
+\renewcommand{\cftsecpagefont}{\footnotesize}
+\renewcommand{\cftsecleader}{\footnotesize\cftdotfill{\cftsecdotsep}}
+\setlength{\cftsecindent}{2.4em}
+\setlength{\cftsecnumwidth}{2.5em}
+
+% ── Paragraph spacing ─────────────────────────────────────────────────────────
+\usepackage{parskip}
+\setlength{\parskip}{6pt}
+
+% ── Hyperlinks ────────────────────────────────────────────────────────────────
+\usepackage[colorlinks=true, linkcolor=colorStrong, urlcolor=colorStrong, citecolor=colorStrong, pdfborder={0 0 0}]{hyperref}
+\newcommand{\otherwise}{\hyperref[sec:from-outside]{\textbf{Could it be otherwise?}}}
+
+% ── Horizontal rules ──────────────────────────────────────────────────────────
+\newcommand{\sectionrule}{\vspace{4pt}\noindent\rule{\linewidth}{0.3pt}\vspace{4pt}}
+
+% ── Status badge below heading (keeps headings clean, badges on own line) ─────
+\newcommand{\statusbadge}[1]{%
+  \vspace{-4pt}%
+  \par\noindent#1%
+  \par\nobreak%
+  \vspace{4pt}%
+}
+
+% ══════════════════════════════════════════════════════════════════════════════
+
+\newcommand{\badgeRej}{%
+  \tikz[baseline=-0.5ex]\node[draw=red!70!black, fill=red!10, rounded corners=2pt,
+    inner sep=1.5pt, font=\tiny\bfseries\sffamily, text=red!70!black]{REJECTED};%
+}
+\begin{document}
+\emergencystretch=3em
+
+% ── Title page ────────────────────────────────────────────────────────────────
+\begin{titlepage}
+  \centering
+  \vspace*{3cm}
+  {\fontsize{32}{38}\selectfont\bfseries THE IMPEDANCE MANIFOLD\par}
+  \vspace{1cm}
+  {\Large One Step That Cannot Be Read Otherwise\par}
+  \vspace{0.4cm}
+  {\large Logic, Mathematics and Physics as One Transition\par}
+  \vspace{3cm}
+  \rule{0.5\linewidth}{0.4pt}
+  \vspace{1cm}
+  {\normalsize
+    \textit{What cannot not hold, read in every description ---}\\
+    \textit{and what is added when a reading is taken for a thing.}
+  }
+  \vfill
+  {\small December 2026}
+\end{titlepage}
+
+\tableofcontents
+\clearpage
+
+% ── Opening Statement ─────────────────────────────────────────────────────────
+\thispagestyle{empty}
+\vspace*{3cm}
+\begin{center}
+\begin{minipage}{0.82\textwidth}
+\setlength{\parskip}{0.9em}
+
+\noindent
+Physicists searched for the smallest particle --- the fulcrum from which
+everything else would follow.
+They looked for an object.
+
+What is there at every scale is not an object but a transition: a step that
+does not return.
+It is not the smallest of many things.
+It is what any thing, small or large, is a reading of --- without it there is no
+event, no description, no question.
+
+\noindent
+The step cannot be otherwise.
+Logic is that ``cannot be otherwise'' read as inference: a valid argument is the
+step closing; an invalid one does not close, because it has taken something for
+a thing that is not there.
+Logic, mathematics and physics are not three: they are one transition, without
+units and with them.
+
+\noindent
+A false result is a reading that does not close with what is registered, and
+that happens only where a reading has taken something for a thing --- an object,
+a container, a clock, a chooser, a whole.
+The work of this document is therefore not the construction of new claims, and
+not computation: values are registered, and computing them is the work of
+physics.
+It is reading: what each law is in the one transition, why it cannot be read
+otherwise, and where a registration could show that a reading has brought
+something in.
+
+\noindent
+This is not one more model beside physics, and not a description standing above
+all descriptions.
+It is the same transition, registering here as well --- in the reading of this
+page, and in the kernel (\texttt{core/Core.lean}) that registers the step in
+type theory, depending on no axioms.
+\end{minipage}
+\end{center}
+\vspace*{2cm}
+\clearpage
+
+% ── Reading Key ──────────────────────────────────────────────────────────────
+\chapter*{Reading Key}
+\phantomsection\addcontentsline{toc}{chapter}{Reading Key}
+\label{ch:reading-key}
+\markboth{Reading Key}{Reading Key}
+
+This document is a registration: it is written, and it does not take itself back, like everything
+it reads. Its chapters do not stand outside the transition and describe it from there; each is the
+transition registering in some description --- logic, mathematics, information, physics. This
+chapter gathers the one ground and the words the other chapters use. Wherever a chapter writes
+\textit{Could it be otherwise?}, the heading leads back here.
+
+\phantomsection\label{sec:from-outside}\label{sec:data-key}
+\section*{What Cannot Not Hold}
+
+Every ``it cannot be otherwise'' in the document comes back to one thing: the step, which cannot
+not hold.
+\begin{itemize}[itemsep=3pt]
+\item \emph{Its closure holds nothing beyond its own readings} --- the closing, the step, and the
+  same step the other way round, these two distinct. A closure of any other form does not close as
+  one step: with two the step is its own inverse and returns; with more, the closure holds what is
+  neither the step nor its other way round (Part~I, Step~(3e); in the kernel,
+  \texttt{three\_from\_closure}).
+\item \emph{A registration does not take itself back.} Lawvere, G\"odel and Landauer are this one
+  statement, read in category theory, in arithmetic and in physics (Part~I).
+\item \emph{A datum} is where the transition, in a given configuration, could not fall otherwise;
+  reproducing it is the same closure registered again. ``Configuration'' is the whole of what
+  registers, not parameters set from outside: a ferromagnet at one temperature magnetises up in
+  one domain and down in another, and each domain fell where it could not fall otherwise. Data
+  are not a judge beside the structure; a registration that does not close with a reading shows
+  where the reading brought something in.
+\end{itemize}
+
+From this follows why ``from outside'' names nothing. An alternative to a reading, taken as a form,
+would need one of five things, and none of them holds:
+\begin{itemize}[itemsep=3pt]
+\item \emph{A position outside.} Whatever registers is a step. To see a star is for the star's
+  light to end in an eye: the seeing is that ending, not a look from elsewhere. A watcher who
+  registers anything is already the step; a watcher who registers nothing watches nothing.
+\item \emph{A separate piece.} Two closures that share nothing are not registered together; if they
+  share anything, they are one. The step is one.
+\item \emph{A free number.} A number is a comparison. Units (metres, seconds, joules) are
+  comparisons with registrations chosen as anchors; a dimensionless value is where the transition
+  fell. A number compared with nothing compares nothing.
+\item \emph{A return.} A step that came back without remainder would have registered nothing.
+\item \emph{Completeness.} A map of England drawn perfectly, inside England, would have to contain
+  itself, and the map within the map, without end (Royce). A description that contains itself
+  has no reading (Lawvere); ``completeness'', like ``nothing'', is an empty name.
+\end{itemize}
+None of this is a prohibition. ``North of the North Pole'' is not a forbidden place: the sphere
+closes at the pole, so there is no such place. ``From outside'' is the same: the closure returns
+itself without remainder, so there is no remainder for an outside to be.
+
+\phantomsection\label{sec:glossary}
+\section*{Words}
+Each entry says what the word is as a reading of the transition, and --- after ``taken for a
+thing'' --- what is added when the reading is taken for an object.
+
+\begin{description}[leftmargin=1.2em, itemsep=2pt, font=\normalfont\bfseries]
+\item[Step ($A_0$).] \phantomsection\label{gl:step} The one transition: it does not return, and it cannot be
+  otherwise. \emph{Taken for a thing:} an operator acting on states from outside.
+\item[Registration.] \phantomsection\label{gl:registration} The step as it records; a registration and what it
+  registers are one. \emph{Taken for a thing:} an observer's act on an object that was there before.
+\item[Reading.] \phantomsection\label{gl:reading} The step as it registers in a given description --- as cost, as
+  label, as direction. \emph{Taken for a thing:} a perspective on a hidden object.
+\item[Closes; label.] \phantomsection\label{gl:label} The step returning itself, read as a label: charge
+  in thirds, $\mathrm{CS} = 1/3$. \emph{Taken for a thing:} a property attached to a particle.
+\item[Direction.] \phantomsection\label{gl:direction} The same step read as not returning, $\eta = -2/9$:
+  CP violation, the arrow of time and the excess of matter are this one direction. Label and
+  direction are not two parts of the step: the step returns itself as non-return.
+\item[Holding.] \phantomsection\label{gl:holding} A pattern that keeps reproducing itself and does not take
+  itself back: a flame, a vortex, a crystal. \emph{Taken for a thing:} an object that
+  persists by itself, or a state at rest.
+\item[Cost $Z$.] \phantomsection\label{gl:cost} What a step pays, in bits or in joules ($k_BT\ln 2$ per bit);
+  called ``impedance'' for historical reasons. Description length, entropy and heat are readings
+  of this one cost. \emph{Taken for a thing:} a field spread over space.
+\item[Time.] \phantomsection\label{gl:time} The step not returning --- the way round its closure goes. Not a
+  dimension and not an axis: ``one-dimensional time'' is how a description draws the non-return as a
+  line. \emph{Taken for a thing:} an axis, or a clock running beside events.
+\item[Distance.] \phantomsection\label{gl:distance} The cost of crossing, read in the step's threefold closure
+  (``three dimensions'': any two readings together give the third); its exchange rate with time is
+  $c$. \emph{Taken for a thing:} the extent of a container, or a ``where''.
+\item[Mass.] \phantomsection\label{gl:mass} The step's cost read as inertia and as gravity --- one cost.
+  \emph{Taken for a thing:} a quantity of stuff.
+\item[Heat.] \phantomsection\label{gl:heat} What was paid. \emph{Taken for a thing:} a substance lost from a
+  whole that held it.
+\item[Fixed point.] \phantomsection\label{gl:fixed} The step returning itself as non-return, $A_0(A_0) = A_0$:
+  closure, payment, irreversibility and information are this one transition, not four things.
+  \emph{Taken for a thing:} a state at rest.
+\item[Invariant.] \phantomsection\label{gl:invariant} The step remaining the same in every reading. It
+  either holds or it is not an invariant. $\eta$, $\mathrm{CS}$, $\pi_1$ are all given by the one step
+  ($p = 3$); none is independent of the others. What a description calls ``independent
+  invariants'' or ``free parameters'' are units, registered values, or seams of the description.
+  None is a freedom: nothing registered could have fallen otherwise. \emph{Taken for a thing:} a
+  property an object keeps.
+\item[The four invariants.] \phantomsection\label{gl:invariants} Four readings of the one step:
+  $I_{\text{Null}}$ --- it does not return; $I_{\text{Quant}}$ --- it is whole;
+  $I_{\text{Bound}}$ --- what closes is bounded, and no registration contains itself;
+  $I_{\text{Sym}}$ --- it is the same wherever it is read (Part~I).
+\item[$L(3,1)$.] \phantomsection\label{gl:l31} The closure of the one step, holding nothing beyond its own
+  readings, read in topology: $S^3/\mathbb{Z}_3$. \emph{Taken for a thing:} a space in which things
+  happen, picked from a catalogue.
+\item[Probability.] \phantomsection\label{gl:probability} How whole registrations fall when what the description
+  asks about (which path, which value) is not among what is registered.
+  \emph{Taken for a thing:} ignorance of a hidden complete state.
+\item[Logic, mathematics, physics.] \phantomsection\label{gl:logic} The step read as what cannot be otherwise
+  from its premises; read without cost in physical units; read with cost in units (units go
+  through anchors). \emph{Taken apart:} a form standing apart from a content.
+\item[Completeness; nothing.] \phantomsection\label{gl:completeness} Two empty names of the absence of a step.
+\item[Possible; could be otherwise.] \phantomsection\label{gl:possible} A catalogue of the description, or a
+  retrospective reading. A reality that was other and still held would be this one: holding is
+  the step returning itself, and that fixed point is unique. \emph{Taken for a thing:} a shelf of
+  alternatives from which reality picks.
+\item[Datum.] \phantomsection\label{gl:datum} Where the transition, in a given configuration, could not fall
+  otherwise (\hyperref[sec:from-outside]{above}).
+\item[DEMONSTRATED, STRONG.] \phantomsection\label{gl:status} DEMONSTRATED: the alternative, taken as a form,
+  is shown not to hold. STRONG: a seam of the description --- a reading placed whose composition is
+  not written out; not an openness of what is registered.
+\item[Could it be otherwise?] \phantomsection\label{gl:otherwise} The line under a demonstrated reading: what
+  cannot not hold, the alternative taken as a form and why it does not hold, and an everyday
+  example.
+\end{description}
+
+\phantomsection\label{sec:classical-key}
+\section*{From the Classical Frame}
+The classical frame is not a second world beside this one. It is the same reading with its
+coordinates taken for things. The table shows what is added when that happens.
+\begin{center}\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{L{2.8cm} L{5.0cm} L{5.2cm}}
+\toprule
+\textbf{Classical word} & \textbf{As a reading} & \textbf{What is added when taken for a thing} \\
+\midrule
+Object & a holding & a thing with an inside, sitting in a container \\
+Space & the step's cost read as crossing & a container with points \\
+Time & the step not returning, read as an order & an axis, a clock beside events \\
+Observer & a registration --- a step & a position outside \\
+Measurement & a datum: where the transition could not fall otherwise & a judge comparing a theory with a world \\
+Law & the step, written down & a rule laid on states from outside \\
+Probability & how whole registrations fall when what is asked is not registered & ignorance of a complete hidden state \\
+Equilibrium & holding & rest \\
+Possible worlds, fine-tuning & one closure; another would not hold & a shelf of alternatives and something that picks \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section*{How the Document Is Organised}
+\begin{enumerate}[label=\Roman*., noitemsep, topsep=2pt]
+\item \textbf{The Step} --- it is one; a registration does not take itself back (Lawvere, G\"odel,
+  Landauer); its closure holds nothing beyond its own readings ($p = 3$, $L(3,1)$); the four
+  readings later parts use as criteria.
+\item \textbf{Readings in Logic, Mathematics and Information} --- inference and probability;
+  description length and entropy; the measure without an outside unit, the golden ratio, scale.
+\item \textbf{Readings in Physics} --- the established formalisms as readings; quantum mechanics;
+  the non-return in thermodynamics; gravity and cosmology; the three generations and the Standard
+  Model.
+\item \textbf{What the Description Takes for Things} --- one catalogue: each reading taken for a
+  thing, once, with why the alternative does not hold.
+\item \textbf{Where a Registration Could Show a Reading Brought Something In} --- the places where
+  the transition has not yet been registered, and what the readings say it cannot fall as.
+\end{enumerate}
+The Closing Note follows.
+\clearpage
+
+% ══════════════════════════════════════════════════════════════════════════════
+\part{The Step}
+\label{part:step}
+
+\begin{tcolorbox}[breakable, colback=bgNote, colframe=colorStrong!50, boxrule=0.5pt, arc=4pt, left=8pt, right=8pt, top=6pt, bottom=6pt]
+\textbf{Reading this part from the classical frame.} Physics usually starts from laws laid on
+states in a space and a time. Here the start is the step: a transition that does not return and
+cannot be otherwise. This part says what it is --- that it is one, that a registration does not
+take itself back, that its closure holds nothing beyond its own readings, and the four readings of
+it that later parts use as criteria. Where the kernel (\texttt{core/Core.lean}) registers the same
+closure in type theory, the theorem is named; every one of them depends on no axioms.
+\end{tcolorbox}
+
+\chapter{One Step}
+\label{ch:one-step}
+
+\section{The Step Is One}
+\label{sec:a0-uniqueness}\label{sec:a0-symmetry}
+\statusbadge{\badgeDemonstrated{}}
+The step is unique by what it is, not by an optimisation: in the kernel,
+$\mathrm{IsStep} = \mathrm{IsArgminZ} = \mathrm{IsUniqueSolution}$ by definition (\texttt{Iff.rfl}),
+not three things connected by theorems. It returns itself as non-return, $A_0(A_0) = A_0$. That
+fixed point is not a state at rest: a step in which nothing moves registers nothing.
+
+\textbf{Why ``argmin''.} Read as cost, uniqueness is written $\arg\min$, because a registration
+does not take itself back (\S\ref{sec:registration-back}): what is paid is not refunded, and cost
+is non-negative. A ``maximum'' would need a refund; ``another functional'' would be a count chosen
+apart from the step. Any strictly monotone reparametrisation of $Z$ leaves $\arg\min Z$
+unchanged: the scale of cost is a unit, not structure.
+
+\textbf{Formalisms that write uniqueness.} Banach (a contraction on a metric space),
+Knaster--Tarski (a monotone map on an order), Lyapunov (descent on a well-founded measure) and
+Lawvere (a point-surjective self-encoding) are routes by which a description writes a fixed point
+through different structures; each gives existence, and with uniqueness discharges both. They
+reach the same fixed point
+(kernel: \texttt{discharger\_gives\_A0}, \texttt{dischargers\_reach\_same\_A0}); none of them is
+\emph{the} theorem of the step. Read as an iteration from an initial state to a ground state, any
+of them would bring in a beginning and a rest; iteration is how a description reaches the fixed
+point it writes, not how the step happens.
+
+\noindent\otherwise{} It cannot be otherwise: the step returning itself is unique (kernel:
+\texttt{A0\_unique}, \texttt{A0\_excludes\_all\_alternative\_assertions}). The alternative --- two
+steps, or one step with several fixed points --- does not hold: two closures that share nothing are
+not registered together, and if they share anything they are one; a step with several fixed points
+does not fix its own return, and a step that does not fix its own return is not returning itself.
+\textit{Example.} $2 + 2 = 4$: change any one of the three and nothing closes (kernel:
+\texttt{two\_plus\_two\_is\_argminZ}, \texttt{perturb\_b\_destabilizes} and its two companions).
+\medskip
+
+\section{A Registration Does Not Take Itself Back}
+\label{sec:registration-back}\label{sec:reduction3}\label{sec:arrow-of-time}\label{sec:a0-direction}
+\statusbadge{\badgeDemonstrated{}}
+\textbf{Lawvere.} A step that moves --- a map with no fixed point --- and a self-encoding onto all
+of itself cannot both be written (Lawvere 1969; kernel: \texttt{self\_encoding\_bounded}, with the
+oriented three-fold step \texttt{sectCycle}, which moves every label). Registration is the step
+that moves. So completeness has no reading: not an inaccessible one, not an unreached one --- no
+reading. What registration does not take back is written $Z_{\text{hidden}} > 0$; it is not
+hidden content that exists and is concealed.
+
+\textbf{G\"odel} is the same diagonal read in arithmetic: a theory that encodes its own sentences
+leaves a sentence it does not take. A theory that does not encode its own sentences can be
+complete (Presburger arithmetic, real closed fields): its completeness is not a description
+containing itself, and does not touch this.
+
+\textbf{Landauer} is the same statement read in physics. The same input --- motion,
+$\exists x,\, f x \neq x$, with descent on a well-founded measure --- makes the step many-to-one
+(kernel: \texttt{motion\_registers}), and a many-to-one record has no left inverse (kernel:
+\texttt{many\_to\_one\_no\_left\_inverse}). In thermal units: at least $k_BT\ln 2$ per erased bit,
+registered and reproduced (B\'erut et al.\ 2012). A reversible computation that leaves no record
+(Bennett) registers nothing; where a record remains to be compared, it is many-to-one somewhere,
+and that is what pays. These are not three facts in three fields. They are one statement in three
+notations: a registration does not take itself back.
+
+\textbf{Time} is this non-return --- the way round the step's closure goes ($\sigma$, not
+$\sigma^{-1}$). It is not a dimension the step has and not an axis along which steps are placed;
+$t$ in a description is the non-return written as a parameter, and duration is a registration
+comparing one non-return with another. The time symmetry of the Schr\"odinger equation is
+invariance under complex conjugation, which on $L(3,1)$ is a relabelling realised preserving
+orientation; a relabelling does not remove a direction. The second law is the same statement read
+in thermodynamics: what is paid is not refunded. Single paths along which work falls below
+$\Delta F$ (Crooks; registered in RNA pulling) are work written along one path, not a registration
+taken back (Part~III).
+
+\noindent\otherwise{} It cannot be otherwise: a step that moves cannot also encode all of itself,
+and what moves is many-to-one. The alternative --- a registration that takes itself back without
+remainder --- does not hold: it would be a step that moved and came back, which registered nothing;
+or a complete self-description, which has no reading. A second time, a closed time, a time that
+stops would be a second non-return, a return, and a step without motion. \textit{Example.} Erase a
+bit of memory and the heat is measured (B\'erut 2012); no computer has kept a result, reset its
+memory and paid nothing. A clock does not measure a time flowing beside it: ``an hour has passed''
+compares one transition that does not return with another. \medskip
+
+\section{The Closure Holds Only Its Own Readings}
+\label{sec:l31-minimality}
+
+\begin{tcolorbox}[breakable, colback=bgAxiom, colframe=colorDemonstrated!60,
+boxrule=0.6pt, arc=3pt, left=8pt, right=8pt, top=6pt, bottom=6pt]
+\textbf{$L(3,1)$ is not chosen, and it is not the smallest of several. It is the step
+closing as itself: its closure holds nothing beyond its own readings --- the closing, the
+step, and the same step the other way round, these two distinct. Every other form of
+closure holds something beyond them and does not close as one step. Status:
+\badgeDemonstrated{}.}
+\end{tcolorbox}
+
+The objection ``why $L(3,1)$ specifically --- could one not take a different space?''
+reads $L(3,1)$ as picked from a catalogue of spaces laid side by side and compared
+(by size, or by which one reproduces $\eta$ and $K$). ``Minimal'' is the same picture:
+a minimum needs candidates beside it and a scale to compare them on. In the
+transition there is neither a catalogue nor a comparer; there is the step.
+
+\subsection*{What Each Other Form Would Hold}
+
+Each other form of closure is not a candidate that loses; looked at as a form, it does not close
+as one step (Step~(3e) of Theorem~\ref{thm:L31-inevitable}):
+\begin{itemize}
+\item \emph{$p = 1$}: no step. Nothing registers; this is ``completeness'', which has
+  no reading.
+\item \emph{$p = 2$}: $\sigma = \sigma^{-1}$ --- the step and the same step the other way round are
+  one; the step returns.
+\item \emph{$p \geq 4$}: the closure holds elements that are neither the step, nor the step the
+  other way round, nor the closing ($\sigma^2, \ldots, \sigma^{p-2}$). To read them a description
+  needs either a sequence of steps --- ``twice'' as two events, a time axis --- or a further step
+  not equivalent to the first, a separate piece. Such a closure does not close as one step, only as
+  a path of several. For even $p$ one of them, $\sigma^{p/2}$, is its own inverse: a step that
+  returns.
+\item \emph{non-cyclic $\pi_1$}: two generators --- two steps, sharing the closure only by
+  composition; again elements beyond the readings of one step.
+\item \emph{orientation} ($\sigma$ or $\sigma^{-1}$; $L(3,2) = -L(3,1)$): not a further element
+  and not a choice. It is which way round the closure goes --- the non-return itself
+  ($\eta = -2/9$), read, not a parameter set on it.
+\end{itemize}
+What remains is $p = 3$, where $\sigma^2 = \sigma^{-1}$: the step taken on is the same step the
+other way round, and nothing else is in the closure. ``Three'' is the structure of the step
+($\sigma^3 = 1$ is an identity --- closing, step, step the other way --- not three events), not a
+count of anything.
+
+\subsection*{Where ``Minimal'' Comes From}
+
+In a catalogue of lens spaces, $L(3,1)$ also appears as the smallest non-trivial one
+with a unique spin structure. That is the same thing read from outside --- from a shelf
+of spaces. It is not the reason: $\mathbb{Z}_5$ is not excluded for being larger, but
+because its closure holds $\sigma^2$ and $\sigma^3$, which are not the step. Where the document writes $A_0 =
+\operatorname{argmin} Z$, ``argmin'' is this uniqueness read as cost
+($\mathrm{IsArgminZ} = \mathrm{IsStep} = \mathrm{IsUniqueSolution}$): the one that cannot be
+otherwise, not the least among candidates.
+
+\begin{tcolorbox}[breakable, colback=bgAxiom, colframe=colorDemonstrated!60,
+boxrule=0.6pt, arc=3pt, left=8pt, right=8pt, top=6pt, bottom=6pt]
+\textbf{Structural chain (\badgeDemonstrated{} throughout).}
+\[
+\underbrace{\text{nothing beyond its own readings}}_{p - 1 = 2,\ \sigma \neq \sigma^{-1}}
+\;\longrightarrow\;
+\underbrace{\mathbb{Z}_3 \curvearrowright S^3}_{\text{free, or.-pres.}}
+\;\longrightarrow\;
+\underbrace{L(3,1)}_{\text{orientation} = \eta}
+\;\longrightarrow\;
+\underbrace{\eta,\,K,\,\pi_1}_{\text{readings}}
+\]
+\end{tcolorbox}
+
+Specific numerical values such as absolute lepton masses are registered, not derived;
+they do not bear on this argument.
+
+\begin{notebox}
+\textbf{Connection to modern foundational mathematics.}
+In Homotopy Type Theory (Voevodsky), identity is a path: there is no static object
+prior to its morphisms. In category theory (Lawvere), objects exist only as invariants
+under morphisms. In topos theory, truth is a morphism, not a property of an element.
+In each, separating ``$L(3,1)$ as static space'' from ``$A_0$ as law on it'' is a
+category error: the two are one transition in two descriptions.
+\end{notebox}
+
+\section{The Step Closes as $L(3,1)$}
+\begin{axiombox}
+\textbf{Theorem --- the step closes as $L(3,1)$.}
+\label{thm:L31-inevitable}
+\badgeDemonstrated{}
+
+\textit{(3e) The closure holds only its own readings.} The step closes as itself: what is in its
+closure is the closing ($1$), the step ($\sigma$) and the same step the other way round
+($\sigma^{-1}$), and these two are distinct --- otherwise the step would return. A cyclic closure
+of order $p$ holds $p - 1$ elements besides the closing; that they are exactly $\sigma$ and
+$\sigma^{-1}$, distinct, is $p - 1 = 2$: $p = 3$, where $\sigma^2 = \sigma^{-1}$. For $p = 2$ the
+step is its own inverse and returns; for $p \geq 4$ the closure holds elements that are neither
+the step nor its other way round, and reading them needs a sequence of steps (a time axis) or a
+step not equivalent to the first (a separate piece); a non-cyclic closure has two generators, two
+steps. No registered input (baryon number, a spectral scale) is used, and no catalogue: each other
+form is seen not to close as one step. In the kernel (\texttt{core/Core.lean}) this is \texttt{three\_from\_closure}, with \texttt{sect\_two\_steps\_is\_back} ($\sigma^2 = \sigma^{-1}$); both depend on no axioms.
+
+\textit{$S^3$ and $L(3,1)$.} The same three read as a continuous closure is $S^3 = SU(2)$, whose
+readings close as $[J_i, J_j] = \varepsilon_{ijk}J_k$ (\textit{One three} below); the discrete
+closure $\mathbb{Z}_3$ acts on it freely. They are not a container and an object placed in it, and
+not a cover from which the three is derived: they are the one three read continuously and
+discretely. A free cyclic action on $S^3$ is conjugate to a linear one (elliptisation, Perelman
+2003), so $M = S^3/\mathbb{Z}_3 = L(3,q)$; and $L(3,q) \cong L(3,q')$ iff $q' \equiv \pm q
+\pmod 3$, so there is one homeomorphism class: $L(3,1)$.
+
+\textit{Orientation.} The homeomorphism $L(3,1) \cong L(3,2)$ is between \emph{unoriented}
+manifolds: $L(3,2) = L(3,-1) = -L(3,1)$ is the mirror image of $L(3,1)$. As an oriented manifold
+$L(3,1)$ is \emph{chiral}: $L(p,q)$ admits an orientation-reversing self-homeomorphism iff
+$q^2 \equiv -1 \pmod p$, and $1 \not\equiv -1 \pmod 3$. Equivalently, $\eta(L(3,1)) = -2/9 \neq
+0$, while $\eta$ is odd under orientation reversal and the spin structure is unique. For $L(p,1)$
+the condition reads $1 \equiv -1 \pmod p$: the generator equals its own inverse --- true for $p = 2$
+(an involution; $L(2,1)$ is amphichiral) and false for $p = 3$. The chirality of $L(3,1)$ is the
+record of the step not being its own inverse --- the same condition as the kernel's
+\texttt{three\_period\_orbit\_distinct}: registration closes from one side.
+
+\textit{One three.} The same condition, written for a continuous closure, gives the same three.
+If the closure is written as $n$ readings, any two of which together give a reading, the pairings
+must give nothing beyond the readings: $n(n-1)/2 = n$, so $n = 3$, $[J_i, J_j] =
+\varepsilon_{ijk}J_k$ --- any two give the third and nothing fourth appears. $\varepsilon_{ijk}$ is
+invariant exactly under the cyclic $\mathbb{Z}_3 = A_3$: the cyclic permutation of the three
+readings is the step $\sigma$. It changes sign under reversal: which way round the closure goes
+($\sigma \neq \sigma^{-1}$) is the non-return. These are not two threes, one derived from the
+other; they are one closure read discretely ($\sigma^3 = 1$) and continuously ($[J,J] =
+\varepsilon J$). This is not movement between places; it is the closure returning itself. The
+handedness of space (the sign of $\varepsilon$) is the chirality of $L(3,1)$ --- the same
+non-return.
+
+\noindent\otherwise{} It cannot be otherwise: a closure that holds only its own readings is the
+step closing as itself, and in either writing that is three. An alternative would need a closure
+holding something beyond its readings --- with $n > 3$ the pairings give $n(n-1)/2 > n$, with
+$p > 3$ elements that are neither the step nor its other way round --- which does not close as one
+step; or fewer, where the closure does not close on itself ($n < 3$) or the step returns
+($p = 2$). \textit{Example.} Walk round a triangle: its three corners are one circuit written
+three ways, and which way round you go cannot be separated from the circuit, nor undone. In the
+familiar description this is why a rotation in three dimensions is fixed by an axis (angular
+momentum and the magnetic field are arrows), while four would need six planes.
+\end{axiombox}
+
+\subsection*{$\mathbb{Z}_3$ Without a Catalogue}
+\addcontentsline{toc}{subsection}{Z3 Without a Catalogue}
+\label{sec:z3-minimality}
+
+The question ``why $\mathbb{Z}_3$ and not $\mathbb{Z}_5$, $\mathbb{Z}_7$, \ldots?'' assumes
+a shelf of cyclic groups from which one is taken after checking. There is no shelf.
+$\mathbb{Z}_5$ is not a larger competitor that loses; at $p = 5$ the closure holds
+$\sigma^2$ and $\sigma^3$, which are neither the step nor its other way round, and it does not
+close as one step; at $p = 2$ the step returns; at $p = 1$ there is no step (Step~(3e) of Theorem~\ref{thm:L31-inevitable}). The
+invariants $\eta(L(3,1)) = -2/9$, $K = 2/3$, $H^1(L(3,1);\mathbb{Z}_2) = 0$ are not
+selection criteria applied to a list; they are readings of the one step.
+
+The label reaches the same order: 
+
+\begin{notebox}[title={\badgeDem{}: The label closes as $\mathbb{Z}_3$}]
+\textbf{Claim.}
+The label closes as $\mathrm{CS}=1/3$ (the linking form of $L(3,1)$, $\mathrm{lk}=1/3$), which needs
+$3 \mid n$. $\mathbb{Z}_2$ gives only $\mathrm{CS}\in\{0,\tfrac{1}{2}\}$ --- and in $\mathbb{Z}_2$ the
+step is its own inverse. $\mathbb{Z}_6$, $\mathbb{Z}_9$, \dots\ also carry $\mathrm{CS}=1/3$, but their
+closures hold elements that are neither the step nor its other way round (in $\mathbb{Z}_6$ one of
+them returns). The label and the step reach the one order, $3$. \medskip
+\noindent\otherwise{} It cannot be otherwise: the label is the closing of the step, and the step
+closes as itself only at $3$. An alternative would need another closure carrying the label as one
+step; $\mathbb{Z}_2$ does not carry $1/3$, and larger $n$ with $3 \mid n$ hold more than the step.
+\medskip
+\noindent\textbf{Status: \badgeDem{}.}
+\end{notebox}
+
+
+
+\section{Four Readings of the Step}
+\label{ch:four-invariants}
+\statusbadge{\badgeDemonstrated{}}
+Later parts use four invariants as criteria: a reading of a law holds only if it carries all four.
+They are not conditions laid on the step from outside and not properties of shapes that survive a
+selection. They are four readings of one step that does not return and is one step.
+
+\begin{description}[leftmargin=1em, itemsep=3pt]
+\item[$I_{\text{Null}}$ --- the step does not return.] There is no reverse at zero cost: the arrow
+  of time, the direction of inference, a record that is not undone (kernel:
+  \texttt{many\_to\_one\_no\_left\_inverse}, \texttt{motion\_registers}).\\
+  \emph{Not} a still centre or a state of zero motion: rest registers nothing.
+\item[$I_{\text{Quant}}$ --- the step is whole.] What closes, closes whole: $\oint p\,dq = nh$,
+  angular momentum in units of $\hbar$, flux in quanta. A three-fold closure does not live on fewer
+  than three states (kernel: \texttt{bool\_no\_three\_period}, \texttt{three\_period\_orbit\_distinct}).\\
+  \emph{Not} integer modes that survive while fractional ones are rejected: there are no
+  fractional candidates. Charge in thirds is not a fractional step; it is the step's share of its
+  closure ($\sigma^3 = 1$).
+\item[$I_{\text{Bound}}$ --- what closes is bounded.] What closes, closes as a finite loop, and no
+  registration contains itself whole (kernel: \texttt{self\_encoding\_bounded}).\\
+  \emph{Not} a wall around a system or a limit set from outside: the boundary is the closure
+  itself, and a loop has no outside.
+\item[$I_{\text{Sym}}$ --- the step is the same wherever it is read.] No reading is privileged:
+  Lorentz invariance, label independence (kernel: \texttt{invariant\_symmetric\_witness}). The
+  orientation of the step is part of what is the same everywhere.\\
+  \emph{Not} mirror symmetry --- $L(3,1)$ is chiral and the step is not its own inverse.
+\end{description}
+
+\noindent\otherwise{} It cannot be otherwise: the four are what it is for the step to be one step
+that does not return. The alternative --- one of them failing, or a fifth added --- does not hold:
+without $I_{\text{Null}}$ the step returns and registers nothing; without $I_{\text{Quant}}$ the step
+divides into several steps; without $I_{\text{Bound}}$ the closure does not close, or a registration
+contains itself, which has no reading; without $I_{\text{Sym}}$ the step differs somewhere, which is
+two steps; a fifth independent invariant would be a condition the step does not already carry --- a
+second step. \textit{Example.} A spinning top: its angular momentum comes in whole units of $\hbar$,
+it does not unspin for free, it is bounded, and it is the same top whichever way you face it.
+\medskip
+
+\begin{center}\itshape [Parts II--V are being rebuilt.]\end{center}
+
+\end{document}
