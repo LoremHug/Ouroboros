@@ -496,7 +496,7 @@ Three invariants of L(3,1) are three readings of one non-returning step:
    η = -(1/p)·Σ cot(πk/p)·cot(πkq/p) = -(1/3)·(1/3+1/3) = -2/9
 3. CS(m=2) = lk = q/p = 1/3 — closing part = label (charge in thirds)
 
-Generations = characters of ℤ₃; masses = the one step in its three characters, read as returning and as not returning with one direction (φ(3)/2 = 1: one line and one plane; K = 2/3 and δ registered, placed by the reading, not derived);
+Generations = the closure written three ways, read through cost: mixing whose rows give one another by ε, one oriented triangle (the CP direction); masses = that cost, read as returning and as not returning with one direction (φ(3)/2 = 1: one line and one plane; K = 2/3 and δ registered, placed by the reading, not derived);
 θ̄ = 0: no phase written on the step beyond its own; CP phase ≠ 0 = η ≠ 0.
 Registered dimensionless values are readings of the step; units go through anchors;
 the graph places readings, it does not compute them.
@@ -655,8 +655,8 @@ READINGS OF THE ONE STEP (what is what, not numerical outputs)
 π₁ = ℤ₃                 the step that does not return
 η = −2/9                non-closing loop phase = direction (θ̄ = 0, CP phase ≠ 0)
 CS = lk = 1/3           closing part = label (charge in thirds, triality)
-characters of ℤ₃        three generations; complex amplitudes
-Koide                   the one step in three characters: one line, one plane (φ(3)/2 = 1); K = 2/3, δ registered, not derived
+ε_ijk                   the closure written three ways: colour (ε_abc), generations (mixing rows), the readings of the cover
+Koide                   the cost read round the three generations: one line, one plane (φ(3)/2 = 1); K = 2/3, δ registered, not derived
 Λ²ℝ³ ≅ ℝ³               the closure written three ways; vortex stretching
 the step is whole       quantisation (what closes, closes whole: ∮p dq = nh, ℓ, flux quanta; the step is a third of its closure)
 Landauer cost           time, distance, mass, gravity (one cost in two readings)
@@ -2156,7 +2156,7 @@ NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: non-return and a unique st
 
 [N145 / N146 / N147 / N148 / N149] (Koide — Three Generations Read in Mass)
 Status: DEMONSTRATED | A=3
-CLAIM: The registered charged-lepton masses written in the coordinate √m (why √m — not shown) are the one step's cost read in its three characters: over ℝ the three characters give one line (the step read as returning) and one plane (the step read as not returning) — one plane because the step is one up to orientation (Step 3e). √m_k = A(1 + r cos(δ + 2πk/3)) is a change of coordinates: A, r, δ are three numbers as the masses are; structural is only the single plane. K = 1/3 + r²/6; K = 2/3 (registered 0.666665(5)) reads equal weight of the two readings — a registered value the reading places; it could not have been otherwise — what is missing is the composition written out (a seam of the description, not a freedom of the value). δ ≈ 2/9 agrees with |η| — registered, not derived. Quarks give no registered triple: a quark is the step's label written on its own; a quark mass is a cost a description writes on one label (scheme- and scale-dependent), a coordinate, not a datum.
+CLAIM: The registered charged-lepton masses written in the coordinate √m (why √m — not shown) are the closure's cost read in the three generations: in the coordinate round the three (a discrete Fourier transform, writable for any three numbers) the real three split as one line (the step read as returning) and one plane (the step read as not returning) — one plane because the step is one up to orientation (Step 3e). √m_k = A(1 + r cos(δ + 2πk/3)) is a change of coordinates: A, r, δ are three numbers as the masses are; structural is only the single plane. K = 1/3 + r²/6; K = 2/3 (registered 0.666665(5)) reads equal weight of the two readings — a registered value the reading places; it could not have been otherwise — what is missing is the composition written out (a seam of the description, not a freedom of the value). δ ≈ 2/9 agrees with |η| — registered, not derived. Quarks give no registered triple: a quark is the step's label written on its own; a quark mass is a cost a description writes on one label (scheme- and scale-dependent), a coordinate, not a datum.
 WHY DEMONSTRATED (form): a second plane ⟹ φ(p)/2 > 1 (a choice); ρ₁, ρ₂ as two independent parts ⟹ for a real cost one plane in two orientations; no returning reading ⟹ Σ√m = 0, no transition. Values: registered.
 NOT: three masses are 'not three independent numbers' (the decomposition is a change of coordinates) · K = 2/3 follows from the step being one · mass = amplitude² as in the Born rule · quarks are bound objects that 'escape' the relation
 
@@ -2169,7 +2169,7 @@ MASS PREDICTIONS, ERGODICITY AND MIXING ANALYSIS
 
 [N168 / N169 / N170] (Dirac Operator and Mass Ratios)
 Status: STRONG | A=3
-CLAIM: The Dirac operator on $L(3,1)$ writes the cost of the step in its three characters (eigenvalues in the three $\mathbb{Z}_3$ sectors). The three-generation form of the masses is the one step read in its three characters (N145); the values are registered.
+CLAIM: The Dirac operator on $L(3,1)$ writes the cost of the step round the three (eigenvalues in the three $\mathbb{Z}_3$ sectors). The three-generation form of the masses is the closure's cost read in the three (N145); the values are registered.
 NOT: mass ratios are outputs of a topological computation · $L(3,1)$ is an assumed input (it is the closure of the step that neither returns nor needs a choice, Step 3e)
 
 [N175 / N176 / N177] (CKM Matrix and CP Violation)
@@ -2772,7 +2772,7 @@ NOT: $a_4$ determines a coupling value (couplings run and are registered) $\cdot
 
 [N354] (Lepton $D_F$ — Circulant as Reading of the Step)
 Status: DEMONSTRATED | A=4
-CLAIM: the three generations are the three characters of ℤ₃; the ℤ₃-equivariant operator on the three amplitudes is circulant, circ(a, b, b*) = a·1 + b·σ + b*·σ² [Krajewski + Wedderburn]: a = what stays, b = the step, arg b = its direction. One plane, forced by φ(3)/2 = 1 (N145). Under cyclic relabelling arg b moves by 2π/3 (label, 2π·CS); beyond the label it is the direction δ (N232). K = 2/3 reads equal weight of a and the step.
+CLAIM: the three generations are the closure written three ways (rows of the mixing give one another by ε; one oriented triangle); the ℤ₃-equivariant operator on the three amplitudes is circulant, circ(a, b, b*) = a·1 + b·σ + b*·σ² [Krajewski + Wedderburn]: a = what stays, b = the step, arg b = its direction. One plane, forced by φ(3)/2 = 1 (N145). Under cyclic relabelling arg b moves by 2π/3 (label, 2π·CS); beyond the label it is the direction δ (N232). K = 2/3 reads equal weight of a and the step.
 WHY DEMONSTRATED: circulant forced by ℤ₃-equivariance; one plane forced by φ(3)/2 = 1.
 NOT: arg b = |η| + 2π·CS is derived (2π·CS is the label; agreement of the remainder with |η| is registered, not derived) · masses in MeV come from topology (they come through a dimensional anchor).
 
