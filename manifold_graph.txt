@@ -370,7 +370,7 @@ When upgrading STRONG → DEMONSTRATED, always check:
 
 EPISTEMIC LABELS:
  DEMONSTRATED | A=n → it cannot be otherwise: any other reading would need an outside position, a separate piece, a free number, or a contradiction with a registration — the node says what an alternative would need and why it cannot be
- STRONG | A=n → reading placed, named alternatives excluded; the composition is not written out in the description
+ STRONG | A=n → reading placed, named alternatives excluded; the composition is not written out in the description (a seam of the description, not an openness of what is registered)
  CONDITIONAL | A=n → depends on a named step that is not exhibited
  Scope: the document shows that the transition cannot be read otherwise; computations are the work of physics and mathematics, not open items
  Class A = same process, two notations — no identification step (nothing separate to identify); upgrade forced when object-framing dissolves
@@ -722,8 +722,8 @@ readings that import something, not candidates lying beside the one that holds.
 Think: "rejecting it imports an R-violation."
 
 STRONG — the reading is placed and the named alternatives are excluded, but the
-composition is not written out in the description (or, for Class B, the parallel is
-between genuinely distinct processes).
+composition is not written out in the description: a seam of the description, not an
+openness of what is registered.
 WHY NOT DEMONSTRATED: every STRONG node names what is not written out.
 
 CONDITIONAL — the reading depends on a named step that is not exhibited.
@@ -2234,7 +2234,7 @@ NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: non-return and a unique st
 
 [N145 / N146 / N147 / N148 / N149] (Koide — Three Generations Read in Mass)
 Status: DEMONSTRATED | A=3
-CLAIM: The registered charged-lepton masses written in the coordinate √m (why √m — not shown) are the one step's cost read in its three characters: over ℝ the three characters give one line (the step read as returning) and one plane (the step read as not returning) — one plane because the step is one up to orientation (Step 3e). √m_k = A(1 + r cos(δ + 2πk/3)) is a change of coordinates: A, r, δ are three numbers as the masses are; structural is only the single plane. K = 1/3 + r²/6; K = 2/3 (registered 0.666665(5)) reads equal weight of the two readings — a registered value the reading places, not derives (no number follows from "one step"). δ ≈ 2/9 agrees with |η| — registered, not derived. Quarks give no registered triple: a quark is the step's label written on its own; a quark mass is a cost a description writes on one label (scheme- and scale-dependent), a coordinate, not a datum.
+CLAIM: The registered charged-lepton masses written in the coordinate √m (why √m — not shown) are the one step's cost read in its three characters: over ℝ the three characters give one line (the step read as returning) and one plane (the step read as not returning) — one plane because the step is one up to orientation (Step 3e). √m_k = A(1 + r cos(δ + 2πk/3)) is a change of coordinates: A, r, δ are three numbers as the masses are; structural is only the single plane. K = 1/3 + r²/6; K = 2/3 (registered 0.666665(5)) reads equal weight of the two readings — a registered value the reading places; it could not have been otherwise — what is missing is the composition written out (a seam of the description, not a freedom of the value). δ ≈ 2/9 agrees with |η| — registered, not derived. Quarks give no registered triple: a quark is the step's label written on its own; a quark mass is a cost a description writes on one label (scheme- and scale-dependent), a coordinate, not a datum.
 WHY DEMONSTRATED (form): a second plane ⟹ φ(p)/2 > 1 (a choice); ρ₁, ρ₂ as two independent parts ⟹ for a real cost one plane in two orientations; no returning reading ⟹ Σ√m = 0, no transition. Values: registered.
 NOT: three masses are 'not three independent numbers' (the decomposition is a change of coordinates) · K = 2/3 follows from the step being one · mass = amplitude² as in the Born rule · quarks are bound objects that 'escape' the relation
 
@@ -2260,7 +2260,7 @@ NOT: the APS identification is a theorem — it is a normalisation convention $\
 [N178] (Strong CP Problem)
 Status: DEMONSTRATED | A=3
 CLAIM: The Strong CP problem asks why $\bar\theta < 10^{-10}$. Read as the step: the step read as not returning is one direction ($\eta \neq 0$); it registers once in the quarks as CP violation ($J \neq 0$, kaon and B decays). $\bar\theta \neq 0$ would be a second non-return (a second step) or a dial set from outside (a free number, not an invariant) — neither names anything; so $\bar\theta = 0$. Vafa–Witten's $E(\theta) \geq E(0)$ writes the same in a catalogue of θ values. $\bar\theta = \theta_{QCD} + \arg\det(Y_uY_d)$; the two are coordinates exchanged by chiral rotation (anomaly / index theorem). Registered: no neutron EDM down to $1.8\times10^{-26}\,e\cdot$cm. No mirror step: $L(3,1)$ is chiral.
-NOT: θ is periodic with period 2π/3 (fractional charge would lengthen the period, not shorten it) · $\bar\theta$ and J are independent invariants (independent = free parameters of a description; an invariant either holds or is not one) · $L(3,1)$ is a space in which gauge fields are twisted · θ = 0 is selected from vacua · θ = 0 rests on CP from amphichirality · θ is a dial needing relaxation (axion)
+NOT: θ is periodic with period 2π/3 (fractional charge would lengthen the period, not shorten it) · $\bar\theta$ and J are independent invariants (an invariant either holds or is not one; what a description calls independent or free is a unit, a registered value, or a seam of the description — nothing registered could have fallen otherwise) · $L(3,1)$ is a space in which gauge fields are twisted · θ = 0 is selected from vacua · θ = 0 rests on CP from amphichirality · θ is a dial needing relaxation (axion)
 
 [N179 / N180 / N181] (Pauli Exclusion and Statistics)
 Status: DEMONSTRATED | A=4
