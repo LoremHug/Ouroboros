@@ -510,7 +510,7 @@ Three invariants of L(3,1) are three readings of one non-returning step:
    η = -(1/p)·Σ cot(πk/p)·cot(πkq/p) = -(1/3)·(1/3+1/3) = -2/9
 3. CS(m=2) = lk = q/p = 1/3 — closing part = label (charge in thirds)
 
-Generations = characters of ℤ₃; masses = what stays + one step with one direction (φ(3)/2 = 1; K = 2/3: equal weight);
+Generations = characters of ℤ₃; masses = the one step in its three characters, read as returning and as not returning with one direction (φ(3)/2 = 1; K = 2/3: the two readings carry equal weight — they are one);
 θ̄ = 0: no phase written on the step beyond its own; CP phase ≠ 0 = η ≠ 0.
 Registered dimensionless values are readings of the step; units go through anchors;
 the graph places readings, it does not compute them.
@@ -681,7 +681,7 @@ READINGS OF THE ONE STEP (what is what, not numerical outputs)
 η = −2/9                non-closing loop phase = direction (θ̄ = 0, CP phase ≠ 0)
 CS = lk = 1/3           closing part = label (charge in thirds, triality)
 characters of ℤ₃        three generations; complex amplitudes
-Koide                   what stays + one step with one direction (φ(p)/2 = 1); K = 2/3: equal weight
+Koide                   the one step in three characters, read as returning / not returning with one direction (φ(p)/2 = 1); K = 2/3: equal weight
 Λ²ℝ³ ≅ ℝ³               three directions; vortex stretching
 the step is whole       quantisation (what closes, closes whole: ∮p dq = nh, ℓ, flux quanta; the step is a third of its closure)
 Landauer cost           time, distance, mass, gravity (one cost in two readings)
@@ -813,25 +813,13 @@ it is what a forced identification looks like from every coordinate.
 \textbf{Observer (BPI).} Any sub-process $\omega \subset \Omega$ that measures $Z$.
 By definition $K(\omega) < K(\Omega)$, so $Z_{\text{hidden}}(\omega) > 0$ always.
 
-\textbf{Geometry.} The unique compact 3-manifold with $\pi_1 \neq 0$, unique spin structure,
-and free $\mathbb{Z}_3$-action satisfying $\rho_1^{\otimes 3} = \rho_0$ (the step is a third of its closure)
-is $L(3,1) = S^3/\mathbb{Z}_3$. Forced by: compactness ($Z$ has a minimum), Poincaré--Perelman
-($\tilde{M} = S^3$ unique), and arithmetic ($3 \bmod p = 0 \Leftrightarrow p = 3$).
+\textbf{Geometry.} The step closes as $L(3,1) = S^3/\mathbb{Z}_3$ (Step 3e): nothing returns
+(odd order) and the step is one up to orientation ($\varphi(p)/2 = 1$), so $p = 3$; the cover is
+the group of the step ($S^3 = SU(2)$, Poincaré--Perelman). Not chosen, not minimal.
 
-\textbf{Knowledge graph $G$.} What $A_0$ converges to when applied iteratively to the process of description:
-\[
- G = \lim_{n \to \infty} (\operatorname{argmin}\, Z)^n(G_0)
-\]
-from any starting description $G_0$. The convergence is the iterated-description
-trajectory of $A_0$; the operative discharger here is the ergodicity of the
-Reality Protocol Markov chain (N165: Perron–Frobenius coverage to the unique
-Gibbs state), not Banach contraction — no pair-metric on description-space and
-no contraction constant $q<1$ is exhibited, so naming Banach would be a Trap 3
-proxy. (For monotone refinement of descriptions the honest discharger is
-Knaster–Tarski / Kleene; for dynamical relaxation it is Lyapunov.) Convergence
-is not a property of a static object, but the inevitable trajectory of any
-description-process that continues minimising $Z$. This document is the first step
-of that trajectory applied to itself.
+\textbf{Knowledge graph $G$.} The graph is a description of the step: a registration, not the
+limit of an iteration from a starting description. Its holding is the step returning itself
+($A_0(A_0) = A_0$), not convergence of a trajectory to a resting point.
 
 \textbf{In one sentence.} Every stable transitioning — in logic, mathematics,
 physics, information — follows the same path: the one with minimal $Z$.
@@ -840,7 +828,7 @@ It is what each of them is doing, named.
 
 WHY DEMONSTRATED: Every sub-claim chains to a DEMONSTRATED node without
 identification gaps: $Z$-decomposition (N078, N150, N112), BPI bound (N112),
-$L(3,1)$ (N370, Perelman), convergence (N165), logic/math (N_Logic, N_Math),
+$L(3,1)$ (N370, Step 3e, Perelman), logic/math (N_Logic, N_Math),
 invariants (N_Invariants), meta-closure (N_ForcedId). The forced identification
 is confirmed from every direction simultaneously — the strongest possible
 epistemic structure, stronger than a single deductive chain.
@@ -891,7 +879,6 @@ multi-sector) propagates through A₀ to structural manifest.
 DEF --> N000 : definition_identifies_forced_structure [D]
 DEF --> N112 : definition_requires_BPI [D]
 DEF --> N370 : definition_requires_L31 [D]
-DEF --> N165 : definition_requires_ergodicity [D]
 DEF --> N310 : definition_self-references [D]
 DEF --> N_ForcedId : definition_closes_on_itself [D]
 DEF --> N_Logic : definition_generates_logic [D]
@@ -1070,7 +1057,6 @@ ALIAS MAP (duplicate nodes from original document)
 
 N061 ← also: N062
 N063 ← also: N064, N065, N066
-N067 ← also: N068, N069
 N074 ← also: N075, N076
 N078 ← also: N079, N080
 N081 ← also: N082, N083, N084
@@ -1088,13 +1074,11 @@ N133 ← also: N134
 N138 ← also: N139
 N145 ← also: N146, N147, N148, N149
 N150 ← also: N151, N152, N153, N154, N155, N156
-N165 ← also: N166, N167
 N168 ← also: N169, N170
 N175 ← also: N176, N177
 N179 ← also: N180, N181
 N183 ← also: N184, N185, N186
 N187 ← also: N188
-N194 ← also: N195, N196
 N197 ← also: N198, N199, N200
 N232 ← also: N238
 N235 ← also: N236, N237
@@ -1106,27 +1090,6 @@ N323 ← also: N325, N326
 
 
 % ================================================================================
-
-
-[N264] (Impedance Equality at $r_0$ — Z-metric Transition Point)
-Status: DEMONSTRATED | A=3
-CLAIM: At the crossover scale $r_0$, the structural and thermal impedances become equal:
-$Z_{\rm struct}(r_0) = Z_{\rm therm}(r_0)$. This is the condition that defines $r_0$ as
-the boundary between the quantum (sub-$r_0$) and classical (super-$r_0$) regimes in the
-$A_0$ framework. Edge target from N321 (Uncertainty Principle as $Z$-balance).
-WHY DEMONSTRATED: the equality follows from the $d_Z$ definition; the value $r_0 = \hbar/\sqrt{m k_B T}$ is read through registered $m$ and $T$.
-NOT: the equality at r₀ is speculative · $r_0$ must be computed from $L(3,1)$ alone (its value is a registration, not a topological output).
-
-
-[N265] ($S^3 \to \mathbb{Z}_2$ Breaking — Sub-$r_0$ Stochasticity)
-Status: DEMONSTRATED | A=3
-CLAIM: Below $r_0$, the $S^3 \to \mathbb{Z}_2$ symmetry breaking has not yet occurred.
-This is why quantum mechanics at $r < r_0$ is stochastic: $Z_{\rm hidden}$ is not yet
-separated from $Z_{\rm struct}$. The $S^3$ geometry at sub-resolution scales has full
-rotational symmetry which forces the Born-rule distribution rather than a definite trajectory.
-WHY DEMONSTRATED: the scale $r_0$ is read through registered $m$, $T$; the form is forced.
-NOT: this is a separate assumption (it follows from the $A_0$ fixed-point structure at sub-$r_0$ scales; the $S^3 \to \mathbb{Z}_2$ breaking is forced by the same topology that forces $L(3,1)$).
-
 
 
 [N274] (Stub — Referenced in Edge Lists)
@@ -2075,16 +2038,11 @@ CLAIM: The Born rule $P(i) = |\langle i | \psi \rangle|^2$ is not a postulate bo
 NOT: the Born rule is a postulate $\cdot$ the phase is a value hidden in a full manifold (it is the direction, registered only in rephasing-invariant combinations) $\cdot$ probability is ontic randomness $\cdot$ collapse is a physical event acting on a list of outcomes.
 
 [N063 / N064 / N065 / N066] (Kochen-Specker Theorem)
-Status: DEMONSTRATED | A=3
-CLAIM: The Kochen-Specker theorem (1967) proves that quantum observables cannot be assigned context-independent definite values prior to measurement. This is a structural theorem derivable from the definition of $A_0$ as a pair-function $(S_t, a)$ and the Registration Lemma. There is no value assignment $v$ invariant under measurement context, violating classical contextuality. Explicit qutrit presheaf construction from $\mathbb{Z}_3 = \pi_1(L(3,1))$ demonstrates the KS obstruction: no global section exists. The cohomological criterion $H^1(\mathbb{Z}_3, \mathbb{Z}_3) \neq 0$ forces the Hilbert space dimension to be exactly 3, matching the manifold structure.
+Status: STRONG | A=3
+CLAIM: Kochen–Specker (1967): quantum observables cannot all be given values independent of what else is measured with them. Read as the step: a value is a registration, made with its context; a value apart from any registration would be completeness. Contextuality is ‘no value before registration’ written in Hilbert space. Composition from the step to the full theorem not written out (STRONG).
 WHY NOT PURE DEMONSTRATED: the ℤ₃ presheaf proof (N066, DEMONSTRATED) establishes KS via the A₀ framework. The STRONG sub-part (A=3) is the general claim that "any BPI of resolution < r₀ exhibits contextuality" — this generalisation to all BPIs requires an additional step beyond the qutrit proof.
 
 NOT: KS theorem proves indeterminism (it proves context-dependence only; values may exist but not be context-free) $\cdot$ flavor $\neq$ qutrit Hilbert space (the $\mathbb{Z}_3$ sector structure is forced, not analogical) $\cdot$ KS applies only to finite dimensions (the structural argument operates at the topology level, not dimension-specific).
-
-[N067 / N068 / N069] (Spectral Dimension)
-Status: DEMONSTRATED | A=3
-CLAIM: The spectral dimension formula $d_s(r) = 2 + 2r/(r+r_0)$ follows from renormalisation group (RG) structure, where $A_0$ is a fixed point. At the unique half-transition scale $r_0$, $d_s(r_0) = 3$. Three independent characterisations coincide exactly at $r_0$: spectral dimension = 3, diffusion crossover, and the $A_0$ impedance minimum.
-NOT: gravity is a force $\cdot$ time is fundamental $\cdot$ collapse is real.
 
 [N070]
 Status: DEMONSTRATED | A=3 
@@ -2095,8 +2053,8 @@ GRAVITY, COSMOLOGY AND $Z_{hidden}$
 
 [N074 / N075 / N076] (Initial Conditions)
 Status: DEMONSTRATED | A=3
-CLAIM: $Z_{hidden}(0)=0$ is a tautology: $t$ is the transition read as paid debt, and $t = 0$ is the reading in which nothing has been paid — like $\bar\theta = 0$ as the argmin of cost, not an instant at which the manifold started. $Z_{hidden}(0)>0$ would be debt paid where nothing has been paid, a self-contradiction. The Penrose puzzle presupposes a beginning in an external time and a space of initial states to draw from; neither exists. Structurally, the underlying manifold $M = L(3,1) \times S^1_\beta$ is compact, carrying zero accumulated debt by definition. The Penrose fine-tuning puzzle dissolves. Global equilibrium now is not reached because it requires $\nabla Z = 0$.
-NOT: $Z_{hidden}(0)=0$ requires fine-tuning (it is forced by the compactness of $L(3,1)$ — compact manifolds carry zero accumulated debt by definition) $\cdot$ the low-entropy initial state requires separate explanation (it is a consequence of $Z_{hidden}(0) = 0$, not a new input) $\cdot$ $t = 0$ is an instant at which the manifold began $\cdot$ the ground state is a state in which nothing happens (it is the zero of paid debt) $\cdot$ time is a count of registrations kept from outside them (it is the transition read as paid debt).
+CLAIM: Initial conditions: there is no first registration at which nothing had been paid — a registration that pays nothing would be a step that does not move. Read backwards, less has been paid (the smoother early universe); ‘zero’ is a limit of the backward reading that names nothing, not an initial state and not a fine-tuned one. The fine-tuning puzzle presupposes an outer time and a set of possible initial states — outside positions.
+NOT: the low-entropy past needs a separate explanation · $t = 0$ is an instant at which the manifold began
 
 [N078 / N079 / N080] (Gravity — the Non-Return Read in Cost)
 Status: DEMONSTRATED | A=4
@@ -2239,7 +2197,7 @@ NOT: $n = 3$ is selected empirically $\cdot$ $L(3,1)$ was an assumed input [now 
 
 [N110 / N111 / N113 / N115 / N116] (Inevitability Theorem for $L(3,1)$)
 Status: DEMONSTRATED | A=3
-CLAIM: By vertex-transitivity ($I_{Sym}$), every node lies in the same orbit, meaning no vertex is distinguishable, forcing a free action. Finiteness of $\pi_1$ is forced by torsion, not assumed: the kernel forces an oriented $\mathbb{Z}/3$ (ThreePeriod, order-3 torsion), so $\pi_1$ must contain $\mathbb{Z}_3$; torsion-free groups ($\pi_1$ of closed flat Bieberbach and hyperbolic manifolds; $\pi_1(T^3)=\mathbb{Z}^3$ has no order-3 element) cannot carry it, so the flat/hyperbolic class (including $T^3$) is excluded and only spherical forms remain. (The earlier ``quantised flux $\Rightarrow$ discrete $\Rightarrow$ finite'' step was invalid --- discrete $\neq$ finite; this torsion closure replaces it.) A closed orientable 3-manifold admitting a vertex-transitive triangulation and such a finite non-trivial fundamental group is a spherical space form $S^3/\Gamma$. For $\Gamma = \mathbb{Z}_3$, the unique manifold is $L(3,1)$. The geometric $\mathbb{Z}_3$ acts as deck transformations of the universal cover $S^3 \to M$. Conclusion: $\pi_1 = H_1 = \mathbb{Z}_3$ and $M = L(3,1)$. This is the inevitable geometry of any BPI at the critical dimension.
+CLAIM: The step closes as $L(3,1)$ (Step 3e): nothing returns ⇒ the group of the step has odd order (every even-order finite subgroup of SU(2) contains −1); the step is one up to orientation ⇒ φ(p)/2 = 1 ⇒ p = 3. The cover is the group of the step, S³ = SU(2); a free cyclic action on S³ is linear (elliptisation, Perelman), and L(3,q) ≅ L(3,q′) iff q′ ≡ ±q mod 3, so M = L(3,1), chiral (η = −2/9 ≠ 0). No registered input is used. Not chosen from a catalogue and not minimal: every other order imports a return, a second step or a choice.
 NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: non-return and a unique step up to orientation force $p=3$ (Step 3e); the step as a third of its closure (N370) agrees] $\cdot$ 3 generations is no longer a free parameter [follows from $|\pi_1|=p=3$] $\cdot$ sector count = spin structure argument [confirmed by N370].
 
 MANIFOLD ALGEBRA, FERMION GENERATIONS AND THE STANDARD MODEL
@@ -2287,15 +2245,10 @@ NOT: Shore–Johnson fixes the Koide ratio (the earlier equipartition route to r
 
 MASS PREDICTIONS, ERGODICITY AND MIXING ANALYSIS
 
-[N165 / N166 / N167] (Reality Protocol Ergodicity)
-Status: DEMONSTRATED | A=3
-CLAIM: The Reality Protocol defines an irreducible and aperiodic Markov chain on the $Z$-graph. Let the $Z$-graph be finite, connected, and vertex-transitive under $I_{Sym}$ with $\pi_1 = \mathbb{Z}_3$. The Markov property, stationarity, and $I_{Sym}$ jointly imply the Poisson limit theorem for the transition count and a unique stationary (Gibbs) state.
-NOT: ergodicity fixes the Koide ratio (withdrawn, N145).
-
 [N168 / N169 / N170] (Dirac Operator and Mass Ratios)
 Status: STRONG | A=3
-CLAIM: The Dirac operator on $L(3,1)$ is the Reality Protocol transition operator in the spectral coordinate. Particle masses are the costs of the step in its three characters (eigenvalues in the three $\mathbb{Z}_3$ sectors). Their three-generation form is the one-plane decomposition (N145); the values are registered.
-NOT: mass ratios are outputs of a topological computation (they are what stays and the step with its direction, N145/N232) · $L(3,1)$ was an assumed input [now DEMONSTRATED via N370].
+CLAIM: The Dirac operator on $L(3,1)$ writes the cost of the step in its three characters (eigenvalues in the three $\mathbb{Z}_3$ sectors). The three-generation form of the masses is the one step read in its three characters (N145); the values are registered.
+NOT: mass ratios are outputs of a topological computation · $L(3,1)$ is an assumed input (it is the closure of the step that neither returns nor needs a choice, Step 3e)
 
 [N175 / N176 / N177] (CKM Matrix and CP Violation)
 Status: DEMONSTRATED | A=4
@@ -2318,7 +2271,7 @@ NOT: $L(3,1)$ is no longer a postulate [DEMONSTRATED: non-return and a unique st
 
 [N182] (Path Integral)
 Status: DEMONSTRATED | A=3 
-CLAIM: The $A_0$ path of least resistance and the Feynman path integral are isomorphic. The isomorphism is exact in the classical limit ($\hbar \to 0$). In the full quantum regime, $A_0$ is the classical residue; the reduction requires either $\hbar \to 0$ or $Z_{hidden} \to 0$ (a complete registration, which does not exist).
+CLAIM: The Feynman path integral writes how whole registrations fall as a sum of amplitudes over the description's alternatives (paths); the classical path is where many registrations together carry the path (stationary phase). The quantum and the classical reading are both the step; A₀ is not the classical residue of quantum mechanics.
 NOT: see chapter context.
 
 COGNITIVE SYSTEMS, NEUROSCIENCE AND CONSCIOUSNESS
@@ -2590,11 +2543,6 @@ N188 --> N_InversiveTheory : alternatives_dissolve_via_no_external_frame [D]
 N188 --> DEF : qualia_realise_argmin_Z_in_BPI_internal_coordinate [D]
 
 
-[N194 / N195 / N196] (Classical Limit)
-Status: DEMONSTRATED | A=3 
-CLAIM: Scale-Dependent Probability: At $r \gg r_0$, the spectral dimension $d_s \to 4$. The transition function $|\psi|^2 \sim r^{-d_s(r)}$ gives $|\psi|^2 \sim r^{-4}$, which for wave amplitudes ($\psi \sim r^{-2}$) precisely recovers the inverse-square law — the correct classical field behaviour. The spectral dimension formula continuously bridges quantum mechanics and classical gravity.
-NOT: gravity is a force $\cdot$ time is fundamental $\cdot$ collapse is real.
-
 [N197 / N198 / N199 / N200] (Vacuum and Graviton)
 Status: DEMONSTRATED | A=4
 CLAIM: N197/N198: the vacuum is not an object with an energy density — "vacuum" names the argmin of transition cost; the cosmological-constant problem compares the observed $\Lambda$ with a sum attributed to that object (R1). Whether zero-point fluctuations gravitate is not settled (their differences are registered: Casimir, Lamb shift). N200: no graviton — not as a mediator of force between bodies (nothing is transferred, Trap 6) and not as a quantum of a field of cost (there is no field of cost over a container); discreteness is already per registration (at least one paid bit). The reason is not "gravity is thermodynamic, so nothing to quantise" (phonons refute that inference). N199 (numerical $\Lambda$ from de Sitter thermodynamics) is definitional at measured $H_\Lambda$ and is not a claim.
@@ -2797,30 +2745,6 @@ Status: DEMONSTRATED | A=4
 CLAIM: Weber–Fechner as the measure without an outside unit. The only measure invariant under rescaling is $dx/x$; a registration whose cost does not depend on an outside unit encodes intensity as $S = k\log(I/I_0)$ with constant just-noticeable fraction $\Delta I/I = w$. The value of $w$ for a modality is registered, not fixed here. Where a unit enters (noise floor at low light), the law bends there (square-root law) — not a counter-example but where a unit enters.
 WHY DEMONSTRATED: an alternative would need a scale-free registration with a measure other than $dx/x$; any other measure changes under rescaling, i.e. carries a unit — a comparison with something outside the registration.
 NOT: BPI optimising under a budget · numerical $w$ values derived
-
-[N328] (Casimir A₀ Correction)
-Status: DEMONSTRATED | A=3
-CLAIM: The Casimir force between parallel plates at separation $d$ is modified by spectral dimension transition:
-$F/A \propto d^{-d_s(d)}$, where $d_s(d) = 2 + 2d/(d+r_0)$.
-Standard QM gives $F/A \propto d^{-4}$ (assuming $d_s = 4$ throughout). At $d \sim r_0 \sim 1$–$10$ nm, $d_s < 4$, predicting a weaker-than-$d^{-4}$ force. This is the clearest experimentally accessible novel prediction of the framework.
-FALSIFICATION: precision Casimir measurement at $d < 5$ nm showing no deviation from $d^{-4}$ would falsify the spectral dimension transition. Confirmation would also validate $r_0$ estimate.
-PROOF: N067 (d_s(r) = 2+2r/(r+r₀), DEMONSTRATED) → Casimir zero-point integral uses d_s modes: E ∝ ∫k^{d_s-1}dk → F ∝ d^{-(2+d_s/2)}. Check: d_s=4 → F ∝ d^{-4} ✓ (standard Casimir). At d~r₀: d_s<4 → force weakens. FORCED from N067.
-
-NOT: this is the standard Casimir effect (it predicts a deviation from it) · $r_0 \approx 1$–$10$ nm is arbitrary (it is the thermal de Broglie wavelength, derived).
-
-[N349] (Hopf Fibration Derivation of n=3)
-Status: DEMONSTRATED | A=4
-CLAIM: The deck $\mathbb{Z}_3$ of $L(3,1)$ is the Hopf $\mathbb{Z}_3$.
-The Hopf fibration $S^1 \hookrightarrow S^3 \to S^2$ (Chern class $c_1=1$) gives
-$\mathbb{Z}_n \subset U(1)$ acting on $S^3$ by $(z_1,z_2) \mapsto (\omega z_1, \omega z_2)$.
-Deck eigenvalue structure: $\{\omega, \omega, \bar{\omega}, \bar{\omega}\}$ (double complex pair).
-$\mathbb{Z}_n \subset U(1) \subset \mathbb{C}^*$ is inherently complex: all non-trivial reps
-have FS-indicator $= 0$ iff $n$ is an odd prime (N350). Odd primes remaining: $\{3,5,7,\ldots\}$.
-$n=3$: the only odd order with one step up to orientation ($\varphi(n)/2 = 1$; Step 3e); $5, 7, \ldots$ are not larger losers but readings that would need a choice. No empirical input.
-Connection to CS: $\text{CS}(L(n,1)) = 1/n$; the Hopf $\mathbb{Z}_n$ directly generates
-this Chern-Simons invariant via the Chern class of the circle bundle.
-NOT: $n=3$ is chosen to match three generations (consequence, not cause) $\cdot$
-$n=3$ is the smallest in a catalogue (there is no catalogue: it is the one step without choice).
 
 [N350] (Frobenius-Schur KO-Dimension Filter)
 Status: DEMONSTRATED | A=4
@@ -3183,12 +3107,10 @@ N_Triangulation --> DEF              : triangulation_grounds_Z_decomposition [D]
 N_Triangulation --> N370             : triangulation_is_primary_Z2_exclusion [D]
 N_Triangulation --> DEF              : triangulation_is_self-referential_closure [D]
 N_Triangulation --> N_Invariants     : triangulation_forces_three_invariant_types [D]
-N_Triangulation --> N067             : triangulation_forces_spectral_dim_3 [D]
 N_Triangulation --> N_Logic          : triangulation_grounds_three_term_structure [D]
 N_Triangulation --> N_ZGaugeDecomposition : triangulation_grounds_three_gauge_types [D]
 DEF             --> N_Triangulation  : A0_requires_triangulation_for_Z [D]
 N370            --> N_Triangulation  : baryon_exclusion_confirms_triangulation [D]
-N067            --> N_Triangulation  : spectral_dim_3_confirms_triangulation [D]
 N_Logic         --> N_Triangulation  : three_term_logic_confirms_triangulation [D]
 
 

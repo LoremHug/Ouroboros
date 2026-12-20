@@ -69,73 +69,6 @@ edges:
       IS the closure-condition of grammar-trap-generated questions; no
       alternative formulation closes without contradiction.
 
-  - source: DEF
-    target: N165
-    label: definition_requires_ergodicity
-    edge_status: D
-    justification: |
-      DEF defines A₀ = argmin Z as the unique stable transitioning that an
-      iterated description-process converges to. The operative convergence
-      discharger here is NOT Banach contraction (no pair-metric on
-      description-space and no contraction constant q<1 is exhibited — naming
-      Banach would be a Trap 3 proxy). It is the ergodicity of the Reality
-      Protocol Markov chain: N165 provides Perron-Frobenius coverage to the
-      unique Gibbs state from any initial state. Ergodicity/Perron-Frobenius
-      is one coordinate-discharger of the substrate forced-uniqueness pattern
-      (the same conclusion Banach, Lyapunov, Knaster-Tarski reach through
-      other completeness structures). Without this coverage, DEF's convergence
-      claim is incomplete.
-    why_forced: |
-      Alternative requires either (a) A₀ converges without ergodicity — but
-      then some basin is permanently hidden, contradicting Z_hidden > 0 (completeness has no reading) which
-      already requires that the observer's accessible substrate is fully
-      explored under the Z-cost gradient (per Registration Lemma N112);
-      or (b) DEF's fixed-point claim is weakened — but then A₀(A₀)=A₀ stops
-      being structural inevitability and becomes a hypothesis. No
-      structurally coherent alternative.
-
-  - source: N_Triangulation
-    target: N067
-    label: triangulation_forces_spectral_dim_3
-    edge_status: D
-    justification: |
-      Triangulation forces Z to have exactly 3 components. The same π₁(L(3,1))
-      = Z₃ acting on S³ that produces the 3-fold Z-decomposition also forces
-      the spectral dimension formula d_s(r) = 2 + 2r/(r + r_0) via RG fixed
-      point analysis (η = 0 exact for the linear A₀ operator). At the unique
-      half-transition scale r_0, d_s(r_0) = 3. The same "3" appears in both
-      coordinates because both follow from one topological fact.
-    why_forced: |
-      Alternative requires either (a) d_s(r_0) ≠ 3 — but RG analysis with
-      η = 0 (Nelson 1966; Wilson-Fisher) gives the unique formula d_s(r) =
-      2 + 2r/(r + r_0); substitution at r = r_0 yields exactly 3 with no
-      free parameter; or (b) triangulation has Z components ≠ 3 — but
-      N_Triangulation establishes the triangulation principle (3 minimal
-      Z-components for unique localisation in transition-space) as forced
-      by the uniqueness of the step, not by comparison. Both routes converge on 3, and the
-      convergence is itself structural, not coincidental.
-
-  - source: N067
-    target: N_Triangulation
-    label: spectral_dim_3_confirms_triangulation
-    edge_status: D
-    justification: |
-      Independent topological derivation (sec:spectral-dim-prob via L(3,1)
-      Hopf fibration, RG fixed point with η = 0) yields d_s(r_0) = 3 with no
-      reference to Z-decomposition. This is a coordinate confirmation of
-      the triangulation count: two independent calculations (Z-component
-      count from triangulation, spectral dimension from RG) yielding the
-      same integer 3 is the structural signature of one fact in two
-      coordinates.
-    why_forced: |
-      The convergence is forced because both calculations descend from
-      π₁(L(3,1)) = Z₃: the Z-decomposition via the Z₃ covering action
-      (N_ZGaugeDecomposition), the spectral dimension via the Z₃ fibre-
-      freezing in the Hopf fibration. Were the values different, that would
-      signal inconsistent topology between the two coordinate expressions.
-      Their identity at value 3 is forced by the same underlying topological
-      structure.
-
   - source: N_ZGaugeDecomposition
     target: N129
     label: Z_components_are_algebra_summands
@@ -296,30 +229,6 @@ edges:
       C4 failed → L(3,1) topology" — when C4 fails, φ-emergence is
       structurally prevented and Z_3 attractor takes over. The transition
       condition C4 is itself the structural witness of the pairing.
-
-  - source: N_PhiAttractor
-    target: N067
-    label: phi_scale_in_spectral_dim_formula
-    edge_status: S
-    justification: |
-      The cortex application combines φ-attractor with the spectral dimension
-      formula d_s(r) = 2 + 2r/(r + r_0) from N067, evaluated at the φ-scale
-      r* = r_0/φ. This gives predicted fractal dimension d_f = d_s(r_0/φ) =
-      2 + 2/φ² ≈ 2.764, matching measured cortex fractal dimension
-      d_f ≈ 2.73 (Kiselev et al. 2003), which corresponds to r/r_0 ≈ 1/φ.
-      The two structural results combine to make a quantitative prediction
-      confirmed empirically.
-    why_forced: |
-      STRONG, not DEMONSTRATED, because the identification step "cortex is
-      a C1-C5 substrate with characteristic scale r* = r_0/φ" requires
-      anatomical/developmental verification beyond pure structure. But the
-      mathematical machinery is forced: without N067's RG-derived d_s(r)
-      formula, the φ-scale has no metric to project onto; without
-      N_PhiAttractor's identification of r* = r_0/φ as the cortex
-      characteristic scale, N067's formula has no specific evaluation point
-      for cortex. The combined prediction matches measurement; alternative
-      requires independent derivation of cortex fractal dim from non-A_0
-      principles, which would introduce a free parameter.
 
   - source: N_PhiAttractor
     target: N_EngagementArchitecture
@@ -1202,19 +1111,6 @@ edges:
       that N341 relies on. Direction: cited grounds citing per framework
       convention.
 
-  - source: N067
-    target: N341
-    label: spectral_dim_3_matches_ecology_d_3
-    edge_status: D
-    justification: |
-      N067 grounds N341's structural derivation as cited in N341's
-      content: "d_s(r_0)=3 coincides because biological transport networks are space-filling".
-    why_forced: |
-      Explicit citation in N341's claim/content identifies N067 as
-      structural input. Removing N067 dissolves the derivation chain
-      that N341 relies on. Direction: cited grounds citing per framework
-      convention.
-
   - source: N043
     target: N337
     label: information_laws_ground_scale_free_degree
@@ -1332,19 +1228,6 @@ edges:
       that N087 relies on. Direction: cited grounds citing per framework
       convention.
 
-  - source: N067
-    target: N087
-    label: spectral_dim_grounds_planck_length_via_d_s_2
-    edge_status: D
-    justification: |
-      N067 grounds N087's structural derivation as cited in N087's
-      content: "d_s = 2 UV limit of spectral dimension N067 with Planck length".
-    why_forced: |
-      Explicit citation in N087's claim/content identifies N067 as
-      structural input. Removing N067 dissolves the derivation chain
-      that N087 relies on. Direction: cited grounds citing per framework
-      convention.
-
   - source: N350
     target: N179
     label: frobenius_schur_KO_dim_6_grounds_pauli_anticommutator
@@ -1397,32 +1280,6 @@ edges:
       that N038b relies on. Direction: cited grounds citing per framework
       convention.
 
-  - source: N067
-    target: N328
-    label: spectral_dim_grounds_casimir_correction
-    edge_status: D
-    justification: |
-      N067 grounds N328's structural derivation as cited in N328's
-      content: "PROOF: N067 (d_s(r) = 2+2r/(r+r_0), DEMONSTRATED) -> Casimir zero-point integral".
-    why_forced: |
-      Explicit citation in N328's claim/content identifies N067 as
-      structural input. Removing N067 dissolves the derivation chain
-      that N328 relies on. Direction: cited grounds citing per framework
-      convention.
-
-  - source: N350
-    target: N349
-    label: frobenius_schur_grounds_hopf_minimality
-    edge_status: D
-    justification: |
-      N350 grounds N349's structural derivation as cited in N349's
-      content: "non-trivial reps have FS-indicator = 0 iff n is odd prime (N350)".
-    why_forced: |
-      Explicit citation in N349's claim/content identifies N350 as
-      structural input. Removing N350 dissolves the derivation chain
-      that N349 relies on. Direction: cited grounds citing per framework
-      convention.
-
   - source: N352
     target: N351
     label: ABS_investigation_grounds_D4_triality_distinct_subgroups
@@ -1462,19 +1319,6 @@ edges:
       that N352 relies on. Direction: cited grounds citing per framework
       convention.
 
-  - source: N349
-    target: N352
-    label: hopf_minimality_n_3_via_independent_demo
-    edge_status: D
-    justification: |
-      N349 grounds N352's structural derivation as cited in N352's
-      content: "n=3 DEMONSTRATED independently by N349+N350".
-    why_forced: |
-      Explicit citation in N352's claim/content identifies N349 as
-      structural input. Removing N349 dissolves the derivation chain
-      that N352 relies on. Direction: cited grounds citing per framework
-      convention.
-
   - source: N350
     target: N352
     label: frobenius_schur_n_3_via_independent_demo
@@ -1499,19 +1343,6 @@ edges:
       Explicit citation in N353's claim/content identifies N_Bar as
       structural input. Removing N_Bar dissolves the derivation chain
       that N353 relies on. Direction: cited grounds citing per framework
-      convention.
-
-  - source: N067
-    target: N360
-    label: spectral_dim_grounds_connes_metric_identification
-    edge_status: D
-    justification: |
-      N067 grounds N360's structural derivation as cited in N360's
-      content: "All results about d_Z (spectral dimension N067) are simultaneously results about Connes geometry".
-    why_forced: |
-      Explicit citation in N360's claim/content identifies N067 as
-      structural input. Removing N067 dissolves the derivation chain
-      that N360 relies on. Direction: cited grounds citing per framework
       convention.
 
   - source: N002
@@ -1566,19 +1397,6 @@ edges:
       that N363 relies on. Direction: cited grounds citing per framework
       convention.
 
-  - source: N067
-    target: N363
-    label: spectral_dim_transition_grounds_zipf
-    edge_status: D
-    justification: |
-      N067 grounds N363's structural derivation as cited in N363's
-      content: "spectral dimension transition at r_0 (N067)".
-    why_forced: |
-      Explicit citation in N363's claim/content identifies N067 as
-      structural input. Removing N067 dissolves the derivation chain
-      that N363 relies on. Direction: cited grounds citing per framework
-      convention.
-
   - source: N337
     target: N363
     label: scale_free_networks_alpha_3_via_BA
@@ -1603,19 +1421,6 @@ edges:
       Explicit citation in N016's claim/content identifies N188 as
       structural input. Removing N188 dissolves the derivation chain
       that N016 relies on. Direction: cited grounds citing per framework
-      convention.
-
-  - source: N315
-    target: N264
-    label: variational_principle_uncertainty_grounds_r0_balance
-    edge_status: D
-    justification: |
-      N315 grounds N264's structural derivation as cited in N264's
-      content: "edge target from N321 (Uncertainty Principle as Z-balance), N321 alias of N315".
-    why_forced: |
-      Explicit citation in N264's claim/content identifies N315 as
-      structural input. Removing N315 dissolves the derivation chain
-      that N264 relies on. Direction: cited grounds citing per framework
       convention.
 
   - source: N301
@@ -1706,36 +1511,6 @@ edges:
     why_forced: |
       N074's claim invokes N370-content as structural input;
       removing N370 dissolves N074's derivation chain.
-
-  - source: N067
-    target: N094
-    label: spectral_dim_2_grounds_SO2_U1_at_sub_r0
-    edge_status: D
-    justification: |
-      N067 grounds N094's argument: At scale r_S < r_0, d_s = 2 implies SO(2)xU(1) symmetry with complex phases.
-    why_forced: |
-      N094's claim invokes N067-content as structural input;
-      removing N067 dissolves N094's derivation chain.
-
-  - source: N067
-    target: N097
-    label: spectral_dim_grounds_decoherence_timescale
-    edge_status: D
-    justification: |
-      N067 grounds N097's argument: Decoherence timescale derived from A_0 via cross-section using d_s(r) formula.
-    why_forced: |
-      N097's claim invokes N067-content as structural input;
-      removing N067 dissolves N097's derivation chain.
-
-  - source: N067
-    target: N098
-    label: spectral_dim_grounds_diffusion_metric
-    edge_status: D
-    justification: |
-      N067 grounds N098's argument: g^(Z) equals Riemannian at r >> r_0 and quantum random-walk at r << r_0 — uses N067 d_s(r).
-    why_forced: |
-      N098's claim invokes N067-content as structural input;
-      removing N067 dissolves N098's derivation chain.
 
   - source: N370
     target: N103
@@ -1847,16 +1622,6 @@ edges:
       N145's claim invokes N112-content as structural input;
       removing N112 dissolves N145's derivation chain.
 
-  - source: N165
-    target: N145
-    label: ergodicity_grounds_koide_r_sqrt2
-    edge_status: D
-    justification: |
-      N165 grounds N145's argument: r_Koide = sqrt(2) demonstrated via ergodicity theorem (Gibbs equipartition).
-    why_forced: |
-      N145's claim invokes N165-content as structural input;
-      removing N165 dissolves N145's derivation chain.
-
   - source: N370
     target: N168
     label: L31_grounds_dirac_operator
@@ -1906,16 +1671,6 @@ edges:
     why_forced: |
       N182's claim invokes DEF-content as structural input;
       removing DEF dissolves N182's derivation chain.
-
-  - source: N067
-    target: N194
-    label: spectral_dim_4_grounds_classical_limit
-    edge_status: D
-    justification: |
-      N067 grounds N194's argument: classical limit at r >> r_0: d_s -> 4.
-    why_forced: |
-      N194's claim invokes N067-content as structural input;
-      removing N067 dissolves N194's derivation chain.
 
   - source: N078
     target: N206
@@ -2076,26 +1831,6 @@ edges:
     why_forced: |
       N259's claim invokes N_InversiveTheory-content as structural input;
       removing N_InversiveTheory dissolves N259's derivation chain.
-
-  - source: N370
-    target: N265
-    label: L31_S3_covering_grounds_Z2_breaking
-    edge_status: D
-    justification: |
-      N370 grounds N265's argument: S^3 -> Z_2 symmetry breaking sub-r_0 from covering structure.
-    why_forced: |
-      N265's claim invokes N370-content as structural input;
-      removing N370 dissolves N265's derivation chain.
-
-  - source: N067
-    target: N265
-    label: spectral_dim_grounds_sub_r0_stochasticity
-    edge_status: D
-    justification: |
-      N067 grounds N265's argument: d_s(r) at r << r_0 gives stochastic regime.
-    why_forced: |
-      N265's claim invokes N067-content as structural input;
-      removing N067 dissolves N265's derivation chain.
 
   - source: N245
     target: N323
@@ -2456,16 +2191,6 @@ edges:
     why_forced: |
       N054's claim invokes N_InversiveTheory-content as structural input;
       removing N_InversiveTheory dissolves N054's derivation chain.
-
-  - source: N067
-    target: N057
-    label: spectral_dim_grounds_QM_as_coordinate_system
-    edge_status: D
-    justification: |
-      N067 grounds N057's argument: QM as coordinate system for sub-r_0 manifold dynamics.
-    why_forced: |
-      N057's claim invokes N067-content as structural input;
-      removing N067 dissolves N057's derivation chain.
 
   - source: N_InversiveTheory
     target: N057
@@ -6947,22 +6672,6 @@ edges:
   # === Spectral dimension transition scale ===
 
   - source: N094
-    target: N067
-    label: subr0_phase_at_spectral_dim_transition
-    edge_status: D
-    justification: |
-      N094's SO(2)×U(1) phase structure at sub-r_0 scales corresponds
-      precisely to the d_s(r) transition documented in N067 (spectral
-      dimension d_s = 2 + 2r/(r+r_0)). At r << r_0, d_s → 2 forces
-      complex-phase structure (N094); at r >> r_0, d_s → 4 forces
-      classical 4D structure. Same transition, two coordinate readouts.
-    why_forced: |
-      N094's complex-phase emergence and N067's d_s=2 limit are the
-      same scale-transition phenomenon. Without the explicit edge,
-      they appear as independent phenomena; with it, they are one
-      structural transition.
-
-  - source: N094
     target: N_Triangulation
     label: r0_is_triangulation_transition_scale
     edge_status: D
@@ -6977,22 +6686,6 @@ edges:
       no structural significance; with it, r_0 marks the scale where
       triangulation can be maintained vs. where it cannot. The
       relationship is structural, not coincidental.
-
-  - source: N067
-    target: N_NoSeparatePieces
-    label: spectral_dim_scale_is_coord_not_piece
-    edge_status: D
-    justification: |
-      d_s(r) = 2 + 2r/(r+r_0) shows dimension as scale-coordinate, not
-      a fixed property of "the geometry as a piece". Different scales
-      have different effective dimensions — but it is one structure
-      read at different coordinates, not different geometric pieces.
-      This is N_NoSeparatePieces in the spectral-geometry substrate.
-    why_forced: |
-      Treating d_s at different scales as different geometries
-      contradicts N_NoSeparatePieces; the scale-coordinate reading
-      respects it. The formula's continuous interpolation between
-      d_s=2 (UV) and d_s=4 (IR) is what makes the unity manifest.
 
   # Round 20: meta-claim — modern ontological paradigm as grammar-bound
   # The R1-R4 traps are not bugs of specific theories. They are systematic
@@ -8759,18 +8452,6 @@ edges:
 
   # === N098: Diffusion Metric IR/UV ===
 
-  - source: N098
-    target: N067
-    label: diffusion_metric_transition_at_r0_is_spectral_dim_transition
-    edge_status: D
-    justification: |
-      g^(Z) Riemannian at IR vs quantum-walk at UV with crossover at
-      r_0 IS the same r_0 that controls d_s(r) transition (N067).
-      N098 + N067 are paired metric-level and dimension-level readings.
-    why_forced: |
-      Same r_0 governs both transitions; the metric and dimension
-      consequences must be linked. Pair forced.
-
   # === N103: Complex Hilbert from Z_3 ===
 
   - source: N103
@@ -8899,42 +8580,7 @@ edges:
 
   # === N165: Ergodicity ===
 
-  - source: N165
-    target: DEF
-    label: ergodicity_grounds_in_argmin_Z_chain_structure
-    edge_status: D
-    justification: |
-      Reality Protocol = ergodic Markov chain on Z-graph converging
-      to unique Gibbs stationary distribution. The argmin Z structure
-      determines the chain's transition probabilities — ergodicity
-      is DEF's long-time consequence.
-    why_forced: |
-      Markov chain without DEF grounding is empirical model; with
-      DEF, the chain is forced.
-
-  - source: N165
-    target: N007
-    label: ergodicity_realises_self_referential_closure_dynamically
-    edge_status: D
-    justification: |
-      Ergodic convergence to unique stationary state IS the dynamical
-      realisation of N007's self-referential closure. N007 = static
-      structural form; N165 = dynamic ergodic form.
-    why_forced: |
-      Static and dynamic readings of same closure must be linked.
-
   # === N189, N194, N197 ===
-
-  - source: N194
-    target: N067
-    label: classical_limit_via_d_s_to_4_at_large_r
-    edge_status: D
-    justification: |
-      At r >> r_0, d_s → 4 forces inverse-square law (classical limit).
-      N067 supplies the d_s formula; N194 the classical-limit reading.
-    why_forced: |
-      Classical limit derivation requires d_s asymptotic behaviour;
-      forced pair.
 
   - source: N197
     target: N078
@@ -8951,18 +8597,6 @@ edges:
   # === N232, N243: CKM derivation chain ===
 
   # === N327, N328, N332: thermodynamic / social ===
-
-  - source: N328
-    target: N067
-    label: casimir_correction_via_d_s_at_subnano
-    edge_status: D
-    justification: |
-      Casimir force F/A ∝ d^(-d_s(d)) corrections come from N067's
-      d_s(d) formula at nm scale near r_0. Standard QM uses d_s = 4;
-      N328 uses the scale-dependent value.
-    why_forced: |
-      d_s formula application across substrates structurally forced;
-      Casimir is one canonical case.
 
   - source: N332
     target: N078
@@ -9036,28 +8670,6 @@ edges:
       paired by substrate identity.
     why_forced: |
       Multi-scale biological A_0 must be cross-linked.
-
-  - source: N349
-    target: N370
-    label: hopf_fibration_grounds_L31_Z3_via_Z3_in_U1
-    edge_status: D
-    justification: |
-      Z_3 deck of L(3,1) = Hopf Z_3 from S^1 ↪ S^3 → S^2 with c_1=1.
-      N349 supplies the Hopf-fibration derivation; N370 uses the
-      result (L(3,1) inevitability).
-    why_forced: |
-      Manifold uniqueness + Hopf derivation paired by definition.
-
-  - source: N349
-    target: N107
-    label: hopf_fibration_paired_with_simplicial_chain_complex
-    edge_status: D
-    justification: |
-      Hopf fibration n=3 derivation (N349) and simplicial chain
-      complex H_1 ≠ 0 (N107) are two homological-substrate readings
-      forcing the same n=3 outcome.
-    why_forced: |
-      Same outcome from two routes must be linked; pair required.
 
   - source: N353
     target: N370
@@ -9362,29 +8974,6 @@ edges:
       Without DEF grounding, isomorphism is structural curiosity;
       with it, Dirac operator IS A_0 in spinor coordinates.
 
-  - source: N194
-    target: N061
-    label: classical_limit_paired_with_born_rule_limit
-    edge_status: D
-    justification: |
-      At r >> r_0 the inverse-square law recovery + Born rule's
-      classical limit operate together: N194 the classical-amplitude
-      limit; N061 the probability-rule consequence.
-    why_forced: |
-      Classical limit must be consistent across amplitude and
-      probability readings; pair forced.
-
-  - source: N194
-    target: N182
-    label: classical_limit_paired_with_path_integral_classical_residue
-    edge_status: D
-    justification: |
-      N182's "A_0 is classical residue of path integral at ℏ→0" and
-      N194's "classical limit at d_s → 4" are the same limit at two
-      coordinate readings — quantum-action vs scale-dimension.
-    why_forced: |
-      Sibling classical-limit readings forced by structural unity.
-
   - source: N250
     target: N218
     label: RH_neutrino_grounds_in_generation_isomorphism
@@ -9431,30 +9020,6 @@ edges:
     why_forced: |
       Algebra block-structure consequences must reference algebra
       definition; pair forced.
-
-  - source: N328
-    target: N094
-    label: casimir_correction_via_subr0_phase_structure
-    edge_status: D
-    justification: |
-      Casimir correction at d ~ r_0 (1-10 nm) operates in the same
-      sub-r_0 regime where N094's SO(2)×U(1) complex-phase structure
-      emerges. N328 + N094 are sibling sub-r_0 phenomena.
-    why_forced: |
-      Same scale regime produces multiple effects; sibling cross-link
-      required.
-
-  - source: N328
-    target: DEF
-    label: casimir_correction_grounds_in_argmin_Z_at_quantum_scale
-    edge_status: D
-    justification: |
-      Casimir force F/A ∝ d^(-d_s(d)) is the argmin Z prediction at
-      sub-r_0 quantum scale where d_s deviates from 4. DEF directly
-      applied.
-    why_forced: |
-      Without DEF grounding, scale-dependent correction is empirical
-      formula; with it, forced consequence.
 
   # Round 25: complexity as efficient dissipation — new structural node + edges
 
@@ -10089,27 +9654,6 @@ edges:
     why_forced: |
       Decoherence + path integral paired by definition.
 
-  - source: N194
-    target: DEF
-    label: classical_limit_argmin_Z_at_large_r
-    edge_status: D
-    justification: |
-      Classical limit at r >> r_0 with d_s → 4 = argmin Z asymptotic
-      in scale-dimension substrate. DEF in classical regime.
-    why_forced: |
-      Without DEF, classical limit is "what we see"; with DEF, it
-      is forced asymptotic.
-
-  - source: N194
-    target: N182
-    label: classical_limit_paired_with_path_integral_classical_residue
-    edge_status: D
-    justification: |
-      A_0 = classical residue of path integral at ℏ → 0 (per N182);
-      N194 + N182 are paired classical-limit readings.
-    why_forced: |
-      Classical limit cross-readings forced.
-
   # === N311, N350, N351, N352 — math/topology infrastructure ===
 
   - source: N311
@@ -10207,35 +9751,6 @@ edges:
       manifold supplied by N370.
     why_forced: |
       Manifold-grounded investigation forced.
-
-  - source: N264
-    target: DEF
-    label: r0_transition_point_argmin_Z_metric_crossover
-    edge_status: D
-    justification: |
-      Z-metric transition point at r_0 IS argmin Z transition
-      between metric regimes — DEF at scale-transition.
-    why_forced: |
-      r_0 as scale boundary forced by argmin transition structure.
-
-  - source: N264
-    target: N067
-    label: r0_paired_with_spectral_dimension_transition
-    edge_status: D
-    justification: |
-      r_0 of Z-metric crossover = same r_0 in d_s(r) formula (N067).
-      Sibling scale-transition readings.
-    why_forced: |
-      Same scale parameter, two readings; pair forced.
-
-  - source: N264
-    target: N370
-    label: r0_grounds_in_L31_radius
-    edge_status: D
-    justification: |
-      r_0 ∝ L(3,1) radius; manifold-derived scale.
-    why_forced: |
-      Manifold-grounded scale forced.
 
   # === N_Bar — Dirac spectrum on L(3,1) ===
 
@@ -11447,16 +10962,6 @@ edges:
       UV regime A_0 + DEF grounding forced.
 
   - source: N274
-    target: N067
-    label: spectral_dim_2_UV_paired_with_full_d_s_formula
-    edge_status: D
-    justification: |
-      N274 is the UV asymptote (d_s → 2 at r → 0) of N067's full
-      d_s(r) = 2 + 2r/(r+r_0) formula. Asymptote + formula pair.
-    why_forced: |
-      Asymptote + formula paired definitionally.
-
-  - source: N274
     target: N370
     label: UV_regime_grounds_in_L31_substrate
     edge_status: D
@@ -11560,29 +11065,6 @@ edges:
       Continuous attractor siblings forced.
 
   # === N265: S³→Z_2 sub-r_0 stochasticity — strengthen ===
-  - source: N265
-    target: DEF
-    label: subr0_stochasticity_argmin_Z_unsplit_Z_components
-    edge_status: D
-    justification: |
-      Sub-r_0 stochasticity from un-split Z_hidden/Z_struct is
-      argmin Z under degenerate-coordinate substrate (DEF in
-      sub-r_0 regime).
-    why_forced: |
-      Sub-r_0 A_0 + DEF grounding forced.
-
-  - source: N265
-    target: N094
-    label: subr0_stochasticity_paired_with_complex_phase_emergence
-    edge_status: D
-    justification: |
-      N265 (S³→Z_2 not yet broken at sub-r_0) and N094 (SO(2)×U(1)
-      complex phases at sub-r_0) are paired sub-r_0 structural
-      readings — symmetry-breaking pre-state + complex-phase
-      consequence.
-    why_forced: |
-      Sub-r_0 phenomena cross-linked by N_NoSeparatePieces.
-
   # Round 32: strengthen core coverage for 10 visually-isolated nodes
   # Each had 1-2 core edges (mostly via N370 only). Adding direct DEF
   # links + additional core principles where forced.
@@ -16297,19 +15779,6 @@ edges:
     edge_status: D
     justification: |
       Forced (grounds). Source content asserts: "Direct application of N_TopologyProcessIdentity: LM, human, response are coordinate readings of one process".
-      The relation was present in node content but absent from topology
-      (met only via DEF / generic hub), erasing the specific forcing.
-    why_forced: |
-      Removing this edge loses a forcing relation the node's own text states;
-      restoring it makes the grounds link visible in topology rather than
-      routed through the generic A_0 root. Edge-discipline: forced edges are payload.
-
-  - source: N067
-    target: N344
-    label: spectral_dimension_grounds_classical_logic_regime
-    edge_status: D
-    justification: |
-      Forced (grounds). Source content asserts: "transition zone IS r_0 per N067 (spectral dimension scale-dependence)".
       The relation was present in node content but absent from topology
       (met only via DEF / generic hub), erasing the specific forcing.
     why_forced: |
@@ -22060,62 +21529,6 @@ nodes:
     level: 1
     is_placeholder: false
 
-  - id: N165
-    title: Ergodicity of the Reality Protocol
-    layer: structure
-    status: DEMONSTRATED
-    anchors: 3
-    a_infinity: false
-    is_placeholder: false
-    summary: |
-      Reality Protocol is an ergodic Markov chain on the Z-graph. The chain
-      converges to a unique stationary distribution (Gibbs state) uniform on
-      each Z3-orbit. Single result simultaneously closes three previously
-      open problems: derivation of r=√2 (Koide), Poisson distribution of A0
-      transitions, and emergence of complex Hilbert space.
-    why_status: |
-      DEMONSTRATED conditional on axiom F (finite Z-graph), which follows from
-      the Bekenstein-Hawking / Bousso covariant entropy bound: any finite
-      spatial region has finite degrees of freedom. Three independent
-      sub-results form the chain: (F) finiteness via holographic bound,
-      (I) irreducibility via vertex-transitivity under I_Sym on a connected
-      3-manifold, (A) aperiodicity via Z3 (odd-cycle, non-bipartite) plus
-      monotonic Z_therm increase. Perron-Frobenius then gives the unique
-      stationary distribution. A=3 from these three independent confirmation
-      paths. Note: consequence (3) — complex Hilbert space — is STRONG not
-      DEMONSTRATED, carried by the identification step L^2(L(3,1)) = physical
-      Hilbert space; consequences (1) and (2) are full DEMONSTRATED given
-      ergodicity.
-  - id: N067
-    title: Spectral Dimension d_s(r) and the Half-Transition Scale
-    layer: structure
-    status: DEMONSTRATED
-    anchors: 3
-    a_infinity: false
-    is_placeholder: false
-    summary: |
-      The spectral dimension d_s(r) = 2 + 2r/(r + r_0) follows uniquely from
-      RG fixed-point analysis with η = 0 (exact for the linear A_0 operator).
-      At the unique half-transition scale r_0, d_s(r_0) = 3. Three independent
-      characterisations of r_0 coincide: (i) scale where d_s = 3, (ii) thermal
-      de Broglie wavelength sqrt(ℏ²/m k_B T), (iii) impedance balance scale
-      where Z_struct = Z_therm. Boundary conditions: d_s(0) = 2 (UV, Z₃ fibre
-      freezing on Hopf base S²), d_s(∞) = 4 (IR, full L(3,1) × ℝ resolved).
-    why_status: |
-      DEMONSTRATED on three independent paths converging on the same formula.
-      (1) Functional form: η = 0 is exact for A_0 = argmin Z (a linear
-      selection operator with no higher-order interactions; Gaussian fixed
-      point per Nelson 1966 / Wilson-Fisher). The RG equation r·dd_s/dr =
-      c(d_s − 2)(4 − d_s) with η = 0 yields uniquely n = 1 in d_s(r) = 2 +
-      2/(1 + (r_0/r)^n). (2) UV boundary d_s(0) = 2: forced by Z₃ fibre-
-      freezing on the Hopf S¹ → S³ → S² of L(3,1); the discrete Z₃
-      direction drops out of the return-probability dimension at r ≪ r_0.
-      (3) IR boundary d_s(∞) = 4: dim(L(3,1)) + dim(ℝ_time) = 3 + 1.
-      Readings that close with it without reference to it: Causal Dynamical Triangulations,
-      Asymptotic Safety Gravity, and Loop Quantum Gravity find d_s(0) = 2
-      in three separate quantum gravity programmes — convergence on the
-      same UV reduction without coordination, evidence the Z₃ fibre-freezing
-      mechanism is universal.
   - id: N129
     title: Spectral Triple Algebra A_F = ℂ ⊕ ℍ ⊕ M_3(ℂ) Derived from L(3,1)
     layer: physics
@@ -22613,12 +22026,6 @@ nodes:
     z_hidden: 0.2
     # Z gauge decomposition via Z_3 covering — structural
 
-  - id: N067
-    z_struct: 0.5
-    z_therm: 0.1
-    z_hidden: 0.4
-    # spectral dim scale-bridge — Z_struct + Z_hidden (UV cutoff)
-
   - id: N078
     z_struct: 0.2
     z_therm: 0.6
@@ -22881,12 +22288,6 @@ nodes:
     z_hidden: 0.1
     # L(3,1) inevitability theorem — pure structural
 
-  - id: N165
-    z_struct: 0.5
-    z_therm: 0.4
-    z_hidden: 0.1
-    # ergodicity of reality protocol — structural + dynamical mixing
-
   - id: N_Math
     z_struct: 0.8
     z_therm: 0.1
@@ -23025,12 +22426,6 @@ nodes:
     z_therm: 0.3
     z_hidden: 0.2
     # psychophysics — structural sensory mapping with thermal noise
-
-  - id: N067
-    z_struct: 0.7
-    z_therm: 0.2
-    z_hidden: 0.1
-    # spectral dimension d_s(r) = 2 + 2r/(r+r_0) — structural with thermal renormalisation
 
   - id: N078
     z_struct: 0.4
@@ -23338,11 +22733,6 @@ nodes:
     z_therm: 0.2
     z_hidden: 0.3
 
-  - id: N194
-    z_struct: 0.5
-    z_therm: 0.2
-    z_hidden: 0.3
-
   - id: N197
     z_struct: 0.3
     z_therm: 0.5
@@ -23393,16 +22783,6 @@ nodes:
     z_therm: 0.2
     z_hidden: 0.1
 
-  - id: N264
-    z_struct: 0.6
-    z_therm: 0.2
-    z_hidden: 0.2
-
-  - id: N265
-    z_struct: 0.6
-    z_therm: 0.2
-    z_hidden: 0.2
-
   - id: N274
     z_struct: 0.4
     z_therm: 0.3
@@ -23438,11 +22818,6 @@ nodes:
     z_therm: 0.2
     z_hidden: 0.1
 
-  - id: N328
-    z_struct: 0.6
-    z_therm: 0.2
-    z_hidden: 0.2
-
   - id: N334
     z_struct: 0.7
     z_therm: 0.2
@@ -23469,11 +22844,6 @@ nodes:
     z_hidden: 0.2
 
   - id: N344
-    z_struct: 0.8
-    z_therm: 0.1
-    z_hidden: 0.1
-
-  - id: N349
     z_struct: 0.8
     z_therm: 0.1
     z_hidden: 0.1
