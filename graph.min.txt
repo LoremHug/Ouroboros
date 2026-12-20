@@ -87,7 +87,7 @@ N_Word_FreeNumberFineTuningPossibleWorlds Holds as: a unit is a comparison with 
 N_Word_HiddenCompleteState Holds as: probability, how whole registrations fall.  >>  N_Ontology:holds_as_a_reading
 N_Word_LawLaidOnStates Holds as: the step, written down.  >>  N_Ontology:holds_as_a_reading
 N_Word_Measurement Holds as: a datum, where the transition could not fall otherwise; reproducing…  >>  N001:as_a_thing_rests_on | N_Ontology:holds_as_a_reading
-N_Word_Nothing Holds as: the word, which names the absence of a step.  >>  N_Ontology:holds_as_a_reading
+N_Word_Nothing Holds as: the name of the form with no step — completeness, a return without…  >>  N_Ontology:holds_as_a_reading
 N_Word_Object Holds as: a holding — the step returning itself as non-return.  >>  N_Ontology:holds_as_a_reading
 N_Word_PriorSymmetricState Holds as: one direction, read as CP violation, as the second law and as the…  >>  N_Closure:read_with | N_Ontology:holds_as_a_reading
 N_Word_Purpose Holds as: the direction — the non-return.  >>  N_Ontology:holds_as_a_reading | N_Word_Time:as_a_thing_rests_on
