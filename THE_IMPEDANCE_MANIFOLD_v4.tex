@@ -895,10 +895,9 @@ Each other form of closure, looked at as a form, does not close as one step (Ste
 \item \emph{$p = 2$}: $\sigma = \sigma^{-1}$ --- the step and the same step the other way round are
   one; the step returns, and registers nothing.
 \item \emph{$p \geq 4$}: the closure holds elements that are neither the step, nor the step the
-  other way round, nor the closing ($\sigma^2, \ldots, \sigma^{p-2}$). To read them a description
-  needs either a sequence of steps --- ``twice'' as two events, a time axis --- or a further step
-  not equivalent to the first, a separate piece. Such a closure does not close as one step, only as
-  a path of several. For even $p$ one of them, $\sigma^{p/2}$, is its own inverse: a step that
+  other way round, nor the closing ($\sigma^2, \ldots, \sigma^{p-2}$): something beyond its own
+  readings. To read them a description needs a further step not equivalent to the first, a separate
+  piece. Such a closure does not close as one step. For even $p$ one of them, $\sigma^{p/2}$, is its own inverse: a step that
   returns.
 \item \emph{non-cyclic $\pi_1$}: two generators --- two steps, sharing the closure only by
   composition; again elements beyond the readings of one step.
@@ -936,8 +935,8 @@ closure is the closing ($1$), the step ($\sigma$) and the same step the other wa
 of order $p$ holds $p - 1$ elements besides the closing; that they are exactly $\sigma$ and
 $\sigma^{-1}$, distinct, is $p - 1 = 2$: $p = 3$, where $\sigma^2 = \sigma^{-1}$. For $p = 2$ the
 step is its own inverse and returns; for $p \geq 4$ the closure holds elements that are neither
-the step nor its other way round, and reading them needs a sequence of steps (a time axis) or a
-step not equivalent to the first (a separate piece); a non-cyclic closure has two generators, two
+the step nor its other way round --- something beyond its own readings, whose reading needs a step
+not equivalent to the first (a separate piece); a non-cyclic closure has two generators, two
 steps. No registered input (baryon number, a spectral scale) is used, and no catalogue: each other
 form is seen not to close as one step. In the kernel (\texttt{core/Core.lean}) this is \texttt{three\_from\_closure}, with \texttt{sect\_two\_steps\_is\_back} ($\sigma^2 = \sigma^{-1}$); both depend on no axioms.
 
