@@ -410,7 +410,7 @@ Each other form of closure, looked at as a form, does not close as one step (Ste
 
 What remains is $p = 3$, where $\sigma^2 = \sigma^{-1}$: the step taken on is the same step the other way round, and nothing else is in the closure. “Three” is the structure of the step: $\sigma^3 = 1$ is an identity — closing, step, step the other way.
 
-Structural chain ( throughout). \[ \underbrace{nothing beyond its own readings}_{\substack{discretely \mathbb{Z}_3: p-1=2 continuously S^3: n(n-1)/2=n}} \;\;\overset{read in topology}{=}\;\; \underbrace{L(3,1)}_{orientation = \eta} \;\;:\;\; \underbrace{\eta, \mathrm{CS}, \pi_1}_{its readings} \]
+Structural chain. \[ \underbrace{nothing beyond its own readings}_{\substack{discretely \mathbb{Z}_3: p-1=2 continuously S^3: n(n-1)/2=n}} \;\;\overset{read in topology}{=}\;\; \underbrace{L(3,1)}_{orientation = \eta} \;\;:\;\; \underbrace{\eta, \mathrm{CS}, \pi_1}_{its readings} \]
 
 Specific numerical values such as absolute lepton masses are registered, not derived; they do not bear on this argument.
 
@@ -592,37 +592,37 @@ Example. No two electrons in an atom share all their quantum numbers — which i
 
 SM $\leftrightarrow$ $L(3,1)$ Translation Table.
 
-Standard Model | Reading of the transition | Status
+Standard Model | Reading of the transition
 
-$L(3,1)$ itself | the step closing as itself: its closure holds only its own readings ($p - 1 = 2$); read continuously, $S^3 = SU(2)$ with $[J_i,J_j] = \varepsilon_{ijk}J_k$ — one three |
+$L(3,1)$ itself | the step closing as itself: its closure holds only its own readings ($p - 1 = 2$); read continuously, $S^3 = SU(2)$ with $[J_i,J_j] = \varepsilon_{ijk}J_k$ — one three
 
-Three generations | the closure written three ways, read through cost: rows of the mixing give one another by $\varepsilon$; one oriented triangle |
+Three generations | the closure written three ways, read through cost: rows of the mixing give one another by $\varepsilon$; one oriented triangle
 
-Colour $SU(3)$, confinement | three is the structure of the step: only closed loops register at finite cost |
+Colour $SU(3)$, confinement | three is the structure of the step: only closed loops register at finite cost
 
-Colour and generations | one $\varepsilon$: colour is the closure read as label, generations the closure read through cost with its direction (“One Step: Colour Closure, Generations and the Proton”) |
+Colour and generations | one $\varepsilon$: colour is the closure read as label, generations the closure read through cost with its direction (“One Step: Colour Closure, Generations and the Proton”)
 
-Proton | one closure written with three labels, contractible ($3 \equiv 0$), unprotected: finite lifetime |
+Proton | one closure written with three labels, contractible ($3 \equiv 0$), unprotected: finite lifetime
 
-Weak $SU(2) \times U(1)$ | what composes with the one-sided step without changing it: $U(2)$ ($U(1)$ on the step's side, $SU(2)$ on the other); coupling to the direction is all or nothing in orientation; isospin registers only in closed (gauge-invariant) combinations, as colour does — the mass term is one |
+Weak $SU(2) \times U(1)$ | what composes with the one-sided step without changing it: $U(2)$ ($U(1)$ on the step's side, $SU(2)$ on the other); coupling to the direction is all or nothing in orientation; isospin registers only in closed (gauge-invariant) combinations, as colour does — the mass term is one
 
-$U(1)$, electric charge | holonomy of the step; quantised in thirds (triality, global form $/\mathbb{Z}_6$) |
+$U(1)$, electric charge | holonomy of the step; quantised in thirds (triality, global form $/\mathbb{Z}_6$)
 
-$\alpha$ | the strength of the holonomy coupling: dimensionless, not free; scale is the coordinate of the reading |
+$\alpha$ | the strength of the holonomy coupling: dimensionless, not free; scale is the coordinate of the reading
 
-Masses | the $L \leftrightarrow R$ transition; the cost read in the three generations; values registered; MeV through the anchor $v$ | (form)
+Masses | the $L \leftrightarrow R$ transition; the cost read in the three generations; values registered; MeV through the anchor $v$
 
-CKM mixing, CP | no independent cycle: $V \neq \mathbf{1}$; direction $\eta \neq 0$ |
+CKM mixing, CP | no independent cycle: $V \neq \mathbf{1}$; direction $\eta \neq 0$
 
-$\bar\theta = 0$ | only a phase that needs the closure of three reads the direction; $\bar\theta$ does not, so $\bar\theta \neq 0$ would be a second step |
+$\bar\theta = 0$ | only a phase that needs the closure of three reads the direction; $\bar\theta$ does not, so $\bar\theta \neq 0$ would be a second step
 
-Fermi statistics | the continuous closure closes at two turns; two exchanges are one turn, “In Physics: Fermionic Statistics” |
+Fermi statistics | the continuous closure closes at two turns; two exchanges are one turn, “In Physics: Fermionic Statistics”
 
-Gravity | the step's non-return read in cost: comparisons of paid steps do not close (curvature as holonomy); what is paid attracts; no mediator |
+Gravity | the step's non-return read in cost: comparisons of paid steps do not close (curvature as holonomy); what is paid attracts; no mediator
 
-Dark matter | cost registered without a phase registration |
+Dark matter | cost registered without a phase registration
 
-Quantisation | the step is whole: half a step would be a partial return; what closes, closes whole (whole turns of phase: $\oint p dq = nh$, angular momentum, flux quanta); the step is a third of its own closure, $\sigma^3 = 1$ (charge in thirds, the holonomy row) |
+Quantisation | the step is whole: half a step would be a partial return; what closes, closes whole (whole turns of phase: $\oint p dq = nh$, angular momentum, flux quanta); the step is a third of its own closure, $\sigma^3 = 1$ (charge in thirds, the holonomy row)
 
 Not attempted. Computations of $\alpha$, of masses, of mixing angles and of $\Lambda$. Their registered values are readings of the step, not values placed into a form; a computation, where one exists, is another reading of the same and must name the scale of its coordinate. None in this document closes with registrations at their precision, and none is needed for the placements.
 
@@ -790,9 +790,9 @@ N_Horizons --> N011 : what_closes_is_bounded
 [N_Ontology] (What Each Word Holds As)
 Layer: words
 Section: ch:catalogue
-CLAIM: The classical frame is the same transition registering, and its words hold: each holds as a reading of the step. To hold and to be real are one — what holds is the step returning itself, and there is nothing else for anything to be. Each entry therefore gives what the word holds as, and the form the word would have as the name of a thing standing on its own, with why that form does not close. What does not close does not hold, and so is not there to be named; a reality in which it held would be this one. This is the demonstration of Step (3e) read in words: a closure of two or of four is not a reality beside the closure of three, it is a form that does not close. {1.25} Word | Holds as | As a thing, the form does not close Object | a holding | an inside apart from every registration is registered without registration Space | the cost of crossing, in the threefold closure | a container shares nothing with what it holds:
+CLAIM: The classical frame is the same transition registering, and its words hold: each holds as a reading of the step. To hold and to be real are one — what holds is the step returning itself, and there is nothing else for anything to be. Each entry therefore gives what the word holds as, and the form the word would have as the name of a thing standing on its own, with why that form does not close. What does not close does not hold, and so is not there to be named; a reality in which it held would be this one. This is Step (3e) read in words: a closure of two or of four is not a reality beside the closure of three, it is a form that does not close. {1.25} Word | Holds as | As a thing, the form does not close Object | a holding | an inside apart from every registration is registered without registration Space | the cost of crossing, in the threefold closure | a container shares nothing with what it holds:
 
-The classical frame is the same transition registering, and its words hold: each holds as a reading of the step. To hold and to be real are one — what holds is the step returning itself, and there is nothing else for anything to be. Each entry therefore gives what the word holds as, and the form the word would have as the name of a thing standing on its own, with why that form does not close. What does not close does not hold, and so is not there to be named; a reality in which it held would be this one. This is the demonstration of Step (3e) read in words: a closure of two or of four is not a reality beside the closure of three, it is a form that does not close.
+The classical frame is the same transition registering, and its words hold: each holds as a reading of the step. To hold and to be real are one — what holds is the step returning itself, and there is nothing else for anything to be. Each entry therefore gives what the word holds as, and the form the word would have as the name of a thing standing on its own, with why that form does not close. What does not close does not hold, and so is not there to be named; a reality in which it held would be this one. This is Step (3e) read in words: a closure of two or of four is not a reality beside the closure of three, it is a form that does not close.
 
 {1.25}
 

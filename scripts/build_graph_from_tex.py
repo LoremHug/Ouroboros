@@ -194,7 +194,6 @@ def make_text(titles: dict[str, str]):
         s = re.sub(r"\\markboth\{[^}]*\}\{[^}]*\}", "", s)
         s = re.sub(r"\\u\{a\}", "ă", s)
         s = re.sub(r"Theorem~\\ref\{thm:L31-inevitable\}", "the theorem “The Step Closes as L(3,1)”", s)
-        s = re.sub(r"\s*Status:\s*\\badgeDem(onstrated)?\{\}\.?", "", s)
         s = re.sub(r"\\subsection\*?\{([^}]*)\}", r"\n\n\1.\n\n", s)
         for c in ("noindent", "medskip", "smallskip", "bigskip", "clearpage", "centering",
                   "small", "footnotesize", "scriptsize", "normalsize", "toprule",
@@ -202,10 +201,10 @@ def make_text(titles: dict[str, str]):
             s = re.sub(r"\\" + c + r"(?![a-zA-Z])", "", s)
         s = re.sub(r"\\end\{[a-zA-Z*]+\}", "\n", s)
         s = re.sub(r"\\begin\{(theorem|lemma|proof|definition)\}(\[[^\]\n]*\])?", "\n", s)
-        for c in ("statusbadge", "label", "vspace", "phantomsection", "renewcommand"):
+        for c in ("headbadge", "label", "vspace", "phantomsection", "renewcommand"):
             s = _drop(s, c)
         s = re.sub(r"\\renewcommand\\arraystretch\{[^}]*\}", "", s)
-        s = re.sub(r"\\(badgeDemonstrated|badgeDem)\{\}", "", s)
+        s = re.sub(r"\\badgeInvariant\{\}(\\enspace)?", "", s)
         s = s.replace("\\otherwise{}", "Could it be otherwise?")
         s = re.sub(r"(Chapter|Part|Step|Section)~\\ref\{([^}]+)\}", lambda m: ref_title(m.group(2)), s)
         s = re.sub(r"\\S\\ref\{([^}]+)\}", lambda m: ref_title(m.group(1)), s)

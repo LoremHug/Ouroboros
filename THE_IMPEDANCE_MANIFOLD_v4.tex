@@ -29,23 +29,17 @@
 
 % ── Graphics & colour ─────────────────────────────────────────────────────────
 \usepackage[dvipsnames,table]{xcolor}
-\definecolor{colorDemonstrated}{HTML}{1B7F3A}
+\definecolor{colorInvariant}{HTML}{1B7F3A}
 \definecolor{colorStrong}{HTML}{1A5E9E}
 \definecolor{colorConditional}{HTML}{B25A00}
-\definecolor{colorSpeculative}{HTML}{9B1C1C}
-\definecolor{colorPhil}{HTML}{5B4A9E}
-\definecolor{bgEpistemic}{HTML}{F5F5F0}
 \definecolor{bgAxiom}{HTML}{EBF3FF}
 \definecolor{bgWarning}{HTML}{FFF8E7}
 \definecolor{bgNote}{HTML}{EDF4FF}
 
 % Uppercase aliases for tcolorbox compatibility
-\colorlet{COLORPHIL}{colorPhil}
-\colorlet{COLORDEMONSTRATED}{colorDemonstrated}
+\colorlet{COLORINVARIANT}{colorInvariant}
 \colorlet{COLORSTRONG}{colorStrong}
 \colorlet{COLORCONDITIONAL}{colorConditional}
-\colorlet{COLORSPECULATIVE}{colorSpeculative}
-\colorlet{BGEPISTEMIC}{bgEpistemic}
 \colorlet{BGAXIOM}{bgAxiom}
 \colorlet{BGWARNING}{bgWarning}
 \colorlet{BLACK}{black}
@@ -54,16 +48,6 @@
 % ── Boxes ─────────────────────────────────────────────────────────────────────
 \usepackage[most]{tcolorbox}
 \tcbuselibrary{skins, breakable}
-
-% Epistemic status box (document header)
-\newtcolorbox{epistemicbox}{
-  enhanced, breakable, colback=bgEpistemic, colframe=gray!40,
-  boxrule=0.6pt, arc=4pt, left=8pt, right=8pt, top=6pt, bottom=6pt,
-  title={\textbf{Epistemic Status of This Document}},
-  fonttitle=\small\bfseries, coltitle=black!80,
-  attach boxed title to top left={yshift=-2mm, xshift=4mm},
-  boxed title style={colback=gray!15, colframe=gray!40, boxrule=0.4pt, coltitle=black!80}
-}
 
 % Base axiom declaration box
 \newtcolorbox{axiombox}{
@@ -78,32 +62,10 @@
   #1
 }
 
-\newtcolorbox{gapbox}{
-  colback=yellow!8, colframe=colorConditional!60,
-  boxrule=0.6pt, arc=3pt, left=6pt, right=6pt, top=4pt, bottom=4pt, breakable
-}
 
-% ── Confidence-level inline badges ────────────────────────────────────────────
-\newcommand{\badgeDemonstrated}{%
-  \colorbox{colorDemonstrated!15}{\color{colorDemonstrated}\scriptsize\bfseries[DEMONSTRATED]}}
-\newcommand{\badgeStrong}{%
-  \colorbox{colorStrong!15}{\color{colorStrong}\scriptsize\bfseries[STRONG]}}
-\newcommand{\badgeStr}{% short form for tables
-  \colorbox{colorStrong!15}{\color{colorStrong}\scriptsize\bfseries[STR]}}
-\newcommand{\badgeCond}{% short form for tables
-  \colorbox{colorConditional!15}{\color{colorConditional}\scriptsize\bfseries[COND]}}
-\newcommand{\badgeDem}{% short form for tables
-  \colorbox{colorDemonstrated!15}{\color{colorDemonstrated}\scriptsize\bfseries[DEMO]}}
-\newcommand{\badgeConditional}{%
-  \colorbox{colorConditional!15}{\color{colorConditional}\scriptsize\bfseries[CONDITIONAL]}}
-\newcommand{\badgeSpeculative}{%
-  \colorbox{colorSpeculative!15}{\color{colorSpeculative}\scriptsize\bfseries[SPECULATIVE]}}
-\newcommand{\badgeOpen}{%
-  \colorbox{gray!15}{\color{black!70}\scriptsize\bfseries[OPEN EMPIRICAL TEST]}}
-\newcommand{\badgeEngHyp}{%
-  \colorbox{gray!20}{\color{black!70}\scriptsize\bfseries[ENGINEERING HYPOTHESIS]}}
-\newcommand{\badgePhil}{%
-  \colorbox{colorPhil!12}{\color{colorPhil}\scriptsize\bfseries[STRUCTURAL PHILOSOPHICAL ARGUMENT]}}
+% ── Invariant badge ───────────────────────────────────────────────────────────
+\newcommand{\badgeInvariant}{%
+  \colorbox{colorInvariant!15}{\color{colorInvariant}\scriptsize\bfseries[INVARIANT]}}
 
 % ── Tables ────────────────────────────────────────────────────────────────────
 \usepackage{booktabs}
@@ -196,8 +158,8 @@
 % ── Horizontal rules ──────────────────────────────────────────────────────────
 \newcommand{\sectionrule}{\vspace{4pt}\noindent\rule{\linewidth}{0.3pt}\vspace{4pt}}
 
-% ── Status badge below heading (keeps headings clean, badges on own line) ─────
-\newcommand{\statusbadge}[1]{%
+% ── Badge below heading (keeps headings clean, badge on its own line) ──────────
+\newcommand{\headbadge}[1]{%
   \vspace{-4pt}%
   \par\noindent#1%
   \par\nobreak%
@@ -367,8 +329,9 @@ the name of a thing, and why that form does not close, is given once, in Part~\r
 \item[Heat.] \phantomsection\label{gl:heat} What was paid.
 \item[Fixed point.] \phantomsection\label{gl:fixed} The step returning itself as non-return, $A_0(A_0) = A_0$:
   closure, payment, irreversibility and information are this one transition.
-\item[Invariant.] \phantomsection\label{gl:invariant} The step remaining the same in every reading. It
-  either holds or it is not an invariant. $\eta$, $\mathrm{CS}$, $\pi_1$ are all given by the one step
+\item[Invariant.] \phantomsection\label{gl:invariant} The step remaining the same in every reading:
+  what cannot not hold. The alternative, taken as a form, does not hold. It either holds or it is
+  not an invariant; the mark \badgeInvariant{} under a heading says what the reading is. $\eta$, $\mathrm{CS}$, $\pi_1$ are all given by the one step
   ($p = 3$); none is independent of the others. What a description calls ``independent
   invariants'' or ``free parameters'' are units, registered values, or seams of the description.
   None is a freedom: nothing registered could have fallen otherwise.
@@ -392,9 +355,7 @@ the name of a thing, and why that form does not close, is given once, in Part~\r
   the step returning itself, and that fixed point is unique.
 \item[Datum.] \phantomsection\label{gl:datum} Where the transition, in a given configuration, could not fall
   otherwise (\hyperref[sec:from-outside]{above}).
-\item[DEMONSTRATED.] \phantomsection\label{gl:status} The alternative, taken as a form, is shown not to
-  hold.
-\item[Could it be otherwise?] \phantomsection\label{gl:otherwise} The line under a demonstrated reading: what
+\item[Could it be otherwise?] \phantomsection\label{gl:otherwise} The line under each reading: what
   cannot not hold, the alternative taken as a form and why it does not hold, and an everyday
   example.
 
@@ -431,7 +392,7 @@ that one thing at once in inference, in number, in information and in physics. W
 named; every one of them depends on no axioms.
 \end{tcolorbox}
 
-\noindent\textbf{Six readings, one step.} \statusbadge{\badgeDemonstrated{}} The six are what it
+\noindent\textbf{Six readings, one step.} \headbadge{\badgeInvariant{}} The six are what it
 is for the step to be one step that does not return. \otherwise{} It cannot be otherwise: each is the step itself. The alternative
 --- one of them failing, or a seventh added --- does not hold: a step that is not one is two; a step
 that returns registers nothing; a step that divides is several steps; a closure holding more than
@@ -445,7 +406,7 @@ a second step. \medskip
 
 \section{One, and Returning Itself}
 \label{sec:a0-uniqueness}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 The step is unique by what it is, not by an optimisation: in the kernel,
 $\mathrm{IsStep} = \mathrm{IsArgminZ} = \mathrm{IsUniqueSolution}$ by definition (\texttt{Iff.rfl}). It
 returns itself as non-return, $A_0(A_0) = A_0$: the fixed point is the step returning itself as it
@@ -477,7 +438,7 @@ does not fix its own return, and a step that does not fix its own return is not 
 
 \section{In Inference: One Conclusion}
 \label{sec:a0-logic}\label{sec:logic-a0}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 A proposition is its type and a proof is a
 term inhabiting it (Curry--Howard); a step is valid because it returns its own fixed point, and
 invalid where there is a seam. The laws of logic are this closure read as inference:
@@ -506,7 +467,7 @@ closing. ``It rains and it does not rain'' is no registration.
 
 \section{In Information: the Reading That Adds Nothing}
 \label{sec:maxent}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 Jaynes's maximum-entropy principle writes, as a maximum over a catalogue of distributions, the one
 reading that adds nothing to what is registered. The Gibbs distribution of statistical mechanics is this reading under
 a registered mean energy; Bayesian updating under new constraints is the same reading again.
@@ -522,7 +483,7 @@ no throw has shown. \medskip
 
 \section{In Number: the Golden Ratio}
 \label{sec:fibonacci}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 The golden ratio is a closure returning itself: $\varphi$ is the one positive fixed point of
 $x \mapsto 1 + 1/x$, $\varphi = 1 + 1/\varphi = (1 + \sqrt5)/2$. Written as a continued fraction it
 is $1 + 1/(1 + 1/(1 + \cdots))$ --- all ones, nothing brought in. With any other weights,
@@ -541,7 +502,7 @@ $34/21$, \ldots\ approach $1.618\ldots$ from alternate sides; no fraction stops 
 
 \section{In Physics: Stationary Action and the Paths That Close}
 \label{sec:iso-action}\label{sec:iso-pi}\label{sec:fermat}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 Where many registrations together carry the path, the step reads as a trajectory, and its cost
 along it as the action $S = \int L\,dt$. The trajectory that registers is the step closing ---
 returning itself with no seam: $\arg\min$ read as a trajectory. A description that lays out
@@ -563,7 +524,7 @@ changing index. Nothing in the air decided to bend it; the bent path is where th
 
 \section{In Physics: One Form}
 \label{sec:iso-dirac}\label{sec:taylor-relaxation}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 \textbf{Dirac.} A first-order equation whose square is the Klein--Gordon operator for a massive
 charged field, the same in every inertial frame, is $(i\gamma^\mu\partial_\mu - m)\psi = 0$ with
 $\{\gamma^\mu,\gamma^\nu\} = 2g^{\mu\nu}$, unique up to equivalence (Pauli); spin $\tfrac12$ and the
@@ -590,7 +551,7 @@ coiled telephone cord straight and its twist jumps into loops --- the linking do
 
 \section{Lawvere, G\"odel, Landauer: One Statement}
 \label{sec:registration-back}\label{sec:reduction3}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 \textbf{Lawvere.} A step that moves --- a map with no fixed point --- and a self-encoding onto all
 of itself cannot both be written (Lawvere 1969; kernel: \texttt{self\_encoding\_bounded}, with the
 oriented three-fold step \texttt{sectCycle}, which moves every label). Registration is the step
@@ -618,7 +579,7 @@ or a complete self-description, which has no reading. \textit{Example.} Erase a 
 the heat is measured (B\'erut 2012); resetting a memory that holds a result pays it. \medskip
 
 \section{In Inference: Direction}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 Inference runs one way: a conclusion is a further step from its premise. Where $A \dashv\vdash B$,
 $A$ and $B$ are one reading. \otherwise{} It cannot be otherwise: a step from
 premise to conclusion that came back at no cost would be a return. The alternative --- inference
@@ -629,7 +590,7 @@ and ``copper is a metal'' follows ``copper conducts''; from ``copper conducts'' 
 
 \section{In Physics: Time and the Second Law}
 \label{sec:arrow-of-time}\label{sec:a0-direction}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 Time is the non-return --- the way round the step's closure goes ($\sigma$, not $\sigma^{-1}$). The
 $t$ of a description
 is the non-return written as a parameter, and duration is a registration comparing one non-return
@@ -658,7 +619,7 @@ that does not return with another. \medskip
 
 \section{In Physics: the First and the Second Law}
 \label{sec:first-second-law}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 The first law --- energy is neither made nor lost, $\nabla_\mu T^{\mu\nu} = 0$ --- is the step
 returning itself, read as cost: what closes returns itself. The second law --- what is paid is not
 refunded --- is the same step read as not returning. They are label and direction of one step: the
@@ -674,7 +635,7 @@ of it comes back to spin the wheel. \medskip
 
 \section{In Physics: Fluctuations}
 \label{sec:jarzynski}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 Jarzynski's equality $\langle e^{-W/k_BT}\rangle = e^{-\Delta F/k_BT}$ gives, by Jensen's
 inequality, $\langle W\rangle \geq \Delta F$: in the mean, what is paid is not refunded. Crooks'
 theorem $P_F(W)/P_R(-W) = e^{(W - \Delta F)/k_BT}$ writes how single paths weigh against the reverse
@@ -690,7 +651,7 @@ work than the free-energy difference; averaged over many pulls, never.
 
 \section{In Physics: Time Read From a State}
 \label{sec:kms}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 A thermal state in quantum field theory satisfies the KMS condition, and by Tomita--Takesaki the
 state itself fixes a flow --- its modular flow --- with modular Hamiltonian $K = -\ln\rho$; for a
 Gibbs state the flow is time translation with $K = \beta H$. Time here is read from the state. This is the non-return read in an algebra of
@@ -704,7 +665,7 @@ through the modular flow, how fast its own correlations turn; no outside clock i
 
 \section{In Physics: Holding Pays}
 \label{sec:dissipative}\label{sec:tst}\label{sec:iso-kolmogorov}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 Every holding pays, in the one sense: it does not take itself back. A crystal holds with its
 surroundings at a temperature below melting; the heat it gave up when it formed is not refunded, and
 every registration of it --- a phonon, an X-ray reflection --- pays. A convection cell, a flame or a
@@ -728,7 +689,7 @@ it leaves a trace that is not undone.
 
 \section{In Physics: No First Registration}
 \label{sec:initial-conditions}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 The classical puzzle asks why the universe began in a state of very low entropy. It presupposes a
 beginning as an event on an outer time axis, and a set of possible initial states from which this
 one was drawn. What is registered is the direction: read backwards, less has been paid --- the early
@@ -748,7 +709,7 @@ before the earliest moment?'' is like ``what is north of the North Pole?'': ther
 
 \section{In Information: a Bit Is the Step Read as a Distinction}
 \label{sec:wheeler}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 Wheeler's ``it from bit'' is read directly: ``it'' and ``bit'' are one. A bit is the whole step read
 as the difference it makes, and it does not take itself back.
 \begin{itemize}[itemsep=3pt]
@@ -773,7 +734,7 @@ full one holds is which way each bit fell, and writing over it warms the drive. 
 
 \section{In Probability: How Whole Registrations Fall}
 \label{sec:probability}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 Probability is how whole registrations fall where a description names what no single registration
 carries (which path, which value). Kolmogorov's axioms read the same:
 \begin{itemize}[noitemsep, topsep=2pt]
@@ -793,7 +754,7 @@ half heads.
 
 \section{In Physics: Quanta}
 \label{sec:quanta}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 What closes, closes whole: $\oint p\,dq$ in whole multiples of $h$ in the old quantum reading,
 angular momentum in units of $\hbar$, magnetic flux through a superconducting ring in quanta
 $h/2e$. A three-fold closure does not live on fewer than three states (kernel:
@@ -807,7 +768,7 @@ a smaller step but no registration. \medskip
 
 \section{In Physics: Whole Registrations}
 \label{sec:whole-registrations}\label{sec:qm-physics}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 There is no half-finished transition: each registration is a whole step --- one click of a detector,
 one spot on a screen. A superposition or a wave function is never registered as such; what is
 registered is clicks and the pattern many clicks make, and the wave function is reconstructed from
@@ -839,7 +800,7 @@ registrations, two patterns.
 
 \section{In Physics: the Born Rule}
 \label{sec:born}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 The state $|\psi\rangle = \sum_i c_i|i\rangle$ is how a description writes the pattern of whole
 registrations. Gleason's theorem: in a Hilbert space of dimension $\geq 3$, the only assignment of
 frequencies to outcomes that is non-negative, normalised and additive over orthogonal outcomes is
@@ -857,7 +818,7 @@ $\cos^2 30^\circ = 75\%$ of the time, and each photon passes whole or not at all
 
 \section{In Physics: Entanglement}
 \label{sec:entanglement}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 Particles prepared together and registered far apart show correlations no signal travelling between
 them could produce (Bell; Aspect 1982; loophole-free tests 2015; over $1200$\,km, Micius 2017).
 Distance is the cost of crossing and is real for what crosses; the correlation does not cross. The
@@ -874,7 +835,7 @@ the correlations hold for every choice of what is measured, which no pre-packed 
 
 \section{In Physics: Uncertainty}
 \label{sec:heisenberg}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 $[x, p] = i\hbar$: position and momentum are not carried together by one registration. Written in two
 conjugate coordinates the step is split, and the split does not close. Pairs that commute (such as
 $x$ and $p_y$) are carried together. $\hbar$ is a unit, an anchor; the relation is structural.
@@ -888,7 +849,7 @@ widens ``how much it moves''.
 
 \section{In Physics: Contextuality}
 \label{sec:ks-contextuality}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 A value is a registration, and a registration is made with its context. Kochen and Specker showed
 that in a Hilbert space of dimension $\geq 3$ no assignment of values to all observables independent
 of what else is registered with them exists. Registered in tests with trapped ions and photons
@@ -904,7 +865,7 @@ registered.
 
 \section{In Physics: Quantum and Classical Scales}
 \label{ch:unification}\label{sec:two-levels}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 Where a single registration does not carry what is asked (which path), the transition is written
 as amplitudes; where many registrations together carry it, as trajectories, metric and curvature.
 $\hbar/\sqrt{m k_B T}$ is a registered value of a configuration --- it depends on mass and
@@ -927,12 +888,11 @@ state of its electrons.
 \section{Why Three}
 \label{sec:l31-minimality}
 
-\begin{tcolorbox}[breakable, colback=bgAxiom, colframe=colorDemonstrated!60,
+\begin{tcolorbox}[breakable, colback=bgAxiom, colframe=colorInvariant!60,
 boxrule=0.6pt, arc=3pt, left=8pt, right=8pt, top=6pt, bottom=6pt]
 \textbf{$L(3,1)$ is the step closing as itself: its closure holds nothing beyond its own readings --- the closing, the
 step, and the same step the other way round, these two distinct. Every other form of
-closure holds something beyond them and does not close as one step. Status:
-\badgeDemonstrated{}.}
+closure holds something beyond them and does not close as one step.}
 \end{tcolorbox}
 
 \subsection*{What Each Other Form Would Hold}
@@ -958,9 +918,9 @@ What remains is $p = 3$, where $\sigma^2 = \sigma^{-1}$: the step taken on is th
 other way round, and nothing else is in the closure. ``Three'' is the structure of the step:
 $\sigma^3 = 1$ is an identity --- closing, step, step the other way.
 
-\begin{tcolorbox}[breakable, colback=bgAxiom, colframe=colorDemonstrated!60,
+\begin{tcolorbox}[breakable, colback=bgAxiom, colframe=colorInvariant!60,
 boxrule=0.6pt, arc=3pt, left=8pt, right=8pt, top=6pt, bottom=6pt]
-\textbf{Structural chain (\badgeDemonstrated{} throughout).}
+\textbf{Structural chain.}
 \[
 \underbrace{\text{nothing beyond its own readings}}_{\substack{\text{discretely } \mathbb{Z}_3:\ p-1=2\\ \text{continuously } S^3:\ n(n-1)/2=n}}
 \;\;\overset{\text{read in topology}}{=}\;\;
@@ -977,7 +937,7 @@ they do not bear on this argument.
 \begin{axiombox}
 \textbf{Theorem --- the step closes as $L(3,1)$.}
 \label{thm:L31-inevitable}
-\badgeDemonstrated{}
+\badgeInvariant{}
 
 \textit{(3e) The closure holds only its own readings.} The step closes as itself: what is in its
 closure is the closing ($1$), the step ($\sigma$) and the same step the other way round
@@ -1035,7 +995,7 @@ momentum and the magnetic field are arrows), while four would need six planes.
 
 The label reaches the same order: 
 
-\begin{notebox}[title={\badgeDem{}: The label closes as $\mathbb{Z}_3$}]
+\begin{notebox}[title={\badgeInvariant{}\enspace The label closes as $\mathbb{Z}_3$}]
 \textbf{Claim.}
 The label closes as $\mathrm{CS}=1/3$ (the linking form of $L(3,1)$, $\mathrm{lk}=1/3$), which needs
 $3 \mid n$. $\mathbb{Z}_2$ gives only $\mathrm{CS}\in\{0,\tfrac{1}{2}\}$ --- and in $\mathbb{Z}_2$ the
@@ -1046,7 +1006,6 @@ them returns). The label and the step reach the one order, $3$. \medskip
 closes as itself only at $3$. An alternative would need another closure carrying the label as one
 step; $\mathbb{Z}_2$ does not carry $1/3$, and larger $n$ with $3 \mid n$ hold more than the step.
 \medskip
-\noindent\textbf{Status: \badgeDem{}.}
 \end{notebox}
 
 
@@ -1056,7 +1015,7 @@ step; $\mathbb{Z}_2$ does not carry $1/3$, and larger $n$ with $3 \mid n$ hold m
 \section{In Physics: Generations, Colour, Charge}
 \label{sec:gen-derivation}
 \subsection*{Three Generations}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 The generations are the closure written three ways and read through cost (the masses). No generation registers as a piece: the reading through
 mass and the reading through the weak interaction do not coincide, and what registers is the
 mixing. In the mixing any two readings give the third: with the rephasing that makes $\det V = 1$,
@@ -1079,14 +1038,14 @@ of the triangle, read from decay rates, and its angles, read from CP asymmetries
 triangle with non-zero area ($J \approx 3\times10^{-5}$). \medskip
 
 \subsection*{Identical Gauge Charges}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 The muon and the electron feel the same forces with the same charges and differ only in mass. Read
 as the step: the gauge interactions read the label, and the label is the same in each of the three
 readings; the generations are the closure read through cost, so they differ in mass and in nothing
 the label reads.
 
 \subsection*{Confinement}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 Lattice QCD obtains confinement --- no isolated quark is ever registered --- as a dynamical result.
 Read as the step, the confinement \emph{criterion} is closure: only closed combinations register.
 A quark is the step's label written on its own (triality $1$), as if it were a piece; on its own it
@@ -1104,13 +1063,13 @@ schemes (MS-bar, pole mass, constituent mass) and different scales give
 different numbers, precisely because the number
 measures a transition cost in a specific scheme coordinate. \textbf{What the framework already fixes without mass computation.}
 The following facts about quarks are readings of the step, with no free parameters: \begin{itemize}[noitemsep] 
-\item \textbf{Three generations.} The closure written three ways and read through cost: the mixing, whose rows give one another by $\varepsilon$, with one oriented triangle (above). \hfill\badgeDem{} 
-\item \textbf{Three colours.} The same $\varepsilon$: a baryon is $\varepsilon_{abc}\,q^aq^bq^c$; two quarks together read as an antiquark ($3\otimes 3 \to \bar 3$, i.e.\ $\sigma^2 = \sigma^{-1}$); the only closures are $\sigma\sigma\sigma$ (baryon) and $\sigma\sigma^{-1}$ (meson). \hfill\badgeDem{} 
-\item \textbf{Fractional electric charges} ($+2/3$, $-1/3$): the fractional part of the charge is triality over three, so every colour-closed combination has integer charge and no charge $1/3$ registers on its own. The $\mathbb{Z}_3$ in the global form $/\mathbb{Z}_6$ is the colour centre --- the same three, not a second one. \hfill\badgeDem{} 
-\item \textbf{Confinement.} Only closed (triality-neutral) combinations register (above). \hfill\badgeDem{} 
+\item \textbf{Three generations.} The closure written three ways and read through cost: the mixing, whose rows give one another by $\varepsilon$, with one oriented triangle (above). 
+\item \textbf{Three colours.} The same $\varepsilon$: a baryon is $\varepsilon_{abc}\,q^aq^bq^c$; two quarks together read as an antiquark ($3\otimes 3 \to \bar 3$, i.e.\ $\sigma^2 = \sigma^{-1}$); the only closures are $\sigma\sigma\sigma$ (baryon) and $\sigma\sigma^{-1}$ (meson). 
+\item \textbf{Fractional electric charges} ($+2/3$, $-1/3$): the fractional part of the charge is triality over three, so every colour-closed combination has integer charge and no charge $1/3$ registers on its own. The $\mathbb{Z}_3$ in the global form $/\mathbb{Z}_6$ is the colour centre --- the same three, not a second one. 
+\item \textbf{Confinement.} Only closed (triality-neutral) combinations register (above). 
 \end{itemize} Quark masses are registered in a scheme and at a scale; computing them is the work of physics. \begin{notebox}
 \textbf{Antimatter: the labels read the other way round.}
-\badgeDemonstrated{} An \emph{antiparticle} is the same registration with every phase label read
+\badgeInvariant{} An \emph{antiparticle} is the same registration with every phase label read
 the other way round: $\sigma^{-1}$ in place of $\sigma$. In colour this is $\omega \to \bar\omega$
 (a quark, triality $1$, and an antiquark, triality $2$); in charge it is
 $e^{iq\theta} \to e^{-iq\theta}$ --- so the positron and the electron differ in charge although both
@@ -1154,7 +1113,7 @@ non-return ($I_\text{Null}$).
 
 \section{In Physics: Three Interactions}
 \label{sec:three-interactions}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 The three gauge interactions are the one closure read three ways:
 \begin{center}
 \begin{tabular}{p{0.34\linewidth} p{0.40\linewidth} p{0.16\linewidth}}
@@ -1184,7 +1143,7 @@ particles, other than gravity, is electromagnetic, weak or strong.
 
 \section{In Physics: the Fine-Structure Constant}
 \label{sec:alpha}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 $\alpha = e^2/4\pi$ (in units $\hbar = c = 1$) is the strength with which the phase around the loop
 couples. It is dimensionless, so no choice of units removes it: it is where the transition fell, not a
 conversion rate like $c$, $\hbar$ or $k_B$. It is a reading at a scale: $\alpha^{-1} = 137.036$ in the
@@ -1201,7 +1160,7 @@ sit at $h/(\nu e^2)$ in every sample, of every material, to parts in $10^{10}$.
 \medskip
 \section{In Physics: CP Violation and the Excess of Matter}
 \label{sec:cp-violation}\label{sec:baryogenesis-dissolution}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 CP violation in the Standard Model needs a complex phase in the quark mixing matrix, and such a phase
 exists only with three generations (Kobayashi--Maskawa): with two the matrix can be made real. It is
 the orientation of the unitarity triangle (\S\ref{sec:gen-derivation}): the step's direction, read in
@@ -1233,7 +1192,7 @@ triangle, read from different decays, close on one triangle with area $J/2$, $J 
 
 \section{In Physics: $\bar\theta = 0$}
 \label{sec:strong-cp}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 Quantum chromodynamics admits a term $\theta\,G\tilde G$, and the angle that enters observables is
 $\bar\theta = \theta + \arg\det(Y_u Y_d)$: a chiral rotation of the quark fields moves phase between the
 two (the anomaly), so they are coordinates of one quantity. The neutron electric dipole moment
@@ -1254,7 +1213,7 @@ even $10^{-9}$ would have registered.
 \medskip
 \section{One Step: Colour Closure, Generations and the Proton}
 \label{sec:two-z3}\label{sec:proton-stability-open}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 Registration and the transition are one process: the step registers by paying the
 non-return. What registers is what closes; what is paid is the cost read in the three
 generations.
@@ -1310,7 +1269,7 @@ the bound it registers is a cost, not an infinity.
 
 \section{In Physics: Fermionic Statistics}
 \label{sec:fermion-statistics}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 In the continuous closure $S^3 = SU(2)$ a full turn gives $-1$ and two turns give $+1$: the
 continuous closure closes at two turns. Exchanging two identical registrations twice is a full turn,
 so for half-integer spin a single exchange gives a sign --- anticommutation, the exclusion principle
@@ -1327,25 +1286,25 @@ chemistry exists, and why white dwarfs do not collapse under their own gravity.
 \label{sec:sm-translator}
 \begin{center}
 \small
-\begin{tabular}{p{3.6cm} p{6.2cm} p{3.0cm}}
+\begin{tabular}{p{3.6cm} p{9.4cm}}
 \toprule
-\textbf{Standard Model} & \textbf{Reading of the transition} & \textbf{Status} \\
+\textbf{Standard Model} & \textbf{Reading of the transition} \\
 \midrule
-$L(3,1)$ itself & the step closing as itself: its closure holds only its own readings ($p - 1 = 2$); read continuously, $S^3 = SU(2)$ with $[J_i,J_j] = \varepsilon_{ijk}J_k$ --- one three & \badgeDem{} \\
-Three generations & the closure written three ways, read through cost: rows of the mixing give one another by $\varepsilon$; one oriented triangle & \badgeDem{} \\
-Colour $SU(3)$, confinement & three is the structure of the step: only closed loops register at finite cost & \badgeDem{} \\
-Colour and generations & one $\varepsilon$: colour is the closure read as label, generations the closure read through cost with its direction (\S\ref{sec:two-z3}) & \badgeDem{} \\
-Proton & one closure written with three labels, contractible ($3 \equiv 0$), unprotected: finite lifetime & \badgeDem{} \\
-Weak $SU(2) \times U(1)$ & what composes with the one-sided step without changing it: $U(2)$ ($U(1)$ on the step's side, $SU(2)$ on the other); coupling to the direction is all or nothing in orientation; isospin registers only in closed (gauge-invariant) combinations, as colour does --- the mass term is one & \badgeDem{} \\
-$U(1)$, electric charge & holonomy of the step; quantised in thirds (triality, global form $/\mathbb{Z}_6$) & \badgeDem{} \\
-$\alpha$ & the strength of the holonomy coupling: dimensionless, not free; scale is the coordinate of the reading & \badgeDem{} \\
-Masses & the $L \leftrightarrow R$ transition; the cost read in the three generations; values registered; MeV through the anchor $v$ & \badgeDem{} (form) \\
-CKM mixing, CP & no independent cycle: $V \neq \mathbf{1}$; direction $\eta \neq 0$ & \badgeDem{} \\
-$\bar\theta = 0$ & only a phase that needs the closure of three reads the direction; $\bar\theta$ does not, so $\bar\theta \neq 0$ would be a second step & \badgeDem{} \\
-Fermi statistics & the continuous closure closes at two turns; two exchanges are one turn, \S\ref{sec:fermion-statistics} & \badgeDem{} \\
-Gravity & the step's non-return read in cost: comparisons of paid steps do not close (curvature as holonomy); what is paid attracts; no mediator & \badgeDem{} \\
-Dark matter & cost registered without a phase registration & \badgeDem{} \\
-Quantisation & the step is whole: half a step would be a partial return; what closes, closes whole (whole turns of phase: $\oint p\,dq = nh$, angular momentum, flux quanta); the step is a third of its own closure, $\sigma^3 = 1$ (charge in thirds, the holonomy row) & \badgeDem{} \\
+$L(3,1)$ itself & the step closing as itself: its closure holds only its own readings ($p - 1 = 2$); read continuously, $S^3 = SU(2)$ with $[J_i,J_j] = \varepsilon_{ijk}J_k$ --- one three \\
+Three generations & the closure written three ways, read through cost: rows of the mixing give one another by $\varepsilon$; one oriented triangle \\
+Colour $SU(3)$, confinement & three is the structure of the step: only closed loops register at finite cost \\
+Colour and generations & one $\varepsilon$: colour is the closure read as label, generations the closure read through cost with its direction (\S\ref{sec:two-z3}) \\
+Proton & one closure written with three labels, contractible ($3 \equiv 0$), unprotected: finite lifetime \\
+Weak $SU(2) \times U(1)$ & what composes with the one-sided step without changing it: $U(2)$ ($U(1)$ on the step's side, $SU(2)$ on the other); coupling to the direction is all or nothing in orientation; isospin registers only in closed (gauge-invariant) combinations, as colour does --- the mass term is one \\
+$U(1)$, electric charge & holonomy of the step; quantised in thirds (triality, global form $/\mathbb{Z}_6$) \\
+$\alpha$ & the strength of the holonomy coupling: dimensionless, not free; scale is the coordinate of the reading \\
+Masses & the $L \leftrightarrow R$ transition; the cost read in the three generations; values registered; MeV through the anchor $v$ \\
+CKM mixing, CP & no independent cycle: $V \neq \mathbf{1}$; direction $\eta \neq 0$ \\
+$\bar\theta = 0$ & only a phase that needs the closure of three reads the direction; $\bar\theta$ does not, so $\bar\theta \neq 0$ would be a second step \\
+Fermi statistics & the continuous closure closes at two turns; two exchanges are one turn, \S\ref{sec:fermion-statistics} \\
+Gravity & the step's non-return read in cost: comparisons of paid steps do not close (curvature as holonomy); what is paid attracts; no mediator \\
+Dark matter & cost registered without a phase registration \\
+Quantisation & the step is whole: half a step would be a partial return; what closes, closes whole (whole turns of phase: $\oint p\,dq = nh$, angular momentum, flux quanta); the step is a third of its own closure, $\sigma^3 = 1$ (charge in thirds, the holonomy row) \\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -1362,7 +1321,7 @@ precision, and none is needed for the placements.
 
 \section{No Reading Is Privileged}
 \label{sec:a0-symmetry}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 No reading is privileged: label independence, the same law in every inertial frame, the same
 cost of the same transition wherever it is read (kernel: \texttt{invariant\_symmetric\_witness}).
 $L(3,1)$ is chiral: the step is not its own inverse, and that is the same everywhere. Read as cost: any strictly monotone
@@ -1376,7 +1335,7 @@ every orientation, and the same in a moving train as on the platform. \medskip
 
 \section{In Number: the Measure Without an Outside Unit}
 \label{sec:weber-fechner}\label{sec:benford}\label{sec:zipf}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 A measure that no unit can rescale is $p(x)\,dx \propto dx/x$: it is the only measure invariant
 under $x \to \lambda x$. Benford's law is this measure read in written digits: quantities spread
 over many orders of magnitude, written in base 10, have first digit $d$ with probability
@@ -1392,7 +1351,7 @@ in kilometres or in miles. \medskip
 
 \section{With and Without Units: Mathematics and Physics}
 \label{sec:n301-math-language}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 Mathematics is the step read without cost in physical units; physics reads the same step with
 them, through anchors --- a unit is a comparison with a registration chosen as an anchor, and a
 dimensionless value is where the transition fell. The effectiveness of mathematics in physics
@@ -1408,7 +1367,7 @@ same group, $SU(2)$, reads the spin of an electron and the rotations of a spinni
 
 \section{In Physics: One Law in Every Frame}
 \label{sec:lorentz}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 Distance is the cost of crossing and time is the non-return; the light cone is where the two readings
 coincide, and $c$ is their exchange rate (the metre is defined through the second). That the law is
 the same in every inertial frame is the step being the same wherever it is read. Two clocks that
@@ -1423,7 +1382,7 @@ short.
 
 \section{In Physics: What Closes Returns Itself (Noether)}
 \label{sec:noether}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 Noether's theorem pairs each continuous symmetry of the action with a conserved quantity: time
 homogeneity with energy, space homogeneity with momentum, isotropy with angular momentum. Read as the
 step: the step being the same along its non-return and what closes returning itself
@@ -1438,7 +1397,7 @@ kept because the law does not depend on which way she faces.
 
 \section{In Physics: Gravity}
 \label{sec:gravity}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 Gravity is the step read in cost: a registration comparing what has been paid does not close on
 itself.
 \begin{itemize}[noitemsep, topsep=2pt]
@@ -1470,7 +1429,7 @@ a feather dropped together land together (Apollo 15).
 
 \section{In Physics: How Gravity Closes}
 \label{sec:einstein}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 The boundary of a boundary is zero: in the geometric reading, the contracted Bianchi identity
 $\nabla_\mu G^{\mu\nu} \equiv 0$. Cost neither appears nor vanishes: $\nabla_\mu T^{\mu\nu} = 0$. The
 Einstein equations write these as one closure,
@@ -1489,7 +1448,7 @@ black holes are read from this one form.
 
 \section{In Physics: Light, Gravitational Waves and Quanta}
 \label{sec:graviton}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 Light is the phase reading of the step: it couples only where there is a charge, has two signs and
 can be screened. Gravity is the cost of every reading. Both run on the light cone because that is
 where the readings of distance and time coincide (GW170817 and its gamma-ray burst:
@@ -1507,7 +1466,7 @@ waves carry it off, year after year since 1974.
 
 \section{In Physics: Cosmology}
 \label{sec:cosmology}\label{sec:scale-contact}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 \textbf{Expansion.} What is registered is the redshift--distance relation: the redshift of a crossing
 (its cost read as frequency) and its dimming (its cost read as flux) go together (Hubble diagram,
 type Ia supernovae, baryon acoustic oscillations, $T_{\mathrm{CMB}} \propto 1 + z$); ``space expands''
@@ -1544,7 +1503,7 @@ an empty box.
 
 \section{No Registration Contains Itself}
 \label{sec:bounded}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 What closes, closes as a finite loop, and no registration contains itself whole (kernel:
 \texttt{self\_encoding\_bounded}; Chapter~\ref{ch:non-return}). The boundary is the closure itself; a
 loop has no outside. Read in
@@ -1562,7 +1521,7 @@ than the strings it names. \medskip
 
 \section{In Physics: Horizons and the Bound at a Boundary}
 \label{sec:black-holes}
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 The Bekenstein bound --- the entropy within a region is bounded by its boundary area in Planck units
 --- is what closes being bounded, read at a boundary. A horizon is where, in one reading, the
 registered comparison of cost goes to zero. Registered: horizon-scale shadows (EHT, M87* and
@@ -1588,9 +1547,9 @@ reading of the step. To hold and to be real are one --- what holds is the step r
 and there is nothing else for anything to be. Each entry therefore gives what the word holds as,
 and the form the word would have as the name of a thing standing on its own, with why that form
 does not close. What does not close does not hold, and so is not there to be named; a reality in
-which it held would be this one. This is the demonstration of Step~(3e) read in words: a closure
+which it held would be this one. This is Step~(3e) read in words: a closure
 of two or of four is not a reality beside the closure of three, it is a form that does not close.
-\statusbadge{\badgeDemonstrated{}}
+\headbadge{\badgeInvariant{}}
 
 \begin{center}\small
 \renewcommand{\arraystretch}{1.25}
