@@ -1,6 +1,6 @@
 # OUROBOROS — minified graph (AI dump; bare merged structure, not a visual).
-# nodes=83 edges=127
-# layers: words=24 same=10 whole=10 closure=10 non_return=9 one=7 closing=6 step=3 bounded=3 key=1
+# nodes=82 edges=126
+# layers: words=24 same=10 whole=10 closure=10 non_return=9 one=6 closing=6 step=3 bounded=3 key=1
 # layers are the readings of the step; line: ID summary  >>  tgt:label | ...
 #
 ## step
@@ -17,7 +17,6 @@ N150 Jaynes's maximum-entropy principle writes, as a maximum over a catalogue of
 N315 Where many registrations together carry the path, the step reads as a…  >>  N_StepIsOne:the_step_is_one
 N365 Dirac. A first-order equation whose square is the Klein–Gordon operator for a…  >>  N_StepIsOne:the_step_is_one
 N_Logic A proposition is its type and a proof is a term inhabiting it (Curry–Howard);…  >>  N_StepIsOne:the_step_is_one
-N_PhiAttractor The golden ratio is a closure returning itself: is the one positive fixed…  >>  N_StepIsOne:the_step_is_one
 N_StepIsOne The step is one. Each section of this chapter reads it at once in inference,…  >>  DEF:reading_of_the_step | N_Invariants:one_of_six_readings
 
 ## non_return

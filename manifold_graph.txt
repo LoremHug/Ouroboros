@@ -108,17 +108,6 @@ Example. A die whose average roll is registered as 4.5 and nothing else: the max
 
 N150 --> N_StepIsOne : the_step_is_one
 
-[N_PhiAttractor] (In Number: the Golden Ratio)
-Layer: one
-Section: sec:fibonacci
-CLAIM: The golden ratio is a closure returning itself: $\varphi$ is the one positive fixed point of $x \mapsto 1 + 1/x$, $\varphi = 1 + 1/\varphi = (1 + \sqrt5)/2$. Written as a continued fraction it is $1 + 1/(1 + 1/(1 + \cdots))$ — all ones, nothing brought in. With any other weights, $x \mapsto a + b/x$, the numbers $a$, $b$ are brought in, and the fixed point carries them ($x \mapsto 2 + 1/x$ gives $1 + \sqrt2$). The Fibonacci recursion $x_{n+1} = x_n + x_{n-1}$ is how a description reaches $\varphi$ by iteration, from any start. Because its continued fraction is all ones, $\varphi$ is the number least well approximated by rationals (Hurwitz): no rational period.
-
-OTHERWISE: It cannot be otherwise: a closure $x = 1 + 1/x$ that brings in no number has one positive fixed point, $\varphi$. The alternative — other weights, or a rational value — does not hold as this closure: weights are numbers the closure does not have, and a rational value repeats with a period the closure does not have.
-
-Example. $8/5$, $13/8$, $21/13$, $34/21$, \ldots approach $1.618\ldots$ from alternate sides; no fraction stops there.
-
-N_PhiAttractor --> N_StepIsOne : the_step_is_one
-
 [N315] (In Physics: Stationary Action and the Paths That Close)
 Layer: one
 Section: sec:iso-action
@@ -371,7 +360,7 @@ N063 --> N_Whole : the_step_is_whole
 [N_QuantumClassical] (In Physics: Quantum and Classical Scales)
 Layer: whole
 Section: ch:unification
-CLAIM: Where a single registration does not carry what is asked (which path), the transition is written as amplitudes; where many registrations together carry it, as trajectories, metric and curvature. $\hbar/\sqrt{m k_B T}$ is a registered value of a configuration — it depends on mass and temperature. Quantum coherence is registered at macroscopic extent where temperature is low or coupling weak: superconductivity, Bose–Einstein condensates, the quantum noise of the LIGO mirrors, interference of molecules above $2000$ amu (Arndt et al. 2019).
+CLAIM: Where a single registration does not carry what is asked (which path), the transition is written as amplitudes; where many registrations together carry it, as trajectories, metric and curvature. $\hbar/\sqrt{m k_B T}$ is a registered value of a configuration — it depends on mass and temperature. Quantum coherence is registered at macroscopic extent where temperature is low or coupling weak: superconductivity, Bose–Einstein condensates, the quantum noise of the LIGO mirrors.
 
 OTHERWISE: It cannot be otherwise: the quantum and the classical are one transition written at two scales. The alternative — two theories with a boundary between them, or a split by length alone — does not hold: the registrations just named are quantum at sizes a length-split would call classical.
 

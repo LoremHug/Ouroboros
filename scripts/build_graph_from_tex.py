@@ -30,7 +30,6 @@ SECTION_ID: dict[str, str] = {
     "sec:a0-uniqueness": "N005",
     "sec:a0-logic": "N_Logic",
     "sec:maxent": "N150",
-    "sec:fibonacci": "N_PhiAttractor",
     "sec:iso-action": "N315",
     "sec:iso-dirac": "N365",
     # a registration does not take itself back
