@@ -442,8 +442,8 @@ Possible worlds, fine-tuning & one closure; another would not hold & a shelf of 
   Model.
 \item \textbf{What the Description Takes for Things} --- one catalogue: each reading taken for a
   thing, once, with why the alternative does not hold.
-\item \textbf{Where a Registration Could Show a Reading Brought Something In} --- the places where
-  the transition has not yet been registered, and what the readings say it cannot fall as.
+\item \textbf{Where a Registration Could Show a Reading Brought Something In} --- registrations
+  that would not close with the readings, and what the readings say they cannot be.
 \end{enumerate}
 The Closing Note follows.
 \clearpage
@@ -474,8 +474,8 @@ fixed point is not a state at rest: a step in which nothing moves registers noth
 
 \textbf{Why ``argmin''.} Read as cost, uniqueness is written $\arg\min$, because a registration
 does not take itself back (\S\ref{sec:registration-back}): what is paid is not refunded, and cost
-is non-negative. A ``maximum'' would need a refund; ``another functional'' would be a count chosen
-apart from the step. Any strictly monotone reparametrisation of $Z$ leaves $\arg\min Z$
+is non-negative. A ``maximum'' would need a refund; ``another functional'' would be a second cost beside the one
+step's --- two steps. Any strictly monotone reparametrisation of $Z$ leaves $\arg\min Z$
 unchanged: the scale of cost is a unit, not structure.
 
 \textbf{Formalisms that write uniqueness.} Banach (a contraction on a metric space),
@@ -493,7 +493,7 @@ point it writes, not how the step happens.
 steps, or one step with several fixed points --- does not hold: two closures that share nothing are
 not registered together, and if they share anything they are one; a step with several fixed points
 does not fix its own return, and a step that does not fix its own return is not returning itself.
-\textit{Example.} $2 + 2 = 4$: change any one of the three and nothing closes (kernel:
+\textit{Example.} $2 + 2 = 4$: with any one of the three other than it is, nothing closes (kernel:
 \texttt{two\_plus\_two\_is\_argminZ}, \texttt{perturb\_b\_destabilizes} and its two companions).
 \medskip
 
@@ -517,8 +517,8 @@ $\exists x,\, f x \neq x$, with descent on a well-founded measure --- makes the 
 (kernel: \texttt{motion\_registers}), and a many-to-one record has no left inverse (kernel:
 \texttt{many\_to\_one\_no\_left\_inverse}). In thermal units: at least $k_BT\ln 2$ per erased bit,
 registered and reproduced (B\'erut et al.\ 2012). A reversible computation that leaves no record
-(Bennett) registers nothing; where a record remains to be compared, it is many-to-one somewhere,
-and that is what pays. These are not three facts in three fields. They are one statement in three
+(Bennett) registers nothing; a record that remains to be compared is many-to-one, and that is
+what pays. These are not three facts in three fields. They are one statement in three
 notations: a registration does not take itself back.
 
 \textbf{Time} is this non-return --- the way round the step's closure goes ($\sigma$, not
@@ -536,8 +536,8 @@ and what moves is many-to-one. The alternative --- a registration that takes its
 remainder --- does not hold: it would be a step that moved and came back, which registered nothing;
 or a complete self-description, which has no reading. A second time, a closed time, a time that
 stops would be a second non-return, a return, and a step without motion. \textit{Example.} Erase a
-bit of memory and the heat is measured (B\'erut 2012); no computer has kept a result, reset its
-memory and paid nothing. A clock does not measure a time flowing beside it: ``an hour has passed''
+bit of memory and the heat is measured (B\'erut 2012); resetting a memory that holds a result pays
+it. A clock does not measure a time flowing beside it: ``an hour has passed''
 compares one transition that does not return with another. \medskip
 
 \section{The Closure Holds Only Its Own Readings}
@@ -554,7 +554,7 @@ closure holds something beyond them and does not close as one step. Status:
 
 The objection ``why $L(3,1)$ specifically --- could one not take a different space?''
 reads $L(3,1)$ as picked from a catalogue of spaces laid side by side and compared
-(by size, or by which one reproduces $\eta$ and $K$). ``Minimal'' is the same picture:
+(by size, or by which one reproduces $\eta$). ``Minimal'' is the same picture:
 a minimum needs candidates beside it and a scale to compare them on. In the
 transition there is neither a catalogue nor a comparer; there is the step.
 
@@ -598,13 +598,11 @@ otherwise, not the least among candidates.
 boxrule=0.6pt, arc=3pt, left=8pt, right=8pt, top=6pt, bottom=6pt]
 \textbf{Structural chain (\badgeDemonstrated{} throughout).}
 \[
-\underbrace{\text{nothing beyond its own readings}}_{p - 1 = 2,\ \sigma \neq \sigma^{-1}}
-\;\longrightarrow\;
-\underbrace{\mathbb{Z}_3 \curvearrowright S^3}_{\text{free, or.-pres.}}
-\;\longrightarrow\;
+\underbrace{\text{nothing beyond its own readings}}_{\text{discretely: }\mathbb{Z}_3,\ p-1=2;\ \ \text{continuously: }S^3,\ n(n-1)/2=n}
+\;\;\overset{\text{read in topology}}{=}\;\;
 \underbrace{L(3,1)}_{\text{orientation} = \eta}
-\;\longrightarrow\;
-\underbrace{\eta,\,K,\,\pi_1}_{\text{readings}}
+\;\;:\;\;
+\underbrace{\eta,\ \mathrm{CS},\ \pi_1}_{\text{its readings}}
 \]
 \end{tcolorbox}
 
@@ -652,8 +650,8 @@ $q^2 \equiv -1 \pmod p$, and $1 \not\equiv -1 \pmod 3$. Equivalently, $\eta(L(3,
 0$, while $\eta$ is odd under orientation reversal and the spin structure is unique. For $L(p,1)$
 the condition reads $1 \equiv -1 \pmod p$: the generator equals its own inverse --- true for $p = 2$
 (an involution; $L(2,1)$ is amphichiral) and false for $p = 3$. The chirality of $L(3,1)$ is the
-record of the step not being its own inverse --- the same condition as the kernel's
-\texttt{three\_period\_orbit\_distinct}: registration closes from one side.
+record of the step not being its own inverse --- in the kernel, \texttt{sect\_step\_ne\_back}
+($\sigma \neq \sigma^{-1}$): registration closes from one side.
 
 \textit{One three.} The same condition, written for a continuous closure, gives the same three.
 If the closure is written as $n$ readings, any two of which together give a reading, the pairings
@@ -673,7 +671,8 @@ holding something beyond its readings --- with $n > 3$ the pairings give $n(n-1)
 $p > 3$ elements that are neither the step nor its other way round --- which does not close as one
 step; or fewer, where the closure does not close on itself ($n < 3$) or the step returns
 ($p = 2$). \textit{Example.} Walk round a triangle: its three corners are one circuit written
-three ways, and which way round you go cannot be separated from the circuit, nor undone. In the
+three ways, and which way round you go cannot be separated from the circuit; going back is
+another circuit, not the first one undone. In the
 familiar description this is why a rotation in three dimensions is fixed by an axis (angular
 momentum and the magnetic field are arrows), while four would need six planes.
 \end{axiombox}
@@ -687,7 +686,7 @@ a shelf of cyclic groups from which one is taken after checking. There is no she
 $\mathbb{Z}_5$ is not a larger competitor that loses; at $p = 5$ the closure holds
 $\sigma^2$ and $\sigma^3$, which are neither the step nor its other way round, and it does not
 close as one step; at $p = 2$ the step returns; at $p = 1$ there is no step (Step~(3e) of Theorem~\ref{thm:L31-inevitable}). The
-invariants $\eta(L(3,1)) = -2/9$, $K = 2/3$, $H^1(L(3,1);\mathbb{Z}_2) = 0$ are not
+invariants $\eta(L(3,1)) = -2/9$, $\mathrm{CS} = 1/3$, $H^1(L(3,1);\mathbb{Z}_2) = 0$ are not
 selection criteria applied to a list; they are readings of the one step.
 
 The label reaches the same order: 
@@ -711,8 +710,7 @@ step; $\mathbb{Z}_2$ does not carry $1/3$, and larger $n$ with $3 \mid n$ hold m
 \section{Four Readings of the Step}
 \label{ch:four-invariants}
 \statusbadge{\badgeDemonstrated{}}
-Later parts use four invariants as criteria: a reading of a law holds only if it carries all four.
-They are not conditions laid on the step from outside and not properties of shapes that survive a
+A reading of a law that does not carry all four has brought something in. They are not conditions laid on the step from outside and not properties of shapes that survive a
 selection. They are four readings of one step that does not return and is one step.
 
 \begin{description}[leftmargin=1em, itemsep=3pt]
@@ -742,8 +740,9 @@ without $I_{\text{Null}}$ the step returns and registers nothing; without $I_{\t
 divides into several steps; without $I_{\text{Bound}}$ the closure does not close, or a registration
 contains itself, which has no reading; without $I_{\text{Sym}}$ the step differs somewhere, which is
 two steps; a fifth independent invariant would be a condition the step does not already carry --- a
-second step. \textit{Example.} A spinning top: its angular momentum comes in whole units of $\hbar$,
-it does not unspin for free, it is bounded, and it is the same top whichever way you face it.
+second step. \textit{Example.} A spinning top: its angular momentum comes in whole units of $\hbar$, it slows
+only by paying (friction, heat), its spin closes as a loop, and its law is the same in every
+orientation.
 \medskip
 
 \begin{center}\itshape [Parts II--V are being rebuilt.]\end{center}
