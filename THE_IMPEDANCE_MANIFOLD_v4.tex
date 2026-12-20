@@ -745,6 +745,175 @@ only by paying (friction, heat), its spin closes as a loop, and its law is the s
 orientation.
 \medskip
 
-\begin{center}\itshape [Parts II--V are being rebuilt.]\end{center}
+% ══════════════════════════════════════════════════════════════════════════════
+\part{Readings in Logic, Mathematics and Information}
+\label{part:logic-math-info}
+
+\begin{tcolorbox}[breakable, colback=bgNote, colframe=colorStrong!50, boxrule=0.5pt, arc=4pt, left=8pt, right=8pt, top=6pt, bottom=6pt]
+\textbf{Reading this part from the classical frame.} Logic is usually taken as a set of rules
+standing before any world, mathematics as a realm of objects, and information as content carried
+from one place to another. Here each is the one step read in a description without physical
+units: inference is the step closing, probability is how whole registrations fall, a bit is the
+step read as a distinction. Each section says what the familiar law is as a reading and why the
+alternative does not hold.
+\end{tcolorbox}
+
+\chapter{Logic and Probability}
+\label{ch:logic}
+
+\section{Inference Is the Step Closing}
+\label{sec:a0-logic}\label{sec:logic-a0}
+\statusbadge{\badgeDemonstrated{}}
+A valid inference is not a form applied to a content. A proposition is its type and a proof is a
+term inhabiting it (Curry--Howard); a step is valid because it returns its own fixed point, and
+invalid where there is a seam. The laws of logic are this closure read as inference:
+\begin{itemize}[noitemsep, topsep=2pt]
+\item \emph{Identity} ($a = a$) is the closure itself (\texttt{rfl} in the kernel).
+\item \emph{Modus ponens}: from $A$ and $A \to B$, the conclusion is the one term that closes
+  (kernel: \texttt{modus\_ponens\_is\_unique\_solution}; it is function application,
+  \texttt{function\_application\_is\_unique\_solution}).
+\item \emph{Non-contradiction}: $P \wedge \neg P$ has no inhabitant (kernel:
+  \texttt{law\_of\_non\_contradiction}).
+\item \emph{Excluded middle}: a registration is a step; an undecided registration is not a third
+  value but no registration. Intuitionistic logic, which does not assume excluded middle, has no
+  third value either: an undecided proposition is one for which there is no construction. The
+  kernel is constructive and does not state excluded middle.
+\end{itemize}
+Inference has a direction: a conclusion is not its premise taken back. Where $A \dashv\vdash B$,
+$A$ and $B$ are one reading, not a step that returns. Incompleteness --- a theory that encodes its
+own sentences leaves one it does not take --- is the same statement as Lawvere's and Landauer's
+(\S\ref{sec:registration-back}).
+
+\noindent\otherwise{} It cannot be otherwise: a valid step is a term that inhabits its type, and
+the conclusion of modus ponens is the one term that does. The alternative --- a conclusion that
+does not follow and still holds, or a contradiction that holds --- does not hold: a conclusion that
+is not forced is a term that does not inhabit the type, and $P \wedge \neg P$ has no inhabitant.
+\textit{Example.} ``If it rains, the street is wet; it rains; so the street is wet'' is the step
+closing. ``It rains and it does not rain'' is not a strange fact; it is no registration.
+\medskip
+
+\section{Probability Is How Whole Registrations Fall}
+\label{sec:probability}
+\statusbadge{\badgeStrong{}}
+Probability is not a fraction of hidden paths counted against a total: a total of all paths would
+be completeness, which has no reading. It is how whole registrations fall when what is asked
+(which path, which value) is not among what they register. Kolmogorov's axioms read the same:
+\begin{itemize}[noitemsep, topsep=2pt]
+\item \textbf{K1} ($P \geq 0$): registrations are counted; there is no negative registration.
+\item \textbf{K2} ($P(\Omega) = 1$): every registration falls, and falls whole; there is no
+  remainder outside the outcomes.
+\item \textbf{K3} (additivity for exclusive outcomes): a whole registration falls as exactly one
+  of exclusive outcomes, not as part of two; their frequencies add.
+\end{itemize}
+Frequentist, Bayesian and quantum probability are coordinate systems for one reading. The quantum
+form, $P(i) = |\langle i|\psi\rangle|^2$ by Gleason's theorem, is read in Part~III.
+
+\noindent\textit{Status.} STRONG: the axioms are placed as readings; that additivity follows from
+wholeness alone, for every description of outcomes, is not written out here.
+\medskip
+
+\chapter{Information}
+\label{ch:information}
+
+\section{A Bit Is the Step Read as a Distinction}
+\label{sec:wheeler}
+\statusbadge{\badgeDemonstrated{}}
+Wheeler's ``it from bit'' is read here without a mechanism added: ``it'' and ``bit'' are one. A bit
+is not a record carried through a medium from one place to another; it is the whole step read as
+the difference it makes, and it does not take itself back (\S\ref{sec:registration-back}).
+\begin{itemize}[itemsep=3pt]
+\item \emph{Surprisal.} Where the description assigns a probability $P(a)$ to a registration, its
+  cost read in bits is $-\log_2 P(a)$.
+\item \emph{Shannon entropy} $H = -\sum P \log_2 P$ is that cost read over many registrations.
+\item \emph{Kolmogorov complexity} $K(x)$, the length of the shortest description of $x$, is the
+  same cost read in a single description. For a computable distribution the expected $K$ equals
+  $H$ up to a constant fixed by the distribution itself (Levin, Zvonkin): one cost, read once and
+  read over many. $K$ is not computable (Kolmogorov, Chaitin) --- the same diagonal as Lawvere's: no
+  description computes its own completeness.
+\item \emph{Relative entropy} $D(P\|Q)$ is the extra cost of reading registrations that fall as $P$
+  in a description written for $Q$; it is not symmetric in general.
+\item \emph{Landauer}: erasing a bit pays at least $k_BT\ln 2$ --- the same cost in thermal units
+  (\S\ref{sec:registration-back}).
+\end{itemize}
+
+\noindent\otherwise{} It cannot be otherwise: a registration is a whole step, and a step read as
+the difference it makes is a bit; it does not take itself back, so it costs. The alternative ---
+information as a content standing apart from its registration, or information that costs nothing
+--- does not hold: a content apart from its registration is a form split from what it forms, and a
+distinction that costs nothing is a step that returns. \textit{Example.} A hard drive full of data
+and an empty one weigh the same; what the full one holds is not a substance but which way each bit
+fell, and writing over it warms the drive.
+\medskip
+
+\section{Maximum Entropy}
+\label{sec:maxent}
+\statusbadge{\badgeDemonstrated{}}
+Jaynes's principle --- of all distributions consistent with what is registered (the constraints),
+read the one with the greatest entropy --- is the reading that adds nothing to what is registered.
+The Gibbs distribution of statistical mechanics is this reading under a registered mean energy;
+Bayesian updating under new constraints is the same reading again. Shore and Johnson reach the
+same procedure from consistency axioms; one of them, independence of subsystems, is how their
+description separates what is registered, not a further fact.
+
+\noindent\otherwise{} It cannot be otherwise: what is registered is the constraints, and a reading
+that adds nothing to them has the greatest entropy among those consistent with them. The
+alternative --- a distribution with lower entropy under the same constraints --- does not hold as a
+reading of what is registered: it carries structure that nothing registered gives, a number from
+nowhere. \textit{Example.} A die whose average roll is registered as 4.5 and nothing else: the
+maximum-entropy reading tilts the six faces smoothly towards six; any sharper guess puts in a bias
+no throw has shown.
+\medskip
+
+\chapter{Mathematics}
+\label{ch:mathematics}
+
+\section{Mathematics Is the Step Without Units}
+\label{sec:n301-math-language}
+\statusbadge{\badgeStrong{}}
+Mathematics is the step read without cost in physical units; physics reads the same step with
+them, through anchors. Its effectiveness in physics (Wigner) is then not a coincidence between two
+realms: there is one transition, and a description of distinguishable change that closes is
+already a reading of what physics reads with units. Fixed-point theorems are such readings
+(\S\ref{sec:a0-uniqueness}); so are the measure without an outside unit and the golden ratio below.
+
+\noindent\textit{Status.} STRONG: that every structure physics uses is a reading of the one step
+is placed here; the composition for each structure is not written out.
+\medskip
+
+\section{The Measure Without an Outside Unit: Benford}
+\label{sec:weber-fechner}\label{sec:benford}\label{sec:zipf}
+\statusbadge{\badgeDemonstrated{}}
+A measure that no unit from outside can rescale is $p(x)\,dx \propto dx/x$: it is the only
+measure invariant under $x \to \lambda x$. Benford's law is this measure read in written digits:
+quantities spread over many orders of magnitude, written in base 10, have first digit $d$ with
+probability $\log_{10}(1 + 1/d)$ --- $30\%$ ones, $4.6\%$ nines --- and the same holds in any unit
+and, with its own logarithm, in any base. Where a scale enters --- a finite range --- the law bends
+exactly there: quantities confined to one decade do not follow it.
+
+\noindent\otherwise{} It cannot be otherwise: a measure that carries no unit is the one invariant
+under rescaling, and that is $dx/x$. An alternative would need a scale-free measure other than
+$dx/x$; any other measure changes under rescaling, so it carries a unit. \textit{Example.} Look up
+the lengths of the world's rivers: about three in ten start with a 1, whether you measure in
+kilometres or in miles. \medskip
+
+\section{The Golden Ratio}
+\label{sec:fibonacci}
+\statusbadge{\badgeDemonstrated{}}
+A step that carries only its two previous registrations, each once, closes as
+$x_{n+1} = x_n + x_{n-1}$. Whatever the first two registrations are, the ratio of successive
+terms goes to the only positive root of $x^2 = x + 1$: $\varphi = (1+\sqrt5)/2$. Weighting either
+previous registration by a number other than one brings that number in ($x_{n+1} = 2x_n + x_{n-1}$
+goes to $1 + \sqrt2$). $\varphi$ is also the number least well approximated by rationals
+(Hurwitz): its continued fraction is $1, 1, 1, \ldots$ --- a two-memory closure carries no rational
+period.
+
+\noindent\otherwise{} It cannot be otherwise: with each of the two previous registrations taken
+once, the recursion forces the tail $1, 1, 1, \ldots$. An alternative would need weights other than
+one --- numbers brought in --- or a rational ratio, a period the closure does not have.
+\textit{Example.} $8/5$, $13/8$, $21/13$, $34/21$, \ldots\ approach $1.618\ldots$ from alternate
+sides; no fraction stops there. \medskip
+
+
+\begin{center}\itshape [Parts III--V are being rebuilt.]\end{center}
 
 \end{document}
