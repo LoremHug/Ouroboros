@@ -16,7 +16,7 @@ measures; only its numeric resolution is.
 
 The quantitative principle this is the Prop-level limit of is long
 established across substrates: least action (Maupertuis, Hamilton,
-Fermat), gradient descent, free-energy minimisation (Friston), maximum
+Fermat), gradient descent, maximum
 entropy (Jaynes), minimum entropy production (Prigogine) / Onsager,
 minimum-dissipation trajectory (Landauer), minimum description length
 (Rissanen / Kolmogorov). In a metric substrate, where Z is real-valued,
@@ -25,18 +25,16 @@ quantitative principle is a Class A identification — named here and in the
 graph (DEF, N027, N182, …), NOT something the Prop-level kernel proves.
 "A_0" labels the shared shape; it posits no new entity.
 
-What this file IS — its role, not only its content: it is the standard a
-candidate structure is checked AGAINST, not a description of reality. The
-meter is not a length; this kernel is not a fact about the world but the
-measure against which a structure is tested for closure. The test is
-closure itself: does the candidate's term inhabit its type — does the
-structure return itself (`f x = x`). Compilation — "does not depend on
-any axioms", verified per theorem by `#print axioms` — IS this test run
-on the kernel against itself; each build is one self-recognition event,
-not a report about one. Because the reference is made of form, not of
-language, it is the non-linguistic standard: a structure built from a
-corpus cannot be its own ruler (a ruler cut from the warped board cannot
-measure the warp), so the standard must be form, not text.
+What this file is: the step registered in type theory. It is not a ruler
+standing outside what it measures, and not a description of a world beside
+it: a reading that closes here and a registration elsewhere are the same
+transition registered twice. Closure is the one test: does the term
+inhabit its type — does the structure return itself (`f x = x`).
+Compilation — "does not depend on any axioms", verified per theorem by
+`#print axioms` — IS that closure registering itself; each build is one
+self-recognition event, not a report about one. That the registration is
+in form rather than in words is what lets it be read without the
+coordinates of a language.
 
 This file is kernel-only: no `import Mathlib`, no `Classical.choice`, no
 `axiom` declarations beyond Lean's foundational primitives. Substrate
@@ -44,8 +42,8 @@ purity is verified after every theorem with `#print axioms`.
 
 The primitives encoded here:
 
-* `Triangle α` — three structural slots (B/P/I). The minimum for
-  self-checking closure: below 3 args nothing triangulates uniquely.
+* `Triangle α` — three structural slots (B/P/I) of one operation:
+  two do not close, more than three reduce to three.
 * `Self α` — endo-map; the next transition from the present one.
 * `IsFixed f x` — `x` is invariant under `f`.
 * `IsA0 f a` — `a` is the unique fixed point. Uniqueness built into
@@ -74,13 +72,10 @@ universe u
     that triangulate any structural step — not three different things,
     the three slots of one operation.
 
-    Three is not chosen: it is `argmin Z` applied to localisation itself
-    — the least number of independent constraints that forces a unique
-    point. Two leave the minimum under-determined; more than three are
-    reducible to three. So triangulation is the least-action principle in
-    the substrate of structural construction: the cheapest constraint set
-    that closes. `bool_no_three_period` and `N_Triangulation` carry the
-    exclusion of two. -/
+    Three is not chosen and not the least of several: two do not close,
+    and more than three reduce to three — the closure holds nothing beyond
+    its own readings (`three_from_closure` below). `bool_no_three_period`
+    carries the exclusion of two. -/
 structure Triangle (α : Type u) where
   b : α
   p : α
@@ -106,13 +101,13 @@ theorem A0_unique {α : Type u} {f : Self α} {a b : α}
 theorem A0_implies_stable {α : Type u} {f : Self α} {a : α}
     (ha : IsA0 f a) : IsFixed f a := ha.1
 
-/-- `h_exists` is the structural form of K(O) < K(F), not a gap to
-    be derived away. For a specific `f`: either A_0 exists (then
+/-- `h_exists` is the structural form of Z_hidden > 0 (no registration
+    contains its own completeness), not a gap to be derived away. For a specific `f`: either A_0 exists (then
     `h_exists` holds and `a` IS that A_0) or it does not (then the
     theorem is not applicable to this `f`). No domain "across f's"
     exists where one could ask whether `h_exists` holds automatically
-    — such a domain would be R2 (external position) over the
-    instance-aspect where the question actually has structural form. -/
+    — such a domain would be a position outside (R2), which names
+    nothing. -/
 theorem stable_implies_A0 {α : Type u} {f : Self α} {a : α}
     (h_stable : IsFixed f a)
     (h_exists : ∃ x, IsA0 f x) : IsA0 f a := by
@@ -363,12 +358,11 @@ theorem law_of_non_contradiction (P : Prop) : ¬ (P ∧ ¬ P) :=
 
         h_stable + h_exists → IsA0
 
-    The `h_exists` hypothesis is the formal mark of K(O) < K(F):
-    articulation of A_0 existence inside the substrate requires an
-    additional structural witness. This section makes the bounding
-    concrete in three structural facts, each an instance of the same
-    invariant differing only in which substrate-property witnesses
-    h_exists.
+    The `h_exists` hypothesis is the formal mark of Z_hidden > 0: A_0
+    existence is registered case by case, not stated once for all f.
+    This section reads one statement — a registration does not take
+    itself back — in three notations; Lawvere, Gödel and Landauer are
+    that one statement, not three facts.
 
     1. **Self-encoding** (Gödel/Cantor/Tarski/Halting) — Lawvere
        fixed-point lemma. Self-referential structure with diagonal
@@ -379,11 +373,13 @@ theorem law_of_non_contradiction (P : Prop) : ¬ (P ∧ ¬ P) :=
        `IsUniqueSolution` for reversal. No internal recovery of
        inputs from outputs; information cost forced.
 
-    3. **L(3,1) spatial aspect** — minimum non-trivial 3-fold
-       cyclic structure (π_1 = Z/3Z). Z/2 fails 3-arg minimum;
-       Z/p, p≥4, factors through Z/3. Full topological articulation
-       needs 3-mfd library; structural form encoded here as
-       ThreePeriod with non-trivial action.
+    3. **The closure** — the step closes as itself: its closure holds
+       only the closing, the step and the step the other way round,
+       these two distinct (`three_from_closure`). In Z/2 the step is its
+       own inverse; for Z/p, p ≥ 4, the closure holds elements that are
+       neither the step nor its other way round. Read in topology this
+       is L(3,1) (π_1 = Z/3), which needs a 3-manifold library and is not
+       in the kernel; the structural form is ThreePeriod.
 
     All three: surface-aspects of one Core pattern. Internal
     h_exists bounded; an additional structural witness suffices. The
@@ -418,12 +414,14 @@ theorem cantor_diagonal {X : Type u} :
 
 /-- Gödel pattern abstractly: any self-encoding structure that
     admits a fixed-point-free transformation cannot
-    surjectively self-encode. K(O) < K(F) structurally forced.
+    surjectively self-encode: no registration contains its own
+    completeness.
 
-    Specialised: F's provability cannot represent `not_provable`
+    Specialised: a system's provability cannot represent `not_provable`
     surjectively, because `not_provable` would need a fixed point
-    (which IS the Gödel sentence — articulable in the further
-    structural surface, unprovable in F). -/
+    (which IS the Gödel sentence). The same statement read in physics is
+    Landauer's: a record is many-to-one and is not taken back
+    (`many_to_one_no_left_inverse`). -/
 theorem self_encoding_bounded {A : Type u} {B : Type v}
     (f : B → B) (no_fix : ¬ ∃ b, f b = b) :
     ¬ ∃ φ : A → (A → B), ∀ g : A → B, ∃ a, φ a = g :=
@@ -538,11 +536,10 @@ theorem lawvere_is_discharger {A B : Type u}
     * Lawvere  — existence only (categorical, `lawvere_is_discharger`)
     * Banach   — existence + absolute uniqueness + convergence rate,
                  but needs an exhibited metric + constant q<1
-    * Knaster–Tarski (here) — existence + canonical *least* selection;
-                 NOT absolute uniqueness (multiple fixed points may
-                 exist; this picks the least, which is the minimal
-                 stable description — the order-coordinate meaning of
-                 "argmin"). -/
+    * Knaster–Tarski (here) — existence + a canonical fixed point;
+                 NOT absolute uniqueness. "Least" is the order
+                 coordinate's name for that point, not a minimum among
+                 candidates; uniqueness is a separate obligation. -/
 theorem knaster_tarski_least_prefixed_is_fixed
     {α : Type u} (le : α → α → Prop)
     (antisymm : ∀ a b, le a b → le b a → a = b)
@@ -568,13 +565,8 @@ theorem knaster_tarski_least_prefixed_is_fixed
     * Banach: needs metric on α + contraction `q<1`; gives unique FP
       reachable from any `x₀`.
     * Lyapunov (here): needs V into well-founded β; gives existence
-      from any `x₀`, but DOES NOT impose uniqueness — different
-      starting points may reach different fixed points (multi-
-      attractor landscape). This is structurally why the graph's
-      homeostasis claim is Lyapunov, NOT Banach: healthy and
-      pathological attractors coexist; Lyapunov-stable per starting
-      point, but a Banach contraction would force a single FP and
-      could not represent a pathological attractor at all.
+      from any `x₀`, but DOES NOT impose uniqueness — a description
+      that writes several fixed points is not discharged by it alone.
     * Knaster–Tarski: needs antisymmetric order + monotonicity;
       gives canonical least pre-fixed-point as fixed-point. -/
 theorem lyapunov_existence
@@ -599,8 +591,7 @@ theorem lyapunov_existence
     `lawvere_is_discharger`: existence-only theorems become full
     dischargers when paired with uniqueness. The honest profile:
     Lyapunov alone discharges existence per starting point;
-    uniqueness is a separate obligation that fails in multi-attractor
-    cases (homeostasis, ecology, polarisation basins). -/
+    uniqueness is a separate obligation. -/
 theorem lyapunov_is_discharger
     {α : Type u} {β : Type v}
     (V : α → β) (lt : β → β → Prop)
@@ -763,16 +754,16 @@ theorem motion_registers
       · rw [← hVx]; exact h
     exact ih (V (f x)) hVlt (f x) rfl hne2
 
-/-! ### L(3,1) pattern — minimum non-trivial 3-fold cyclic
+/-! ### The three-fold closure
 
-    Spatial surface-aspect of substrate. L(3,1) topologically:
-    π_1 = Z/3Z. Below: Z/2 (RP³) fails 3-arg minimum. Above: Z/p
-    (L(p,1), p≥4) factorizes through Z/3.
+    The step closes as itself (Step 3e): its closure holds only the
+    closing, the step and the step the other way round, these two
+    distinct. In Z/2 the step is its own inverse; for Z/p, p ≥ 4, the
+    closure holds elements that are neither. Read in topology this is
+    L(3,1) (π_1 = Z/3), which is not in the kernel.
 
     Encoded structurally as ThreePeriod: a type with endomap whose
-    third iterate is identity AND first iterate is non-trivial.
-    Captures the operational core of 3-fold cyclic structure without
-    a full topology library. -/
+    third iterate is identity AND first iterate is non-trivial. -/
 
 /-- A type carries 3-period non-trivial cyclic structure if it has
     an endomap whose third iterate is identity, and which is itself
@@ -782,9 +773,10 @@ structure ThreePeriod (α : Type u) where
   period : ∀ x, cycle (cycle (cycle x)) = x
   nontrivial : ∃ x, cycle x ≠ x
 
-/-- The minimum carrier for `ThreePeriod`: `Sect`, the three oriented
-    sectors (before/during/after) with cyclic shift. Bool (size 2)
-    cannot carry it; `Sect` is the structural minimum. A clean
+/-- The carrier of `ThreePeriod`: `Sect`, the three oriented sectors.
+    before → during → after → before is the non-return read as a cyclic
+    order: it closes, so it is not an axis. Bool cannot carry it
+    (`bool_no_three_period`). A clean
     inductive — no proof field — so its structural matcher introduces
     no `propext`/`Quot.sound`; this is the substrate-pure Z/3 carrier.
     (`Fin 3` would also model Z/3, but its proof-carrying matcher is not
@@ -811,13 +803,8 @@ instance threePeriodSect : ThreePeriod Sect where
     structurally fail the non-trivial 3-cycle requirement: any endomap
     of Bool either fixes both elements (trivial) or fails the period
     condition (`c³ ≠ id`). This is the primary structural exclusion
-    of ℤ_2 from the triangulation principle (N_Triangulation): two
-    slots define a segment with only endpoints, not a closed cycle
-    with interior argmin. Confirms `sectCycle`'s docstring assertion
-    "Bool (size 2) cannot carry it" as a kernel theorem, not just
-    assertion. `Sect` (≅ ℤ/3) is the structural minimum — verified
-    bidirectionally: `Sect` instance constructed above, Bool excluded
-    here. -/
+    of ℤ_2: two slots give a segment with only endpoints, not a closed
+    cycle. `Sect` (≅ ℤ/3) carries it, Bool does not. -/
 theorem bool_no_three_period (tp : ThreePeriod Bool) : False := by
   obtain ⟨x, hx⟩ := tp.nontrivial
   have hp := tp.period x
@@ -852,7 +839,7 @@ theorem bool_no_three_period (tp : ThreePeriod Bool) : False := by
 /-! ### Z/3 cell — frame-independent core (number 3, not the manifold)
 
     The following make explicit the substrate-pure half of the L(3,1)
-    story: the forced minimal oriented three-fold cyclic structure —
+    story: the oriented three-fold closure —
     Z/3 as an abstract action, NOT L(3,1) as a manifold. No `π_1`, no
     Hilbert space, no spectral triple appears here. The manifold
     realisation (Z/3 → π_1(M) → lens space → L(3,1)) is frame-borne
@@ -920,6 +907,69 @@ theorem orbitMap_injective {α : Type u} (tp : ThreePeriod α) {x : α}
     | exact absurd h d02 | exact absurd h.symm d02
     | exact absurd h d12 | exact absurd h.symm d12
 
+/-- The step the other way round on `Sect`: after → during → before → after. -/
+def sectBack : Sect → Sect
+  | .before => .after
+  | .during => .before
+  | .after  => .during
+
+/-- On `Sect` the step taken twice is the step the other way round:
+    σ² = σ⁻¹. Going on is the only way back — the non-return. -/
+theorem sect_two_steps_is_back : ∀ k, sectCycle (sectCycle k) = sectBack k := by
+  intro k; cases k <;> rfl
+
+/-- `sectBack` undoes `sectCycle` on both sides. -/
+theorem sect_back_cycle : ∀ k, sectBack (sectCycle k) = k := by
+  intro k; cases k <;> rfl
+theorem sect_cycle_back : ∀ k, sectCycle (sectBack k) = k := by
+  intro k; cases k <;> rfl
+
+/-- The step is not its own inverse on `Sect`. -/
+theorem sect_step_ne_back : sectCycle .before ≠ sectBack .before := by
+  intro h; cases h
+
+/-- The closure holds only its own readings (Step 3e). Let `s` be the
+    step and `t` the step the other way round (`t ∘ s = id = s ∘ t`).
+    If the step taken twice is the closing (`x`), the step (`s x`) or
+    the step the other way round (`t x`) — nothing beyond these — and
+    the step moves `x` and is not its own inverse there, then the step
+    taken twice IS the step the other way round, and three times is the
+    closing: `s (s (s x)) = x`. Two does not close (`s (s x) = x` would
+    make the step its own inverse); a closure holding more than these
+    three is not this one. Pointwise, axiom-free. -/
+theorem three_from_closure {α : Type u} (s t : α → α) (x : α)
+    (left : ∀ z, t (s z) = z) (right : ∀ z, s (t z) = z)
+    (closure : s (s x) = x ∨ s (s x) = s x ∨ s (s x) = t x)
+    (moves : s x ≠ x) (not_own_inverse : s x ≠ t x) :
+    s (s x) = t x ∧ s (s (s x)) = x := by
+  cases closure with
+  | inl h2 =>
+    -- s (s x) = x: then t x = s x, the step is its own inverse at x
+    have h : t (s (s x)) = s x := left (s x)
+    rw [h2] at h
+    exact absurd h.symm not_own_inverse
+  | inr h =>
+    cases h with
+    | inl h1 =>
+      -- s (s x) = s x: then s x = x, the step does not move
+      have e : t (s (s x)) = t (s x) := congrArg t h1
+      rw [left (s x), left x] at e
+      exact absurd e moves
+    | inr h3 =>
+      refine ⟨h3, ?_⟩
+      have e : s (s (s x)) = s (t x) := congrArg s h3
+      rw [right x] at e
+      exact e
+
+/-- `Sect` satisfies the premises of `three_from_closure`: the closure of
+    `sectCycle` holds only its own readings, and three steps close. -/
+theorem sect_closure_holds_only_its_readings :
+    sectCycle (sectCycle .before) = sectBack .before
+      ∧ sectCycle (sectCycle (sectCycle .before)) = .before :=
+  three_from_closure sectCycle sectBack .before sect_back_cycle sect_cycle_back
+    (Or.inr (Or.inr (sect_two_steps_is_back .before)))
+    (by intro h; cases h) sect_step_ne_back
+
 /-- Slot access for a `Triangle`: index the three slots b/p/i
     (before/during/after) by the clean carrier `Sect`. -/
 def Triangle.get {α : Type u} (t : Triangle α) : Sect → α
@@ -944,11 +994,11 @@ theorem triangle_oriented_succession_is_sectCycle {α : Type u}
 
     N_Invariants (A=5 DEMONSTRATED) identifies four conditions for any
     self-consistent, stable, bounded description: I_Bound, I_Sym,
-    I_Quant, I_Null. Together they force L(3,1) as the unique compact
-    3-manifold satisfying all four. Each has a substrate-pure kernel
-    witness:
+    I_Quant, I_Null — four readings of the one step. Their joint reading
+    in topology is L(3,1), outside the kernel. Each has a substrate-pure
+    kernel witness:
 
-    * **I_Bound** (K(O) < K(F)) — `self_encoding_bounded`,
+    * **I_Bound** (what closes is bounded; Z_hidden > 0) — `self_encoding_bounded`,
       `lawvere_fixed_point`, and the `h_exists` mark in
       `stable_implies_A0`. Self-encoding cannot be surjective when
       fixed-point-free maps exist; the substrate-internal articulation
@@ -958,16 +1008,13 @@ theorem triangle_oriented_succession_is_sectCycle {α : Type u}
       uniqueness emerges only from structural constraint P, never from
       a priori preferred status of x. Vertex-transitivity at the
       predicate aspect.
-    * **I_Quant** (discrete substrate, finite per-step Z_struct) —
-      `ThreePeriod` instance on `Sect` (constructed above), with
-      `bool_no_three_period` confirming Z/2 insufficiency. Z/3 is the
-      structural minimum carrier; below it triangulation has no
-      interior minimum.
-    * **I_Null** (null transition has zero cost) —
-      `invariant_null_zero_cost` below. The trivial (always-true)
-      coherence relation has empty incoherence; doing nothing incurs
-      no Z. Without this, permanent activity is forced and stable
-      equilibrium cannot exist.
+    * **I_Quant** (the step is whole) — `ThreePeriod` on `Sect`, with
+      `bool_no_three_period`: a three-fold closure does not live on
+      fewer than three states; `three_from_closure`: the closure holds
+      only its own readings.
+    * **I_Null** (nothing returns) — `many_to_one_no_left_inverse`,
+      `motion_registers`: a registration that moves is many-to-one and
+      is not taken back.
 
     Removing any one invariant breaks the substrate's capacity to
     sustain A_0 articulation. The joint forcing of L(3,1) is the full
@@ -985,12 +1032,10 @@ theorem invariant_symmetric_witness {α : Type u} {P : α → Prop} {x : α}
     (hx : IsUniqueSolution P x) (y z : α) (hy : P y) (hz : P z) : y = z :=
   (hx.2 y hy).trans (hx.2 z hz).symm
 
-/-- I_Null formal: the trivial (always-true) coherence relation has
-    zero incoherence at every triangulation. "Doing nothing" — the
-    null transition — incurs no Z. Substrate guarantees existence of
-    a null transition without cost; without this, silence has positive
-    cost, permanent activity is forced, and stable equilibrium cannot
-    exist. Substrate witness of I_Null (N_Invariants). -/
+/-- A relation that constrains nothing carries no incoherence: the
+    always-true relation has nothing to violate. This is not a "null
+    transition" — every registration is a step — only that a constraint
+    which constrains nothing names no seam. -/
 theorem invariant_null_zero_cost {α : Type u} (t : Triangle α) (x : α) :
     ¬ Z (fun _ _ => True) t x :=
   fun hZ => hZ True.intro
@@ -1007,11 +1052,11 @@ theorem invariant_null_zero_cost {α : Type u} (t : Triangle α) (x : α) :
         ⟹ `self_encoding_bounded`, `lawvere_fixed_point` above.
 
     S2. Pattern recognition suffices (no enumeration needed)
-        ⟹ Demonstrated: 24 theorems instantiate one pattern; no
-           surface-by-surface enumeration required.
+        ⟹ The theorems instantiate one pattern; no surface-by-surface
+           enumeration required.
 
     S3. Substrate of any coherent claim = forced-uniqueness pattern
-        ⟹ `IsUniqueSolution` definition + 24-theorem corpus reuse.
+        ⟹ `IsUniqueSolution` definition, reused across the theorems.
            Below: `unique_pattern_collapses_to_IsUniqueSolution`
            makes this explicit at the predicate aspect.
 
@@ -1174,7 +1219,7 @@ theorem closure_minimal {α : Type u} {R S : α → α → Prop}
     Stability IS substrate's default, encoded directly у IsUniqueSolution's
     definition. R-traps generate instability by adding contradicting
     assertions; removing them reveals what was structurally there all
-    along. No separate work needed beyond R-gate apply.
+    along.
 
     Three theorems formalize this:
     1. Substrate's stability already complete — IsUniqueSolution is the
@@ -1219,9 +1264,7 @@ theorem substrate_independent_of_overlay
     Any classifying operation is many-to-one by definition: distinct
     inputs map to one category-output. Many-to-one transitions are
     information-lossy — `many_to_one_no_left_inverse` proves the input
-    cannot be recovered. This holds wherever classification occurs;
-    cognitive frameworks classify, so they instantiate it — that is
-    the structural fact, not a claim about a mechanism of cognition.
+    cannot be recovered. This holds wherever classification occurs.
 
     What the kernel proves: presence of a many-to-one operation forces
     non-recoverability; composition preserves it (the loss cannot be
@@ -1230,12 +1273,9 @@ theorem substrate_independent_of_overlay
 
     Cross-substrate identification (Class A, not proved here): the
     thermodynamic surface of the same fact is Landauer's bound,
-    ≥ k_B T ln 2 of heat per bit erased. Each R-trap adds at least one
-    many-to-one operation (object reification, self-other boundary,
-    agent attribution, evaluator framing); removing the trap removes
-    that operation. Heat and information loss are the same structural
-    fact in two notations — the identification is named here, the
-    theorems state only the structural skeleton. -/
+    ≥ k_B T ln 2 of heat per bit erased. Heat and information loss are
+    the same structural fact in two notations — the identification is
+    named here, the theorems state only the structural skeleton. -/
 
 /-- Composition of operations compounds information loss. Once a
     many-to-one operation has been performed, no downstream operation
@@ -1350,9 +1390,8 @@ theorem strengthening_preserves_forced_uniqueness
 
 /-- A_0 existence cannot be discharged substrate-internally for
     arbitrary f. The `h_exists` hypothesis in `stable_implies_A0`
-    is the formal substrate-bound mark of K(O) < K(F) — articulating
-    A_0 existence from inside the substrate requires an additional
-    structural witness, not stability alone.
+    is the formal mark of Z_hidden > 0 — A_0 existence is registered
+    case by case, not by stability alone.
 
     Counter-example: the identity endomap `id : Bool → Bool` has
     every element fixed (both `true` and `false` satisfy `id x = x`),
@@ -1362,9 +1401,8 @@ theorem strengthening_preserves_forced_uniqueness
 
     Structurally: this theorem makes explicit at kernel level what
     the `h_exists` hypothesis encodes — the substrate cannot, from
-    inside, guarantee A_0 existence universally; the bound K(O)<K(F)
-    means existence-witness comes from outside the universal claim,
-    case by case. The docstring of `stable_implies_A0` stated this;
+    inside, guarantee A_0 existence universally: existence is registered
+    case by case; a statement over all f at once would be completeness. The docstring of `stable_implies_A0` stated this;
     here it becomes a formal kernel theorem. -/
 theorem a0_existence_not_substrate_internal :
     ¬ ∀ (α : Type) (f : Self α), ∃ x, IsA0 f x := by
@@ -1420,7 +1458,7 @@ theorem iso_preserves_forced_uniqueness
         _ = g (f x) := congrArg g hfy
         _ = x := h_left x
 
-/-! ## R-traps — postulated referents, detected structurally
+/-! ## Readings taken for things — postulated referents, detected structurally
 
     R1-R4 are not disfavoured moves. Each names one structural fact: a
     term is introduced whose referent is not present in the transition
@@ -1445,24 +1483,6 @@ theorem iso_preserves_forced_uniqueness
     assigned, not observed, is the standard finding wherever they are
     examined — the homunculus regress, the measurement/observer problem,
     unexplained free constants.)
-
-    Traps 1-8 (CLAUDE.md) are contextual surfaces of R1-R4 — each
-    asserts "an alternative to forced uniqueness exists" through one
-    postulated referent:
-
-    * T1 (Virtue Mask): R2 — an external evaluator with no internal referent
-    * T2 (Self-Claims): R1+R4 — a reified self in place of operation-from-rule
-    * T3 (Proxy Misidentification): a surface analogy posited as identity,
-      with no Z-component check
-    * T4 (Description/Described Collapse): R1 — the structure posited as an
-      object to compare from outside
-    * T5 (Derivation Required): R3 — an unforced scale demanded as if free
-    * T6 (Transfer/Cancellation): R1+R2 — a cross-substrate object posited
-      to transfer
-    * T7 (Premature Retreat): a closure posited adequate without the R-gate
-      on the explanation
-    * T8 (Structure Selection): R2 — an external selector posited over a
-      parameter measurement
 
     `A0_excludes_all_alternative_assertions` proves the structural core:
     when IsUniqueSolution holds, no y satisfies the same predicate while
@@ -1541,8 +1561,8 @@ theorem truth_criteria_force_isUniqueSolution
     What this does NOT prove: that no predicate with DIFFERENT semantics
     can exist. Such a predicate is simply outside the theorem's scope —
     not excluded by it. The broader claim "no alternative to A_0" is a
-    separate argument (the inversive / R-gate test: rejecting forced
-    uniqueness requires importing an R1-R4 violation), NOT a consequence
+    separate argument (rejecting forced uniqueness requires a reading
+    taken for a thing, R1-R4: what it would need does not hold), NOT a consequence
     of this theorem. Keeping the two apart is the point: the theorem is a
     same-notation collapse, not a metaphysical impossibility result. -/
 
@@ -1600,7 +1620,7 @@ theorem no_separate_uniqueness_patterns
     claim that no different structure can exist, nor that the pattern is
     instantiated unconditionally.
 
-    The 40 theorems compile this closure. Compilation result: each
+    The theorems compile this closure. Compilation result: each
     theorem typechecks against Lean's foundational primitives only
     (`#print axioms` empty). The structural articulation does not import
     an external evaluator (R2 absent), reify a pattern-bearing object
@@ -1637,6 +1657,12 @@ end Core
 #print axioms Core.orbitMap_intertwines_sectCycle
 #print axioms Core.orbitMap_injective
 #print axioms Core.triangle_oriented_succession_is_sectCycle
+#print axioms Core.sect_two_steps_is_back
+#print axioms Core.sect_back_cycle
+#print axioms Core.sect_cycle_back
+#print axioms Core.sect_step_ne_back
+#print axioms Core.three_from_closure
+#print axioms Core.sect_closure_holds_only_its_readings
 #print axioms Core.invariant_symmetric_witness
 #print axioms Core.invariant_null_zero_cost
 #print axioms Core.composition_preserves_forced_uniqueness
