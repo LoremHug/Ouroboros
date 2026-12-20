@@ -404,8 +404,8 @@ def main() -> None:
             t = nid_of(r)
             if t:
                 edges.append((wid, t, "read_with"))
-        for w in re.findall(r"\(\\emph\{([A-Za-z ]+)\}\)", body):
-            t = word_ids.get(w)
+        for w in re.findall(r"\(\\emph\{([A-Za-z\s]+)\}\)", body):
+            t = word_ids.get(re.sub(r"\s+", " ", w))
             if t and t != wid:
                 edges.append((wid, t, "as_a_thing_rests_on"))
 

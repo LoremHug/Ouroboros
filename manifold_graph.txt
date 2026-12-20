@@ -44,6 +44,8 @@ From this follows why “from outside” names nothing. An alternative to a read
 
 “North of the North Pole” names nothing: the sphere closes at the pole. “From outside” is the same: the closure returns itself without remainder, so there is no remainder for an outside to be.
 
+A description is a registration. Every framework that holds reads this one step; a framework standing beside it would need one of the five. And one check reads the step in logic, in mathematics and in physics: every registration is a check of every reading, because every registration is the step.
+
 N_ForcedId --> DEF : what_cannot_not_hold
 N_ForcedId --> N_Kernel : registered_in_the_kernel
 
@@ -439,7 +441,7 @@ The Label.
 
 The label reaches the same order:
 
-Claim. The label closes as $\mathrm{CS}=1/3$ (the linking form of $L(3,1)$, $\mathrm{lk}=1/3$), which needs $3 \mid n$. $\mathbb{Z}_2$ gives only $\mathrm{CS}\in\{0,\tfrac{1}{2}\}$ — and in $\mathbb{Z}_2$ the step is its own inverse. $\mathbb{Z}_6$, $\mathbb{Z}_9$, \dots also carry $\mathrm{CS}=1/3$, but their closures hold elements that are neither the step nor its other way round (in $\mathbb{Z}_6$ one of them returns). The label and the step reach the one order, $3$. Could it be otherwise? It cannot be otherwise: the label is the closing of the step, and the step closes as itself only at $3$. An alternative would need another closure carrying the label as one step; $\mathbb{Z}_2$ does not carry $1/3$, and larger $n$ with $3 \mid n$ hold more than the step.
+The label closes as $\mathrm{CS}=1/3$ (the linking form of $L(3,1)$, $\mathrm{lk}=1/3$), which needs $3 \mid n$. $\mathbb{Z}_2$ gives only $\mathrm{CS}\in\{0,\tfrac{1}{2}\}$ — and in $\mathbb{Z}_2$ the step is its own inverse. $\mathbb{Z}_6$, $\mathbb{Z}_9$, \dots also carry $\mathrm{CS}=1/3$, but their closures hold elements that are neither the step nor its other way round (in $\mathbb{Z}_6$ one of them returns). The label and the step reach the one order, $3$. Could it be otherwise? It cannot be otherwise: the label is the closing of the step, and the step closes as itself only at $3$. An alternative would need another closure carrying the label as one step; $\mathbb{Z}_2$ does not carry $1/3$, and larger $n$ with $3 \mid n$ hold more than the step.
 
 N110 --> N_Closure : the_closure_holds_only_its_own_readings
 N110 --> N_Kernel : registered_in_the_kernel
@@ -467,7 +469,7 @@ Lattice QCD obtains confinement — no isolated quark is ever registered — as 
 
 What Quarks Are.
 
-A quark is the step's label written on its own (triality $1$); what is called a lepton is a registration in which the label is already closed (triality $0$). Quarks and leptons differ by triality. What this means for “quark mass.” The quantity called “quark mass” in the Standard Model is the energy cost of a transition in the $\rho_1$ sector at a given renormalisation scale $\mu$. It is a coordinate-dependent label. Different schemes (MS-bar, pole mass, constituent mass) and different scales give different numbers, precisely because the number measures a transition cost in a specific scheme coordinate. What the framework already fixes without mass computation. The following facts about quarks are readings of the step, with no free parameters:
+A quark is the step's label written on its own (triality $1$); what is called a lepton is a registration in which the label is already closed (triality $0$). Quarks and leptons differ by triality. What this means for “quark mass.” The quantity called “quark mass” in the Standard Model is the energy cost of a transition in the $\rho_1$ sector at a given renormalisation scale $\mu$. It is a coordinate-dependent label. Different schemes (MS-bar, pole mass, constituent mass) and different scales give different numbers, precisely because the number measures a transition cost in a specific scheme coordinate. What is fixed without computing masses. The following facts about quarks are readings of the step, with no free parameters:
 
 - Three generations. The closure written three ways and read through cost: the mixing, whose rows give one another by $\varepsilon$, with one oriented triangle (above).
 
@@ -1098,4 +1100,26 @@ OTHERWISE: As a thing: a theory standing beside the world and compared with it. 
 
 N_MapTerritoryObserverIdentity --> N_Ontology : holds_as_a_reading
 N_MapTerritoryObserverIdentity --> N001 : as_a_thing_rests_on
+
+[N_Word_AFrameworkOneTheoryAmongOthers] (A framework; one theory among others)
+Layer: words
+Section: ch:catalogue
+CLAIM: Holds as: a description — the step, registering.
+
+OTHERWISE: As a thing: a frame standing beside other frames, compared from a place above them all. That place is a position outside (Observer) and the frames are a shelf (Chooser). Two frames that hold close with everything registered, so they share it, and what shares anything is one: they read the same step. A frame that differs does not close with what is registered, or brings in one of the five — a position outside, a separate piece, a free number, a return, completeness.
+
+N_Word_AFrameworkOneTheoryAmongOthers --> N_Ontology : holds_as_a_reading
+N_Word_AFrameworkOneTheoryAmongOthers --> N001 : as_a_thing_rests_on
+N_Word_AFrameworkOneTheoryAmongOthers --> N_Word_ChooserSelectionLandscape : as_a_thing_rests_on
+
+[N_Word_Falsifiability] (Falsifiability)
+Layer: words
+Section: ch:catalogue
+CLAIM: Holds as: every registration is a check, and logic, mathematics and physics are one check: an alternative form that does not close in inference is a registration that does not occur. An invariant does not hold in part, so a registration that does not close with a reading either names what that reading brought in — a premise of the description, such as four coordinates or a Hilbert space — or breaks the step. A theory that drops or adds a piece to absorb a registration has brought in a separate piece.
+
+OTHERWISE: As a thing: data as a judge beside a theory held for now, with a core kept out of the check. The judge is a position outside (Observer), and a core kept out of the check is form split from content (Law laid on states). A theory that says nothing that could fail is empty; an invariant says what could fail in every registration, and holds.
+
+N_Word_Falsifiability --> N_Ontology : holds_as_a_reading
+N_Word_Falsifiability --> N001 : as_a_thing_rests_on
+N_Word_Falsifiability --> N_Word_LawLaidOnStates : as_a_thing_rests_on
 

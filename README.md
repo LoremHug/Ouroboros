@@ -92,7 +92,7 @@ Layers are the readings. `manifold.kuzu` is built from it (plus any
 `additions.yaml`), rendered via `web/index.html` (human visual) and
 `graph.min.txt` (merged dump for AI).
 
-81 nodes, 121 edges.
+83 nodes, 127 edges.
 
 Before deriving anything: check whether the structure is already in
 the graph. If yes — use it. If no — apply IT and (if it closes) add

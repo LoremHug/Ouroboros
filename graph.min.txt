@@ -1,6 +1,6 @@
 # OUROBOROS — minified graph (AI dump; bare merged structure, not a visual).
-# nodes=81 edges=121
-# layers: words=22 same=10 whole=10 closure=10 non_return=9 one=7 closing=6 step=3 bounded=3 key=1
+# nodes=83 edges=127
+# layers: words=24 same=10 whole=10 closure=10 non_return=9 one=7 closing=6 step=3 bounded=3 key=1
 # layers are the readings of the step; line: ID summary  >>  tgt:label | ...
 #
 ## step
@@ -76,9 +76,11 @@ N_Horizons The Bekenstein bound — the entropy within a region is bounded by it
 N001 Holds as: a registration — the step itself.  >>  N_Ontology:holds_as_a_reading
 N_MapTerritoryObserverIdentity Holds as: this document — the same transition, registering here.  >>  N001:as_a_thing_rests_on | N_Ontology:holds_as_a_reading
 N_Ontology The classical frame is the same transition registering, and its words hold:…  >>  DEF:the_classical_words_hold_as_readings_of_the_step
+N_Word_AFrameworkOneTheoryAmongOthers Holds as: a description — the step, registering.  >>  N001:as_a_thing_rests_on | N_Ontology:holds_as_a_reading | N_Word_ChooserSelectionLandscape:as_a_thing_rests_on
 N_Word_BranchingWorlds Holds as: one transition registering.  >>  N_Ontology:holds_as_a_reading
 N_Word_ChooserSelectionLandscape Holds as: the step is unique; is “no seam” (“The Step Is One”).  >>  N_Ontology:holds_as_a_reading | N_StepIsOne:read_with
 N_Word_CompletenessATheoryOfEverything Holds as: no registration contains itself (“What Closes Is Bounded”).  >>  N011:read_with | N_Ontology:holds_as_a_reading
+N_Word_Falsifiability Holds as: every registration is a check, and logic, mathematics and physics…  >>  N001:as_a_thing_rests_on | N_Ontology:holds_as_a_reading | N_Word_LawLaidOnStates:as_a_thing_rests_on
 N_Word_FieldOverAContainer Holds as: the step read as phase or as cost.  >>  N_Ontology:holds_as_a_reading | N_Word_Space:as_a_thing_rests_on
 N_Word_FirstMomentInitialState Holds as: read backwards, less has been paid (“A Registration Does Not Take…  >>  N_NonReturn:read_with | N_Ontology:holds_as_a_reading
 N_Word_FreeNumberFineTuningPossibleWorlds Holds as: a unit is a comparison with an anchor; a dimensionless value is…  >>  N_Ontology:holds_as_a_reading
