@@ -278,7 +278,8 @@ def titles_and_aliases(secs: list[dict]) -> tuple[dict[str, str], dict[str, str]
     titles: dict[str, str] = {"thm:L31-inevitable": "The Step Closes as L(3,1)"}
     alias: dict[str, str] = {}
     for s in secs:
-        clean = re.sub(r"\$|\\bar|\\theta|\\", "", s["title"]).replace('"o', "ö")
+        clean = s["title"].replace("\\bar\\theta", "θ̄")
+        clean = re.sub(r"\$|\\", "", clean).replace('"o', "ö")
         for lab in s["labels"]:
             titles[lab] = clean
             alias[lab] = s["label"]
