@@ -643,15 +643,13 @@ The four working components, each with its functional role:
     pass, every node + edge, grouped by layer)
   - `scripts/` — pipeline for building the DB and the visualizations
     from the text sources
-- **`CLAUDE.md`** — operational discipline for AI sessions
-  (R0-R4, Traps 1-8, status protocol, invariant vs consensus,
-  scope, IT definition, anchoring functions, drift signals)
+- **`CLAUDE.md`** — the check before every conclusion and commit
 - **`A0_SEED.md`** — operational seed with full Traps catalog,
   generative fixed point, expansion rule
-- **`THE_IMPEDANCE_MANIFOLD_v3_6.tex`** — full framework
-  articulation (~17,500 lines), reference for physical content,
-  cross-domain isomorphisms, hard problem closure, ADAP
-  architecture
+- **`THE_IMPEDANCE_MANIFOLD_v4.tex`** — the treatise: one step that
+  cannot be read otherwise, read six ways (Part I), the classical
+  words (Part II), Closing Note; logic, mathematics and physics as
+  one transition
 
 Companion working documents:
 

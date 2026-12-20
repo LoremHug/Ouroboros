@@ -1,4 +1,4 @@
-"""Parse THE_IMPEDANCE_MANIFOLD_v3_6.tex into sections, store as Section nodes,
+"""Parse THE_IMPEDANCE_MANIFOLD_v4.tex into sections, store as Section nodes,
 link to Node entries via DESCRIBED_BY.
 
 Run after migrate.py. Idempotent: drops Section/DESCRIBED_BY before refilling.
@@ -13,70 +13,98 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from scripts.db import connect  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-TEX = ROOT / "THE_IMPEDANCE_MANIFOLD_v3_6.tex"
+TEX = ROOT / "THE_IMPEDANCE_MANIFOLD_v4.tex"
 
 SECTION_RE = re.compile(r"\\(chapter|section|subsection)\*?(?:\[[^\]]*\])?\{([^}]*)\}")
-LABEL_RE = re.compile(r"\\label\{(sec:[^}]+|chap:[^}]+|part:[^}]+)\}")
+LABEL_RE = re.compile(r"\\label\{(sec:[^}]+|chap:[^}]+|ch:[^}]+|part:[^}]+)\}")
 
 # Manual overrides — node_id → list of sec labels.
 # Anything not listed falls back to heuristic (substring match).
 MANUAL_MAP: dict[str, list[str]] = {
-    "DEF": ["sec:a0-method", "sec:epistemic-manifold"],
-    "N_Triangulation": ["sec:triangulation",
-                        "sec:l31-minimality", "sec:z3-minimality",
-                        "sec:SM-algebra-derivation", "sec:iso-fp"],
-    "N_Logic": ["sec:logic-a0"],
-    "N_TopologyProcessIdentity": ["sec:topology-process-identity"],
-    "N_LeptonMassScale": ["sec:lepton-mass-scale"],
-    "N_EpistemicTraps": ["sec:traps56"],
-    "N_WylerStepG": ["sec:alpha-fixedpoint"],
-    "N_Bar": ["sec:koide", "sec:koide-45deg"],
-    "N304": ["sec:n304-llm-fractal"],
-    "N310": ["sec:iso-kolmogorov"],
-    "N370": ["sec:l31-minimality", "sec:z3-minimality"],
-    "N365": ["sec:taylor-relaxation"],
-    "N366": ["sec:fusion-z"],
-    "N367": ["sec:rotodiffusion"],
-    "N_PhiAttractor": ["sec:fibonacci"],
-    # ─── Round 4: bulk link of unmatched sections (RP-gated forced links) ───
-    "N361": ["sec:iso-jarzynski"],
-    "N362": ["sec:iso-kms"],
-    "N240": ["sec:iso-dirac", "sec:dirac-iso", "sec:mtau-prediction"],
-    "N135": ["sec:higgs-mass", "sec:higgs-rge"],
-    "N063": ["sec:ks-contextuality", "sec:ks-qutrit-explicit"],
-    "N178": ["sec:strong-cp"],
-    "N231": ["sec:proton-stability-open"],
-    "N071": ["sec:cosmology-numerical"],
-    "N295": ["sec:fritzsch"],
-    "N370": ["sec:cp-violation", "sec:fermion-statistics", "sec:two-z3",
-             "sec:sm-translator", "part:topo-geometry",
-             "sec:l31-minimality", "sec:z3-minimality"],
-    "N129": ["sec:SM-algebra-derivation"],
-    "N165": ["sec:ergodicity", "sec:open-steps"],
+    # Reading Key and the step
+    "DEF": ["part:step", "ch:one-step", "sec:a0-uniqueness"],
+    "N_Invariants": ["ch:one-step", "ch:non-return", "ch:whole",
+                     "ch:closure", "ch:same", "ch:bounded"],
+    "N_ForcedId": ["sec:from-outside", "ch:one-step"],
+    "N_NoSeparatePieces": ["sec:from-outside", "ch:closing"],
+    "N_DistinctionAsCoordinate": ["sec:glossary", "ch:catalogue"],
+    "N005": ["sec:a0-uniqueness"],
+    "N007": ["ch:one-step"],
+    "N315": ["sec:iso-action"],
+    "N027": ["sec:fermat"],
     "N182": ["sec:iso-pi"],
-    "N_LeptonMassScale": ["sec:lepton-mass-scale", "sec:hertault-geom",
-                          "sec:mass-hypothesis", "sec:open-b2"],
-    "N_ZGaugeDecomposition": ["sec:three-interactions"],
-    "N_NoSeparatePieces": ["sec:reduction1", "sec:reduction2",
-                           "sec:reduction3", "sec:reduction4",
-                           "sec:coordinate-theorem", "sec:scorecard",
-                           "sec:synthesis-results"],
-    # extend N067 (was just primary section before)
-    "N067": ["sec:spectral-dim-prob", "sec:formula-spectral",
-             "sec:scale-contact", "sec:classicality"],
-    "N304": ["sec:n304-llm-fractal", "sec:ai-hallucination", "sec:ai-one-process"],
-    "N_GrammarTrap": ["sec:ai-deagent"],
-    "N_EpistemicTraps": ["sec:traps56", "sec:reduction-criticism"],
-    "N_InversiveTheory": ["sec:status-revision"],
-    "DEF": [
-        "sec:a0-method", "sec:epistemic-manifold",
-        "sec:reality-protocol", "sec:gen-derivation",
-        "sec:formula-analysis", "sec:evolution-a0",
-        "sec:iso-action", "sec:iso-fp",
-    ],
-    "N327": ["sec:weber-fechner", "sec:weber-snr"],
+    "N365": ["sec:taylor-relaxation"],
+    "N150": ["sec:maxent"],
+    "N_PhiAttractor": ["sec:fibonacci"],
+    "N045": ["sec:fibonacci"],
+    # Logic, mathematics, information
+    "N_Logic": ["sec:logic-a0", "sec:a0-logic"],
+    "N344": ["sec:a0-logic"],
+    "N_TruthAsForcedClosure": ["sec:a0-logic"],
     "N_Math": ["sec:n301-math-language"],
-    "N_CommThm": ["sec:opt-comm"],
+    "N301": ["sec:n301-math-language"],
+    "N004": ["sec:n301-math-language"],
+    "N_Shannon": ["sec:wheeler"],
+    "N003": ["sec:wheeler"],
+    # A registration does not take itself back
+    "N112": ["sec:registration-back"],
+    "N310": ["sec:registration-back"],
+    "N006": ["sec:arrow-of-time"],
+    "N311": ["ch:non-return", "sec:noether"],
+    "N_EnergyAsTransitionPotential": ["sec:first-second-law", "sec:noether"],
+    "N361": ["sec:jarzynski"],
+    "N362": ["sec:kms"],
+    "N029": ["sec:tst"],
+    "N_TransitionRateAsZthermFlow": ["sec:tst", "sec:dissipative"],
+    "N074": ["sec:initial-conditions"],
+    # Whole
+    "N_ProbabilityAsGodelGap": ["sec:probability"],
+    "N014": ["sec:probability"],
+    "N061": ["sec:born"],
+    "N057": ["sec:qm-physics"],
+    "N103": ["sec:qm-physics"],
+    "N070": ["sec:whole-registrations"],
+    "N058": ["sec:entanglement"],
+    "N059": ["sec:entanglement"],
+    "N063": ["sec:ks-contextuality"],
+    # The closure holds only its own readings
+    "N110": ["sec:l31-minimality", "sec:z3-minimality"],
+    "N370": ["sec:l31-minimality", "sec:z3-minimality"],
+    "N245": ["sec:l31-minimality"],
+    "N094": ["sec:l31-minimality"],
+    "N123": ["sec:gen-derivation"],
+    "N119": ["sec:gen-derivation"],
+    "N218": ["sec:gen-derivation"],
+    "N354": ["sec:gen-derivation"],
+    "N276": ["sec:gen-derivation"],
+    "N_ZGaugeDecomposition": ["sec:three-interactions"],
+    "N175": ["sec:cp-violation"],
+    "N275": ["sec:cp-violation"],
+    "N259": ["sec:baryogenesis-dissolution"],
+    "N178": ["sec:strong-cp"],
+    "N364": ["sec:two-z3"],
+    "N351": ["sec:two-z3"],
+    "N231": ["sec:proton-stability-open"],
+    "N179": ["sec:fermion-statistics"],
+    # The same wherever read
+    "N051": ["sec:a0-symmetry"],
+    "N010": ["sec:a0-symmetry"],
+    "N038b": ["sec:weber-fechner"],
+    "N043": ["sec:benford"],
+    "N_ScaleInvarianceAsNoSeparatePiecesOnScale": ["sec:weber-fechner"],
+    "N_LorentzInvarianceForced": ["sec:lorentz"],
+    "N087": ["sec:gravity"],
+    "N078": ["sec:einstein"],
+    "N197": ["sec:graviton", "sec:cosmology"],
+    "N088": ["sec:cosmology"],
+    # Bounded
+    "N011": ["sec:bounded"],
+    # The classical words
+    "N000": ["ch:catalogue"],
+    "N001": ["ch:catalogue"],
+    "N_Ontology": ["ch:catalogue"],
+    "N_MapTerritoryObserverIdentity": ["ch:catalogue"],
+    "N_TopologyProcessIdentity": ["ch:catalogue"],
 }
 
 
@@ -104,20 +132,18 @@ def parse_tex_sections(tex: str, include_unlabeled: bool = True) -> list[dict]:
     for i, line in enumerate(lines):
         for m in SECTION_RE.finditer(line):
             kind, title = m.group(1), m.group(2).strip()
-            label = None
-            lm = LABEL_RE.search(line)
-            if lm:
-                label = lm.group(1)
-            else:
-                for j in range(i + 1, min(i + 4, n)):
-                    nlm = LABEL_RE.search(lines[j])
-                    if nlm:
-                        label = nlm.group(1)
-                        break
-            markers.append((i, kind, title, label))
+            # All labels on the heading line and the next three lines; the
+            # first is the section's label, the rest are its aliases.
+            found: list[str] = []
+            for j in range(i, min(i + 4, n)):
+                if j > i and SECTION_RE.search(lines[j]):
+                    break
+                found += LABEL_RE.findall(lines[j])
+            label = found[0] if found else None
+            markers.append((i, kind, title, label, found[1:]))
 
     seen_labels: set[str] = set()
-    for idx, (start, kind, title, label) in enumerate(markers):
+    for idx, (start, kind, title, label, aliases) in enumerate(markers):
         end = markers[idx + 1][0] if idx + 1 < len(markers) else n
         body_lines = lines[start + 1:end]
         body = "\n".join(body_lines).strip()
@@ -141,6 +167,7 @@ def parse_tex_sections(tex: str, include_unlabeled: bool = True) -> list[dict]:
             "kind": kind,
             "body": body[:8000],
             "auto_label": auto,
+            "aliases": aliases,
         })
     return sections
 
@@ -263,6 +290,7 @@ def main() -> None:
 
     # Build mapping
     sec_labels = {s["label"] for s in sections}
+    alias_of = {a: s["label"] for s in sections for a in s.get("aliases", [])}
     res = conn.execute("MATCH (n:Node) RETURN n.id")
     node_ids: list[str] = []
     while res.has_next():
@@ -274,7 +302,8 @@ def main() -> None:
         labels = MANUAL_MAP.get(nid, [])
         if not labels:
             labels = heuristic_match(nid, sections)
-        # Filter to existing labels
+        # Resolve aliases, filter to existing labels, drop repeats
+        labels = list(dict.fromkeys(alias_of.get(l, l) for l in labels))
         labels = [l for l in labels if l in sec_labels]
         if not labels:
             unmatched.append(nid)

@@ -105,7 +105,7 @@ are candidate forced-identifications worth investigating.
 scripts/
   db.py              — Kuzu connection + schema bootstrap
   migrate.py         — manifold_graph.txt → manifold.kuzu
-  enrich_from_tex.py — THE_IMPEDANCE_MANIFOLD_v3_6.tex → Section nodes + links
+  enrich_from_tex.py — THE_IMPEDANCE_MANIFOLD_v4.tex → Section nodes + links
   generate_map.py    — Kuzu → web/index.html (self-contained)
   add_node.py        — upsert a node
   add_edge.py        — create or update an edge
