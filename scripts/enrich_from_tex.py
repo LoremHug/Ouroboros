@@ -1,5 +1,5 @@
 """Parse THE_IMPEDANCE_MANIFOLD_v4.tex into sections, store as Section nodes,
-link to Node entries via DESCRIBED_BY.
+link each Node to the section named on its "Section:" line (DESCRIBED_BY).
 
 Run after migrate.py. Idempotent: drops Section/DESCRIBED_BY before refilling.
 Heuristic-matches sections to Nodes by name, prints unmatched for review.
@@ -18,94 +18,23 @@ TEX = ROOT / "THE_IMPEDANCE_MANIFOLD_v4.tex"
 SECTION_RE = re.compile(r"\\(chapter|section|subsection)\*?(?:\[[^\]]*\])?\{([^}]*)\}")
 LABEL_RE = re.compile(r"\\label\{(sec:[^}]+|chap:[^}]+|ch:[^}]+|part:[^}]+)\}")
 
-# Manual overrides — node_id → list of sec labels.
-# Anything not listed falls back to heuristic (substring match).
-MANUAL_MAP: dict[str, list[str]] = {
-    # Reading Key and the step
-    "DEF": ["part:step", "ch:one-step", "sec:a0-uniqueness"],
-    "N_Invariants": ["ch:one-step", "ch:non-return", "ch:whole",
-                     "ch:closure", "ch:same", "ch:bounded"],
-    "N_ForcedId": ["sec:from-outside", "ch:one-step"],
-    "N_NoSeparatePieces": ["sec:from-outside", "ch:closing"],
-    "N_DistinctionAsCoordinate": ["sec:glossary", "ch:catalogue"],
-    "N005": ["sec:a0-uniqueness"],
-    "N007": ["ch:one-step"],
-    "N315": ["sec:iso-action"],
-    "N027": ["sec:fermat"],
-    "N182": ["sec:iso-pi"],
-    "N365": ["sec:taylor-relaxation"],
-    "N150": ["sec:maxent"],
-    "N_PhiAttractor": ["sec:fibonacci"],
-    "N045": ["sec:fibonacci"],
-    # Logic, mathematics, information
-    "N_Logic": ["sec:logic-a0", "sec:a0-logic"],
-    "N344": ["sec:a0-logic"],
-    "N_TruthAsForcedClosure": ["sec:a0-logic"],
-    "N_Math": ["sec:n301-math-language"],
-    "N301": ["sec:n301-math-language"],
-    "N004": ["sec:n301-math-language"],
-    "N_Shannon": ["sec:wheeler"],
-    "N003": ["sec:wheeler"],
-    # A registration does not take itself back
-    "N112": ["sec:registration-back"],
-    "N310": ["sec:registration-back"],
-    "N006": ["sec:arrow-of-time"],
-    "N311": ["ch:non-return", "sec:noether"],
-    "N_EnergyAsTransitionPotential": ["sec:first-second-law", "sec:noether"],
-    "N361": ["sec:jarzynski"],
-    "N362": ["sec:kms"],
-    "N029": ["sec:tst"],
-    "N_TransitionRateAsZthermFlow": ["sec:tst", "sec:dissipative"],
-    "N074": ["sec:initial-conditions"],
-    # Whole
-    "N_ProbabilityAsGodelGap": ["sec:probability"],
-    "N014": ["sec:probability"],
-    "N061": ["sec:born"],
-    "N057": ["sec:qm-physics"],
-    "N103": ["sec:qm-physics"],
-    "N070": ["sec:whole-registrations"],
-    "N058": ["sec:entanglement"],
-    "N059": ["sec:entanglement"],
-    "N063": ["sec:ks-contextuality"],
-    # The closure holds only its own readings
-    "N110": ["sec:l31-minimality", "sec:z3-minimality"],
-    "N370": ["sec:l31-minimality", "sec:z3-minimality"],
-    "N245": ["sec:l31-minimality"],
-    "N094": ["sec:l31-minimality"],
-    "N123": ["sec:gen-derivation"],
-    "N119": ["sec:gen-derivation"],
-    "N218": ["sec:gen-derivation"],
-    "N354": ["sec:gen-derivation"],
-    "N276": ["sec:gen-derivation"],
-    "N_ZGaugeDecomposition": ["sec:three-interactions"],
-    "N175": ["sec:cp-violation"],
-    "N275": ["sec:cp-violation"],
-    "N259": ["sec:baryogenesis-dissolution"],
-    "N178": ["sec:strong-cp"],
-    "N364": ["sec:two-z3"],
-    "N351": ["sec:two-z3"],
-    "N231": ["sec:proton-stability-open"],
-    "N179": ["sec:fermion-statistics"],
-    # The same wherever read
-    "N051": ["sec:a0-symmetry"],
-    "N010": ["sec:a0-symmetry"],
-    "N038b": ["sec:weber-fechner"],
-    "N043": ["sec:benford"],
-    "N_ScaleInvarianceAsNoSeparatePiecesOnScale": ["sec:weber-fechner"],
-    "N_LorentzInvarianceForced": ["sec:lorentz"],
-    "N087": ["sec:gravity"],
-    "N078": ["sec:einstein"],
-    "N197": ["sec:graviton", "sec:cosmology"],
-    "N088": ["sec:cosmology"],
-    # Bounded
-    "N011": ["sec:bounded"],
-    # The classical words
-    "N000": ["ch:catalogue"],
-    "N001": ["ch:catalogue"],
-    "N_Ontology": ["ch:catalogue"],
-    "N_MapTerritoryObserverIdentity": ["ch:catalogue"],
-    "N_TopologyProcessIdentity": ["ch:catalogue"],
-}
+GRAPH = ROOT / "manifold_graph.txt"
+
+
+def section_map() -> dict[str, list[str]]:
+    """node_id → [section label], from the "Section:" line of each node block
+    (written by scripts/build_graph_from_tex.py)."""
+    out: dict[str, list[str]] = {}
+    cur = None
+    for line in GRAPH.read_text(encoding="utf-8").splitlines():
+        m = re.match(r"^\[([A-Za-z0-9_]+)", line)
+        if m:
+            cur = m.group(1)
+            continue
+        m = re.match(r"^Section:\s*(\S+)", line)
+        if m and cur:
+            out.setdefault(cur, []).append(m.group(1))
+    return out
 
 
 def _slugify(s: str) -> str:
@@ -257,8 +186,8 @@ def main() -> None:
         print(f"error: {TEX} not found")
         sys.exit(1)
 
-    text = TEX.read_text(encoding="utf-8", errors="replace")
-    sections = parse_tex_sections(text, include_unlabeled=True)
+    from scripts.build_graph_from_tex import sections_for_db
+    sections = sections_for_db()
     auto_count = sum(1 for s in sections if s.get("auto_label"))
     print(f"parsed {len(sections)} sections from .tex ({auto_count} with auto-labels)")
 
@@ -296,10 +225,11 @@ def main() -> None:
     while res.has_next():
         node_ids.append(res.get_next()[0])
 
+    manual = section_map()
     linked = 0
     unmatched: list[str] = []
     for nid in node_ids:
-        labels = MANUAL_MAP.get(nid, [])
+        labels = manual.get(nid, [])
         if not labels:
             labels = heuristic_match(nid, sections)
         # Resolve aliases, filter to existing labels, drop repeats

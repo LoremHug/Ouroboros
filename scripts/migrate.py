@@ -34,6 +34,8 @@ NODE_HEADER_RE = re.compile(
 )
 
 ALIAS_MAP_LINE_RE = re.compile(r"^(N\d+[a-z]?)\s*←\s*also:\s*(.+)$")
+LAYER_LINE_RE = re.compile(r"^Layer:\s*(\w+)\s*$")
+SECTION_LINE_RE = re.compile(r"^Section:\s*(\S+)\s*$")
 STATUS_RE = re.compile(r"^Status:\s*(.+?)(?:\s*\|\s*A\s*=\s*(\S+))?\s*$")
 
 # Field markers that begin multi-line node-level field bodies.
@@ -148,7 +150,7 @@ def parse_graph(text: str) -> tuple[dict[str, Node], list[Edge]]:
         nodes[cur["id"]] = Node(
             id=cur["id"],
             title=title,
-            layer=layer_of(cur["id"]),
+            layer=cur.get("layer", layer_of(cur["id"])),
             status=cur.get("status", Status.STUB),
             anchors=cur.get("anchors", 0),
             a_infinity=cur.get("a_infinity", False),
@@ -202,6 +204,20 @@ def parse_graph(text: str) -> tuple[dict[str, Node], list[Edge]]:
                 anchors, a_inf = parse_anchors(sm.group(2))
                 cur["anchors"] = anchors
                 cur["a_infinity"] = a_inf
+                i += 1
+                continue
+
+            lm = LAYER_LINE_RE.match(stripped)
+            if lm:
+                commit_field()
+                try:
+                    cur["layer"] = Layer(lm.group(1))
+                except ValueError:
+                    pass
+                i += 1
+                continue
+            if SECTION_LINE_RE.match(stripped):
+                commit_field()
                 i += 1
                 continue
 

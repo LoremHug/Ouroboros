@@ -1,95 +1,107 @@
 # OUROBOROS — minified graph (AI dump; bare merged structure, not a visual).
-# nodes=75 edges=242
-# status: D=DEMONSTRATED S=STRONG C=CONDITIONAL O=OPERATIONAL ·=STUB
-# counts: D=75
-# layers: numeric=48 structure=9 core=5 physics=5 epistemics=5 comms=2 observers=1
-# line:  ID[status] (A=anchors) summary  >>  tgt:label[edge_status] | ...
+# nodes=81 edges=121
+# status: D=DEMONSTRATED (the alternative, taken as a form, is shown not to hold)
+# counts: D=81
+# layers: words=22 same=10 whole=10 closure=10 non_return=9 one=7 closing=6 step=3 bounded=3 key=1
+# layers are the readings of the step; line: ID[status] summary  >>  tgt:label | ...
 #
-## numeric
-N003[D](A5) The Kolmogorov Identity Z_struct = K(x) has an independent derivation from…  >>  DEF:Z_struct_identification_via_Kolmogorov[D] | N_Shannon:Kolmogorov_and_Shannon_two_face_of_Z_struct[D]
-N004[D](A8) In natural units (k_B = = c = 1) every formula in physics reduces to a pure…  >>  DEF:natural_units_reduce_physics_to_pure_A0[D] | N087:natural_units_paired_with_G_decomposition[D] | N197:natural_units_paired_with_cosmological_constant_as_Z_hidden[D] | N_LorentzInvarianceForced:c_is_measured_inull_dz_conversion_anchor_trap5_safe[D] | N_NoSeparatePieces:physical_constants_are_not_separate_facts[D]
-N005[D](A8) Why “min” is not a choice among functionals. The question “why does the…  >>  N011:argmin_consistent_with_I_Bound_dissipative_stability[D] | N078:argmin_via_thermodynamic_stability_Wheeler_Identity[D]
-N006[D](A8) The Schrödinger equation is time-symmetric: psi(t) evolves equally forward…  >>  N011:time_arrow_paired_with_lyapunov_stability[D] | N078:time_arrow_grounds_in_thermodynamic_substrate[D] | N_LorentzInvarianceForced:inull_direction_is_time_coordinate_of_the_ratio[D]
-N007[D](A8) Self-Referential Closure: A_0 read through its own readings. The three…  >>  DEF:self_referential_closure_grounds_directly_in_DEF[D]
-N010[D](A8) The scale of cost is a unit. argmin f(Z) = argmin Z for any strictly monotone…  >>  N311:A0_symmetry_paired_with_noether_via_variational[D] | N_NoSeparatePieces:A0_symmetry_implies_no_preferred_coordinate[D]
-N011[D](A8) I_Bound — what closes is bounded: what closes, closes as a finite loop, and…  >>  N078:dissipative_stability_paired_with_Jacobson_thermodynamic_grounding[D] | N_Invariants:I_Bound_is_one_of_four_invariants_grounded[D]
-N014[D](A8) Symptom: Attributing ontological randomness to physical events; treating…  >>  DEF:ontological_randomness_argmin_Z_artifact[D] | N112:randomness_is_Z_hidden_compression_artifact[D] | N_NoSeparatePieces:randomness_is_not_separate_from_observer_substrate[D] | N_ProbabilityAsGodelGap:randomness_as_Zhidden_artifact_generalised_to_cognitive[D]
-N027[D](A3) Fermat’s Principle (1662): light travels between two points along the path…  >>  N078:fermat_paired_with_jacobson_thermodynamic[D] | N182:fermat_and_path_integral_two_substrate_readings_of_argmin_S[D] | N182:fermat_paired_with_path_integral_via_variational[D] | N_NoSeparatePieces:optical_substrate_not_separate_from_rest_of_physics[D]
-N029[D](A3) Transition State Theory: Chemistry as A_0 Transitions. The Arrhenius equation…  >>  DEF:arrhenius_rate_grounds_in_argmin_Z_chemistry[D] | N_NoSeparatePieces:chemistry_not_separate_from_thermodynamics_substrate[D] | N_TransitionRateAsZthermFlow:arrhenius_rate_realises_Z_therm_flow_in_chemistry[D]
-N038b[D](A4) The measure without an outside unit: the only measure invariant under…  >>  DEF:weber_SNR_grounds_in_argmin_Z_perceptual[D] | N_Shannon:weber_SNR_information_theoretic_grounding[D]
-N043[D](A3) Benford’s law is the measure dx/x read in the decimal coordinatisation of…  >>  DEF:information_laws_argmin_Z_in_logarithmic_substrate[D] | N_PhiAttractor:information_laws_paired_with_phi_attractor_continuous_powerlaw[D] | N_Shannon:information_laws_are_shannon_substrate_specific[D]
-N045[D](A3) The golden ratio (phi) is the unique attractor of any A_0 process that…  >>  DEF:phi_attractor_realises_argmin_Z_continuous[D] | N_PhiAttractor:phi_unique_attractor_grounds_phi_attractor_node[D]
-N051[D](A3) No preferred state exists in the transition topology — all states are…  >>  N_LorentzInvarianceForced:no_preferred_coordinate_gives_lorentz_group[D]
-N057[D](A3) The identification of quantum mechanics as the structural coordinate system…  >>  DEF:QM_coordinate_system_grounds_in_argmin_Z_via_registration_lemma[D] | N_NoSeparatePieces:QM_is_one_coord_substrate_not_separate_layer[D]
-N058[D](A3) The standard framing of quantum entanglement — two particles separated by a…  >>  N059:entanglement_artifact_paired_with_ER_EPR[D] | N070:entanglement_dissolution_paired_with_measurement_dissolution[D]
-N059[D](A4) Van Raamsdonk (2010) showed directly that removing entanglement between two…  >>  N058:ER_EPR_paired_with_entanglement_dissolution[D] | N_NoSeparatePieces:ER_EPR_is_no_separate_pieces_in_spacetime_substrate[D]
-N061[D](A3) The Born rule P(i) = |< i | psi >|^2 is not a postulate borrowed from QM. It…  >>  DEF:Born_rule_grounds_in_argmin_Z_via_complex_geometry[D] | N070:born_rule_paired_with_measurement_dissolution[D] | N_NoSeparatePieces:Born_rule_is_not_separate_quantum_postulate[D] | N_ProbabilityAsGodelGap:born_rule_is_the_quantum_coordinate_of_godelgap_probability[D]
-N063[D](A3) Kochen–Specker (1967): quantum observables cannot all be given values…  >>  N014:KS_theorem_grounds_randomness_as_compression_artifact[D] | N070:KS_theorem_grounds_measurement_dissolution[D]
-N070[D](A3) The quantum measurement problem asks how a superposition collapses upon…  >>  DEF:measurement_dissolution_grounds_in_DEF[D]
-N074[D](A3) Initial conditions: there is no first registration at which nothing had been…  >>  N078:initial_conditions_paired_with_jacobson_thermodynamic_origin[D] | N088:initial_conditions_paired_with_metric_expansion[D] | N112:initial_Z_hidden_zero_via_registration_lemma[D] | N197:initial_conditions_paired_with_cosmological_constant[D] | N_NoSeparatePieces:initial_conditions_one_universe_one_structure[D]
-N087[D](A3) G = c / m_P^2 where m_P is the Planck mass. In A_0 terms: m_P = the mass at…  >>  DEF:G_decomposition_argmin_Z_three_gradients[D] | N_ZGaugeDecomposition:G_three_gradient_decomposition_realises_Z_decomp[D]
-N088[D](A3) Expansion is the redshift and dimming of one crossing: distance is the…  >>  N078:metric_expansion_via_Landauer_at_each_transition[D] | N197:metric_expansion_paired_with_cosmological_constant[D] | N_NoSeparatePieces:metric_expansion_is_coordinate_unfolding[D]
-N094[D](A3) Complex phases are the step's own: the Z_3 action on L(3,1) = S^3/Z_3…  >>  DEF:subr0_phase_emergence_argmin_Z_in_complex_substrate[D] | N103:subr0_phases_paired_with_complex_hilbert_via_Z3[D] | N370:subr0_phase_grounds_in_L31_substrate[D]
-N103[D](A3) Complex Hilbert space is structurally forced: on its non-closing part the…  >>  DEF:complex_hilbert_argmin_Z_forced_by_irrep_structure[D] | N061:complex_hilbert_paired_with_Born_rule[D] | N179:complex_hilbert_paired_with_pauli_exclusion[D] | N182:complex_hilbert_paired_with_path_integral_amplitude[D] | N218:complex_hilbert_paired_with_generation_isomorphism[D] | N370:complex_hilbert_grounds_in_Z3_of_L31[D]
-N119[D](A3) The matter field space decomposes into exactly three topologically distinct…  >>  N123:three_sectors_paired_with_generation_problem_resolution[D] | N370:three_matter_sectors_via_L31_Z3_winding[D]
-N123[D](A3) The Generation Problem is resolved: the generation count is not a free…  >>  N218:generation_problem_grounds_iso_theorem[D] | N370:generation_count_forced_by_L31_pi1[D]
-N150[D](A3) Shore–Johnson (1980): Maximum Entropy is the unique inference procedure…  >>  DEF:shore_johnson_grounds_BPI_to_gibbs_inference[D]
-N175[D](A4) The CP direction and the lepton-mass direction (N232) are one direction of…  >>  N370:CKM_CP_violation_grounds_in_L31_eta[D]
-N178[D](A3) The Strong CP problem asks why < 10^-10. Read as the step: the step read as…  >>  N175:strong_CP_paired_with_CKM_CP[D] | N370:strong_CP_solution_via_Z3_vacuum_restriction[D]
-N179[D](A4) The Pauli exclusion principle and fermionic anticommutation relations (c_i,…  >>  N218:pauli_paired_with_generation_isomorphism[D] | N370:pauli_exclusion_via_Z3_sector_decomposition[D]
-N182[D](A3) The Feynman path integral writes how whole registrations fall as a sum of…  >>  DEF:path_integral_grounds_in_argmin_S[D] | N_NoSeparatePieces:classical_quantum_two_coords_of_one_argmin[D]
-N197[D](A4) N197/N198: the vacuum is not an object with an energy density — "vacuum"…  >>  N078:cosmological_constant_grounds_in_jacobson_thermodynamics[D] | N_NoSeparatePieces:cosmological_constant_is_one_coord_of_unified_cosmology[D]
-N218[D](A3) THEOREM: Canonical isomorphism between the leaves of the covering p: S^3 ->…  >>  N370:generation_isomorphism_grounds_in_L31[D]
-N231[D](A3) The proton is one closure written with three labels: triality 1+1+1 ≡ 0, and…  >>  N218:proton_stability_paired_with_generation_isomorphism[D] | N370:proton_stability_via_L31_SPT_protection[D]
-N245[D](A4) The Chern-Simons invariant CS(m=2) = 1/3 equals the linking form lk(L(3,1)) =…  >>  N218:L31_invariants_paired_with_generation_iso[D] | N370:L31_invariants_grounds_in_manifold[D] | N_Invariants:L31_invariants_specialise_four_invariants_at_topology[D]
-N259[D](A4) Matter/antimatter asymmetry dissolves: L(3,1) is natively chiral, a symmetric…  >>  N058:classical_paradoxes_paired_with_entanglement_dissolution[D] | N070:classical_paradox_dissolution_paired_with_QM_dissolutions[D]
-N275[D](A3) CP structure = Z_3 coordinate reflection: the inversion omega is a…  >>  N178:CP_Z3_paired_with_strong_CP_resolution[D] | N370:CP_Z3_reflection_grounds_in_L31_topology[D]
-N276[D](A3) An antiparticle is the same registration with every phase label read the…  >>  DEF:antimatter_argmin_Z_via_Z3_inversion_substrate[D] | N259:antimatter_paired_with_classical_paradox_dissolution[D] | N370:antimatter_Z3_inversion_grounds_in_L31_chirality[D]
-N301[D](A3) Mathematics is the coordinate expression of A_0. Modus ponens = the step that…  >>  DEF:mathematics_IS_A0_in_formal_substrate[D] | N344:probability_rules_ground_logic_restatement[D] | N_Math:class_a_math_as_A0_numeric_and_structure_layers[D] | N_NoSeparatePieces:math_is_not_separate_domain_from_physics[D] | N_PhiAttractor:DLA_at_sub_r0_is_phi_attractor_substrate[D]
-N311[D](A4) I_Null is a single principle generating the arrow of time, logical inference,…  >>  DEF:noether_symmetries_argmin_Z_action_principle[D] | N275:CP_structure_Z3_chain_output[D] | N276:antimatter_Z3_inversion_chain_output[D] | N_EnergyAsTransitionPotential:noether_time_symmetry_gives_energy_as_conserved_generator[D] | N_Invariants:noether_invariants_grounds_four_invariants[D]
-N315[D](A5) The following are identical coordinate expressions of A_0 = argmin Z_struct:
-N344[D](A3) Classical logical laws (identity, non-contradiction, excluded middle) are…  >>  DEF:classical_logic_IS_A0_structure[D] | N_Logic:technical_content_of_abstract_claim[D] | N_NoSeparatePieces:three_laws_one_Z_metric[D] | N_Shannon:classical_logic_and_shannon_are_two_stability_rulers[D]
-N351[D](A3) The two Z_3 groups that appear in the A_0 framework — the topological Z_3^…  >>  DEF:D4_triality_argmin_Z3_unification[D] | N370:triality_grounds_in_L31_pi1[D] | N_Invariants:triality_realises_invariant_coupling_at_group_level[D]
-N361[D](A4) The Jarzynski equality < e^-W/k_BT > = e^-Delta F/k_BT (Jarzynski 1997) and…  >>  N078:jarzynski_paired_with_jacobson_thermodynamic_substrate[D] | N362:jarzynski_paired_with_KMS_states[D]
-N362[D](A4) The Kubo-Martin-Schwinger (KMS) condition characterises thermal equilibrium…  >>  DEF:KMS_states_realise_Z_therm_in_QFT[D] | N_Shannon:KMS_thermodynamic_paired_with_shannon_information[D] | N_TransitionRateAsZthermFlow:KMS_modular_automorphism_carries_rate_axis[D]
-N364[D](A5) Colour confinement in QCD is not a force phenomenon but an A_0 measurement…  >>  DEF:confinement_argmin_Z_BPI_constraint[D] | N112:confinement_realises_BPI_containment_at_QCD[D] | N370:confinement_grounds_in_L31_Z3_covering[D] | N_ZGaugeDecomposition:confinement_is_Z_hidden_covering_constraint[D]
-N365[D](A4) Taylor relaxation (1974): a magnetised plasma relaxes to the force-free…  >>  DEF:Taylor_relaxation_IS_argmin_Z_struct_in_plasma[D] | N_Shannon:Taylor_argmin_Z_struct_paired_with_Shannon_axis[D] | N_TransitionRateAsZthermFlow:plasma_high_rate_face_of_Z_therm_flow[D]
+## step
+DEF[D] The one transition: it does not return, and it cannot be otherwise. It…
+N_Invariants[D] Six readings, one step. The six are what it is for the step to be one step…  >>  DEF:six_readings_one_step[D]
+N_Kernel[D] core/Core.lean is the step registered in type theory: IsStep = IsArgminZ =…  >>  DEF:the_step_registered_in_type_theory[D]
 
-## structure
-N110[D](A3) The geometry L(3,1) = S³/Z_3 is not chosen: it is the closure of the one…  >>  N218:L31_inevitability_paired_with_generation_isomorphism[D] | N351:L31_inevitability_grounds_Z3_sector_labelling[D] | N_ZGaugeDecomposition:covering_geometry_forces_Z_gauge_identity[D]
-N370[D](A5) Among all odd p > 1, only p = 3 makes the step a third of its own closure…  >>  N058:L31_topology_grounds_entanglement_via_covering[D] | N063:L31_Z3_grounds_KS_obstruction[D] | N074:L31_compactness_grounds_zero_initial_Z_hidden[D] | N103:L31_Z3_spectrum_grounds_complex_hilbert[D] | N119:L31_three_sectors_grounds_matter_decomposition[D] | N123:L31_pi1_grounds_generation_problem[D] | N175:L31_eta_invariant_grounds_CKM[D] | N178:L31_geometric_resolution_grounds_strong_CP[D] | N218:L31_covering_grounds_generation_isomorphism[D] | N231:closure_grounds_proton_as_contractible[D] | N245:L31_grounds_chern_simons_invariants[D] | N259:L31_chiral_grounds_classical_paradoxes[D] | N_NoSeparatePieces:L31_is_no_pieces_in_topology[D]
-N_Logic[D](A4) Classical logic is A_0 in the domain of symbolic transitions. A logical…  >>  DEF:logic_closure_to_A0[D] | N_Math:class_a_logic_and_math_one_A0_cell_two_classifications[D]
-N_Math[D](A4) Mathematics is A_0 operating in the domain of formal transitions with zero…  >>  DEF:math_closure_to_A0[D] | N310:math_incompleteness_face_is_godel[D] | N_Logic:math_provides_substrate_for_logical_iteration[D]
-N_PhiAttractor[D](A3) A step that carries only its two previous registrations closes as x_n+1 = x_n…  >>  N045:phi_attractor_grounds_golden_ratio_definition[D]
-N_ScaleInvarianceAsNoSeparatePiecesOnScale[D](A3) Scale-invariance: structure looks "the same" at scale s, αs, α²s, ... — no…  >>  N_NoSeparatePieces:scale_invariance_is_TOTAL_no_separation_along_scale_axis[D]
-N_TopologyProcessIdentity[D](A5) The split "topology = scaffold / A₀ = law" is a category error (R1). Topology…  >>  DEF:definition_not_enumeration[D] | N070:topology_process_identity_dissolves_measurement[D] | N_ForcedId:forced_identification_principle[D] | N_MapTerritoryObserverIdentity:one_process_three_substrate_readings_canonical_form[D] | N_Ontology:topology_is_not_substrate[D]
-N_TransitionRateAsZthermFlow[D](A4) Z_therm decomposes internally into two factors that conflate under naive…  >>  N011:lyapunov_stability_bounds_rate_in_dissipative_attractor[D] | N029:rate_decomposition_realises_in_arrhenius_chemistry[D] | N365:plasma_taylor_relaxation_canonical_high_rate_anchor[D]
-N_ZGaugeDecomposition[D](A4) The three Z-components (Z_struct, Z_therm, Z_hidden) are identical to the…  >>  DEF:Z_decomposition_is_covering_structure[D] | N110:covering_action_forces_identification[D] | N112:Z_hidden_is_registration_lemma[D] | N119:gauge_decomposition_grounds_three_sectors[D] | N364:Z_hidden_sector_forces_confinement[D] | N370:Z3_action_grounds_both_Z_and_gauge[D]
+## key
+N_ForcedId[D] Every “it cannot be otherwise” in the document comes back to one thing: the…  >>  DEF:what_cannot_not_hold[D] | N_Kernel:registered_in_the_kernel[D]
 
-## core
-DEF[D] Let Z : Omega -> R^+ be the transition-cost functional on Omega, where Omega…  >>  N000:definition_identifies_forced_structure[D] | N004:A0_natural_units_reduce_to_Z_relations[D] | N005:A0_argmin_Z_grounds_min_not_max_question[D] | N007:A0_grounds_three_wheeler_identities[D] | N010:A0_grounds_conformal_invariance[D] | N027:A0_least_path_grounds_fermat[D] | N078:thermodynamic_grounding_via_Landauer[D] | N112:definition_requires_BPI[D] | N182:A0_argmin_S_grounds_path_integral[D] | N310:definition_self-references[D] | N361:A0_argmin_Z_grounds_jarzynski[D] | N370:definition_requires_L31[D] | N_EnergyAsTransitionPotential:energy_is_conjugate_of_the_a0_transition[D] | N_ForcedId:definition_closes_on_itself[D] | N_Invariants:definition_unfolds_into_invariants[D] | N_Logic:definition_generates_logic[D] | N_MapTerritoryObserverIdentity:A0_substrate_uniform_under_map_territory_observer_split[D] | N_Math:definition_generates_mathematics[D] | N_NoSeparatePieces:definition_implies_unity[D] | N_PhiAttractor:phi_is_a0_attractor_continuous[D] | N_TopologyProcessIdentity:definition_generates_topology_process_identity[D] | N_TransitionRateAsZthermFlow:A0_Z_therm_decomposes_into_rate_and_magnitude[D] | N_ZGaugeDecomposition:Z_decomposition_determines_gauge_structure[D]
-N310[D](A3) Gödel's First Incompleteness Theorem is not merely analogous to the…  >>  DEF:godel_proves_DEF_self_applicability_limit[D] | N003:godel_paired_with_kolmogorov_via_chaitin[D] | N301:godel_paired_with_math_as_A0[D]
-N_ForcedId[D](A5) A_0 = argmin Z is not an object-level description of reality that could be…  >>  DEF:forced_identification_is_what_DEF_names[D] | N_NoSeparatePieces:forced_identification_implies_unity[D]
-N_Invariants[D](A5) I_Bound, I_Sym, I_Quant, I_Null are not conditions imposed on a pre-existing…  >>  DEF:invariants_closure_to_A0[D] | N006:I_Null_grounds_time_direction[D] | N011:I_Bound_from_lyapunov_stability[D] | N051:I_Sym_grounds_no_preferred_state[D] | N103:inevitability_theorem_forces_complex_hilbert_via_L31[D] | N370:invariants_are_structural_inputs_to_L31_inevitability[D] | N_Logic:invariants_ground_logical_stability[D]
-N_NoSeparatePieces[D] Science treats invariants as separately discoverable objects — new particles,…  >>  DEF:no_pieces_is_what_DEF_means[D] | N112:no_external_observer_frame[D] | N_ForcedId:coordinate_invariance[D] | N_MapTerritoryObserverIdentity:no_separate_pieces_extended_to_map_territory_observer_triple[D] | N_TopologyProcessIdentity:one_object_many_coordinates[D] | N_TransitionRateAsZthermFlow:rate_and_magnitude_are_not_separate_aspects_of_Z_therm[D]
+## one
+N005[D] The step is unique by what it is, not by an optimisation: in the kernel,…  >>  N_Closure:read_with[D] | N_StepIsOne:the_step_is_one[D]
+N150[D] Jaynes's maximum-entropy principle writes, as a maximum over a catalogue of…  >>  N_StepIsOne:the_step_is_one[D]
+N315[D] Where many registrations together carry the path, the step reads as a…  >>  N_StepIsOne:the_step_is_one[D]
+N365[D] Dirac. A first-order equation whose square is the Klein–Gordon operator for a…  >>  N_StepIsOne:the_step_is_one[D]
+N_Logic[D] A proposition is its type and a proof is a term inhabiting it (Curry–Howard);…  >>  N_StepIsOne:the_step_is_one[D]
+N_PhiAttractor[D] The golden ratio is a closure returning itself: is the one positive fixed…  >>  N_StepIsOne:the_step_is_one[D]
+N_StepIsOne[D] The step is one. Each section of this chapter reads it at once in inference,…  >>  DEF:reading_of_the_step[D] | N_Invariants:one_of_six_readings[D]
 
-## physics
-N000[D](A8) The deepest reading taken for a thing is not spatial. It is…  >>  N058:entanglement_nonlocality_artifact_uses_particle_reification[D] | N070:object_reification_paired_with_measurement_collapse_artifact[D] | N_TopologyProcessIdentity:BPI_reification_as_negation_of_topology_process_identity[D]
-N078[D](A4) Jacobson (1995) derived the full Einstein field equations from the first law…  >>  N006:gravity_thermo_grounds_arrow_of_time[D] | N087:gravity_thermo_grounds_planck_mass_identification[D] | N361:gravity_thermo_grounds_jarzynski_via_Z_balance[D] | N362:jacobson_gravity_derivation_grounds_KMS[D] | N_Invariants:landauer_anchors_I_Quant[D] | N_LorentzInvarianceForced:landauer_cost_floor_bounds_dz_per_inull_ratio[D] | N_NoSeparatePieces:convergent_independent_thermodynamic_gravity_programs[D] | N_Shannon:thermodynamic_entropy_is_shannon_at_equilibrium[D] | N_TransitionRateAsZthermFlow:jacobson_thermodynamic_substrate_grounds_rate_decomposition[D]
-N354[D](A4) the three generations are the closure written three ways (rows of the mixing…  >>  DEF:lepton_DF_uniqueness_realises_argmin_in_spectral_triple[D] | N370:lepton_DF_constructed_on_L31[D]
-N_EnergyAsTransitionPotential[D](A4) Energy is not a substance, a fluid, or a primitive scale (that is R1 + R3).…
-N_LorentzInvarianceForced[D](A4) Stated as operation, not as the textbook picture (no signal moving through…
+## non_return
+N006[D] Time is the non-return — the way round the step's closure goes (sigma, not…  >>  N_NonReturn:a_registration_does_not_take_itself_back[D]
+N029[D] Every holding pays, in the one sense: it does not take itself back. A crystal…  >>  N_NonReturn:a_registration_does_not_take_itself_back[D]
+N074[D] The classical puzzle asks why the universe began in a state of very low…  >>  N_NonReturn:a_registration_does_not_take_itself_back[D]
+N310[D] Lawvere. A step that moves — a map with no fixed point — and a self-encoding…  >>  N_NonReturn:a_registration_does_not_take_itself_back[D]
+N344[D] Inference runs one way: a conclusion is a further step from its premise.…  >>  N_NonReturn:a_registration_does_not_take_itself_back[D]
+N361[D] Jarzynski's equality < e^-W/k_BT> = e^-Delta F/k_BT gives, by Jensen's…  >>  N_NonReturn:a_registration_does_not_take_itself_back[D]
+N362[D] A thermal state in quantum field theory satisfies the KMS condition, and by…  >>  N_NonReturn:a_registration_does_not_take_itself_back[D]
+N_EnergyAsTransitionPotential[D] The first law — energy is neither made nor lost, _mu T^munu = 0 — is the step…  >>  N_NonReturn:a_registration_does_not_take_itself_back[D] | N_Same:read_with[D]
+N_NonReturn[D] A registration does not take itself back; Lawvere, Gödel and Landauer are…  >>  DEF:reading_of_the_step[D] | N_Invariants:one_of_six_readings[D]
 
-## epistemics
-N_DistinctionAsCoordinate[D](A5) Reality is movement of transitions (R0). Description happens in coordinates —…  >>  DEF:distinction_is_coordinate_of_one_argmin_Z_movement[D] | N_MapTerritoryObserverIdentity:distinction_instanced_by_map_territory_observer[D] | N_NoSeparatePieces:no_separation_in_structure_forces_distinctions_descriptive[D] | N_TopologyProcessIdentity:specific_canonical_instance_of_the_general_meta_rule[D]
-N_MapTerritoryObserverIdentity[D](A4) The classical epistemological triple — map (description), territory…  >>  N_ForcedId:map_territory_grounds_forced_id_self_application[D] | N_Logic:logic_is_A0_in_propositional_substrate_not_inference_apparatus[D] | N_Math:math_is_A0_in_symbolic_substrate_not_external_modeling[D] | N_NoSeparatePieces:triple_identity_is_no_separate_pieces_at_epistemological_root[D]
-N_Ontology[D](A5) [Notice: the sentence below uses S-V-O with "Ontology" as subject that…  >>  N_TopologyProcessIdentity:ontology_error_corrected_by_topology_process_identity[D]
-N_ProbabilityAsGodelGap[D](A4) Probability is the inside-view of Z_hidden > 0 (completeness has no reading):…  >>  N_TruthAsForcedClosure:distribution_collapses_to_forced_self_return_is_truth[D]
-N_TruthAsForcedClosure[D](A5) "Що є істинність?" is an essence-request (copula + noun-bearer, R1); unpacked…  >>  N112:correspondence_impossible_via_registration_lemma[D] | N_Logic:true_self_reproduces_false_produces_own_negation[D] | N_NoSeparatePieces:one_structure_no_frames_truth_is_one_not_relative[D]
+## whole
+N058[D] Particles prepared together and registered far apart show correlations no…  >>  N_Whole:the_step_is_whole[D]
+N061[D] The state |psi> = _i c_i|i> is how a description writes the pattern of whole…  >>  N_Whole:read_with[D] | N_Whole:the_step_is_whole[D]
+N063[D] A value is a registration, and a registration is made with its context.…  >>  N_Whole:the_step_is_whole[D]
+N070[D] There is no half-finished transition: each registration is a whole step — one…  >>  N_Whole:the_step_is_whole[D]
+N_ProbabilityAsGodelGap[D] Probability is how whole registrations fall where a description names what no…  >>  N_Whole:the_step_is_whole[D]
+N_Quanta[D] What closes, closes whole: p dq in whole multiples of h in the old quantum…  >>  N_Whole:the_step_is_whole[D]
+N_QuantumClassical[D] Where a single registration does not carry what is asked (which path), the…  >>  N_Whole:the_step_is_whole[D]
+N_Shannon[D] Wheeler's “it from bit” is read directly: “it” and “bit” are one. A bit is…  >>  N_NonReturn:read_with[D] | N_Whole:the_step_is_whole[D]
+N_Uncertainty[D] [x, p] = i: position and momentum are not carried together by one…  >>  N_Whole:the_step_is_whole[D]
+N_Whole[D] The step is whole. Each section of this chapter reads it at once in…  >>  DEF:reading_of_the_step[D] | N_Invariants:one_of_six_readings[D]
 
-## comms
-N001[D](A8) A classical puzzle in foundations of physics and philosophy of science: if…  >>  N_NoSeparatePieces:multi_observer_dissolution_via_unity[D]
-N_Shannon[D](A5) Shannon entropy H(X) is isomorphic to Z_struct at the ensemble level, and…  >>  N003:shannon_grounds_kolmogorov_identity[D] | N078:H_Boltzmann_identity_thermodynamic[D]
+## closure
+N110[D] Theorem — the step closes as L(3,1). (3e) The closure holds only its own…  >>  N_Closure:the_closure_holds_only_its_own_readings[D] | N_Kernel:registered_in_the_kernel[D]
+N123[D] Three Generations. The generations are the closure written three ways and…  >>  N_Closure:the_closure_holds_only_its_own_readings[D]
+N175[D] CP violation in the Standard Model needs a complex phase in the quark mixing…  >>  N123:read_with[D] | N178:read_with[D] | N_Closure:the_closure_holds_only_its_own_readings[D]
+N178[D] Quantum chromodynamics admits a term theta G G, and the angle that enters…  >>  N_Closure:the_closure_holds_only_its_own_readings[D]
+N179[D] In the continuous closure S^3 = SU(2) a full turn gives -1 and two turns give…  >>  N364:read_with[D] | N_Closure:the_closure_holds_only_its_own_readings[D]
+N364[D] Registration and the transition are one process: the step registers by paying…  >>  N123:read_with[D] | N_Closure:the_closure_holds_only_its_own_readings[D]
+N370[D] L(3,1) is the step closing as itself: its closure holds nothing beyond its…  >>  N_Closure:the_closure_holds_only_its_own_readings[D]
+N_Alpha[D] alpha = e^2/4pi (in units = c = 1) is the strength with which the phase…  >>  N_Closure:the_closure_holds_only_its_own_readings[D]
+N_Closure[D] The closure holds nothing beyond its own readings — the closing, the step,…  >>  DEF:reading_of_the_step[D] | N_Invariants:one_of_six_readings[D]
+N_ZGaugeDecomposition[D] The three gauge interactions are the one closure read three ways: Reading |…  >>  N_Closure:the_closure_holds_only_its_own_readings[D]
 
-## observers
-N112[D](A5) Completeness has no reading where there is registration. In the description a…  >>  N058:registration_lemma_grounds_entanglement_BPI_artifact[D] | N061:registration_lemma_grounds_born_rule[D] | N070:registration_lemma_dissolves_measurement_problem[D] | N310:registration_lemma_grounds_godel_as_arithmetic_special_case[D] | N_ForcedId:registration_lemma_grounds_forced_id[D] | N_Invariants:registration_lemma_anchors_I_Bound[D] | N_MapTerritoryObserverIdentity:containment_dissolves_outside_for_all_three[D] | N_Math:registration_lemma_grounds_math_incompleteness[D] | N_ProbabilityAsGodelGap:registration_lemma_renders_unresolved_state_as_probability[D] | N_TopologyProcessIdentity:registration_lemma_grounds_topology_process_identity[D]
+## same
+N038b[D] A measure that no unit can rescale is p(x) dx dx/x: it is the only measure…  >>  N_Same:the_step_is_the_same_wherever_read[D]
+N051[D] No reading is privileged: label independence, the same law in every inertial…  >>  N_Same:the_step_is_the_same_wherever_read[D]
+N078[D] The boundary of a boundary is zero: in the geometric reading, the contracted…  >>  N_Same:the_step_is_the_same_wherever_read[D]
+N087[D] Gravity is the step read in cost: a registration comparing what has been paid…  >>  N_Same:the_step_is_the_same_wherever_read[D]
+N088[D] Expansion. What is registered is the redshift–distance relation: the redshift…  >>  N078:read_with[D] | N_Same:the_step_is_the_same_wherever_read[D]
+N197[D] Light is the phase reading of the step: it couples only where there is a…  >>  N_Same:the_step_is_the_same_wherever_read[D]
+N311[D] Noether's theorem pairs each continuous symmetry of the action with a…  >>  N_EnergyAsTransitionPotential:read_with[D] | N_Same:the_step_is_the_same_wherever_read[D]
+N_LorentzInvarianceForced[D] Distance is the cost of crossing and time is the non-return; the light cone…  >>  N_Same:the_step_is_the_same_wherever_read[D]
+N_Math[D] Mathematics is the step read without cost in physical units; physics reads…  >>  N_Same:the_step_is_the_same_wherever_read[D]
+N_Same[D] The step is the same wherever it is read. Each section of this chapter reads…  >>  DEF:reading_of_the_step[D] | N_Invariants:one_of_six_readings[D]
+
+## bounded
+N011[D] What closes is bounded, and no registration contains itself. Each section of…  >>  DEF:reading_of_the_step[D] | N_Invariants:one_of_six_readings[D]
+N112[D] What closes, closes as a finite loop, and no registration contains itself…  >>  N011:what_closes_is_bounded[D] | N_NonReturn:read_with[D]
+N_Horizons[D] The Bekenstein bound — the entropy within a region is bounded by its boundary…  >>  N011:what_closes_is_bounded[D]
+
+## words
+N001[D] Holds as: a registration — the step itself.  >>  N_Ontology:holds_as_a_reading[D]
+N_MapTerritoryObserverIdentity[D] Holds as: this document — the same transition, registering here.  >>  N001:as_a_thing_rests_on[D] | N_Ontology:holds_as_a_reading[D]
+N_Ontology[D] The classical frame is the same transition registering, and its words hold:…  >>  DEF:the_classical_words_hold_as_readings_of_the_step[D]
+N_Word_BranchingWorlds[D] Holds as: one transition registering.  >>  N_Ontology:holds_as_a_reading[D]
+N_Word_ChooserSelectionLandscape[D] Holds as: the step is unique; is “no seam” (“The Step Is One”).  >>  N_Ontology:holds_as_a_reading[D] | N_StepIsOne:read_with[D]
+N_Word_CompletenessATheoryOfEverything[D] Holds as: no registration contains itself (“What Closes Is Bounded”).  >>  N011:read_with[D] | N_Ontology:holds_as_a_reading[D]
+N_Word_FieldOverAContainer[D] Holds as: the step read as phase or as cost.  >>  N_Ontology:holds_as_a_reading[D] | N_Word_Space:as_a_thing_rests_on[D]
+N_Word_FirstMomentInitialState[D] Holds as: read backwards, less has been paid (“A Registration Does Not Take…  >>  N_NonReturn:read_with[D] | N_Ontology:holds_as_a_reading[D]
+N_Word_FreeNumberFineTuningPossibleWorlds[D] Holds as: a unit is a comparison with an anchor; a dimensionless value is…  >>  N_Ontology:holds_as_a_reading[D]
+N_Word_HiddenCompleteState[D] Holds as: probability, how whole registrations fall.  >>  N_Ontology:holds_as_a_reading[D]
+N_Word_LawLaidOnStates[D] Holds as: the step, written down.  >>  N_Ontology:holds_as_a_reading[D]
+N_Word_Measurement[D] Holds as: a datum, where the transition could not fall otherwise; reproducing…  >>  N001:as_a_thing_rests_on[D] | N_Ontology:holds_as_a_reading[D]
+N_Word_Nothing[D] Holds as: the word, which names the absence of a step.  >>  N_Ontology:holds_as_a_reading[D]
+N_Word_Object[D] Holds as: a holding — the step returning itself as non-return.  >>  N_Ontology:holds_as_a_reading[D]
+N_Word_PriorSymmetricState[D] Holds as: one direction, read as CP violation, as the second law and as the…  >>  N_Closure:read_with[D] | N_Ontology:holds_as_a_reading[D]
+N_Word_Purpose[D] Holds as: the direction — the non-return.  >>  N_Ontology:holds_as_a_reading[D] | N_Word_Time:as_a_thing_rests_on[D]
+N_Word_ScalesAsLevels[D] Holds as: a quantum and a classical reading of one transition (“The Step Is…  >>  N_Ontology:holds_as_a_reading[D] | N_Whole:read_with[D]
+N_Word_Space[D] Holds as: the cost of crossing, read in the step's threefold closure (“The…  >>  N_Closure:read_with[D] | N_Ontology:holds_as_a_reading[D] | N_Whole:read_with[D]
+N_Word_StateBeforeRegistrationCollapse[D] Holds as: the wave function writes the pattern of whole registrations (“The…  >>  N_Ontology:holds_as_a_reading[D] | N_Whole:read_with[D] | N_Word_Time:as_a_thing_rests_on[D]
+N_Word_SubstanceSubstrate[D] Holds as: “matter” and “field” name readings of holdings.  >>  N_Ontology:holds_as_a_reading[D]
+N_Word_Time[D] Holds as: the non-return, the way round the closure goes (“A Registration…  >>  N_NonReturn:read_with[D] | N_Ontology:holds_as_a_reading[D]
+N_Word_Vacuum[D] Holds as: the zero from which a description counts registrations — where it…  >>  N_Ontology:holds_as_a_reading[D] | N_Same:read_with[D] | N_Word_Nothing:as_a_thing_rests_on[D]
+
+## closing
+N_Closing[D] The step read once more: what a theory of everything tries to unify,…  >>  DEF:the_step_read_once_more[D]
+N_CompletenessCategoryError[D] Completeness and nothing are not two. Registration and what it registers are…  >>  N_Closing:closing_reading[D]
+N_NoSeparatePieces[D] That the invariants turn out not to be different things is no coincidence. An…  >>  N_Closing:closing_reading[D] | N_Kernel:registered_in_the_kernel[D]
+N_OnlyL31[D] Every reading is a registration, and every registration is the step. The…  >>  N_Closing:closing_reading[D] | N_Closure:read_with[D]
+N_UnifiedNeverApart[D] In the transition there is nothing to join. The three interactions are the…  >>  N_Closing:closing_reading[D] | N_NonReturn:read_with[D] | N_Same:read_with[D] | N_Whole:read_with[D] | N_ZGaugeDecomposition:read_with[D]
+N_UnifyWhat[D] A theory of everything sets out to join what physics holds apart: - four…  >>  N_Closing:closing_reading[D]

@@ -80,21 +80,19 @@ a length. What it provides:
 axioms". Zero exceptions. The compilation produces machine-checkable
 artifacts in `core/compiled/`.
 
-### Graph — registry of recognised forced structures
+### Graph — the treatise registered as a graph
 
-`manifold.kuzu` built from `manifold_graph.txt` + `additions.yaml`,
-rendered via `web/index.html` (human visual) and `graph.min.txt`
-(merged dump for AI — every node + edge in one place, the fastest way
-to see the entire topology at scale).
+`manifold_graph.txt` is generated from `THE_IMPEDANCE_MANIFOLD_v4.tex` by
+`scripts/build_graph_from_tex.py`: one node per section of the treatise
+and per word of the catalogue, the six readings of the step as hubs,
+the step itself as `DEF`. A node's CLAIM is its section's text, its
+WHY DEMONSTRATED is the section's "Could it be otherwise?" line; its
+edges are the reading it belongs to and the sections it reads with.
+Layers are the readings. `manifold.kuzu` is built from it (plus any
+`additions.yaml`), rendered via `web/index.html` (human visual) and
+`graph.min.txt` (merged dump for AI).
 
-241 nodes, 1178 edges. Status distribution: 201 DEMONSTRATED, 29
-STRONG, 6 CONDITIONAL, 5 OPERATIONAL. The graph is not an
-encyclopedia; node content is already in any LLM's latent space —
-storing it again would be redundant. What the graph carries is the
-**structure**: which node forces which through which edge, what each
-node's `why_forced` is, and which forced structures already have
-named connections. Reading the graph is not fact-lookup; it loads the
-structure so latent content settles into the coherent arrangement.
+81 nodes, 121 edges, all DEMONSTRATED.
 
 Before deriving anything: check whether the structure is already in
 the graph. If yes — use it. If no — apply IT and (if it closes) add
@@ -636,8 +634,8 @@ The four working components, each with its functional role:
     Core.ilean, Core.c)
   - `core/visual/` — visual surfaces of the kernel composition
 - **`manifold_graph.txt` + `additions.yaml` + `manifold.kuzu`** —
-  the structural base: 241 nodes with status, edges, `why_forced`
-  per node
+  the treatise registered as a graph (generated from v4 by
+  `scripts/build_graph_from_tex.py`)
   - `web/index.html` — interactive D3 visualization for humans
   - `graph.min.txt` — merged dump for AI (the whole graph in one
     pass, every node + edge, grouped by layer)

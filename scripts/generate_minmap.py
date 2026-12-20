@@ -105,14 +105,15 @@ def main() -> None:
     A = lines.append
     A("# OUROBOROS — minified graph (AI dump; bare merged structure, not a visual).")
     A(f"# nodes={len(nodes)} edges={n_edges}")
-    A("# status: D=DEMONSTRATED S=STRONG C=CONDITIONAL O=OPERATIONAL ·=STUB")
+    A("# status: D=DEMONSTRATED (the alternative, taken as a form, is shown not to hold)")
     A("# counts: " + " ".join(f"{ST.get(k,k)}={v}" for k, v in sc.most_common()))
     A("# layers: " + " ".join(f"{k}={v}" for k, v in lc.most_common()))
-    A("# line:  ID[status] (A=anchors) summary  >>  tgt:label[edge_status] | ...")
+    A("# layers are the readings of the step; line: ID[status] summary  >>  tgt:label | ...")
     A("#")
 
     # group by layer (stable order), nodes by id within
-    layer_order = [k for k, _ in lc.most_common()]
+    order = ["step", "key", "one", "non_return", "whole", "closure", "same", "bounded", "words", "closing"]
+    layer_order = [k for k in order if k in lc] + [k for k in lc if k not in order]
     for layer in layer_order:
         A(f"## {layer}")
         for nid in sorted(k for k, d in nodes.items() if d["layer"] == layer):

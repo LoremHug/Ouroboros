@@ -290,10 +290,11 @@ line.link:hover { stroke-opacity: 1 !important; }
 const DATA = __DATA__;
 
 const LAYER_COLORS = {
-  core: '#e8c547', structure: '#4fa3e0', epistemics: '#e05c4f',
-  observers: '#6bcf8f', physics: '#a78bfa', comms: '#f59e42', numeric: '#64748b',
+  step: '#e8c547', key: '#f5d98a', one: '#4fa3e0', non_return: '#e05c4f',
+  whole: '#6bcf8f', closure: '#a78bfa', same: '#f59e42', bounded: '#38bdf8',
+  words: '#94a3b8', closing: '#f472b6',
 };
-const LAYER_ORDER = ['core', 'structure', 'epistemics', 'observers', 'physics', 'comms', 'numeric'];
+const LAYER_ORDER = ['step', 'key', 'one', 'non_return', 'whole', 'closure', 'same', 'bounded', 'words', 'closing'];
 
 // Index lookups
 const nodeById = new Map(DATA.nodes.map(n => [n.id, n]));
@@ -318,8 +319,8 @@ fm.append('feMergeNode').attr('in', 'blur');
 fm.append('feMergeNode').attr('in', 'SourceGraphic');
 
 function nodeRadius(n) {
-  if (n.layer === 'core') return 14 + Math.min(n.degree, 12);
-  if (n.layer === 'numeric') return 5;
+  if (n.layer === 'step') return 14 + Math.min(n.degree, 12);
+  if (n.layer === 'words') return 5;
   return 8 + Math.min(n.degree * 0.6, 8);
 }
 
@@ -327,13 +328,13 @@ const sim = d3.forceSimulation(DATA.nodes)
   .force('link', d3.forceLink(DATA.edges).id(d => d.id).distance(d => {
     const sl = (typeof d.source === 'object' ? d.source.layer : nodeById.get(d.source).layer);
     const tl = (typeof d.target === 'object' ? d.target.layer : nodeById.get(d.target).layer);
-    if (sl === 'core' && tl === 'core') return 60;
-    if (sl === 'core' || tl === 'core') return 100;
-    if (sl === 'numeric' || tl === 'numeric') return 70;
+    if (sl === 'step' && tl === 'step') return 60;
+    if (sl === 'step' || tl === 'step') return 100;
+    if (sl === 'words' || tl === 'words') return 70;
     return 130;
   }).strength(0.4))
   .force('charge', d3.forceManyBody().strength(d =>
-    d.layer === 'core' ? -900 : d.layer === 'numeric' ? -90 : -350))
+    d.layer === 'step' ? -900 : d.layer === 'words' ? -90 : -350))
   .force('center', d3.forceCenter(W / 2, H / 2))
   .force('collision', d3.forceCollide().radius(d => nodeRadius(d) + 6));
 
@@ -343,12 +344,12 @@ const link = zoomG.append('g').selectAll('line')
   .attr('stroke', d => {
     const sl = nodeById.get(d.source.id || d.source).layer;
     const tl = nodeById.get(d.target.id || d.target).layer;
-    return (sl === 'core' || tl === 'core') ? 'rgba(255,255,255,0.18)' : 'rgba(255,255,255,0.06)';
+    return (sl === 'step' || tl === 'step') ? 'rgba(255,255,255,0.18)' : 'rgba(255,255,255,0.06)';
   })
   .attr('stroke-width', d => {
     const sl = nodeById.get(d.source.id || d.source).layer;
     const tl = nodeById.get(d.target.id || d.target).layer;
-    return (sl === 'core' && tl === 'core') ? 1.5 : 0.8;
+    return (sl === 'step' && tl === 'step') ? 1.5 : 0.8;
   })
   .on('click', (e, d) => { e.stopPropagation(); openEdgePanel(d); });
 
@@ -363,20 +364,20 @@ const node = zoomG.append('g').selectAll('g')
 
 node.append('circle')
   .attr('r', nodeRadius)
-  .attr('fill', d => d.is_placeholder ? 'transparent' : LAYER_COLORS[d.layer] + (d.layer === 'numeric' ? '55' : 'cc'))
+  .attr('fill', d => d.is_placeholder ? 'transparent' : LAYER_COLORS[d.layer] + (d.layer === 'words' ? '55' : 'cc'))
   .attr('stroke', d => LAYER_COLORS[d.layer])
-  .attr('stroke-width', d => d.layer === 'core' ? 2 : 1)
+  .attr('stroke-width', d => d.layer === 'step' ? 2 : 1)
   .attr('stroke-dasharray', d => d.is_placeholder ? '3,3' : null)
-  .attr('filter', d => d.layer === 'core' ? 'url(#glow)' : null);
+  .attr('filter', d => d.layer === 'step' ? 'url(#glow)' : null);
 
-node.filter(d => d.layer !== 'numeric' || d.id === 'DEF')
+node.filter(d => d.layer !== 'words' || d.id === 'N_Ontology')
   .append('text')
   .text(d => d.id.replace('N_', ''))
   .attr('dy', d => -nodeRadius(d) - 4)
   .attr('text-anchor', 'middle')
-  .attr('font-size', d => d.layer === 'core' ? 11 : 9)
-  .attr('font-weight', d => d.layer === 'core' ? 600 : 300)
-  .attr('fill', d => d.layer === 'core' ? LAYER_COLORS[d.layer] : LAYER_COLORS[d.layer] + 'cc')
+  .attr('font-size', d => d.layer === 'step' ? 11 : 9)
+  .attr('font-weight', d => d.layer === 'step' ? 600 : 300)
+  .attr('fill', d => d.layer === 'step' ? LAYER_COLORS[d.layer] : LAYER_COLORS[d.layer] + 'cc')
   .attr('letter-spacing', '0.04em');
 
 node.on('click', (e, d) => { e.stopPropagation(); openNodePanel(d); });
@@ -390,7 +391,7 @@ node.on('mouseover', (e, d) => {
   tName.textContent = d.id;
   tName.style.color = LAYER_COLORS[d.layer];
   const adj = edgesByNode.get(d.id)?.length || 0;
-  tMeta.textContent = `${d.layer.toUpperCase()} · ${d.status} · A=${d.a_infinity ? '∞' : d.anchors} · deg ${adj}`;
+  tMeta.textContent = `${d.layer.toUpperCase()} · ${d.status} · deg ${adj}`;
   tooltip.style.left = (e.clientX + 14) + 'px';
   tooltip.style.top = (e.clientY - 10) + 'px';
   highlightConnected(d);

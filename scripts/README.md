@@ -34,6 +34,7 @@ mirroring to the live DB. Always commit `additions.yaml` after a session.
 ## Build / rebuild the database
 
 ```bash
+.venv/bin/python -m scripts.build_graph_from_tex  # v4 .tex → manifold_graph.txt
 .venv/bin/python -m scripts.migrate         # parse manifold_graph.txt → manifold.kuzu
 .venv/bin/python -m scripts.enrich_from_tex # add .tex sections + DESCRIBED_BY links
 .venv/bin/python -m scripts.generate_map    # write web/index.html
@@ -104,6 +105,7 @@ are candidate forced-identifications worth investigating.
 ```
 scripts/
   db.py              — Kuzu connection + schema bootstrap
+  build_graph_from_tex.py — THE_IMPEDANCE_MANIFOLD_v4.tex → manifold_graph.txt
   migrate.py         — manifold_graph.txt → manifold.kuzu
   enrich_from_tex.py — THE_IMPEDANCE_MANIFOLD_v4.tex → Section nodes + links
   generate_map.py    — Kuzu → web/index.html (self-contained)
