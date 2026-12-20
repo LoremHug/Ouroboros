@@ -1094,7 +1094,6 @@ N175 ← also: N176, N177
 N179 ← also: N180, N181
 N183 ← also: N184, N185, N186
 N187 ← also: N188
-N189 ← also: N190, N191, N192, N193
 N194 ← also: N195, N196
 N197 ← also: N198, N199, N200
 N232 ← also: N238
@@ -1107,23 +1106,6 @@ N323 ← also: N325, N326
 
 
 % ================================================================================
-
-
-[N304] (LLM Latent Space ≈ BA-Fractal — $\gamma \approx 1.13$)
-Status: DEMONSTRATED | A=3
-CLAIM: The same hierarchical topology found in the $A_0$ knowledge graph ($\gamma = 1.13$,
-Barabási--Albert type) appears in LLM latent spaces. Three convergent evidence levels:
-(1) External: correlation dimension $D_2$ of GPT-2 embeddings is non-integer and stable
-    (Lee 2024; Gromov 2024 measured $D_H \approx 9$ for English/Russian corpora).
-(2) Measured: manifold_graph has $\gamma = 1.13$, BA-type hierarchy; STRONG nodes more
-    central than DEMONSTRATED (mean degree 3.94 vs 3.46).
-(3) Structural: if LLM space has $D_H \approx 9$, physics/topology subspace has $D_H < 9$;
-    $\gamma = 1.13 \Rightarrow D_H \approx 0.9$--$1.1$ — a low-dimensional attractor.
-WHY NOT DEMONSTRATED: Requires computing cosine distances from N005/N000 embeddings to all
-nodes via LLM API and verifying Spearman correlation $\geq 0.7$ between structural degree
-and embedding centrality. Falsification: correlation $< 0.4$ or $\gamma_{\rm embedding} > 2.0$.
-NOT: $\gamma = 1.13$ proves $A_0$ structure is "correct" — it shows hierarchical attractor
-structure, consistent with but not uniquely proving $A_0$.
 
 
 [N264] (Impedance Equality at $r_0$ — Z-metric Transition Point)
@@ -1376,10 +1358,11 @@ problem in QM, the object/subject divide — all dissolve under topological refr
 
 [N_GrammarTrap] (Grammar as Ontological Structure — The Hidden Postulate in Language)
 Status: DEMONSTRATED | A=4
-CLAIM: Subject-verb-object grammar is ontological by structure. The sentence
-"a photon is absorbed by an atom" already postulates two objects and an action
-between them — before any physical claim is made. The grammar itself carries
-the hidden postulate that there are persistent things which act on other things.
+CLAIM: Subject-verb-object grammar is itself a reading: it writes one step as a thing
+acting on a thing. "A photon is absorbed by an atom" already contains two objects and an
+event between them, and in that reading the step is taken for things. Understanding this
+does not stop it; a second pass over one's own sentences finds the object-frames the first
+pass, written in the same grammar, put there.
 
 This is not a flaw of any particular language. It is structural: any sentence
 that can be parsed as S-V-O encodes at minimum one "thing" (S), one "state-change"
@@ -1923,44 +1906,6 @@ Status: DEMONSTRATED | A=3
 CLAIM: The Weber-Fechner logarithmic law ($S = k \log I$) is not a mere empirical generalisation of sensory psychology, but emerges as an $A_0$ theorem expressing optimal information extraction under thermodynamic budget constraints by a BPI compression operator. After Audit 3, there is no independent “subject” that “perceives stimuli”. The BPI is a registration --- a step; it does not map a full $Z$-manifold onto an interface (there is none). The “subject” is a compressed output, not the compressor.
 NOT: see chapter context
 
-[N336] (Ebbinghaus Forgetting Curve — $Z_{\text{struct}}$ Decay as $\int \exp(-t/\tau) P(\tau)\,\mathrm{d}\tau$)
-Status: DEMONSTRATED | A=3
-CLAIM: The Ebbinghaus retention curve is the superposition of Arrhenius decay processes
-(N029) with a Zipf-distributed spectrum of time constants (N363). \emph{The form is forced;
-the exact exponent remains STRONG.}
-
-\textbf{Derivation of the form.}
-N029 (DEMONSTRATED): each memory trace decays as $R_\tau(t) = e^{-t/\tau}$.
-N363 (DEMONSTRATED): BPI at the compression limit distributes time constants as
-$P(\tau) \propto \tau^{-\alpha}$ with $\alpha \approx 1$ (Zipf).
-The retention function is:
-\[
-R(t) = \int_{\tau_{\min}}^{\tau_{\max}} e^{-t/\tau} \cdot \tau^{-\alpha}\,\mathrm{d}\tau.
-\]
-For $\alpha = 1$ this yields a logarithmic-integral decay; for $\alpha \approx 1.1$ it
-gives a power law $R(t) \propto t^{-b}$ consistent with Wixted \& Ebbesen (1991)
-who confirm $b \approx 0.12$--$0.4$ across many memory tasks.
-
-\textbf{Numerical check against Ebbinghaus (1885).}
-Best fit: $\alpha = 1.1$, RMSE $= 0.09$ over 8 data points.
-Zipf $\alpha = 1$: RMSE $= 0.14$ — close but not exact.
-
-\textbf{Falsifiable prediction.} If measured retention for $t > 1000$~h is a power law
-with $\alpha \in [1.0, 1.2]$ for diverse memory tasks, this supports N029 + N363 jointly.
-If $\alpha = 1.0$ exactly matches → upgrade to DEMONSTRATED.
-
-WHY NOT DEMONSTRATED: the exact exponent $\alpha$ of $P(\tau)$ is not independently
-derived from first principles — it is STRONG through consistency with Wixted (1991)
-and the Zipf argument, but $\alpha = 1.0$ vs $\alpha = 1.1$ cannot be resolved
-with Ebbinghaus' single-subject 1885 data. The \emph{form} (power-law decay from
-superposition of exponentials) is FORCED from N029 + N363.
-
-NOT: memory decay is a biological limitation (it is $A_0$ thermodynamics — optimal
-information management through $Z_{\text{struct}}$ relaxation) $\cdot$ spaced
-repetition is an empirical trick (it is the $A_0$-optimal reinforcement schedule:
-repeat at the inflection point $d^2 R/dt^2 = 0$).
-
-
 [N337 / N338 / N339] (Scale-Free Networks — Barabási-Albert)
 Status: DEMONSTRATED | A=4
 CLAIM:
@@ -2380,12 +2325,9 @@ COGNITIVE SYSTEMS, NEUROSCIENCE AND CONSCIOUSNESS
 
 [N183 / N184 / N185 / N186] (Topology of Cognitive States)
 Status: DEMONSTRATED | A=4
-CLAIM: Biological and cognitive processes are $A_0$ topologies. A biological cell is mathematically indistinguishable from a whirlpool in draining water — a temporary topological anomaly accelerating entropy export. “Neurosis” is topological fragmentation: the co-activation of predictive circuits with opposing impedance vectors, causing energy to reflect internally without a unified $A_0$ drainage path. “Dissolution of self” (meditative states) is structurally describable as $Z_{narr} \to 0$: the suspension of the Landauer cost required to continuously predict and update the narrative boundary.[N183 / N184 / N185 / N186] (Topology of Cognitive States)
-Status: DEMONSTRATED | A=3
-WHY DEMONSTRATED (N183 neurosis/meditation core): N371 (DEMONSTRATED) establishes that BPI dynamics is hydrodynamics in $Z$-space — Class A. Neurosis = metastable vortex (local $\operatorname{argmin} Z \neq$ global, BPI circulates without unified drainage path). Meditation ($Z_{narr} \to 0$) = reducing $Z_{struct}$ cost of narrative boundary maintenance. Both follow directly from N371 regime taxonomy — no additional identification step.
-WHY STILL STRONG (general cognitive): the full identification of all cognitive states with hydrodynamic regimes requires domain-specific $Z$-component mapping.
-WHY CONDITIONAL (qualia specifics): fMRI or equivalent measurement needed to map specific qualia to $Z$-component patterns.
-NOT: see chapter context.
+CLAIM: Life and mind as the one transition registering. Life is holding: a pattern that keeps reproducing itself by what it does and pays (a cell and a whirlpool both hold; DNA is the cell's holding registered in a form the next holding continues, not a blueprint apart). Sensation is a registration — the step itself — not an inside view of an outside process; self-awareness is a holding that registers its own holding; desire is direction. These are holding read at different depths, not five independent mechanisms. Inner conflict is registrations of one situation that do not close together; meditation is a different registration in which the self-narrative does not hold — not a layer removed to expose bare experience (there is none).
+WHY DEMONSTRATED: an alternative would need a vital force or added quality (separate piece), an inner viewer (outside position), a blueprint apart from what it builds (form apart from content), or a bare experience beneath readings (completeness).
+NOT: a dead/static manifold in which life appears · hydrodynamic drainage, local vs global minimum · meditation as erasure that cools the system
 
 [N187] (Hard Problem Dissolved — BPI Self-Reference = Subjectivity)
 Status: DEMONSTRATED | A=5
@@ -2647,13 +2589,6 @@ N183 --> N188 : cognitive_failure_modes_template [D]
 N188 --> N_InversiveTheory : alternatives_dissolve_via_no_external_frame [D]
 N188 --> DEF : qualia_realise_argmin_Z_in_BPI_internal_coordinate [D]
 
-
-[N189 / N190 / N191 / N192 / N193] (Fractal Dimension and Memory)
-Status: DEMONSTRATED | A=3
-CLAIM: The Ebbinghaus forgetting curve $R(t) = e^{-t/\tau}$ is derived from $A_0$ minimisation of $Z_{therm}$ per retained bit. The human cerebral cortex has fractal dimension $d_f \approx 2.73-2.79$. Inverting the spectral dimension formula $d_s(r) = 2 + 2r/(r+r_0)$ perfectly matches this fractal geometry at the characteristic scale. The conscious bandwidth of the human observer ($\approx 10,\text{bits/s}$) is derived as a BPI architectural attractor, constrained by the Landauer thermodynamic limit at $T=310,\text{K}$ and 20W brain power.
-NOT: see chapter context.
-
-GRAVITY AND COSMOLOGICAL LIMITS
 
 [N194 / N195 / N196] (Classical Limit)
 Status: DEMONSTRATED | A=3 
@@ -3561,45 +3496,6 @@ cross-cultural replication removes cultural confound.
 NOT: k is not a fixed constant (varies by identity salience and threat level) ·
 in-group framing can reduce k below 1 (identity affirmation effect).
 
-[N_CommThm] (Optimal Communication Theorem)
-Status: DEMONSTRATED | A=5
-CLAIM: The optimal word choice w* and message order order* in any
-communication act is given by:
-
- w*, order* = argmin [ W_FTA(D+P+R) + chunks(msg) + H(S|w,ctx) ]
-
-subject to: W_FTA < θ_LeDoux (if exceeded: switch to MI/SDT/grounding strategy)
- H(S|w*,ctx) ≥ H_min (RP gate: semantic content survives)
- chunks(msg) ≤ 4 (Cowan threshold)
-
-order* = primacy(context) → middle(core) → recency(consequence) [Ebbinghaus]
-
-Identity modifier: if identity threat detected → multiply Z_hidden by k
-before running argmin (N_SIT).
-
-DEMONSTRATED parents:
- N_Shannon: H(S|w,ctx) ≡ Z_hidden proxy [DEMONSTRATED]
- N_Sweller: chunks ≡ Z_struct proxy [DEMONSTRATED]
- N336 (Ebbinghaus): order* [DEMONSTRATED]
- N078: Z_hidden = what does not return as a label (paid debt) [DEMONSTRATED]
- N001: argmin Z principle [DEMONSTRATED]
- N_LeDoux: threshold θ [DEMONSTRATED]
- N_MI: high-Z_hidden strategy [DEMONSTRATED]
- N_SDT: autonomy and Z_therm [DEMONSTRATED]
- N_SIT: identity multiplier [DEMONSTRATED]
-
-WHY DEMONSTRATED (N_BrownLev upgraded, all parents now DEMONSTRATED):
-N_BrownLev upgrade closes the last open step. W_FTA(D+P+R) is monotonically
-equivalent to Z_therm because argmin requires only ordinal ordering — which
-W_FTA provides by definition. The former STRONG step was Trap 5: importing
-a metric requirement (strict additive equivalence) that A₀ does not need.
-All nine parents now DEMONSTRATED. No identification steps remain.
-
-NOT: this theorem prescribes optimal communication given the Z-decomposition —
-it does not guarantee that argmin Z produces ethical communication
-(ethics requires argmin Z_total for both agents simultaneously, N001) ·
-k in identity multiplier is empirical not derived.
-
 [N_RPsoft] (RP SOFT — Delicate Formulation Protocol)
 Status: OPERATIONAL | A=∞
 CLAIM: Any delicate communication act is optimally formulated by
@@ -3636,19 +3532,6 @@ Do not use framework terminology in the output unless explicitly requested.
 
 WHY OPERATIONAL: directly applies N_CommThm with all proxies operationalised.
 
-N_Shannon --> N_CommThm : Z_hidden_H_proxy [D]
-N_Sweller --> N_CommThm : Z_struct_chunks_proxy [D]
-N_BrownLev --> N_CommThm : Z_therm_FTA_proxy [S]
-N_LeDoux --> N_CommThm : threshold_regime_shift [D]
-N_MI --> N_CommThm : Z_hidden_high_strategy [D]
-N_SDT --> N_CommThm : Z_therm_autonomy [D]
-N_SIT --> N_CommThm : identity_Z_hidden_multiplier [D]
-N336 --> N_CommThm : order_primacy_recency [D]
-N078 --> N_CommThm : Z_hidden_definition [D]
-N001 --> N_CommThm : argmin_Z_principle [D]
-N_CommThm --> N_RPsoft : theorem_to_protocol [D]
-N_CommThm --> N_RPfibo : gradient_invariant [D]
-N_CommThm --> N_RPflow : full_pipeline [D]
 NOT: RP SOFT is subjective (it implements the minimal-$Z$ rewrite principle for delicate formulations: same $A_0$ principle, different domain).
 
 
@@ -4902,8 +4785,6 @@ N_GrammarTrap --> N377 : feature_absorption_terminology_is_grammar_trap [D]
 N377 --> N_InversiveTheory : SAE_divergence_is_coordinate_expression [D]
 N377 --> N_TopologyProcessIdentity : divergence_is_one_structure_two_coordinates [D]
 N018 --> N377 : LLM_autoregressive_forward_pass_is_A0_on_Omega [D]
-N304 --> N377 : LLM_latent_space_hierarchical_structure_is_Omega [D]
-N377 --> N304 : multi_BPI_argmin_divergence_as_sibling_coordinate_of_LLM_geometry [D]
 
 
 [N_BPIEngagement] (BPI Engagement Signal — Triangulation as Localised Argmin in Time-Indexed Substrates)
@@ -4938,10 +4819,12 @@ N_DopaminePredictionError --> DEF : argmin_Z_implemented_in_dopaminergic_circuit
 
 [N_FEP] (Free Energy Principle — Variational Formalisation of A₀ in Bayesian Substrate)
 Status: DEMONSTRATED | A=4
-CLAIM: Karl Friston's Free Energy Principle (Friston 2010, Nat Rev Neurosci;
-many subsequent papers) is the variational-Bayesian-inference coordinate
-expression of $A_0 = \operatorname{argmin} Z$ in the substrate of biological
-adaptive systems. The principle states: any system that maintains a Markov
+CLAIM: Karl Friston's Free Energy Principle: its mathematics is the step written in
+Bayesian notation. Read literally it adds a minimiser — a doer inside the system that
+computes and steers; there is none ("minimises" is what the description computes, not
+what the system does). A rock and a chemotactic bacterium fit the same mathematics with
+no internal model; an internal generative model is one way a holding registers itself,
+not the principle of all life. The principle states: any system that maintains a Markov
 blanket separating internal states from environment will be observed to
 minimise variational free energy $F$. The mathematical apparatus (variational
 inference, predictive coding, active inference) is detailed bookkeeping

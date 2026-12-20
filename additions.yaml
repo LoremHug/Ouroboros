@@ -506,41 +506,6 @@ edges:
       reflecting that thermodynamic grounding (N078) and FEP minimisation
       are coordinate expressions of one A_0 process.
 
-  - source: N078
-    target: N_CommThm
-    label: Z_hidden_definition
-    edge_status: D
-    justification: |
-      N_CommThm computes optimal communication using Z_hidden as the
-      cost-of-uncertainty parameter. N078 grounds Z_hidden physically
-      via Landauer: Z_hidden is the entropic content inaccessible to
-      the BPI, with physical magnitude k_B T S_hidden. Without this
-      grounding, "Z_hidden" in N_CommThm has no thermodynamic
-      interpretation; with it, optimal communication IS minimum
-      Landauer dissipation given the BPI's Z_hidden > 0 (completeness has no reading) constraint.
-    why_forced: |
-      N_CommThm's formula must work in physical substrates (real
-      communication with real bits and real energy). Physical communication
-      cost is bounded by Landauer (DEMONSTRATED). N078's identification
-      Z_hidden ≡ inaccessible entropy density is the unique consistent
-      thermodynamic grounding. Alternative requires N_CommThm to use a
-      non-physical Z, contradicting its purpose.
-
-  - source: N_CommThm
-    target: N078
-    label: Z_hidden_definition
-    edge_status: D
-    justification: |
-      Reverse direction: N_CommThm's operational use of Z_hidden as
-      uncertainty cost validates N078's Z_hidden definition empirically —
-      every communication act that successfully optimises against
-      Z_hidden confirms the physical relevance of N078's Landauer
-      grounding.
-    why_forced: |
-      Bidirectional identity reflecting that operational use (N_CommThm)
-      and structural definition (N078) are two faces of one Z_hidden
-      concept.
-
   - source: N371
     target: N330
     label: basin_dynamics_explains_polarisation
@@ -1942,26 +1907,6 @@ edges:
       N182's claim invokes DEF-content as structural input;
       removing DEF dissolves N182's derivation chain.
 
-  - source: N029
-    target: N189
-    label: arrhenius_grounds_ebbinghaus_decay
-    edge_status: D
-    justification: |
-      N029 grounds N189's argument: Ebbinghaus R(t)=exp(-t/tau) from A_0 minimisation of Z_therm.
-    why_forced: |
-      N189's claim invokes N029-content as structural input;
-      removing N029 dissolves N189's derivation chain.
-
-  - source: N363
-    target: N189
-    label: zipf_distributed_tau_grounds_ebbinghaus_fractal
-    edge_status: D
-    justification: |
-      N363 grounds N189's argument: Zipf-distributed tau spectrum gives fractal dimension.
-    why_forced: |
-      N189's claim invokes N363-content as structural input;
-      removing N363 dissolves N189's derivation chain.
-
   - source: N067
     target: N194
     label: spectral_dim_4_grounds_classical_limit
@@ -3006,15 +2951,6 @@ edges:
     why_forced: |
       Alternative requires either (a) A_0 = argmin Z (foundational definition) without reliance on coordinate-unification principle (one structure, many coordinates) — but the labelled relationship 'no pieces is what DEF means' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
 
-  - source: N304
-    target: N377
-    label: LLM_latent_space_hierarchical_structure_is_Omega
-    edge_status: D
-    justification: |
-      LLM latent space ≈ BA-fractal grounds sparse autoencoder feature absorption (forced LLM divergence) through the relationship encoded as 'LLM latent space hierarchical structure is Omega'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
-    why_forced: |
-      Alternative requires either (a) sparse autoencoder feature absorption (forced LLM divergence) without reliance on LLM latent space ≈ BA-fractal — but the labelled relationship 'LLM latent space hierarchical structure is Omega' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
-
   - source: N_Logic
     target: N_Triangulation
     label: three_term_logic_confirms_triangulation
@@ -3078,15 +3014,6 @@ edges:
     why_forced: |
       Alternative requires either (a) ontology gate (operational protocol for ontological questions) without reliance on BPI dynamics as hydrodynamics in Z-space — but the labelled relationship 'landscape reconstruction enables interception' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
 
-  - source: N001
-    target: N_CommThm
-    label: argmin_Z_principle
-    edge_status: D
-    justification: |
-      node N001 (N001) grounds optimal communication theorem through the relationship encoded as 'argmin Z principle'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
-    why_forced: |
-      Alternative requires either (a) optimal communication theorem without reliance on node N001 (N001) — but the labelled relationship 'argmin Z principle' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
-
   - source: N018
     target: N377
     label: LLM_autoregressive_forward_pass_is_A0_on_Omega
@@ -3131,15 +3058,6 @@ edges:
       node N029 (N029) grounds BPI dynamics as hydrodynamics in Z-space through the relationship encoded as 'rate law foundation'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
     why_forced: |
       Alternative requires either (a) BPI dynamics as hydrodynamics in Z-space without reliance on node N029 (N029) — but the labelled relationship 'rate law foundation' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
-
-  - source: N336
-    target: N_CommThm
-    label: order_primacy_recency
-    edge_status: D
-    justification: |
-      node N336 (N336) grounds optimal communication theorem through the relationship encoded as 'order primacy recency'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
-    why_forced: |
-      Alternative requires either (a) optimal communication theorem without reliance on node N336 (N336) — but the labelled relationship 'order primacy recency' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
 
   - source: N048
     target: N_AestheticEngagement
@@ -3600,42 +3518,6 @@ edges:
     why_forced: |
       Alternative requires either (a) RP FLOW gate+fibo pipeline without reliance on RP FIBO Fibonacci coherence rewrite — but the labelled relationship 'fibo feeds into flow' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
 
-  - source: N_Shannon
-    target: N_CommThm
-    label: Z_hidden_H_proxy
-    edge_status: D
-    justification: |
-      Shannon information theory (H ≡ Z_struct isomorphism) grounds optimal communication theorem through the relationship encoded as 'Z hidden H proxy'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
-    why_forced: |
-      Alternative requires either (a) optimal communication theorem without reliance on Shannon information theory (H ≡ Z_struct isomorphism) — but the labelled relationship 'Z hidden H proxy' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
-
-  - source: N_Sweller
-    target: N_CommThm
-    label: Z_struct_chunks_proxy
-    edge_status: D
-    justification: |
-      cognitive load theory (Z_struct operational proxy) grounds optimal communication theorem through the relationship encoded as 'Z struct chunks proxy'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
-    why_forced: |
-      Alternative requires either (a) optimal communication theorem without reliance on cognitive load theory (Z_struct operational proxy) — but the labelled relationship 'Z struct chunks proxy' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
-
-  - source: N_BrownLev
-    target: N_CommThm
-    label: Z_therm_FTA_proxy
-    edge_status: D
-    justification: |
-      politeness theory (Z_therm operational proxy) grounds optimal communication theorem through the relationship encoded as 'Z therm FTA proxy'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
-    why_forced: |
-      Alternative requires either (a) optimal communication theorem without reliance on politeness theory (Z_therm operational proxy) — but the labelled relationship 'Z therm FTA proxy' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
-
-  - source: N_LeDoux
-    target: N_CommThm
-    label: threshold_regime_shift
-    edge_status: D
-    justification: |
-      amygdala threshold (Z_therm regime shift) grounds optimal communication theorem through the relationship encoded as 'threshold regime shift'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
-    why_forced: |
-      Alternative requires either (a) optimal communication theorem without reliance on amygdala threshold (Z_therm regime shift) — but the labelled relationship 'threshold regime shift' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
-
   - source: N_LeDoux
     target: N371
     label: theta_is_reynolds_threshold
@@ -3646,15 +3528,6 @@ edges:
       Alternative requires either (a) BPI dynamics as hydrodynamics in Z-space without reliance on amygdala threshold (Z_therm regime shift) — but the labelled relationship 'theta is reynolds threshold' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
 
   - source: N_MI
-    target: N_CommThm
-    label: Z_hidden_high_strategy
-    edge_status: D
-    justification: |
-      Motivational Interviewing (high-Z_hidden response) grounds optimal communication theorem through the relationship encoded as 'Z hidden high strategy'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
-    why_forced: |
-      Alternative requires either (a) optimal communication theorem without reliance on Motivational Interviewing (high-Z_hidden response) — but the labelled relationship 'Z hidden high strategy' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
-
-  - source: N_MI
     target: N371
     label: z_hidden_reduction_is_landscape_prep
     edge_status: D
@@ -3662,24 +3535,6 @@ edges:
       Motivational Interviewing (high-Z_hidden response) grounds BPI dynamics as hydrodynamics in Z-space through the relationship encoded as 'z hidden reduction is landscape prep'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
     why_forced: |
       Alternative requires either (a) BPI dynamics as hydrodynamics in Z-space without reliance on Motivational Interviewing (high-Z_hidden response) — but the labelled relationship 'z hidden reduction is landscape prep' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
-
-  - source: N_SDT
-    target: N_CommThm
-    label: Z_therm_autonomy
-    edge_status: D
-    justification: |
-      Self-Determination Theory (autonomy and Z_therm) grounds optimal communication theorem through the relationship encoded as 'Z therm autonomy'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
-    why_forced: |
-      Alternative requires either (a) optimal communication theorem without reliance on Self-Determination Theory (autonomy and Z_therm) — but the labelled relationship 'Z therm autonomy' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
-
-  - source: N_SIT
-    target: N_CommThm
-    label: identity_Z_hidden_multiplier
-    edge_status: D
-    justification: |
-      Social Identity Theory (Z_hidden multiplier) grounds optimal communication theorem through the relationship encoded as 'identity Z hidden multiplier'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
-    why_forced: |
-      Alternative requires either (a) optimal communication theorem without reliance on Social Identity Theory (Z_hidden multiplier) — but the labelled relationship 'identity Z hidden multiplier' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
 
   - source: N_SIT
     target: N371
@@ -3689,33 +3544,6 @@ edges:
       Social Identity Theory (Z_hidden multiplier) grounds BPI dynamics as hydrodynamics in Z-space through the relationship encoded as 'identity threat lowers turbulence threshold'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
     why_forced: |
       Alternative requires either (a) BPI dynamics as hydrodynamics in Z-space without reliance on Social Identity Theory (Z_hidden multiplier) — but the labelled relationship 'identity threat lowers turbulence threshold' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
-
-  - source: N_CommThm
-    target: N_RPsoft
-    label: theorem_to_protocol
-    edge_status: D
-    justification: |
-      optimal communication theorem grounds RP SOFT delicate formulation protocol through the relationship encoded as 'theorem to protocol'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
-    why_forced: |
-      Alternative requires either (a) RP SOFT delicate formulation protocol without reliance on optimal communication theorem — but the labelled relationship 'theorem to protocol' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
-
-  - source: N_CommThm
-    target: N_RPflow
-    label: full_pipeline
-    edge_status: D
-    justification: |
-      optimal communication theorem grounds RP FLOW gate+fibo pipeline through the relationship encoded as 'full pipeline'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
-    why_forced: |
-      Alternative requires either (a) RP FLOW gate+fibo pipeline without reliance on optimal communication theorem — but the labelled relationship 'full pipeline' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
-
-  - source: N_CommThm
-    target: N_RPfibo
-    label: gradient_invariant
-    edge_status: D
-    justification: |
-      optimal communication theorem grounds RP FIBO Fibonacci coherence rewrite through the relationship encoded as 'gradient invariant'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
-    why_forced: |
-      Alternative requires either (a) RP FIBO Fibonacci coherence rewrite without reliance on optimal communication theorem — but the labelled relationship 'gradient invariant' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
 
   - source: N372
     target: N376
@@ -3815,15 +3643,6 @@ edges:
       sparse autoencoder feature absorption (forced LLM divergence) grounds topology-process identity (object frame removed) through the relationship encoded as 'divergence is one structure two coordinates'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
     why_forced: |
       Alternative requires either (a) topology-process identity (object frame removed) without reliance on sparse autoencoder feature absorption (forced LLM divergence) — but the labelled relationship 'divergence is one structure two coordinates' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
-
-  - source: N377
-    target: N304
-    label: multi_BPI_argmin_divergence_as_sibling_coordinate_of_LLM_geometry
-    edge_status: D
-    justification: |
-      sparse autoencoder feature absorption (forced LLM divergence) grounds LLM latent space ≈ BA-fractal through the relationship encoded as 'multi BPI argmin divergence as sibling coordinate of LLM geometry'. The edge captures structural dependency from source's foundational role to target's specialised manifestation.
-    why_forced: |
-      Alternative requires either (a) LLM latent space ≈ BA-fractal without reliance on sparse autoencoder feature absorption (forced LLM divergence) — but the labelled relationship 'multi BPI argmin divergence as sibling coordinate of LLM geometry' encodes a structural input that cannot be removed without dissolving the derivation; or (b) different grounding for the same target — but no competing source provides equivalent structural anchor.
 
   - source: N377
     target: N_InversiveTheory
@@ -6075,21 +5894,6 @@ edges:
   # === N377 outgoing (3) ===
 
   - source: N377
-    target: N304
-    label: multi_BPI_argmin_divergence_as_sibling_coordinate_of_LLM_geometry
-    edge_status: D
-    justification: |
-      N377's SAE feature-absorption divergence and N304's LLM latent-space
-      BA-fractal geometry are sibling coordinate views of the same LLM
-      A_0 substrate: divergence (N377) is the multi-BPI argmin readout;
-      BA-fractal (N304) is the geometric readout. Same substrate,
-      different coordinates.
-    why_forced: |
-      A separate substrate for divergence vs geometry would predict
-      different LLMs at different scales — falsified by the consistent
-      cross-model BA-fractal + divergence pattern.
-
-  - source: N377
     target: N_InversiveTheory
     label: SAE_divergence_is_coordinate_expression
     edge_status: D
@@ -6194,47 +5998,6 @@ edges:
   # === N_LeptonMassScale outgoing (5) ===
 
   # === N_CommThm outgoing (3) ===
-
-  - source: N_CommThm
-    target: N_RPfibo
-    label: gradient_invariant
-    edge_status: D
-    justification: |
-      The optimal communication theorem identifies a gradient-invariant
-      content-preservation requirement; N_RPfibo's Fibonacci-coherence
-      rewrite IS that invariant operationalised — the rewrite
-      preserves Z-gradient under transformation.
-    why_forced: |
-      Any rewrite breaking gradient-invariance violates the theorem;
-      the Fibonacci-coherence form is the simplest empirically validated
-      rewrite that preserves it across observed cases.
-
-  - source: N_CommThm
-    target: N_RPflow
-    label: full_pipeline
-    edge_status: D
-    justification: |
-      N_RPflow is the full RP gate+fibo+soft pipeline that operationalises
-      N_CommThm end-to-end: gate enforces structural validity, fibo
-      preserves gradient, soft handles delicate cases. The pipeline IS
-      the theorem applied in practice.
-    why_forced: |
-      Sub-components alone (just gate, just fibo) leave theorem-required
-      coverage gaps; the full pipeline is the minimum that covers all
-      theorem clauses.
-
-  - source: N_CommThm
-    target: N_RPsoft
-    label: theorem_to_protocol
-    edge_status: D
-    justification: |
-      N_RPsoft formulates the theorem as a delicate-formulation protocol
-      for Z_hidden-high cases — transforming the abstract optimality
-      claim into actionable rewrite rules for sensitive contexts.
-    why_forced: |
-      Without a soft-protocol layer, the theorem cannot be applied
-      to high-Z_hidden cases without violating its own optimality
-      conditions; soft is the minimum protocol layer.
 
   # === N_WylerStepG outgoing (3) ===
 
@@ -6391,19 +6154,6 @@ edges:
       observed sharp on-off character; only a Reynolds-style
       hydrodynamic boundary captures it.
 
-  - source: N_LeDoux
-    target: N_CommThm
-    label: threshold_regime_shift
-    edge_status: D
-    justification: |
-      Crossing LeDoux's threshold causes a Z_therm regime shift that
-      N_CommThm tracks as a discontinuity in optimal-communication
-      cost: high-Z_therm responses suddenly become information-suboptimal.
-    why_forced: |
-      Smooth-transition models of the threshold predict graceful
-      degradation of communication, but observation shows abrupt
-      strategy switching — only a regime-shift formulation matches.
-
   # === N_MI outgoing (2) ===
 
   - source: N_MI
@@ -6419,21 +6169,6 @@ edges:
       Without Z_hidden reduction, attempts at landscape reconstruction
       trigger turbulent regime-shift and resistance — exactly the
       MI failure mode the protocol avoids.
-
-  - source: N_MI
-    target: N_CommThm
-    label: Z_hidden_high_strategy
-    edge_status: D
-    justification: |
-      MI is the optimal-communication strategy for Z_hidden-high
-      contexts (defended beliefs, identity-loaded topics). N_CommThm's
-      cost minimisation in this regime forces an MI-style protocol;
-      MI is its empirical realisation.
-    why_forced: |
-      Direct-confrontation strategies have higher communication cost
-      under Z_hidden-high (theorem prediction) and demonstrably lower
-      success rate (empirical) — only MI-style protocols satisfy
-      both.
 
   # === N_SIT outgoing (2) ===
 
@@ -6451,33 +6186,7 @@ edges:
       the sharp behavioural switches observed; only threshold modulation
       captures the discontinuity.
 
-  - source: N_SIT
-    target: N_CommThm
-    label: identity_Z_hidden_multiplier
-    edge_status: D
-    justification: |
-      Identity-loaded topics multiply Z_hidden by a SIT-specific
-      factor; N_CommThm's cost function with this multiplier explains
-      why identity contexts demand specialised protocols (MI, soft
-      formulation).
-    why_forced: |
-      Without the SIT multiplier, the theorem under-predicts the
-      communication cost of identity contexts; with it, predictions
-      match observed protocol requirements.
-
   # === Single-edge sources (22) ===
-
-  - source: N001
-    target: N_CommThm
-    label: argmin_Z_principle
-    edge_status: D
-    justification: |
-      N001's BPI fundamental operation IS the argmin Z principle that
-      N_CommThm uses as its optimisation target. The communication
-      theorem operationalises N001's argmin in the messaging substrate.
-    why_forced: |
-      Without N001's argmin grounding, N_CommThm has no optimisation
-      target; without N_CommThm, N001 has no comms-substrate realisation.
 
   - source: N018
     target: N377
@@ -6587,19 +6296,6 @@ edges:
       Without N187's dissolution template, N188 has no path from
       structure to first-person content; with it, the path is direct.
 
-  - source: N304
-    target: N377
-    label: LLM_latent_space_hierarchical_structure_is_Omega
-    edge_status: D
-    justification: |
-      N304's BA-fractal LLM latent space structure IS the Ω input
-      distribution that N377's multi-BPI divergence operates on. The
-      fractal hierarchy provides the shared Ω across SAEs.
-    why_forced: |
-      Treating Ω as flat or random predicts non-correlated divergence
-      — falsified; the fractal structure of N304 is what makes the
-      divergence pattern coherent.
-
   - source: N330
     target: N371
     label: trust_asymmetry_is_phase_transition_hysteresis
@@ -6613,20 +6309,6 @@ edges:
       Non-hysteretic trust models predict symmetric loss-rebuild
       dynamics — falsified by observed asymmetry across all empirical
       trust contexts.
-
-  - source: N336
-    target: N_CommThm
-    label: order_primacy_recency
-    edge_status: D
-    justification: |
-      N336's order effects (primacy, recency) are predictions of
-      N_CommThm under information-cost minimisation: position in
-      sequence affects retrieval cost differently for first/last
-      items, with the cost function fixed by the theorem.
-    why_forced: |
-      Without N_CommThm's cost minimisation, primacy and recency
-      have no structural derivation; with it, both follow as theorem
-      consequences.
 
   - source: N364
     target: N_ZGaugeDecomposition
@@ -6656,20 +6338,6 @@ edges:
       different cortical-processing time courses — falsified; class
       A matches the empirical data.
 
-  - source: N_BrownLev
-    target: N_CommThm
-    label: Z_therm_FTA_proxy
-    edge_status: D
-    justification: |
-      Brown & Levinson politeness theory's Face-Threatening Act
-      (FTA) measure is the operational proxy for Z_therm in
-      N_CommThm: high-FTA contexts have high Z_therm and require
-      politeness-mitigated communication strategies.
-    why_forced: |
-      Without an operational Z_therm proxy, N_CommThm cannot be
-      applied to natural-language contexts; FTA is the empirically
-      validated proxy from politeness theory.
-
   - source: N_Math
     target: N_FEP
     label: sibling_substrate_realisation_of_A0
@@ -6696,49 +6364,6 @@ edges:
     why_forced: |
       Without fibo, flow lacks the gradient-preservation guarantee
       that makes the gate-to-soft transition theorem-compliant.
-
-  - source: N_SDT
-    target: N_CommThm
-    label: Z_therm_autonomy
-    edge_status: D
-    justification: |
-      Self-Determination Theory's autonomy variable maps to Z_therm
-      in N_CommThm: autonomy-respecting communication has lower
-      Z_therm cost, autonomy-violating has higher. SDT is the
-      operational proxy for autonomy-related Z_therm in social
-      contexts.
-    why_forced: |
-      Without SDT's autonomy mapping, N_CommThm cannot predict
-      autonomy-context communication outcomes; with it, predictions
-      match SDT's empirical literature.
-
-  - source: N_Shannon
-    target: N_CommThm
-    label: Z_hidden_H_proxy
-    edge_status: D
-    justification: |
-      Shannon entropy H is the operational proxy for Z_hidden in
-      N_CommThm: high-H signals carry high Z_hidden, low-H signals
-      low. The H ≡ Z_struct isomorphism (separately documented)
-      grounds the H↔Z_hidden relation in cost-functional terms.
-    why_forced: |
-      Without an information-theoretic proxy, N_CommThm cannot
-      quantify Z_hidden in natural signals; Shannon H is the unique
-      additive measure consistent with both axioms.
-
-  - source: N_Sweller
-    target: N_CommThm
-    label: Z_struct_chunks_proxy
-    edge_status: D
-    justification: |
-      Sweller's cognitive-load chunk count is the operational proxy
-      for Z_struct in N_CommThm: chunks count structural coordinates
-      a learner must hold simultaneously, with cost set by Z_struct
-      directly.
-    why_forced: |
-      Without a chunk-count proxy, N_CommThm cannot predict
-      cognitive-load effects in instructional contexts; Sweller's
-      chunks are the empirically validated proxy.
 
   # Round 17: structural insights from session conversation
 
@@ -8989,18 +8614,6 @@ edges:
       Without DEF grounding, Weber-Fechner is descriptive law; with
       grounding, it is forced consequence of argmin under budget.
 
-  - source: N035
-    target: N189
-    label: psychophysics_paired_with_forgetting_curve
-    edge_status: D
-    justification: |
-      Weber-Fechner (perception) and Ebbinghaus forgetting (memory)
-      are two A_0 manifestations in perceptual-cognitive substrate
-      under Z-budget constraint. Sibling psychophysical results.
-    why_forced: |
-      Psychophysical A_0 readings under shared substrate must be
-      cross-linked; siblings forced.
-
   # === N043: Information Laws (Benford, Zipf) ===
 
   - source: N043
@@ -9311,18 +8924,6 @@ edges:
       Static and dynamic readings of same closure must be linked.
 
   # === N189, N194, N197 ===
-
-  - source: N189
-    target: N067
-    label: cortical_fractal_dim_grounds_in_spectral_dim_formula
-    edge_status: D
-    justification: |
-      Cortical fractal dimension d_f ≈ 2.73-2.79 inverts spectral
-      dimension formula d_s(r) = 2 + 2r/(r+r_0). N067 supplies the
-      formula; N189 the empirical match.
-    why_forced: |
-      Fractal-spectral dimension match without formula link is
-      coincidence; with it, structural.
 
   - source: N194
     target: N067
@@ -9650,17 +9251,6 @@ edges:
     why_forced: |
       DEF without self-application is abstract; self-application
       without DEF is unanchored. Pair required.
-
-  - source: N189
-    target: N336
-    label: forgetting_curve_paired_with_ebbinghaus_node
-    edge_status: D
-    justification: |
-      N189 derives Ebbinghaus forgetting from A_0; N336 establishes
-      Ebbinghaus as Z_struct decay node. N189 = derivation; N336 =
-      operational claim.
-    why_forced: |
-      Same empirical phenomenon, two structural framings; pair forced.
 
   # Round 24: final cleanup of last 10 deg≤2 DEMONSTRATED nodes
 
@@ -10382,27 +9972,6 @@ edges:
     why_forced: |
       Engagement-class realisations forced by N_BPIEngagement.
 
-  - source: N336
-    target: DEF
-    label: ebbinghaus_curve_argmin_Z_struct_decay
-    edge_status: D
-    justification: |
-      Forgetting curve R(t) = e^(-t/τ) is argmin Z over Z_struct +
-      Z_therm budget per retained bit — DEF in memory substrate.
-    why_forced: |
-      Without DEF, curve is empirical; with DEF, forced by argmin.
-
-  - source: N336
-    target: N_Shannon
-    label: forgetting_curve_grounds_in_shannon_information
-    edge_status: D
-    justification: |
-      Information retention costs Shannon bits; forgetting curve
-      operationalises Z_struct decay rate. N_Shannon supplies
-      framework.
-    why_forced: |
-      Memory information rates forced by Shannon framework.
-
   - source: N337
     target: DEF
     label: scale_free_networks_argmin_Z_struct_preferential_attachment
@@ -10424,27 +9993,6 @@ edges:
       Both are continuous-substrate A_0 attractors.
     why_forced: |
       Continuous-substrate attractor siblings forced.
-
-  - source: N189
-    target: DEF
-    label: fractal_dim_memory_argmin_Z_therm_per_bit
-    edge_status: D
-    justification: |
-      Cortical fractal dimension d_f ≈ 2.73-2.79 + Ebbinghaus = argmin
-      Z_therm per retained bit. DEF in cognitive memory substrate.
-    why_forced: |
-      Without DEF, fractal-memory match is coincidence; with DEF,
-      forced derivation.
-
-  - source: N189
-    target: N_Shannon
-    label: memory_capacity_grounds_in_shannon_bits
-    edge_status: D
-    justification: |
-      Memory capacity counts Shannon bits per chunk per duration;
-      N_Shannon supplies the bit-counting framework.
-    why_forced: |
-      Memory bits forced by information-theoretic measure.
 
   - source: N038b
     target: DEF
@@ -10689,36 +10237,6 @@ edges:
     why_forced: |
       Manifold-grounded scale forced.
 
-  - source: N304
-    target: DEF
-    label: LLM_BA_fractal_argmin_Z_in_latent_space
-    edge_status: D
-    justification: |
-      LLM latent space fractal dim γ ≈ 1.13 = argmin Z structural
-      output in learned-representation substrate.
-    why_forced: |
-      Without DEF, fractal dimension is empirical; with DEF, forced.
-
-  - source: N304
-    target: N018
-    label: LLM_latent_paired_with_autoregressive_A0
-    edge_status: D
-    justification: |
-      N304 (latent space geometry) and N018 (autoregressive forward
-      pass) are sibling LLM A_0 readings — geometric vs operational.
-    why_forced: |
-      LLM A_0 structural and operational readings paired.
-
-  - source: N304
-    target: N_PhiAttractor
-    label: BA_fractal_paired_with_phi_attractor_continuous
-    edge_status: D
-    justification: |
-      BA-fractal scaling γ ≈ 1.13 sits in continuous-substrate
-      A_0 attractor regime where N_PhiAttractor's φ-attractor lives.
-    why_forced: |
-      Continuous fractal substrate paired with attractor framework.
-
   # === N_Bar — Dirac spectrum on L(3,1) ===
 
   - source: N_Bar
@@ -10937,27 +10455,6 @@ edges:
       supplies the bit-counting framework for N107.
     why_forced: |
       Bit-counting + topology paired by N_Shannon ≡ Kolmogorov.
-
-  - source: N003
-    target: N336
-    label: kolmogorov_paired_with_ebbinghaus_via_bit_decay
-    edge_status: D
-    justification: |
-      Ebbinghaus forgetting decays Kolmogorov-counted retained bits;
-      N003 supplies bit-count framework for memory decay measure.
-    why_forced: |
-      Memory bits + Kolmogorov framework paired.
-
-  - source: N003
-    target: N189
-    label: kolmogorov_paired_with_cortical_fractal_complexity
-    edge_status: D
-    justification: |
-      Cortical fractal dimension reflects effective bit storage
-      (Kolmogorov complexity) per unit volume — N003's framework
-      grounds N189's memory capacity.
-    why_forced: |
-      Capacity measure ↔ Kolmogorov framework.
 
   # === N004 (Natural Units → Z relations) — 0 lateral ===
   - source: N004
@@ -11467,27 +10964,6 @@ edges:
       structure.
     why_forced: |
       Thermodynamic-substrate siblings forced.
-
-  - source: N_Sweller
-    target: N189
-    label: cognitive_load_paired_with_fractal_memory
-    edge_status: D
-    justification: |
-      Cognitive load chunks (N_Sweller) and cortical fractal-dim
-      memory capacity (N189) are paired memory-substrate Z_struct
-      proxies.
-    why_forced: |
-      Memory-capacity proxies forced sibling.
-
-  - source: N_Sweller
-    target: N336
-    label: cognitive_load_paired_with_ebbinghaus_forgetting
-    edge_status: D
-    justification: |
-      Working memory chunks (N_Sweller) + Ebbinghaus forgetting
-      curve (N336) are paired memory-dynamics readings.
-    why_forced: |
-      Memory-substrate siblings forced.
 
   - source: N_Sweller
     target: N003
@@ -16250,21 +15726,6 @@ edges:
       anchor.
 
   - source: N_LLMContextCoherence
-    target: N_CommThm
-    label: communication_invariants_substrate
-    edge_status: D
-    justification: |
-      N_CommThm thresholds (W_FTA, chunks, H(S|w,ctx)) determine when
-      LLM context retains laminar generation vs degrades into turbulent
-      or vortex regime. Context that violates thresholds pushes
-      generation into structural degradation (hallucination,
-      confabulation).
-    why_forced: |
-      Communication invariants apply uniformly across substrates that
-      carry communication; LLM generation IS communication in
-      computational substrate.
-
-  - source: N_LLMContextCoherence
     target: N_LeDoux
     label: regime_threshold_analog
     edge_status: D
@@ -16364,19 +15825,6 @@ edges:
     why_forced: |
       Compound pattern manifests in gravitational substrate as
       mass accretion → deeper potential wells → more accretion.
-
-  - source: N_TraceDeepensBasin
-    target: N336
-    label: forgetting_curve_anchor
-    edge_status: D
-    justification: |
-      Ebbinghaus forgetting curve (N336): retention follows trace-
-      accumulation against decay; basin entry deepens neural
-      configuration, exit must climb out — explaining why repeated
-      learning deepens memory and forgetting is slower than initial
-      acquisition.
-    why_forced: |
-      Memory dynamics manifest compound pattern in neural substrate.
 
   # ── Direct cross-anchor Class A edges (R0 invariance: one structure) ──
   # Per user clarification: domains don't exist in reality. These edges
@@ -16906,32 +16354,6 @@ edges:
     why_forced: |
       Removing this edge loses a forcing relation the node's own text states;
       restoring it makes the sibling link visible in topology rather than
-      routed through the generic A_0 root. Edge-discipline: forced edges are payload.
-
-  - source: N029
-    target: N336
-    label: arrhenius_composes_ebbinghaus_curve
-    edge_status: D
-    justification: |
-      Forced (composition). Source content asserts: "The Ebbinghaus retention curve is the superposition of Arrhenius decay processes (N029)".
-      The relation was present in node content but absent from topology
-      (met only via DEF / generic hub), erasing the specific forcing.
-    why_forced: |
-      Removing this edge loses a forcing relation the node's own text states;
-      restoring it makes the composition link visible in topology rather than
-      routed through the generic A_0 root. Edge-discipline: forced edges are payload.
-
-  - source: N363
-    target: N336
-    label: zipf_spectrum_composes_ebbinghaus_curve
-    edge_status: D
-    justification: |
-      Forced (composition). Source content asserts: "with a Zipf-distributed spectrum of time constants (N363)".
-      The relation was present in node content but absent from topology
-      (met only via DEF / generic hub), erasing the specific forcing.
-    why_forced: |
-      Removing this edge loses a forcing relation the node's own text states;
-      restoring it makes the composition link visible in topology rather than
       routed through the generic A_0 root. Edge-discipline: forced edges are payload.
 
   - source: N063
@@ -23257,12 +22679,6 @@ nodes:
     z_hidden: 0.1
     # phi-attractor — number-theoretic structural
 
-  - id: N_CommThm
-    z_struct: 0.2
-    z_therm: 0.2
-    z_hidden: 0.6
-    # optimal communication uses Z_hidden as primary cost
-
   - id: N_AestheticEngagement
     z_struct: 0.4
     z_therm: 0.3
@@ -23321,12 +22737,6 @@ nodes:
     z_therm: 0.4
     z_hidden: 0.3
     # trust asymmetry as second law — Z_therm dominant (dissipative)
-
-  - id: N336
-    z_struct: 0.5
-    z_therm: 0.4
-    z_hidden: 0.1
-    # Ebbinghaus forgetting curve — Z_struct decay as Z_therm relaxation
 
   - id: N_BrownLev
     z_struct: 0.2
@@ -23451,12 +22861,6 @@ nodes:
     z_therm: 0.1
     z_hidden: 0.3
     # BPI fundamental operation = dimensional projection (structural with hidden K-gap)
-
-  - id: N304
-    z_struct: 0.6
-    z_therm: 0.2
-    z_hidden: 0.2
-    # LLM latent space ≈ BA-fractal — geometric/structural
 
   - id: N354
     z_struct: 0.7
@@ -23934,11 +23338,6 @@ nodes:
     z_therm: 0.2
     z_hidden: 0.3
 
-  - id: N189
-    z_struct: 0.7
-    z_therm: 0.2
-    z_hidden: 0.1
-
   - id: N194
     z_struct: 0.5
     z_therm: 0.2
@@ -24137,7 +23536,6 @@ nodes:
   - id: N094
   - id: N098
   - id: N182
-  - id: N189
   # ─── Phase 1: 12 core/principle why_status fills (cognitive inversive audit) ───
 
   - id: N_NoSeparatePieces
@@ -24211,14 +23609,6 @@ nodes:
       (2) Class B identification with Z_therm: D+P+R measures irreversibility cost in interpersonal substrate (face-threatening transitions are harder to recover from per Landauer-style asymmetry).
       (3) Inversive: alternative "politeness without Z-cost identification" would not predict cross-cultural empirical patterns of avoidance/redress strategies that Brown-Levinson empirically documents.
       (4) Cross-substrate: politeness Z_therm proxy parallels Landauer thermodynamic cost in physical substrate; same Z_therm definition operating across substrates.
-
-  - id: N_CommThm
-    why_status: |
-      DEMONSTRATED via:
-      (1) Shannon information theory (N_Shannon DEMONSTRATED): optimal encoding = minimum entropy = argmin H per channel capacity. Identical mathematical operation to argmin Z in symbolic substrate.
-      (2) Grice maxims of cooperation (quantity, quality, relevance, manner) each derivable from argmin-Z over communicative-success Z_hidden (interlocutor-side coord).
-      (3) Politeness theory (N_BrownLev): face-redress strategies are argmin over Z_therm interpersonal cost; embedded in optimal communication.
-      (4) Class A: optimal communication IS argmin Z in symbolic-communicative substrate; not analogical claim.
 
   # ─── Phase 2: 9 stub-node why_status fills (chain-membership justification) ───
 

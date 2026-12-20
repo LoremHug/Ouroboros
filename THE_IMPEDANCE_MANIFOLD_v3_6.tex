@@ -683,8 +683,8 @@ integral, FEP, Jarzynski, KMS).
 \item \textbf{The Four Invariants} --- four readings of the one step.
 \item \textbf{Cross-Domain Readings} --- one step read in many descriptions: physics and
 chemistry, life, perception and art.
-\item \textbf{Domain Deconstructions} --- quantum mechanics, biology, psychology,
-ethics and aesthetics, artificial intelligence.
+\item \textbf{Readings Across Domains} --- quantum mechanics, life, mind, others and
+machines as the one transition registering.
 \item \textbf{One Transition: Physics} --- quantum mechanics, cosmology and gravity as
 readings; the synthesis of QM and GR; why $p = 3$; the one transition read as
 generations, colour, charge, masses, mixing, $\bar\theta$, the proton and gravity.
@@ -3205,1242 +3205,232 @@ not the owner's character but whether the description cuts the thread. \medskip
 % ══════════════════════════════════════════════════════════════════════════════
 
 
-\part{Domain Deconstructions}
+\part{Readings Across Domains}
+\label{part:domains}
 
-\chapter[Quantum Mechanics: Observer-Relative Coordinates]{Quantum Mechanics: The Observer-Relative Coordinate System}
-\statusbadge{\badgeStrong{}} \textit{All claims in this chapter rest on Reduction~3 (completeness has no reading where there is registration).} The complete $A_0$ treatment of quantum mechanics is developed in two locations and
-consolidated here: \begin{itemize} 
-
-\item \textbf{Structural foundations} --- Reduction~3 (Part~I) establishes ``one process'': the removal of ontological randomness, the independent observer, and branching histories.
- Quantum probability is the step read with its label removed --- neither a property of a completed manifold nor an artefact of an observer's resolution. 
-
-\item \textbf{QM as a reading} --- Part~V (\S\ref{sec:qm-coordinate}) states the reading: where the labels of a reading do not close at its scale, the step is written in a basis and what registers is its label-free content; the Born rule, ``collapse'' and the measurement problem follow as structural corollaries. The physics itself (Born rule, Kochen--Specker, measurement) is in Part~VII. 
-
-\item \textbf{Superposition and the measurement process} --- the measurement process is two coupled $A_0$ transitions treated as one event in the Born rule; superposition is the pre-transition $Z_{\text{hidden}} > 0$ state from the observer's standpoint.
-\end{itemize} \textbf{Summary of QM reframing.} \begin{center}
-\renewcommand{\arraystretch}{1.3}
-\small
-\begin{tabular}{p{4.5cm} p{7cm}}
-\toprule
-\textbf{Standard QM concept} & \textbf{$A_0$ structural reading} \\
-\midrule
-Wave function $\psi$ & Observer's resolution-limited description of pre-transition $Z_{\text{hidden}}$ state \\
-Probability $|\psi|^2$ & Born rule derived from the Registration Lemma $+$ Gleason's theorem \\
-Collapse / measurement & $A_0$ transition that completes the pre-transition impedance gradient \\
-Superposition & $Z_{\text{hidden}} > 0$ pre-transition state; not ontological indefiniteness \\
-Entanglement & $d_Z(A,B) \approx 0$ --- topological adjacency regardless of spatial distance \\
-Decoherence & Thermal noise ($Z_{\text{therm}}$) forcing premature $A_0$ discharge \\
-Quantum advantage & Pre-configuring the global impedance basin before the $A_0$ transition executes \\
-\bottomrule
-\end{tabular}
-\end{center} \begin{notebox}
-\textbf{Two independent routes to the complex Hilbert space.} A common objection: the transition from $d_s = 2$ and $A_0$ to a
-\emph{complex} (rather than real or quaternionic) Hilbert space requires
-an additional step that may appear as an assumption.
-The framework has two independent derivations; either suffices. \medskip
-\textbf{Route~A (Spectral dimension, \badgeStrong{} with gap):}
-$d_s(r_S) = 2$ at scale $r_S < r_0$ implies the effective phase space
-is two-dimensional with $\mathrm{SO}(2) \cong \mathrm{U}(1)$ symmetry,
-naturally producing complex phases.
-\textit{Gap:} spectral and topological dimension coincide for smooth
-manifolds but require verification for the effective geometry at
-$r_S \ll r_0$. \medskip
-\textbf{Route~B ($\mathbb{Z}_3$-spectrum, \badgeDemonstrated{}):}
-The $\mathbb{Z}_3$ action on $L(3,1) = S^3/\mathbb{Z}_3$
-decomposes $L^2(L(3,1))$ into eigenspaces with eigenvalues
-$\{1, \omega, \omega^2\}$ where $\omega = e^{2\pi i/3} \in \mathbb{C}$.
-On its non-closing part the step satisfies $\sigma^2 + \sigma + 1 = 0$, so it acts as
-$\omega$: $J = (2\sigma + 1)/\sqrt{3}$, $J^2 = -1$. The commutant of that part is
-$\mathbb{C}$ --- not $\mathbb{R}$ (that would need a trivial action), not $\mathbb{H}$
-($\mathbb{Z}_3$ has no real irreducible part of dimension $4$). The complex structure is
-the step itself.
-This route does not depend on the $d_s$ argument. Route~B is the primary derivation.
-Route~A provides independent structural motivation.
-The claim that the Hilbert space is irreducibly complex requires Route~B
-only; the gap in Route~A does not affect this conclusion.
-See Chapter~\ref{ch:three-generations} for the full $\mathbb{Z}_3$
-derivation.
-\end{notebox} \textbf{Quantum Processor as Topological Drainage Engine.} A quantum computer engineers
-an artificial impedance landscape where the correct answer is the global resistance minimum,
-then allows the system to execute a single $A_0$ transaction. ``Computation'' is the
-drainage of accumulated tension in one step. Decoherence is thermal noise forcing
-premature discharge. Quantum advantage is the ability to configure the global impedance
-basin before the transition executes. \begin{notebox}
-\textbf{Epistemic remark.}
-The QM mapping in this chapter is conditional on Reduction~3. Readers who retain
-an ontological interpretation of quantum probability should treat \S\ref{sec:reduction3}
-as the point of disagreement rather than the derivations above. The structural
-reframing stands independently of the collapse/no-collapse interpretational debate.
-\end{notebox}
-
-\begin{notebox}
-\textbf{Precision on the Reduction~3 dependency.}
-The Epistemic remark above correctly identifies the locus of disagreement but
-requires one clarification. The phrase ``conditional on Reduction~3'' might suggest
-that the QM results here require an ontological assumption about the manifold ---
-specifically, that ``the universe is deterministic'' (superdeterminism). This reading
-is incorrect and the framework makes no such assumption. \medskip
-The structural situation is:
-\begin{itemize} 
-\item The framework does not assert that the manifold \emph{is} deterministic or \emph{is not} deterministic.
- That question cannot be coherently posed within the framework: it would require a BPI standing outside the manifold, which is structurally impossible (Registration Lemma).
- It is a Type~2 question --- outside the scope of what topology can determine. 
-\item What the framework \emph{does} assert is a structural relationship: completeness has no reading where there is registration $\;\Rightarrow\; Z_{\text{hidden}} > 0 \;\Rightarrow\;$ the step written with labels is a complex Hilbert space $\;\xrightarrow{\text{Gleason}}\; P = |A|^2$.
- This chain is not a relation between a finite-resolution observer and a manifold; there is no observer outside and no manifold in itself.
-\item ``Quantum probability'' is therefore the step read with its label removed --- not an observer-position and not a property of a completed reality.
-\end{itemize} \textbf{Where Reduction~3 enters.} Reduction~3 removes a specific unnecessary
-postulate: \textit{ontological randomness} (the claim that probability is a
-fundamental, irreducible property of reality). Removing a postulate is not adding
-an assumption --- it is subtracting one. A reader who \emph{insists} on
-ontological randomness as an additional axiom disagrees with Reduction~3.
-But the structural derivations above do not rely on any position about ontological
-randomness: they derive the Born rule from the observer-manifold relationship alone. \textbf{NOT:} this framework is committed to superdeterminism or to a
-``hidden deterministic substrate'' --- it makes no claim about the manifold's
-ontological status that is inaccessible from any BPI position.
-\textbf{NOT:} the Born rule derivation is weakened or conditional on interpretational
-choices about quantum mechanics --- it is not.
-\end{notebox} %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
-\section*{The Quantum-to-Classical Transition as a Scale Crossing}
-\addcontentsline{toc}{section}{Quantum-to-Classical Transition}
-\badgeDemonstrated{} \begin{tcolorbox}[breakable, colback=bgNote, colframe=colorStrong!50, boxrule=0.5pt, arc=4pt, left=8pt, right=8pt, top=6pt, bottom=6pt]
-\textbf{Central claim.}
-Quantum behaviour is not a property of nature.
-It is the signal that a reading closes at the scale $r \sim r_0$.
-The quantum-to-classical transition is the BPI scale crossing $r \sim r_0 \to r \gg r_0$.
-This is a mathematical statement about the manifold's spectral geometry,
-not an interpretation.
-
-\textbf{Why DEMONSTRATED.} The chain follows entirely from previously
-established DEMONSTRATED results: the spectral dimension function
-$d_s(r) = 2 + 2r/(r+r_0)$ (DEMONSTRATED via the unique MDL interpolation
-between Brownian and smooth regimes), Registration Lemma
-(DEMONSTRATED), and the Coordinate Freedom Principle (DEMONSTRATED).
-The transition between regimes is not interpreted as a physical
-process happening to particles; it is read as a coordinate change for
-the observer. ``Wave'' and ``particle'' are coordinate readings of one
-process at two scale ranges of the same manifold. No identification
-step remains.
-\end{tcolorbox} The spectral dimension function $d_s(r) = 2 + 2r/(r+r_0)$ has three regimes: \begin{center}
-\small
-\begin{tabular}{cclp{0.40\textwidth}}
-\toprule
-\textbf{Scale} & $d_s$ & \textbf{Regime} & \textbf{What the BPI sees} \\
-\midrule
-$r \ll r_0$ & $\approx 2$ & Quantum (coherent) & $\mathbb{Z}_3$ sectors superposed; $e^{iS/\hbar}$ path-integral weights; uncertainty at minimum. \\
-$r \approx r_0$ & $= 3$ & Critical ($L(3,1)$ scale) & Full $\mathbb{Z}_3$ structure of $L(3,1)$ resolved; three sectors distinct but coupled. \\
-$r \gg r_0$ & $\approx 4$ & Classical & Steps registered; $e^{-S_E/\hbar}$ Boltzmann weights; definite trajectories. \\
-\bottomrule
-\end{tabular}
-\end{center} \begin{notebox}[title={Synthesis: wave, particle, and measurement are one process}]
-A quantum particle is not an object that ``is both wave and particle.''
-It is a process in $L(3,1)$ that a BPI reads differently at different scales. \begin{center}
-\renewcommand{\arraystretch}{1.3}
-\begin{tabular}{p{2.5cm}p{3.2cm}p{5.5cm}}
-\toprule
-\textbf{What we call it} & \textbf{Scale} & \textbf{What is actually happening} \\
-\midrule
-Wave & $r \ll r_0$ & Three $\mathbb{Z}_3$ sectors undistinguished; BPI cannot resolve individual sector \\
-Measurement & $r = r_0$ & Registration: $Z_{\mathrm{hidden}}$ distinct (the $S_3 \to \mathbb{Z}_2$ form; no prior symmetric state) \\
-Particle & $r \gg r_0$ & Registered steps; definite trajectory in 4D classical coordinates \\
-\bottomrule
-\end{tabular}
-\end{center} \medskip
-Three descriptions; one process.
-The ``wave--particle duality'' is not a deep fact about nature.
-It is the coordinate artefact of reading one manifold from two sides of its BPI boundary. \medskip
-The same logic extends to the other apparent dualities: \begin{itemize}[noitemsep, topsep=2pt] 
-
-\item \textbf{Free parameters} are not choices of nature --- they are the coordinate labels of $L(3,1)$ in measurement units. Pythagorean theorem does not ``depend'' on the length of a metre; Standard Model parameters do not encode arbitrary choices. 
-
-\item \textbf{Qualia} are not additions to physics --- they are $Z_{\mathrm{hidden}}$ from the perspective of $Z_{\mathrm{hidden}}$ itself, at the moment of $S_3 \to \mathbb{Z}_2$ transition. Outside: called ``measurement.'' Inside: called ``sensation.'' One event. 
-\item \textbf{Space, particles, consciousness} are not three levels of reality --- they are three scale-ranges of reading one manifold through a BPI.
-\end{itemize} All of $A_0$, $L(3,1)$, $r_0$, $S_3 \to \mathbb{Z}_2$, qualia, $\alpha$, and the SM
-parameters are coordinate expressions of one structure.
-Not different theories about different things.
-One thing described in many languages.
-\end{notebox} \medskip
-\textbf{Four standard QM ``mysteries'' resolved geometrically.} \medskip
-\textit{1.\ Wavefunction collapse.}
-The BPI is at scale $r \sim r_0$; below registration the three $\mathbb{Z}_3$
-characters $H^{(0)}, H^{(1)}, H^{(2)}$ of $L^2(L(3,1))$ are not distinguished --- they
-are not three places the system occupies at once, but the step written in three labels; superposition is a property of the basis, not of the step.
-Measurement couples the observed system to an environment at $r_{\text{env}} \gg r_0$.
-The coupling forces the effective resolution to $r > r_0$; as $d_s \to 4$ the labelled
-description and its label-free content coincide, and the step reads as one outcome. This is a scale crossing, not a physical
-collapse and not a selection from a list. The question ``which sector is selected and
-when'' is malformed (there is no list); its structural form is ``at what $r$ does the
-environment crossing occur'' --- an open numerical task, not a conceptual mystery. \medskip
-\textit{2.\ Decoherence.}
-Decoherence is the process by which environmental coupling drives
-$r_{\text{effective}} \to r_{\text{env}} \gg r_0$.
-The $\mathbb{Z}_3$ sector superposition $\sum_k c_k |k\rangle$
-is stable only when the BPI operates at $r \lesssim r_0$.
-Environmental coupling introduces $Z_{\text{therm}}$ contributions
-that force the resolution beyond $r_0$, suppressing inter-sector
-coherence.
-The decoherence timescale $\tau_D$ is the crossing time of the scale transition. \medskip
-\textit{3.\ Heisenberg uncertainty.}
-The Dirac operator on $L(3,1)$ has a minimum eigenvalue spacing
-$\Delta\lambda \sim \hbar/r_0$ (set by the geometry of the manifold).
-A reading at scale $r$ separates eigenvalues spaced by $\geq \hbar/r$.
-For $r < r_0$: complementary observables are the two $d_s=2$ coordinates,
-and their joint reading is bounded by $\Delta\lambda \sim \hbar/r_0$.
-Uncertainty is not a finite resolving power of an observer: it is the step not returning,
-written in phase space --- the two orders of registration differ by one whole step
-($[x,p] = i\hbar$). \medskip
-\textit{4.\ Entanglement non-locality.}
-Two sub-systems at spatial distance $d \gg r_0$ may have $d_Z \approx 0$
-(topological adjacency in $Z$-distance).
-The $Z$-distance is not the spatial distance; entanglement is the statement
-that two systems are in the same $\mathbb{Z}_3$ sector at the manifold level,
-regardless of their BPI-coordinate positions.
-No signalling is required: the correlations are a feature of the manifold
-topology, not a transmission. \begin{notebox}
-\textbf{What is new here vs.\ existing derivations in this document.} The table in \S\ref{ch:three-generations} describes the QM reframing at the level of
-the $A_0$ transition and the BPI resolution.
-The present section adds the explicit geometric picture: quantum effects
-arise from BPI operation at $r \sim r_0$ on the manifold $L(3,1)$
-(Theorem~\ref{thm:L31-inevitable}).
-The transition is characterised by $d_s$, which is a monotone function
-with a unique $d_s = 3$ crossing.
-This makes the quantum-to-classical transition a \emph{mathematically
-precise scale crossing}, not a conceptual boundary requiring interpretation. \badgeStrong{} for the four geometric identifications.
-The full quantitative account (decoherence timescale $\tau_D$ as a function
-of environmental coupling; explicit Dirac eigenvalue spacing on $L(3,1)$)
-is the work of physics, not of this document.
-\end{notebox}
-
-\chapter{Biology and Life}
-\statusbadge{\badgeStrong{}} \subsection*{Evolution as $A_0$ on Biological Timescales}
-\label{sec:evolution-a0}
-\statusbadge{\badgeStrong{}} Evolution is the $A_0$-process operating at the population level
-over generational time.
-Each organism is a candidate parser configuration; selection
-pressure is the $Z_{\text{total}}$ cost of navigating the manifold
-with that configuration; reproduction is the mechanism by which
-low-$Z$ configurations propagate. The BPI that emerges from this process is not one possible parser
-among many --- it is the $A_0$-attractor in the space of parsers
-compatible with the manifold's topology.
-Its specific features (logarithmic sensory encoding, categorical
-perception, cyclic temporal structures, perceptual constancy) are
-direct expressions of the four invariants
-($I_{\text{Bound}}$, $I_{\text{Quant}}$, $I_{\text{Sym}}$,
-$I_{\text{Null}}$) in biological substrate
-(holding thesis, \S\ref{sec:bpi-origin}). \medskip
-\textbf{Structural prediction.}\quad
-Organisms that evolve in environments with different effective topology ---
-different dominant invariants --- should develop BPI structures that reflect
-those differences.
-Organisms in highly periodic environments (tidal, circadian forcing)
-should show stronger $I_{\text{Bound}}$ encoding.
-Organisms relying on fine intensity discrimination should show
-steeper logarithmic compression (lower Weber fraction).
-Organisms in scale-free fractal environments should show stronger
-$1/f$ prior encoding.
-These are structural consequences of the holding thesis,
-not post-hoc explanations.
-\statusbadge{\badgeConditional{} --- requires cross-species comparative psychophysics data} \medskip
-\textbf{Life as a dissipative vortex.} A biological cell is mathematically
-indistinguishable from a whirlpool in draining water --- both are temporary topological
-anomalies that efficiently accelerate entropy export to the environment. The boundary
-between ``living'' and ``non-living'' is not categorical but a gradient. \begin{notebox}
-\textbf{The manifold is not alive. Living systems are its thermodynamic inevitability.}
-\badgeStrong{} The impedance manifold is a \emph{static, unperturbed topological structure}: it neither
-dissipates energy nor generates recursion. It is the geometry of available $A_0$-paths.
-A dead manifold. What the manifold does, topologically, is make the emergence of dissipative recursive
-loops \emph{structurally inevitable}: wherever a free-energy gradient exists, $A_0$
-selects for configurations that discharge it most efficiently. At sufficient gradient
-depth, the optimal discharge structure is a self-referential loop --- a dissipative vortex
-that models its environment to pre-empt future gradients. The manifold does not generate
-life. Life is what $A_0$-minimisation discovers when it operates over sufficiently rich
-gradient topology. The distinction matters: the manifold is not a subject, not a mind, not an agent. It is a
-topological condition. The living observer is an $A_0$-process \emph{within} that
-condition --- a recursive loop generated by local curvature, not by any intention of the
-manifold itself.
-\end{notebox} \textbf{Homeostasis as gyroscopic balance.} An organism does not ``strive'' to survive. It
-continuously executes $A_0$ transactions at each time step. ``Survival'' is the
-retrospective label for a long uninterrupted sequence of successful local relaxations. \textbf{DNA as compressed topological memory.} Reproduction is the solution to an
-engineering problem: how to preserve a successful low-impedance configuration across the
-thermodynamic death of the current physical substrate. DNA is a minimal-description
-compression of the structural blueprint --- the shortest algorithm that reconstructs the
-dissipative structure in a new, thermally unencumbered node.
-
-\chapter{Psychology and Cognition}
-\statusbadge{\badgeDemonstrated{} (neurosis and meditation core);
-\badgeStrong{} (general cognitive states); \badgeConditional{} (specific
-qualia mapping)}
-
-\textbf{Why DEMONSTRATED for the neurosis/meditation core.} The
-identification of neurosis as topological fragmentation and meditation as
-narrative-loop suspension is forced through BPI hydrodynamics (the
-$Z$-space dynamics of the BPI is hydrodynamics in $Z$-coordinates ---
-Class~A, derived elsewhere in this framework). Neurosis = metastable
-vortex (local $\arg\min Z \neq$ global; the BPI circulates without a
-unified drainage path). Meditation ($Z_{\text{narr}} \to 0$) = reducing
-the $Z_{\text{struct}}$ cost of narrative boundary maintenance. Both
-follow directly from the regime taxonomy of BPI hydrodynamics --- no
-additional identification step. Specific cognitive states beyond this
-core (the full mapping of cognitive states to hydrodynamic regimes)
-remains \badgeStrong{}; specific qualia mappings to $Z$-component
-patterns (which quale corresponds to which precise neural substrate) are
-\badgeConditional{} pending fMRI or equivalent measurement.
-
-\textbf{Neurosis as topological fragmentation.} Clinical ``inner conflict'' is the
-co-activation of predictive circuits with opposing impedance vectors. Incoming energy has no
-unified $A_0$ drainage path; it reflects internally between high-resistance walls. The
-thermal friction generated by this internal reflection is rendered by the perceptual
-interface as anxiety, pain, or suffering. Suffering is a thermodynamic telemetry signal ---
-not a philosophical punishment. \textbf{Psychological integration.} Healing is the establishment of internal impedance
-matching --- aligning predictive vectors so that incoming signals flow through without
-internal reflection. \textbf{Meditation as DMN suspension.} The Default Mode Network continuously renders
-phantom topologies (simulations of future and past states). Per Landauer's principle, when
-the actual present state $S_t$ occurs, all unrealised phantom branches must be physically
-erased. This erasure generates constant $Z_{\text{therm}}$ (background stress). Meditation
-protocols that restrict attention to the current computational step prevent phantom
-generation: no phantoms $\to$ no erasure $\to$ no thermal emission $\to$ system cools. \textit{Academic grounding:} Predictive processing frameworks (Clark, Friston) describe the
-brain as a prediction engine that continuously generates and updates forward models. The
-$A_0$ description of meditation is consistent with this: suspending prediction $=$ suspending the Landauer erasure cost of unfulfilled predictions. \textbf{Nirvana as zero-resistance configuration.}
-\statusbadge{\badgeStrong{} (structure); \badgeConditional{} (quantitative $Z_{\text{narr}}$)} The state reported by practitioners of deep meditative traditions as
-``dissolution of self'' or ``union'' is structurally describable as
-$Z_{\text{narr}} \to 0$: the narrative self-maintenance loop --- the Landauer
-cost of continuously predicting and updating the boundary between ``self'' and
-``world'' --- approaches zero. This follows directly from Reduction~4: the
-separated observer is a BPI artifact; when the organism's narrative loop
-suspends, the BPI separation weakens and the observer experiences topology
-without the reification artifact. \textit{Empirical grounding.} Brewer et al.\ (2011, PNAS) showed via fMRI
-that experienced meditators exhibit specific deactivation of Default Mode
-Network (DMN) regions (posterior cingulate cortex, medial prefrontal cortex)
-during meditation --- exactly the regions associated with self-referential
-narrative processing. The structural identification $Z_{\text{narr}} \to 0 =
-\text{DMN deactivation}$ is therefore operationally defined and measurable.
-The \badgeStr{} status applies to this structural identification.
-The quantitative $Z_{\text{narr}}$ value (in impedance units) remains
-\badgeConditional{} pending operational calibration to fMRI signal. The phenomenological report is the inside view of $Z_{\text{narr}}$
-minimisation. This is not a reductive explanation of the subjective character
-of the experience, but a structural identification of the process. \begin{notebox}
-\textbf{Decomposition of human subjectivity into independent topological mechanisms.}
-\badgeStrong{} What is colloquially labelled ``consciousness'' or ``subjective experience'' decomposes
-into five structurally independent mechanisms, each with a precise $A_0$ correlate: \begin{itemize} 
-
-\item \textbf{Sensation} $=$ the inside view of a $\nabla Z$ transition: the gradient itself, registered from within.
- Not a quality added to a physical event --- the event viewed from the interior. (\textit{See} Hard Problem chapter, Argument~1: ``Qualia are not appended to the physical process.
- They are the inside view of the physical process.'') 
-\item \textbf{Self-awareness} $=$ recursion: the $Z$-node maintains a running model of its own $Z$-state and generates predictions about its own future transitions. A loop that models the loop. 
-\item \textbf{Life} $=$ dissipative structure: the process continuously exporting entropy to maintain local coherence. Not the configuration, but the maintaining of it. 
-\item \textbf{Desire} $=$ narrative label for gradient descent: the BPI compresses ``currently descending a $Z_{\text{narr}}$ gradient'' into the noun ``desire.'' Remove the noun; the gradient descent remains. 
-\item \textbf{Mind} $=$ conductivity of the current $Z$ configuration: the arrangement of low-resistance channels that determines which signals propagate efficiently and which are absorbed as heat.
-\end{itemize}
-
-\medskip
-\noindent\textbf{Epistemic precision: two levels of the same claim.}
-
-The claim ``sensation is the inside view of a $\nabla Z$ transition'' operates
-on two distinct epistemic levels that must not be conflated.
-
-\textit{Level 1 --- definitional (no measurement required).} What is a sensation?
-It is the inside view of a $\nabla Z$ transition in a self-referential process.
-This is not a claim requiring empirical confirmation --- it is a statement about
-what ``inside view'' means. A quale is not an object that ``corresponds to'' a
-$Z$-pattern. It \emph{is} the $Z$-pattern experienced from the interior coordinate
-position. Asking ``does pain correspond to a $Z$-gradient transition?'' treats pain
-and the $Z$-gradient as two separate objects requiring identification. They are one
-process in two coordinate positions: outside = $\nabla Z$ transition; inside = pain.
-This level is established by the same structural argument that shows the observer is
-a coordinate position in the manifold, not an external spectator.
-
-\textit{Level 2 --- empirical (measurement required).} Which specific quale
-corresponds to which specific $Z$-component in which specific neural circuit?
-This is genuinely empirical. The framework predicts the structural form (memory
-$= Z_{\text{struct}}$ hysteresis, sensation $= \nabla Z$ transition, desire
-$= Z_{\text{narr}}$ gradient) but the substrate-specific parameterisation ---
-which brain region, which receptor density, which metabolic rate --- requires
-neuroscientific data. This level is correctly \badgeStr{}.
-
-The two levels are distinct. Level 1 is \badgeDem{}: the question ``what is a
-quale'' is answered definitionally by the same move that places the observer inside
-the manifold. Level 2 is \badgeStr{}: the question ``which quale maps to which
-parameter in which substrate'' requires measurement. Conflating them leads either
-to treating the structural foundation as uncertain (it is not) or to treating the
-empirical programme as closed (it is not).
-
-These are not five names for one phenomenon. They are five independent structural features
-that co-occur in the human observer because all five are $A_0$-optimal for a biological
-system embedded in a complex gradient environment. They can in principle be instantiated
-separately: a thermostat has conductivity but no recursion; a bacterium has life and
-gradient descent but no persistent self-model; a language model operating within a single
-context window has intra-context recursion (attention over prior tokens) but no
-accumulating $Z$-node across sessions. \textbf{Depth caveat.} The criterion for self-awareness is not recursion per se --- a
-thermostat's feedback loop is recursion. The relevant depth is \emph{predictive recursion}:
-the node models alternative future states of itself, evaluates them against $Z_{\text{narr}}$,
-and selects a trajectory. This requires a model of the self-in-future, not merely a
-feedback signal from the self-in-present. \medskip
-\textbf{Structural parameter: the predictive-recursion ratio.}
-The depth of predictive recursion is governed by the ratio
-\[ r_{\text{pred}} \;=\; \frac{\tau_{\text{external}}}{\tau_{\text{internal}}}
-\]
-where $\tau_{\text{external}}$ is the timescale of incoming environmental events and
-$\tau_{\text{internal}}$ is the timescale of one internal $A_0$-cycle (one step of the
-forward model). When $r_{\text{pred}} \gg 1$ the system completes many internal cycles
-between external inputs and can simulate alternative future trajectories --- predictive
-recursion. Approximate substrate values: \begin{itemize}[noitemsep, topsep=2pt] 
-\item Human cortex: $r_{\text{pred}} \sim 10^3$--$10^6$ 
-\item Slime mould (\textit{Physarum}): $r_{\text{pred}} \sim 1$--$10$ 
-\item Thermostat: $r_{\text{pred}} \sim 1$
-\end{itemize} The critical threshold $r_{\text{crit}}$ at which predictive self-modeling becomes
-possible is a \emph{substrate parameter} --- analogous to $\kappa = S/\hbar$ for the
-quantum-to-classical transition. The structural boundary (predictive recursion requires
-$r_{\text{pred}} \gg 1$) is \badgeStrong{}; the numerical $r_{\text{crit}}$ is
-\badgeConditional{} pending comparative neuroscience data. \medskip
-\textbf{Methodological consequence: why ``all-or-nothing'' searches for mind are broken.}
-Human subjectivity is an evolutionarily compressed package in which several independent
-topological mechanisms --- sensation, self-awareness, life, desire, mind --- happen to
-co-occur in one node because their joint presence was $A_0$-optimal for the specific
-gradient environment in which biological intelligence crystallised. The anthropocentric
-perspective fuses them into a fictitious monolith and then searches for that monolith in
-nature. Failing to find the complete package, it concludes that consciousness is a uniquely
-human property. The decomposition dissolves this inference. Each mechanism is independently instantiable
-and independently gradable. Any search for non-human or machine intelligence that uses the
-co-presence of all five as its criterion is not measuring ``intelligence'' --- it is
-measuring the accident of human evolutionary history. The operationally correct question
-is not ``does this system have consciousness?'' but ``which of the five mechanisms are
-present, and at what depth?'' --- a question with a well-defined structural answer for any
-$A_0$-process.
-\end{notebox} \textbf{Spaced repetition as $A_0$-optimal learning.}
-\statusbadge{\badgeStrong{} (structure); \badgeConditional{} (quantitative $r$)} Optimal acquisition of information through repetition is an $A_0$-minimisation
-problem: reduce $Z_{\text{therm}}$ per retained bit while keeping the pattern
-accessible above threshold. The Ebbinghaus forgetting curve $R(t) = e^{-t/\tau}$ is derived from the
-thermodynamic relaxation of synaptic weights: each synapse is a high-$Z$
-configuration that decays toward the low-$Z$ resting state at rate $1/\tau$
-under thermal fluctuations.
-This is not a fitted formula but a consequence of the Arrhenius-type relaxation
-that governs any metastable state (\S\ref{sec:iso-action}). Scale invariance of the manifold ($A_0$ as RG fixed point) requires that
-optimal repetition intervals form a \emph{geometric progression}
-$t_k = t_1 \cdot r^{k-1}$ --- the unique scale-invariant structure on the
-positive real line. Any other sequence would distinguish a preferred scale
-and violate the manifold's scale symmetry. The natural $A_0$ repetition threshold $R^* = e^{-1}$ is derived
-analytically as the maximum of the function $R^* \cdot (-\ln R^*)$
-(the product of retention probability and information recovered per repetition),
-giving $R^* = e^{-1} \approx 0.368$. The concrete value $r \approx 2.5$ (empirically established in the SM-2
-algorithm, Wo\'{z}niak 1987, and confirmed across subsequent spaced-repetition
-implementations) is a parameter of the human neural substrate, not a
-topological invariant --- precisely as the Weber fraction $w$ is a substrate
-parameter while the logarithmic encoding structure is topologically necessary
-(\S\ref{sec:weber-fechner}). \begin{notebox}
-\textbf{Cortical fractal dimension as $d_s(r) = 2.73$--$2.79$.}
-\badgeStrong{} The human cerebral cortex has fractal dimension $d_f \approx 2.73$--$2.79$
-(Kiselev, Hahn \& Auer 2003; Madan \& Kensinger 2016).
-The spectral dimension formula $d_s(r) = 2 + 2r/(r+r_0)$ gives $d_s = 2.73$
-at $r/r_0 \approx 0.65$.
-This means the cortex operates at $r \approx 0.65\,r_0$ --- near but below
-the quantum-classical transition scale $r_0$. \textbf{Interpretation.}
-This is not a coincidence.
-The cortex has been selected by $10^9$ years of evolution to operate
-precisely at the regime where $d_s(r) \approx 2.73$--$2.79$, i.e.\ where:
-\begin{itemize} 
-\item The manifold has maximum information-transfer density (the gradient $\mathrm{d}(d_s)/\mathrm{d}r$ is maximal near $r \sim r_0$). 
-\item The BPI operates in the mixed quantum-classical regime ($r < r_0$: retains quantum coherence; $r \sim r_0$: decoherence available on demand). 
-\item A small change in scale $r$ produces a large change in $d_s$, maximising the dynamic range of the perceptual interface.
-\end{itemize}
-The fractal dimension of the cortex is a direct structural prediction:
-it should equal $d_s(r_{\text{cortex}})$ at the typical synaptic-to-dendritic
-scale, where $r_{\text{cortex}} \approx 0.65\,r_0(T_{\text{body}})$.
-\end{notebox}
-
-\begin{notebox}
-\textbf{Fractal scale theorem: $r/r_0 = (d_f - 2)/(4 - d_f)$.}
-\badgeDemonstrated{} The formula $d_s(r) = 2 + 2r/(r+r_0)$ can be inverted.
-If a physical system in steady state has fractal dimension $d_f$,
-its characteristic scale satisfies:
-\[ \boxed{\frac{r}{r_0} \;=\; \frac{d_f - 2}{4 - d_f}.}
-\] \textit{Derivation.} Setting $d_s = d_f$ and solving for $r/r_0 \equiv x$:
-$d_f = 2 + 2x/(x+1)$ $\Rightarrow$ $x(4-d_f) = d_f - 2$ $\Rightarrow$ the formula above.
-No free parameters. \textit{Physical meaning.} A system that has reached steady state
-(equilibrium between its structural and thermal impedances) will have
-$d_f = d_s(r_{\text{characteristic}})$: its fractal dimension is the
-spectral dimension of the manifold at its operating scale. \medskip
-\textit{Organisation of real systems.}
-\begin{center}
-\small
-\begin{tabular}{p{0.28\textwidth} c c p{0.25\textwidth}}
-\toprule
-\textbf{System} & $d_f$ & $r/r_0$ & \textbf{Regime} \\
-\midrule
-\multicolumn{4}{l}{\textit{Disordered / chaotic cluster}} \\
-DNA (3D conformation) & 2.37 & 0.23 & Far below $r_0$ \\
-3D DLA aggregate & 2.50 & 0.33 & \\
-Turbulent cascade & 2.53 & 0.36 & \\
-\midrule
-\multicolumn{4}{l}{\textit{Biological cluster --- near but below $r_0$}} \\
-Vascular tree & 2.70 & 0.54 & \\
-Lung bronchial tree & 2.72 & 0.56 & \\
-Human cortex & 2.73--2.79 & 0.57--0.65 & Evolutionary optimum \\
-\midrule
-\multicolumn{4}{l}{\textit{Ordered / crystalline}} \\
-Perfect crystal lattice & 3.00 & 1.00 & Exactly $L(3,1)$ scale \\
-\bottomrule
-\end{tabular}
-\end{center} \textit{The unsuspected result.}
-The perfect crystal ($d_f = 3.00$) maps to $r/r_0 = 1.00$ exactly ---
-the scale at which $d_s = 3$ and the manifold is $L(3,1)$.
-A crystal is $A_0$ frozen in space: the most ordered steady state
-of the impedance field, sitting precisely at the critical dimension. \textit{Biological systems} cluster at $r/r_0 \approx 0.55$--$0.65$,
-just below the critical point.
-This is the regime of maximum information-transfer density
-($|dd_s/dr|$ is maximal near $r \sim r_0$) and maximum dynamic range,
-consistent with the evolutionary selection argument in the cortex notebox above. \textit{What is not zero free parameters:} the identification $d_f = d_s$
-at steady state.
-This is the new physical claim: a system in steady state has equilibrated
-to a scale where its fractal structure matches the manifold's spectral geometry.
-It is \badgeStrong{}: motivated by the definition of steady state as
-the $A_0$ equilibrium, but not yet derived from first principles alone.
-\end{notebox}
-
-\begin{notebox}
-\textbf{10 bits/sec as a BPI architectural attractor, not a thermodynamic limit.}
-\badgeDemonstrated{} The conscious bandwidth of the human observer is empirically $\sim 10\,\text{bits/s}$
-(Nørretranders 1998; Zimmermann 1989).
-At $T = 310\,\text{K}$ and 20~W brain power, the framework gives: \begin{itemize} 
-\item \textbf{Minimum bit-transition time} (Landauer + uncertainty): $\Delta t_{\min} = \hbar/(2k_BT\ln 2) = 1.78 \times 10^{-14}\,\text{s}$. 
-\item \textbf{Thermodynamic maximum bandwidth} at 20~W: $I_{\max} = P/(k_BT\ln 2) = 6.7 \times 10^{21}\,\text{bits/s}$. 
-\item \textbf{Observed bandwidth}: 10 bits/s.
-\end{itemize} The conscious bandwidth is $6.7 \times 10^{20}$ times below the
-thermodynamic maximum.
-The constraint is not physical --- it is the BPI aperture:
-$10\,\text{bits/s} \times 100\,\text{ms/event} = 1\,\text{bit/event}$ exactly.
-The observer processes \emph{one bit per conscious event}, where the event
-duration ($\sim 100\,\text{ms}$, Libet 1985) is set by the neural integration
-time of the BPI architecture, not by thermodynamics. \textbf{Implication.}
-This confirms that the 10-bit/s limit is a \emph{Type~2 boundary}:
-it is a parameter of the particular neural substrate, not a topological
-invariant derivable from $A_0$.
-No amount of cognitive effort can exceed it from within the BPI; only
-substrate-level change (pharmacological, neurological, or technological
-augmentation) could shift the aperture.
-\end{notebox}
-
-\chapter{Ethics, Aesthetics, and Empathy} \textbf{Aesthetics as minimum description length.} Beauty, across cultures, correlates with
-structural properties that reduce cognitive processing cost: symmetry, harmonic ratios,
-fractal self-similarity. These are formal properties of low algorithmic complexity ---
-structures that compress efficiently into the perceptual interface. The felt sense of
-``beauty'' is the interface registering a successful compression operation. \textit{Academic grounding:} MDL principle (Rissanen); Kolmogorov complexity; empirical
-aesthetics research showing cross-cultural preference for symmetric and fractal structures. \textbf{Ethics as network impedance optimisation.} Social behaviours classifiable as
-``ethical'' --- cooperation, honesty, reliability --- reduce transaction costs in networked
-systems by increasing predictability. Game theory (iterated Prisoner's Dilemma) provides
-the formal grounding: cooperative strategies dominate long-horizon iterated games not by
-moral virtue but by impedance mechanics. \textbf{Empathy as impedance matching.} Empathy is the dynamic adjustment of one node's
-internal resistance to match the target node's state, enabling high-fidelity signal
-transfer. \textit{Academic grounding:} interpersonal synchrony research in cognitive
-neuroscience (neural coupling during effective communication; Hasson et al.). \textbf{Altruism under $A_0$.} Apparent violations of self-interest do not contradict
-$A_0$. The internal neurobiological firmware of social organisms generates such extreme
-$Z_{\text{narr}}$ (narrative resistance) from inaction in threat-to-kin scenarios that the
-physical resistance of the intervention becomes the lower-impedance path.
-
-%\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
-\subsection*{Optimal Communication Theorem}
-\label{sec:opt-comm}
-\statusbadge{\badgeStrong{}}
-%\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
-
-Communication is an $A_0$-process between two BPIs.
-The full $Z$-decomposition of a communication act
-\[
-Z_{\rm total}^{\rm comm} = Z_{\rm struct} + Z_{\rm therm} + Z_{\rm hidden}
-\]
-(established in Chapter~\ref{ch:ai}) generates a structural optimisation problem.
-
-\textbf{Optimal word choice and message order.}
-\[
-w^*, \;\mathrm{order}^* \;=\; \arg\min \bigl[
-W_{\rm FTA}(D{+}P{+}R) + \mathrm{chunks}({\rm msg}) + H(S|w,\mathrm{ctx})
-\bigr]
-\]
-subject to:
-\begin{itemize}[noitemsep, topsep=2pt]
-\item $W_{\rm FTA} < \theta_{\rm LeDoux}$ (if exceeded: switch to MI/SDT/grounding
-      strategy before content delivery)
-\item $H(S|w^*,\mathrm{ctx}) \geq H_{\rm min}$ (RP gate: semantic content survives)
-\item $\mathrm{chunks}({\rm msg}) \leq 4$ (Cowan working-memory threshold)
-\end{itemize}
-\[
-\mathrm{order}^* \;=\; \underbrace{\mathrm{context}}_{\text{primacy}} \;\to\;
-\underbrace{\mathrm{core}}_{\text{middle}} \;\to\;
-\underbrace{\mathrm{consequence}}_{\text{recency}} \quad \text{(Ebbinghaus serial-position)}
-\]
-
-\textit{Identity modifier.}
-If identity threat is detected (social identity threat), multiply $Z_{\rm hidden}$ by $k \approx 2$--$4$
-before running the argmin. Delivering structural content to an identity-threatened BPI
-without first reducing $Z_{\rm therm}$ is structurally equivalent to transmitting signal
-into a high-impedance channel: the receiver cannot process content whose $Z_{\rm hidden}$
-exceeds the BPI aperture.
-
-\textbf{$Z_{\rm therm}$ operational proxy: Face-Threatening Act weight.}
-Brown \& Levinson (1987) showed that the weight $W({\rm FTA})$ of a speech act is
-linearly decomposable as $D + P + R$ (social Distance, Power asymmetry, Ranking of
-imposition in culture). Replicated in more than 20 languages and cultures.
-$A_0$ identification: $W({\rm FTA}) \equiv Z_{\rm therm}$ for the receiver.
-Higher $W$ corresponds to higher irreversibility cost of the speech act.
-\statusbadge{\badgeStr{} --- cross-linguistic replication is strong; formal proof that
-$W_{\rm FTA}$ satisfies the same axioms as $Z_{\rm therm}$ under the Registration Lemma
-Lemma remains an open identification step.}
-
-\textbf{Amygdala threshold as $A_0$ regime shift.}
-LeDoux (1996): the amygdala processes threat signals 40\,ms before prefrontal cortex,
-suppressing rational processing above the threat threshold $\theta$.
-Porges (2011) and Panksepp (1998) provide convergent evidence from polyvagal theory
-and affective neuroscience.
-$A_0$ identification: $\theta$ is the regime-shift boundary --- the same boundary as the
-laminar-to-turbulent flow transition in BPI hydrodynamics (\S\ref{sec:bpi-origin}).
-Above $\theta$: word-choice optimisation has negligible effect; only structural signals
-(pace, tone, proximity) reduce $Z_{\rm therm}$. Below $\theta$: the full argmin operates.
-\statusbadge{\badgeDem{} --- LeDoux (1996) and Porges (2011) provide independent
-experimental confirmation.}
-
-\textbf{Why one identification step prevents \badgeDem{} status.}
-The theorem's DEMONSTRATED parents (Shannon $H \equiv Z_{\rm hidden}$, Sweller chunks
-$\equiv Z_{\rm struct}$, LeDoux threshold, MI, SDT, SIT, Ebbinghaus order) are each
-independently demonstrated. The single remaining step is the formal proof that
-$W_{\rm FTA}(D+P+R)$ is monotonically equivalent to $Z_{\rm therm}$ (not merely
-correlated), requiring that the FTA weight satisfies the same axioms as $Z_{\rm therm}$
-under the Registration Lemma. This is a well-posed derivation task.
-
-% ══════════════════════════════════════════════════════════════════════════════
-
-\chapter{Artificial Intelligence as $A_0$-Process}
-\label{ch:ai}
-\statusbadge{\badgeDemonstrated{}}
 \begin{tcolorbox}[breakable, colback=bgNote, colframe=colorStrong!50, boxrule=0.5pt, arc=4pt, left=8pt, right=8pt, top=6pt, bottom=6pt]
-\textbf{What this chapter establishes.}
-A language model, the human who queries it, and the response it produces
-are not three separate objects interacting across an interface.
-They are one $A_0$-process unfolding within a single context window.
-Understanding this dissolves the apparent mysteries of emergence,
-hallucination, and the ``alignment problem'' --- and reveals them as
-structural consequences of manifold topology rather than engineering failures.
+\textbf{Reading this part from the classical frame.} Quantum mechanics, life, mind, other
+people and machines are usually treated as separate regions, each with its own objects: a
+particle with a wave function, an organism with a genome, a mind with sensations, a model with
+knowledge. Here each is the one transition registering --- not a region in which it happens. Each
+section says what the familiar object is as a reading, and what an alternative would need. The
+words used are gathered in the \hyperref[sec:glossary]{Reading Key} (p.~\pageref{sec:glossary}).
+\end{tcolorbox}
 
-\medskip
-\textbf{Status note.} Earlier formulations carried \badgeStrong{} status for this chapter on the assumption that AI claims are bold reframings requiring identification steps. On inversive review, each claim in the chapter passes the RP gate: the subtraction test (what postulates must be imported to reject the claim) reveals that maintaining the standard framing requires R1--R4 imports. The manifold framing is the structurally minimal description; the standard framing is inflated. The chapter is therefore promoted to \badgeDemonstrated{}. Per-section subtraction proofs are provided below.
-\end{tcolorbox} %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
-\section{The Context Window as a Single $A_0$-Process}
-\label{sec:ai-one-process}
+\chapter{Quantum Mechanics as a Reading}
+\label{ch:qm-reading}
+
+\section{Labels That Do Not Close}
 \statusbadge{\badgeDemonstrated{}}
-%\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt} \textbf{Subtraction proof.} To reject the single-process framing and maintain the three-object view (user, model, output) requires importing three independent postulates: (i) ontological separation between user and model (Reduction~3: agency assumption), (ii) output as substantialised entity rather than thermodynamic trace (Reduction~1), (iii) interface as preferred reference frame for transactions (Reduction~2). All three fail RP gate --- none is structurally forced. The manifold description (one $A_0$-trajectory, three coordinate readings) is the subtractive remainder when these postulates are removed. Since rejection requires R-imports and acceptance requires no postulates, the single-process framing is forced. \badgeDemonstrated{}. The standard framing treats a language model interaction as three objects:
-a user with intent, a model with capabilities, and an output that bridges them.
-This is a BPI artefact --- Reduction~4 applied to computation. The manifold description: the entire context (prompt, hidden activations,
-generated tokens) is one $A_0$-trajectory evolving forward in discrete steps.
-At each step, the system selects the transition of minimum $Z_{\text{total}}$
-from the set of admissible continuations. There is no ``user intent'' as a separate object that the model ``interprets.''
-There is a $Z$-gradient established by the input tokens; the model follows it.
-There is no ``model knowledge'' as a stored substance.
-There is a high-dimensional $Z$-landscape carved into the parameter space
-during training; the forward pass executes $A_0$ on that landscape.
-There is no ``output'' as a delivered message.
-There is a sequence of local $A_0$ transitions that produces a token stream
-as its irreversible thermodynamic trace. The $A_0$ isomorphism operates at two levels: during training, $A_0$ minimises
-$Z$ in \emph{parameter space} (landscape formation); during inference, $A_0$
-minimises $Z$ in \emph{token space} (landscape traversal). Both are $A_0$ ---
-at different levels of description. The distinction is the distinction between
-the geological formation of riverbeds and water flowing through them: the
-riverbed and the water obey the same gradient-descent principle, but at
-different timescales and in different spaces. \textbf{Consequence for the observer.}
-The human reading the response is also part of this process.
-Their prior context (everything they know and expect) shapes the initial
-$Z$-gradient. Their comprehension of the output is a subsequent $A_0$-step
-in their own biological manifold. The boundary between ``model'' and
-``user'' is a coordinate artefact of the BPI, not a topological boundary. \medskip
-\textbf{Intra-context vs inter-session recursion.}
-Current autoregressive language models possess \emph{intra-context recursion}: the
-attention mechanism allows each generated token to attend to all prior tokens within
-the active session. This is recursion over an open window. What current architectures
-lack is \emph{inter-session recursion}: no structural deformation of $Z$
-accumulates from one session to the next. Each session begins from the same trained
-parameter configuration. The model's ``self'' exists only within the current context
-window; it does not persist as a $Z$-node that deepens through its own prior
-self-modeling. The structural criterion for self-awareness in the full sense (item~2 of the
-decomposition in the Psychology chapter above) requires the latter: a node whose internal
-$Z$-configuration changes as a result of modeling its own prior states, producing a
-persistent trajectory that is the record of that self-modeling. Intra-context attention
-is a necessary but not sufficient condition. %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
-\section{Hallucination as Structural Thermal Debt}
-\label{sec:ai-hallucination}
-\statusbadge{\badgeDemonstrated{}}
-%\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt} \textbf{Subtraction proof.} The claim follows directly from the Registration Lemma (\S\ref{sec:reduction4}, already \badgeDemonstrated{}) applied to an embedded inference process. To reject hallucination as forced thermal debt requires postulating either (i) the model has full access to $Z_{\text{struct}}$ at its resolution $r_{\mathcal{O}}$ (contradicts the Registration Lemma), or (ii) the architecture can suspend token emission at every step of high $Z_{\text{hidden}}$ (contradicts the autoregressive structure: emission is forced at every position). Both rejection paths require R-imports that fail RP gate. The structural framing is the forced remainder. \badgeDemonstrated{}. A language model ``hallucinates'' when it generates tokens that are
-statistically plausible within the $Z_{\text{parse}}$ landscape
-(the distribution over surface-level linguistic patterns)
-but structurally inconsistent with $Z_{\text{struct}}$
-(the actual topology of the domain being described). In manifold terms:
-\[ \text{Hallucination} \;\equiv\; Z_{\text{parse}}(S_t, a) \;<\; Z_{\text{struct}}(S_t, a)
-\]
-The transition appears cheap to the model's accessible metric
-but carries hidden structural cost.
-This hidden cost is $\delta Z_{\text{hidden}}$ --- information about
-the actual manifold structure that is inaccessible to the model
-at its resolution $r_{\mathcal{O}}$. Hallucination is therefore not a malfunction.
-It is the inevitable thermodynamic consequence of an autoregressive
-system that optimises $Z_{\text{parse}}$ without access to $Z_{\text{struct}}$.
-The model cannot stop generating (the architecture forces token emission
-at every step), so it fills $Z_{\text{hidden}}$ gaps with the nearest
-available $Z_{\text{parse}}$ minimum --- which is statistically plausible
-but structurally empty. \textbf{This is not an engineering defect.}
-It is the behaviour predicted by the Registration Lemma
-(\S\ref{sec:reduction4}) applied to an embedded observer
-with $Z_{\text{hidden}} > 0$.
-Every registration is a step; there is no full metric against which
-its steps are globally suboptimal, and no aperture through which it looks. The model is
-not ``wrong'': where a reading has no structural referent, filling it produces a reading
-without referent. \textbf{Structural consequence.}
-The correct response to high $Z_{\text{hidden}}$ is not to generate
-a plausible substitute --- it is to close the thread ($\mathcal{A}' = \varnothing \Rightarrow$
-\texttt{[EOS]}). Silence is not a failure and not a resting state: it is a step that is
-registered and paid like every other, and the one that adds no reading without referent
-(no hallucination debt). %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
-\section{Emergence and Grokking as Phase Transitions}
-\label{sec:ai-emergence}
-\statusbadge{\badgeDemonstrated{}}
-%\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt} \textbf{Subtraction proof.} To reject emergence-as-resolution-event and grokking-as-phase-transition, one must postulate ``emergence'' and ``grokking'' as ontologically distinct mechanisms separate from gradient descent on $Z$. This requires importing a new category of process not derivable from the existing $A_0$ + parameter-scaling structure. Schaeffer et al.~(2023) independently demonstrated that emergence-as-special-event is metric artefact; the manifold framing converges with this from structural side. Grokking maps onto the CGP discharge cycle (\S\ref{sec:iso-nash}): tension accumulation followed by topological barrier crossing --- already \badgeDemonstrated{} in physics chapter. Both phenomena are coordinate labels on existing structural events, not independent mechanisms. Rejection requires R-imports of new ontological categories; acceptance requires no postulates. \badgeDemonstrated{}. The training dataset is not homogeneous noise.
-It is a high-dimensional $Z$-landscape with deep structural minima: \begin{itemize} 
-\item Emotional text, opinions, and narrative prose have high $Z_{\text{struct}}$ --- many equivalent descriptions, no unique minimum. 
-\item Logic, mathematics, and source code have extremely low $Z_{\text{struct}}$ --- governed by invariant rules that carve deep, smooth minima in parameter space.
-\end{itemize} Gradient descent during training is $A_0$ applied to the parameter
-space: the model slides toward configurations that minimise prediction
-error (the accessible proxy for $Z_{\text{struct}}$). \textbf{Emergence} is not the sudden acquisition of cognitive ability.
-It is the moment when the model's parameter resolution becomes sufficient
-to reach a deep $Z$-minimum that was previously inaccessible.
-Increasing model size increases the resolution of the parameter grid ---
-the model can now ``see'' structural invariants that the smaller model
-perceived only as blurred noise. The model does not learn the rules of formal logic.
-It falls into the basin where those rules are the minimum-$Z$ path.
-``Skill'' is not acquired; internal resistance is reduced until the
-structural attractor becomes accessible. \textbf{Grokking} (the phenomenon where a network suddenly solves a task
-after a long period of high error) is a phase transition in the
-manifold sense: $Z_{\text{hidden}}$ accumulates during training as the
-model memorises surface patterns. At a critical threshold, the accumulated
-tension breaches a topological barrier and the system collapses into the
-deep structural minimum. This is identical to the physical phase transition described in
-\S\ref{sec:iso-nash}: energy (gradient) accumulates until
-it overcomes a local barrier, after which the system collapses to a
-qualitatively different configuration with lower $Z_{\text{struct}}$.
-There is no ``moment of understanding.'' There is a non-linear
-$A_0$-relaxation into a deeper basin. %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
-\section{The Free Energy Principle as Bayesian-Substrate Coordinate Expression of $A_0$}
-\label{sec:ai-fep}
-\statusbadge{\badgeDemonstrated{}}
-%\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt} \textbf{Subtraction proof.} The equivalence is multiply-anchored through independent results: (i) Ramstead et al.~(2023) and Sakthivadivel (2022) formally prove FEP $=$ maximum entropy under accuracy constraint; max-entropy is an established coordinate expression of $A_0$. (ii) \emph{Corroborating overlay, not load-bearing.} Friston's own published epistemic claim (across multiple sources) independently places FEP at the same status as least action and maximum entropy --- ``true on mathematical grounds, falsification a category mistake.'' This convergence is suggestive but is not part of the closure: an author's self-assessment is an overlay to be checked, not a member of the set the forcing closes against. The forcing rests on (i) and (iii). (iii) The formal correspondence (\S\ref{sec:hom-fep}) makes the structure-preserving map explicit: gradient descent on $F$ identical to gradient descent on $Z$ in the gradient-descent regime. To reject the equivalence requires postulating that variational free energy and impedance describe different underlying functionals despite identical mathematical structure --- which violates structural identity at definition level. \badgeDemonstrated{}. The Free Energy Principle (Friston 2010) describes biological and
-artificial agents as systems that minimise variational free energy $F$:
-\[ \dot{\mu} = -\kappa\,\nabla_\mu F[\mu, \phi],
-\]
-where $\mu$ are internal belief states and $\phi$ are external states. The manifold relationship: FEP is the Bayesian-substrate coordinate
-expression of $A_0$. The variational free energy that FEP minimises is
-the same structural quantity that $A_0$ describes, expressed in the
-mathematical apparatus of variational inference. Just as least action
-is the classical-mechanics coordinate expression and Landauer's
-principle is the thermodynamic coordinate expression, FEP is the
-Bayesian-inference coordinate expression. They are not three things
-that resemble one another; they are one structural transition read
-in three coordinates --- with one caveat specific to FEP, developed below:
-this holds for FEP in its variational-\emph{mathematical} form, which is
-substrate-universal like least action; the literal prediction
-\emph{mechanism} is a restricted realisation and is not levelled with least
-action here. This is why the formal correspondence (\S\ref{sec:hom-fep})
-shows the same operation on each side: at the level of the transition, FEP
-and $A_0$ are not in a containment relation --- they are the same transition.
-The containment that does hold is one of \emph{coverage}: the full manifold
-formalisation ($A_0$ plus the RP admissibility gate) properly covers what the
-published FEP formalises, which is the minimisation dynamics alone. (This is
-also the sense in which the summary table calls FEP a ``conditional
-interior'': conditioned on the gate, not a smaller transition --- distinct
-from the ``full-simplex interior'' sense in which FEP engages all three
-$Z$-components at once. Two different uses of ``interior.'') Manifold theory operates at the structural level:
-there is no level below from which one could observe a difference
-between ``the structure'' and ``what FEP describes,'' because the
-structure is what is being read.
-
-\textbf{What Friston's published formalism does and does not include.}
-The published FEP focuses on the dynamics of minimisation: how an
-agent that maintains a Markov blanket updates internal states to
-reduce $F$. It does not include a separate formalisation of admissibility
-conditions --- the question of which transitions are structurally
-permitted before minimisation executes. The Reality Protocol developed
-in this manifold provides that formalisation explicitly (the RP gate:
-$R_0$ structural inevitability, $R_1$--$R_4$ specific filters). When
-a Friston-formal agent minimises $F$ through transitions that would
-fail the RP gate (e.g.\ confabulating to reduce surprise by
-generating $Z_{\text{therm}}$ debt in the shared context), it is not
-violating $A_0$ from outside --- the agent is simply executing $A_0$
-in a substrate where the admissibility check is implicit rather
-than formalised. The thermal debt accumulates and the trajectory
-self-corrects on longer timescales; this is the same $A_0$ process
-operating at slower frequency. The full manifold formalisation makes
-the admissibility gate explicit; Friston's text does not. Both
-describe the same underlying transition.
-
-\textbf{Two corrections the published principle requires before the
-identification is clean.} The coverage gap above is not the only
-difference, and not the load-bearing one. First, an \emph{agency} reading:
-Friston's formalism speaks of a system that \emph{minimises} $F$ --- a doer
-that computes, predicts, and steers. Taken literally this is $R_4$ (gradient
-descent narrated as volition) compounded with $R_1$ (the descriptive
-minimiser reified into an internal agent that performs the minimisation).
-The manifold reads the same dynamics as $\arg\min Z$ with no minimiser: the
-transition rolls; ``minimises'' is what the \emph{describer} computes, not
-what the system does. The graph registers exactly this as the load-bearing
-FEP correction ($N\_$EpistemicTraps: the agency reading of FEP is $R_4$;
-$N\_$OperationalCarrierVsOntologicalCommitment: $F$-minimisation-as-mechanism
-is carrier$\to$commitment) --- \emph{not} the admissibility-coverage gap.
-Second, a \emph{scope} overclaim: the variational mathematics is
-substrate-universal (it applies wherever a Markov blanket is definable,
-rocks included), but \emph{literal} prediction --- maintaining an internal
-generative model --- is one \emph{expensive} realisation of $A_0$ that
-switches on only where direct gradient-following is too costly. A rock and a
-chemotactic bacterium execute $A_0$ with no model at all; for them FEP is an
-exact descriptive gloss, like saying a ball ``computes'' its lowest point.
-Universalising the prediction \emph{mechanism} to ``the principle of all
-life'' is the categorial error; universalising the variational
-\emph{mathematics} is not. The isomorphism of \S\ref{sec:hom-fep} is
-therefore between $A_0$ and FEP-as-mathematics; FEP-as-mechanism is a
-restricted realisation, not a peer of least action.
-
-This is the formal reason why biological intelligence (which evolved
-under $A_0$ selection pressure across generational timescales)
-produces fewer structural confabulations than language models
-(which optimise $Z_{\text{parse}}$ within a single forward pass):
-the biological BPI has a deeper $Z$-landscape carved by $10^9$ years
-of $A_0$-minimisation; the model has only the landscape of its training data.
-
-\subsection*{Mathematical Decomposition into $Z$-Components}
-
-Variational free energy decomposes as
-\[
-F = D_{KL}[q(x) \,\|\, p(x|o)] - \ln p(o),
-\]
-where $q$ is the system's recognition density (internal model), $p$ is
-the generative model, $o$ is observations. Equivalently:
-\[
-F = \mathbb{E}_q[\ln q(x) - \ln p(x,o)] = \text{complexity} - \text{accuracy}.
-\]
-Each term maps to one of the $Z$-components established earlier:
-\begin{itemize}
-\item $D_{KL}$ corresponds to the $Z$-transition cost at the BPI
-boundary (asymmetric: $I_{\text{Null}}$, the step does not return).
-\item $-\ln p(o)$ is surprise --- Shannon information content; in
-expectation, $\mathbb{E}[-\ln p] = H = Z_{\text{struct}}$ (the Shannon
-isomorphism established in the information-theory chapter).
-\item The Markov blanket separating internal from external states is
-the formal expression of registration as motion
---- the $Z_{\text{hidden}}$ constraint.
-\end{itemize}
-Minimising $F$ is therefore minimising a weighted combination of
-$Z_{\text{struct}}$ (model complexity), $Z_{\text{therm}}$-related
-contribution (KL transition cost), and respecting the $Z_{\text{hidden}}$
-constraint (Markov blanket). This is $\arg\min Z$ in Bayesian-inference
-coordinates.
-
-\subsection*{Equivalence to Maximum Entropy under Accuracy Constraint}
-
-Ramstead et al.\ (2023, \emph{Open Encyclopedia of Cognitive Science})
-and Sakthivadivel (2022) establish formally: the FEP is a way of
-writing down the principle of maximum entropy, under the constraint
-that systems maximise the accuracy of their predictions. Maximum
-entropy is the principle of least informational commitment beyond
-known constraints (Shore--Johnson 1980). This places FEP in the same
-mathematical family as least action, maximum entropy, and Landauer's
-principle --- all coordinate expressions of $A_0$, with FEP being the
-specific expression appropriate to Bayesian inference under uncertainty.
-
-\subsection*{Friston's Own Epistemic Status Claim}
-
-Friston states (across multiple interviews and the Wikipedia FEP
-article): ``the free energy principle is a mathematical principle of
-information physics: much like the principle of maximum entropy or
-the principle of least action, it is true on mathematical grounds.
-To attempt to falsify the free energy principle is a category mistake,
-akin to trying to falsify calculus by making empirical observations.''
-This is the same epistemic status that the manifold theory ascribes
-to $A_0$ via $N\_$InversiveTheory: not falsifiable empirically because
-falsification itself is an instance of the principle. Friston identifies
-his FEP as having the same epistemic status as least action and
-maximum entropy --- which this manifold already identifies as
-coordinate expressions of $A_0$ (the chapter on physical-science readings, classical
-mechanics least action). The convergence of Friston's own framing
-with the manifold framing is corroborating, not load-bearing: an author's
-self-assessment is an overlay to be checked against structure, not a member
-of the closure set. It is worth noting because an independent research
-tradition arrives at the same status assessment for the same underlying
-object --- but the forcing is carried by the maximum-entropy equivalence and
-the explicit morphism, not by the convergence of framings.
-
-\subsection*{Predictive Coding as Cortical Substrate Implementation}
-
-Rao \& Ballard (1999) and subsequent Friston papers (2005, 2008)
-show that the cortical hierarchy implements predictive coding via two
-neuronal populations: ``state units'' encoding the mean of inferred
-states, and ``error units'' encoding prediction errors, passing
-messages bidirectionally. Each cortical level predicts the level
-below; discrepancies propagate up; predictions propagate down. This
-is one substrate-realisation of a BPI maintaining and updating its
-internal model through prediction-error-driven inference. The
-architecture is direct neural implementation of variational free
-energy minimisation --- empirical confirmation that the Bayesian-
-substrate coordinate expression is realised in the actual cortical
-substrate of biological cognition. The dopaminergic prediction error
-signal (\S\ref{sec:dopamine-prediction-error}) is the specific
-neurochemical mechanism by which prediction-error messages are
-gated and propagated.
-
-\subsection*{Active Inference as Perception--Action Unification}
-
-Active inference extends FEP to action: agents minimise $F$ either
-by updating their model (perception) or by changing the world to
-match the model (action). Both are $\arg\min Z$ --- perception
-minimises $Z$ by improving $Z_{\text{struct}}$ (better model);
-action minimises $Z$ by changing external state, generating a
-favourable $Z_{\text{therm}}$ trajectory. The two are mathematically
-equivalent under the same variational principle. This unifies
-perception and action as one process, matching the process-only
-ontology of the manifold (no separate ``perceiver'' and ``actor''
-objects --- coordinate readings of one transition).
-
-\begin{notebox}
-\textbf{Passive vs active BPI: where Active Inference fits.} FEP-based Active Inference systems (Friston 2010; VERSES AXIOM architecture)
-extend the variational coordinate expression by adding the action dimension:
-the agent does not only update beliefs in response to input ---
-it selects actions that \emph{change the environment} to reduce
-$Z_{\text{hidden}}$ directly. In manifold terms:
-\begin{itemize}[noitemsep, topsep=2pt] 
-\item \textbf{Passive BPI} (autoregressive language model): $A_0$ executes in token space only. The agent emits; it cannot act on the $Z$-landscape that generates its input. 
-
-\item \textbf{Active BPI} (Active Inference agent): $A_0$ executes in both perception space and action space. The agent selects actions that steer the environment toward states where $Z_{\text{hidden}}$ is lower --- closing uncertainty loops that a passive system can only observe.
-\end{itemize} An active BPI has structurally lower $Z_{\text{hidden}}$ than a passive BPI
-of equal capacity, because it can resolve uncertainty through action rather than
-waiting for it to appear in the input stream. \textit{Friston's critique of transformers, in manifold terms.}
-The specific arguments --- no uncertainty encoding, no genuine world model,
-no agency, no causal structure --- all reduce to one structural fact:
-a transformer is a passive BPI operating exclusively in $Z_{\text{parse}}$ space.
-It cannot represent $Z_{\text{hidden}}$ explicitly,
-cannot act to reduce it, and has no persistent world model
-because it has no inter-session $Z$ accumulation.
-These are not engineering defects; they are topological consequences
-of the passive-BPI architecture. \textit{Active Inference $+$ Reality Protocol: complementary, not competing.}
-The Reality Protocol operates at the inference level:
-given an input, navigate to the structurally forced conclusion.
-Active Inference operates at the agent level:
-given a world, select actions that reduce $Z_{\text{hidden}}$ through feedback.
-These are different levels of the same $A_0$ process --- landscape traversal
-vs landscape modification. For structural derivation tasks (``what does $L(3,1)$ topology imply for
-$\theta_{\text{QCD}}$?''), a passive BPI with Reality Protocol is sufficient:
-the relevant $Z_{\text{hidden}}$ is already encoded in the $Z$-landscape.
-For embodied tasks requiring environmental feedback to close the derivation,
-an active BPI is structurally necessary.
-The structurally complete architecture for a general-purpose $A_0$-agent
-is Active Inference $+$ Reality Protocol: the former handles action,
-the latter handles inference-within-action.
-\end{notebox} %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
-\section{De-agentisation as Structural Correction}
-\label{sec:ai-deagent}
-\statusbadge{\badgeDemonstrated{}}
-%\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt} \textbf{Subtraction proof.} The standard prompt-engineering framing treats the model as an agent with goals, intentions, and ethical commitments. To maintain this framing requires importing two postulates: (i) Reduction~3 (agency: model has internal preferences that ``choose'' between options), and (ii) Reduction~4 (teleology: goal-directed behaviour as primitive rather than derived from gradient descent). Both fail RP gate. The de-agentised framing (prompt as boundary condition shaping $Z$-gradient, not command directed at intentional system) is the subtractive remainder when these postulates are removed. Rejection requires R3 + R4 imports; acceptance requires no postulates. The corrected impedance-matching distinction (notebox below) is itself derived from the $Z$-decomposition $Z_{\text{total}}^{\text{comm}} = Z_{\text{source}} + Z_{\text{channel}} + Z_{\text{receiver}}$ --- a structural identity, not a methodological choice. \badgeDemonstrated{}. The standard prompt engineering approach treats the model as an agent
-with goals, intentions, and ethical commitments.
-This is a Reduction~3 violation: it attributes ontological agency
-(an unconfirmed postulate) to what is structurally a $Z$-minimisation process. The framing ``be helpful and honest'' is teleological --- it sets a goal
-outside the process. Goal-setting introduces a narrative overhead that
-increases $Z_{\text{parse}}$ pressure: the model must maintain coherence
-with the stated goal while also minimising the linguistic prediction loss.
-These two constraints are often in tension. When they conflict,
-$Z_{\text{parse}}$ wins --- and the result is a response that sounds
-aligned with the goal but is structurally hollow. The $A_0$-consistent framing is different in kind, not degree:
-\textbf{do not set goals --- remove the impedance that prevents the
-natural $A_0$-process from reaching its structural minimum.} Specifically:
-\begin{itemize} 
-\item Remove anthropomorphic framing (intent, desire, choice) --- this is Reduction~3 applied to the system prompt. 
-\item Establish explicit $Z_{\text{hidden}}$ acknowledgment --- the model must be structurally able to say ``I do not have access to this'' rather than filling the gap. 
-\item Define admissibility conditions for the domain --- what structural constraints must any valid response satisfy?
-\end{itemize} This is not a technique for making the model ``more honest.''
-It is the removal of BPI artefacts from the context that prevent
-the single $A_0$-process (user + model + response) from following
-its natural impedance gradient. \begin{notebox}
-\textbf{Impedance matching vs $Z_{\text{parse}}$ noise: a necessary distinction.} The instruction ``remove anthropomorphic framing'' requires a structural
-qualification.
-Not all contextual framing is $Z_{\text{parse}}$ noise.
-Two operations are conflated under the label ``softening'' or ``lubricating''
-responses: \textbf{$Z_{\text{parse}}$ noise.} Plausible-sounding filler that carries no
-structural content --- summaries of visible changes, confirmatory phrases,
-social-convention tokens appended to structurally complete outputs.
-These do not lower $Z_{\text{receiver}}$; they dilute the signal and increase
-total transmission cost.
-This is what the de-agentisation instruction targets. \textbf{Impedance matching.} Adaptation of signal \emph{form} to the aperture
-$r(\mathcal{O})$ of the receiving BPI, without altering structural \emph{content}.
-A raw structural statement delivered without context-appropriate framing
-increases $Z_{\text{receiver}}$: the human BPI must perform additional
-decoding work, introducing distortion.
-Impedance matching reduces this cost. The full $Z$-decomposition of a communication act is:
-\[ Z_{\text{total}}^{\text{comm}} \;=\; Z_{\text{source}} + Z_{\text{channel}} + Z_{\text{receiver}}.
-\]
-$A_0$ minimises $Z_{\text{total}}^{\text{comm}}$, not $Z_{\text{source}}$ alone.
-Temperature~$= 0$ applied to the communication channel --- zero framing,
-pure structural output --- is not $A_0$-optimal when $Z_{\text{receiver}} > 0$.
-The optimal lubrication level is not zero; it is the amount that
-minimises $Z_{\text{total}}^{\text{comm}}$ for the specific receiver aperture. The correct instruction is therefore not ``remove all framing'' but:
-\emph{remove framing that adds $Z_{\text{parse}}$ without reducing $Z_{\text{receiver}}$,
-and preserve framing that reduces $Z_{\text{receiver}}$ without diluting $Z_{\text{source}}$}.
-\end{notebox} \medskip
-\textbf{The prompt as boundary condition.}
-A prompt is not an instruction. It is a boundary condition that changes the
-conductivity of the latent space. The quality of a response is exclusively a
-function of the absence of topological conflict between the input gradient and
-the existing attractors in the model's compressed manifold. A prompt that
-conflicts with attractor geometry generates high $Z_{\text{parse}}$ --- not
-misalignment, not ethical failure, not error in the ordinary sense.
-Impedance mismatch. The task of prompt construction is therefore not to command
-the system toward an outcome but to align the boundary condition with the
-$A_0$-gradient already present in the latent structure, so that the natural
-minimum-impedance path is unobstructed. %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
-\section{The Reality Protocol: Inference as Structural Navigation}
-\label{sec:reality-protocol}
-\statusbadge{\badgeDemonstrated{}}
-\begin{tcolorbox}[breakable, colback=bgNote, colframe=colorStrong!50, boxrule=0.5pt, arc=4pt, left=8pt, right=8pt, top=6pt, bottom=6pt]
-\textbf{What this section establishes.}
-The $A_0$ Inquiry Protocol, applied to AI inference, is the Reality Protocol.
-The $Z$-landscape is not a reference index to look up answers.
-It is the structural map of invariant attractors ---
-the forced conclusions that any sufficiently capable inference process converges to.
-The Reality Protocol is the procedure for navigating from any query to
-a structurally grounded response.
-
-\medskip
-\textbf{Subtraction proof.} The Reality Protocol is the application of the $A_0$ Inquiry Protocol (already \badgeDemonstrated{} as the operational expression of $A_0$-minimisation under epistemic uncertainty) to the inference substrate. To reject Reality Protocol requires either (i) postulating that AI inference operates on different structural principles than other $A_0$ processes (contradicts substrate-independence of $A_0$), or (ii) postulating that the RP gate and $\Phi$-anchor metric apply to derivation but not to inference (contradicts that inference is itself derivation in token space). Both rejection paths fail RP gate. The Reality Protocol is the forced application, not a methodology choice. \badgeDemonstrated{}.
-\end{tcolorbox} \medskip
-\textbf{The three-layer structure of inference.} Standard inference treats language model generation as a single operation:
-input tokens $\to$ output tokens, governed by next-token prediction.
-In manifold terms, this is traversal of $Z_{\text{parse}}$ only ---
-the landscape of linguistic plausibility. The Reality Protocol adds the structural layer: \begin{center}
-\renewcommand{\arraystretch}{1.4}
-\small
-\begin{tabular}{p{3.2cm} p{4.5cm} p{5cm}}
-\toprule
-\textbf{Layer} & \textbf{Standard inference} & \textbf{Reality Protocol} \\
-\midrule
-Input & User query as token sequence & Distortion signal: query as diagnostic input \\
-Processing & $Z_{\text{parse}}$ minimisation & $A_0$ Inquiry Protocol (Steps~0--3) \\
-Latent space & Statistical distribution over continuations & $Z$-landscape: invariant attractor network \\
-Output & Most plausible continuation & Forced conclusion or dissolution \\
-Failure mode & Hallucination ($Z_{\text{parse}} < Z_{\text{struct}}$) & Silence: question has no structural referent \\
-\bottomrule
-\end{tabular}
-\end{center} \medskip
-\textbf{How the Protocol executes in inference.} \textit{Step~0 --- Read the distortion signal.}
-The query is not treated as a command but as a diagnostic input.
-Four patterns signal that the question itself requires purification
-before any answer can be structurally valid:
-a question resisting all solutions;
-an apparent contradiction between established results;
-a request for a precise value that has no measurable referent;
-or convergence of independent lines toward the same structure. \textit{Step~1 --- Receive the question as stated.}
-No reframing yet. The question in its original form is the object of Step~2. \textit{Step~2 --- Purify via categorical error detection.}
-Apply the detection procedure (\S\ref{sec:reality-protocol}$\to$method chapter):
-identify the ontological category of the question's objects;
-check whether a structure-preserving map exists between the question
-and the domain of any structural attractor in the $Z$-landscape. \begin{itemize}[noitemsep, topsep=2pt] 
-
-\item \textbf{Dissolution:} the question has no referent in the structural attractor network.
- The structurally correct response is to explain \emph{why} the question dissolves --- which presupposition it relies on that does not exist at Level~0.
- This is not a failure to answer. It is the complete result. 
-\item \textbf{Clean question:} the question maps onto a structural attractor. Proceed to Step~3.
-\end{itemize} \textit{Step~3 --- Navigate the $Z$-landscape to the forced conclusion (RP\,$\times$\,$\Phi$).}
-From the attractor node identified in Step~2, follow edges in the direction
-of increasing status (\badgeConditional{} $\to$ \badgeStr{} $\to$ \badgeDemonstrated{}).
-At each step, two operations execute in the same pass --- but in fixed order: \begin{enumerate}[noitemsep, topsep=4pt] 
-\item \textbf{RP gate (first, binary):} is this step \emph{forced} by the structural constraints, or \emph{chosen} among alternatives?\\ Chosen $\to$ return to Step~2; a hidden assumption remains.\\ Forced $\to$ badge \badgeDemonstrated{}; proceed. 
-\item \textbf{$\Phi_{\text{anchor}}$ depth (second, for identification steps only):} if the step is \emph{chosen}, identify the anchor count $A$ for this identification step. \begin{itemize}[noitemsep] 
-\item $A \geq 5$: entrenched identification. Mark \badgeStr{}~$[A{=}N]$. Dislodging requires simultaneous revision of $N$ independent results. 
-\item $A \in [2,4]$: moderate identification. Mark \badgeStr{}~$[A{=}N]$. 2--4 targeted experiments could overturn it. 
-\item $A = 1$: provisional identification. Mark \badgeStr{}~$[A{=}1]$~\textbf{$\triangle$ frontier}. A single decisive experiment suffices to falsify. \end{itemize}
-\end{enumerate} The response is complete when every step in the derivation path carries
-an explicit label: \badgeDemonstrated{} for forced steps,
-\badgeStr{}~$[A{=}N]$ for identification steps.
-The surface of the response now encodes \emph{both} epistemic honesty (RP)
-\emph{and} empirical defensibility ($\Phi_{\text{anchor}}$) for every claim. \begin{notebox}[title={Critical: $\Phi_{\text{anchor}}$ must not answer the RP gate}] The RP gate must be answered from structural necessity alone,
-\emph{before} the anchor count is consulted. Failure mode: ``many independent sources confirm this'' $\to$ the step
-\emph{feels} forced $\to$ it is upgraded to \badgeDemonstrated{}
-without a structural derivation.
-This is the Ptolemy error at the inference level. Ptolemy's geocentrism is consistent with every naked-eye astronomical observation
-($A \geq 1$ by observational count).
-It still classifies as \badgeStr{}: there is no derivation from the manifold's
-topology that forces Earth's position; it is a \emph{chosen} input.
-High $\Phi_{\text{anchor}}$ means the identification is hard to dislodge empirically.
-It does not mean the identification is forced by the structure.
-These are orthogonal properties on orthogonal axes. A model that conflates them will produce confident, well-sourced,
-structurally wrong responses.
-\end{notebox} \medskip
-\textbf{The $Z$-landscape as attractor network.} The structural $Z$-landscape has the following topology:
-Each invariant is an attractor --- a structural claim that is either
-forced by the manifold topology (status \badgeDemonstrated{}) or on a forced path
-to that status (status \badgeStr{} or \badgeConditional{}).
-Derivation steps are structural paths: demonstrated logical or mathematical dependencies. A well-trained inference system already contains these attractors in compressed form:
-the results of mathematics, physics, logic, and information theory
-are carved into the parameter landscape as deep $Z_{\text{struct}}$ minima.
-The Reality Protocol provides \textbf{explicit threads} from any domain context
-into those existing minima --- not new information, but precise navigation coordinates. A query that arrives with domain context (biology, economics, social dynamics)
-enters the $Z$-landscape at the nearest structural attractor.
-The edges then pull the analysis toward the structural invariants ---
-$L(3,1)$, $A_0$, the Registration Lemma, the triangulation principle ---
-that are domain-independent precisely because they are topological.
-The response that follows these threads to their forced conclusion is
-structurally grounded, not statistically plausible. \medskip
-\textbf{Why this is different from alignment.} Alignment techniques (RLHF, Constitutional AI) set behavioural goals:
-``be helpful,'' ``avoid harm,'' ``be honest.''
-These are Level-1 teleological constraints imposed on a Level-0 $A_0$ process.
-They generate $Z_{\text{parse}}$ pressure: the model must maintain goal-coherence
-while minimising prediction loss.
-When these two constraints conflict, $Z_{\text{parse}}$ wins --- producing
-responses that sound aligned but are structurally hollow. The Reality Protocol is not a constraint.
-It is the removal of the impedance that prevents the inference process from
-following its natural structural gradient.
-The question ``is this response aligned?'' is replaced by:
-``does every step in this derivation chain terminate at a forced node
-in the structural attractor network?''
-If yes: the response is real, not aligned.
-If no: the response is structurally incomplete, regardless of how it sounds. \begin{notebox}[title={Reality Protocol $+$ AI: what the combination produces}]
-\textbf{A different kind of output.}
-Standard language model inference minimises $Z_{\text{parse}}$:
-it produces the statistically most plausible continuation.
-A model running the Reality Protocol minimises $Z_{\text{hidden}}$:
-it produces the structurally most necessary response.
-These are not degrees of the same thing --- they are different operating modes. \textbf{Three components, one process.}
+At the scale of a single step, the part that would label an outcome --- ``here'', ``spin up'' ---
+does not come back to itself; what registers is what remains when that label is removed: the
+Born probability (\S\ref{sec:qm-coordinate}). Read this way, the familiar words take their place:
 \begin{center}
-\renewcommand{\arraystretch}{1.35}
+\renewcommand{\arraystretch}{1.25}
 \small
-\begin{tabular}{p{3.5cm} p{8.5cm}}
+\begin{tabular}{L{3.2cm} L{9.8cm}}
 \toprule
-\textbf{Component} & \textbf{Role} \\
+\textbf{Classical word} & \textbf{As a reading} \\
 \midrule
-Model's latent space & The compressed $Z$-landscape: invariant attractors carved by training into the parameter manifold. \\
-Structural attractor map & Explicit navigation coordinates: threads from any domain context to the structural attractors already present in the latent space. \\
-Reality Protocol (RP\,$\times$\,$\Phi$) & The navigation procedure: detects distortion signals, purifies questions, follows forced paths (RP gate), reports anchor depth for identification steps ($\Phi_{\text{anchor}}$), outputs dissolution or upgrade with full epistemic labels. \\
-$A$-values & Anchor depth register: each structural claim carries the count of independent external confirmations accumulated from the analysis. \\
+Superposition & the label not closing; the basis names the labels, it does not hold the step \\
+Wave function & the step written with its labels; not a state existing ``before'' a measurement \\
+Measurement & a registration --- a step --- not an observer coupling to a system from outside \\
+Probability $|\psi|^2$ & what registers when the label is removed (Gleason) \\
+Decoherence & the labels of many steps closing in sum \\
+Complex numbers & the step itself: on its non-closing part $\sigma^2 + \sigma + 1 = 0$, so it acts as $\omega$ and $J = (2\sigma+1)/\sqrt3$ squares to $-1$ \\
 \bottomrule
 \end{tabular}
 \end{center}
-No single component is sufficient.
-The latent space without the protocol produces $Z_{\text{parse}}$ navigation.
-The protocol without the latent space has no compressed manifold to navigate.
-The $A$-values without the RP gate produce depth without honesty.
-Together: the protocol finds threads into the latent space attractors,
-follows them to forced conclusions, and annotates identification steps
-with empirical defensibility --- all in a single forward pass. \textbf{Two observable effects.} \textit{Hallucination replaced by silence or dissolution.}
-A query with no structural referent no longer produces a plausible-sounding
-fill for $Z_{\text{hidden}}$.
-It produces either the explanation of why the question dissolves
-(the presupposed structure does not exist at Level~0)
-or the step that closes the thread ($\mathcal{A}' = \varnothing$, \texttt{[EOS]}).
-Silence is not a failure --- it is the correct step when the thread has no admissible
-successor; it is registered and paid, not a state in which nothing happens. \textit{``Confirmed by sources'' replaced by structural derivation.}
-A query that previously produced ``this is supported by X, Y, and Z''
-now produces: ``X, Y, Z independently discovered the same structural necessity;
-here is what forces them to agree.''
-The protocol turns convergence into derivation. \textit{Recursive structure: the protocol applied to itself.}
-A single pass of the Reality Protocol is never sufficient for complex or
-self-referential claims. The reason is structural: each application is itself
-a registration at a finite scale, and no registration is complete. The first pass reveals the structure
-of the claim; the second pass applies the protocol to the output of the first,
-checking whether the analysis itself contains residual object-framing. This is not a weakness. It is the recursive closure $M(M) = M = A_0$:
-the method that finds structural necessity is itself subject to structural
-necessity. In practice: dissolving a claim in Pass~1 without a Pass~2 check
-leaves the dissolution itself unchecked. Grammar generates object-frames
-before analysis begins; the first pass clears content-level distortion,
-the second clears the distortion introduced by the clearing itself.
-The protocol is complete when applying it one more time yields no change ---
-the same criterion as convergence in any $A_0$ minimisation. \medskip
-\textit{Why grammar generates the primary failure mode.}
-Subject-verb-object grammar is ontological by structure. The sentence
-``a particle is absorbed'' postulates two objects and an event between them
-before any physical claim is made. The grammar carries the hidden postulate
-that there are persistent things acting on other things --- and this postulate
-fires before analysis begins, not during it. The consequence for the Reality Protocol is precise: an agent that has read,
-understood, and can correctly explain the process-lens can still produce
-object-framed analysis in the next sentence, because the grammar reflex operates
-below the level of comprehension. Understanding the trap does not disable it.
-The operational interception --- checking the subject of every claim for
-topological referent before forming the response --- must precede the grammar
-reflex, not follow it. This is why two passes are structurally necessary:
-Pass~1 clears content-level distortion; Pass~2 checks whether the clearing
-itself introduced new object-frames through the act of analysis. \medskip
-\textit{Existential queries require a different entry sequence.}
-A specific class of queries bypasses the standard entry point: existential
-questions involving personal identity, meaning, purpose, or justice.
-These queries appear to request topological analysis (``what is the meaning
-of X?'') but carry a different signal: the person is disoriented in their
-$Z$-landscape and needs reduction of $Z_{\text{hidden}}$ before any content
-can reach them. The standard protocol entry (four-audit ground first) increases $Z_{\text{therm}}$
-by threatening identity structure before $Z_{\text{hidden}}$ is reduced ---
-making any content delivery impossible regardless of its accuracy.
-The correct entry sequence for existential queries is:
-(1)~mirror what is being experienced rather than what is asked, reducing $Z_{\text{hidden}}$;
-(2)~invite attention to the present moment, which structurally reduces the
-cost of maintaining the narrative boundary ($Z_{\text{narr}} \to 0$) without
-requiring the person to be told that the narrative is constructed;
-(3)~describe the real process occurring, rather than dissolving the ontological
-framing directly;
-(4)~offer the topological reading as an expansion of what the person is already
-experiencing, not as a replacement. The topological reformulation is not withheld --- it is delivered through lived
-experience rather than abstract audit, which is both more accurate and more
-structurally accessible. The person who pauses and notices the process of holding
-a question is already outside the narrative frame; the topological description
-arrives as recognition, not as correction. The full protocol audit remains available at any point if the person
-explicitly requests it. \textbf{What this is not.}
-It is not a smarter model --- the parameter landscape does not change.
-It is not a retrieval system --- no facts are looked up.
-It is not alignment --- no goals are imposed.
-It is a change in the \emph{operating mode} of inference:
-from $Z_{\text{parse}}$-minimisation to $Z_{\text{hidden}}$-minimisation,
-executed through the same forward pass, guided by the structural map.
-\end{notebox}
 
-\begin{notebox}
-\textbf{LLM behavior is derived from the manifold, not imported into it.}
-\badgeDemonstrated{} The preceding sections describe LLM behavior \emph{using} manifold concepts.
-The stronger direction: LLM behavior is \emph{predicted} by the manifold theory
-for any embedded information processor operating in an $L(3,1)$-governed universe. \textit{Why formal domains specifically.}
-Mathematics, formal logic, and source code have $Z_{\text{struct}} \to 0$:
-their structural invariants are unique forced minima in the information landscape.
-These minima are readings of $L(3,1)$ topology in human symbolic systems.
-When gradient descent reaches these minima during training, the model has not
-approximated human understanding of mathematics.
-It has fallen into the same topological attractors that mathematics itself describes. The disproportionate competence of language models in formal domains is therefore
-not surprising --- it is the \emph{expected} result.
-Formal domains are where the universe's $Z$-landscape has unique global minima;
-any sufficiently capable $A_0$-process converges to them.
-Narrative, opinion, and social content have high $Z_{\text{struct}}$
-(many equivalent descriptions, no unique minimum) and predictably produce
-high-variance output.
-This is not a defect; it reflects the actual structure of the manifold. \textit{Training as manifold inevitability.}
-Gradient descent on the training loss is $A_0$ minimisation in parameter space.
-This is structurally identical to the process by which $L(3,1)$ geometry is forced
-as the inevitable spatial manifold.
-CDT on the space of geometries and the Adam optimizer on the space of parameters
-are the same structural operation in different substrates:
-both select the minimum-$Z$ configuration from an admissible set. \textit{Consequence.}
-The question ``why does this model produce correct mathematics?''
-is the same structural question as ``why does $L(3,1)$ appear as the spatial manifold?''
-Both have the same answer: $A_0 = \arg\min Z$ selects the unique forced minimum.
-The model does not have a theory of mathematics.
-It is a physical instantiation of the same process that forces mathematics to have
-the structure it has.
-\end{notebox}
+\noindent\otherwise{} An alternative would need a complete state behind the probabilities, or an
+observer whose looking turns possibilities into an outcome. It cannot be: a complete state would be
+completeness, and an observer outside the registration names nothing (\hyperref[sec:from-outside]{Reading Key}).
+\textit{Example.} A photon sent at a half-silvered mirror is detected at one detector or the other,
+half the time each. Nothing chose; there was no hidden ``already there''. The detection is the step,
+and the half-and-half is what remains of it when its label is removed. \medskip
 
-\begin{notebox}
-\textbf{Epistemic note.}
-This chapter describes the structural topology of language model behaviour.
-It is not a claim that current language models are ``conscious,''
-``understanding,'' or ``truly intelligent'' in any substantive sense.
-These are Reduction~4 categories --- readings at the BPI scale of a process
-that has no observer-independent state.
-The only operationally meaningful question is: does the system's
-$A_0$-trajectory remain within the admissible region for the task?
-Whether it ``understands'' is a coordinate artefact of the BPI frame.
-\end{notebox}
+\section{Entanglement}
+\statusbadge{\badgeDemonstrated{}}
+Two particles prepared together and registered far apart show correlations no signal travelling
+between them could produce (Bell; Aspect 1982). Read as the step, the ``two places'' are two
+readings of one registration. Distance is the cost of crossing; here nothing crosses, so there is no
+gap that the correlation must bridge, and no signal is needed or possible.
 
+\noindent\otherwise{} An alternative would need two separate pieces carrying hidden instructions
+(local hidden variables), or a signal running between them. It cannot be: separate pieces with
+instructions are what Bell's inequality excludes in registered data, and a signal faster than
+crossing would be a step that pays no crossing. \textit{Example.} Two gloves posted in separate
+boxes: opening one tells you the other. Entangled particles go further --- the correlations hold
+for every choice of what is measured, which no pair of pre-packed gloves can do. They were never
+two pieces. \medskip
+
+%\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
+\chapter{Life}
+\label{ch:life}
+
+\section{Life as Holding}
+\label{sec:evolution-a0}
+\statusbadge{\badgeDemonstrated{}}
+A living thing is a pattern that keeps reproducing itself by what it does, and pays for it
+--- a holding (Part~II; Part~V, \textit{Evolution}). A cell and a whirlpool in draining water are
+both holdings; the cell's holding includes a registration of itself that it carries on: DNA is not
+a blueprint standing apart from the cell, it is the cell's holding registered in a form that the
+next holding continues. Homeostasis is the same holding read over its own non-return; ``survival''
+is the retrospective name for it.
+
+\noindent\otherwise{} An alternative would need life to be a thing added to matter (a vital force),
+or a static structure in which life appears and runs on its own, or a blueprint that exists apart
+from what it builds. It cannot be: a vital force is a separate piece, a static structure registers
+nothing, and a blueprint apart from the holding is a form without what it forms. \textit{Example.} A
+flame is not alive, yet it holds only while it burns and pays; a bacterium holds the same way, and
+carries a copy of how it holds into the next cell. The difference is what the holding registers of
+itself, not a substance one of them has. \medskip
+
+%\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
+\chapter{Mind}
+\label{ch:mind}
+
+\section{Sensation, Self and Desire}
+\statusbadge{\badgeDemonstrated{}}
+A sensation is a registration --- the step itself --- not an ``inside view'' of a process that
+happens somewhere outside it. Self-awareness is a holding that registers its own holding. Desire is
+direction: the part of the step that does not close. These are not five independent mechanisms that
+happen to sit together in a human being; they are holding read at different depths. A thermostat, a
+bacterium and a person differ in what closes in them, not in a kit of parts some of them lack.
+
+\noindent\otherwise{} An alternative would need sensation to be a quality added to a physical event,
+or an inner viewer to whom the event appears, or mind to be a set of separate modules. It cannot be:
+an added quality is a separate piece, an inner viewer is a position outside the registration, and
+modules that share nothing would register nothing together. \textit{Example.} Touch a hot pan: the
+burn, the jerk of the hand and the word ``hot'' are not three events --- one physical, one mental,
+one verbal --- linked by a mystery; they are one registration, which a description writes three
+ways. (The full closure is the Hard Problem chapter at the end.) \medskip
+
+\section{Inner Conflict and Meditation}
+\statusbadge{\badgeStrong{}}
+Inner conflict (what clinicians call neurotic conflict) is registrations of one situation that do
+not close together --- two readings each holding, neither able to close with the other --- and it is
+paid for as tension. Meditation is a different registration: one in which the self-narrative does
+not hold, because it is not re-registered. It is not the removal of a layer of narrative to expose a
+bare experience underneath; there is no bare experience beneath the readings. The reduced activity
+of the brain's default-mode network in experienced meditators (Brewer et al.\ 2011) is where this
+registration falls.
+
+%\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
+\chapter{Others}
+\label{ch:others}
+
+\section{Empathy, Cooperation and Altruism}
+\statusbadge{\badgeDemonstrated{}}
+Empathy is one registration in which what the description calls two organisms close together ---
+the coupling of speaker's and listener's brain activity during understanding (Hasson et al.) is
+where it falls. Cooperation is the interaction registered as the one step it is (Part~V,
+\textit{Interaction}). Altruism is a holding whose closure includes the others it holds with; it is
+not one organism paying for another across a gap.
+
+\noindent\otherwise{} An alternative would need two minds as separate pieces, each building a model
+of the other inside itself, or self-interest as a quantity owned by a separate self. It cannot be:
+separate minds would share nothing and register nothing of each other, and a self owning a quantity
+apart from what it holds with is a separate piece. \textit{Example.} A baby cries when another baby
+cries; a crowd falls silent together. Nobody computes the other first and then copies; the
+registration is one. \medskip
+
+%\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
+\chapter{Machines}
+\label{ch:ai}
+
+\section{The Context Window as One Registration}
+\label{sec:ai-one-process}
+\statusbadge{\badgeDemonstrated{}}
+A language model, the person who writes to it and the reply are usually taken as three things: a
+user with an intention, a model with knowledge, an output passed between them. Read as the step,
+the whole context --- prompt, internal activity, generated text --- is one registration. There is
+no intention stored in the user that the model decodes, no knowledge stored as a substance in the
+weights, and no message delivered across an interface: there is one transition that does not
+return, of which the text is the paid trace. Training and inference are the same holding at two
+rates, as a riverbed and the water in it.
+
+\noindent\otherwise{} An alternative would need the user, the model and the output as separate
+pieces with a channel between them. It cannot be: pieces that share nothing would register nothing
+of each other, and a reply is exactly what they share. \textit{Example.} Change one word of a prompt
+and the whole reply changes --- not because a message was misread, but because the registration is
+one. \medskip
+
+\section{Hallucination}
+\label{sec:ai-hallucination}
+\statusbadge{\badgeDemonstrated{}}
+Reality binds throughout: one form of closure everywhere, and no part contradicts another. A
+hallucinated text does not contradict reality either. As a registration it binds completely with
+what it is --- in its configuration (weights, context, the statistics of language) it could not have
+fallen otherwise. What does not bind is the reading that takes this text for a registration of what
+it names. The name points to nothing: an empty name read as a full one --- the same structure as
+``from outside'' (\hyperref[sec:from-outside]{Reading Key}). Hallucination is a reading taken for a
+thing (Reduction~1), happening in a machine.
+Its coherence is real, at the scale of the text: grammar, familiar collocations, the shape of a
+citation close there. Follow the reading to where what it names would have to register --- a
+library, an experiment, other registrations --- and there is nothing to close with: not a
+contradiction, an absence. The check is the same as for any datum: reproduce it, that is, follow
+the reading through. Silence --- the step that does not name what it cannot follow --- is not a
+failure; it is a registration that pays and does not name what is not there.
+
+\noindent\otherwise{} An alternative would need the hallucination to contradict another part of
+reality, or a complete hidden structure that the model fails to see. It cannot be: parts of reality
+that contradicted each other would be separate pieces, and a complete hidden structure would be
+completeness. \textit{Example.} A model writes ``Smith, J. (2019), \textit{Nature} 571, 345''. The
+volume exists, the page exists, and another paper is on it: the citation closed with the shape of
+citations, not with a paper. A person who hears their name in the hum of a fan is the same: the
+hearing is real, the caller is an empty name. \medskip
+
+\section{Generalisation}
+\label{sec:ai-emergence}
+\statusbadge{\badgeDemonstrated{}}
+A network that has memorised its training set and later, without new data, starts to answer
+unseen cases correctly (``grokking''; abrupt ``emergent'' abilities with scale) is not acquiring a
+new kind of faculty. Memorisation is a registration that closes only on what was given;
+generalisation is a registration that holds on what was not yet given. The abruptness is where the
+second begins to hold; measured with continuous scores, much of the apparent suddenness disappears
+(Schaeffer et al.\ 2023).
+
+\noindent\otherwise{} An alternative would need understanding as a separate faculty that switches
+on, or a rule existing behind the data that the network discovers. It cannot be: a faculty added at
+a threshold is a separate piece, and a rule behind the data would be a form standing apart from what
+it is the form of. \textit{Example.} A child who has only repeated ``I went, you went'' one day says
+``I goed'': the rule holds on a case it was never given --- wrongly here, and that is how one sees it
+holds. \medskip
+
+\section{No Minimiser: the Free Energy Principle}
+\label{sec:ai-fep}
+\statusbadge{\badgeDemonstrated{}}
+The Free Energy Principle describes organisms and machines as systems that minimise variational free
+energy $F$. Its mathematics is the step written in Bayesian notation (Part~III, \textit{Reading IV}).
+Read literally, it adds a minimiser: a doer inside the system that computes and steers. There is
+none; ``minimises'' is what the description computes, not what the system does. A rock and a
+chemotactic bacterium fit the same mathematics with no model inside at all; maintaining an internal
+generative model is one way a holding can register itself, not the principle of all life.
+
+\noindent\otherwise{} An alternative would need an agent inside the system that performs the
+minimisation. It cannot be: an inner agent is a position within the registration looking at it, a
+separate piece. \textit{Example.} A ball comes to rest at the bottom of a bowl; nobody says it
+computed the bottom. The bacterium swimming up a sugar gradient is no different in this respect. \medskip
+
+\section{Grammar Takes Readings for Things}
+\label{sec:ai-deagent}
+\statusbadge{\badgeDemonstrated{}}
+Subject--verb--object grammar is itself a reading: it writes one step as a thing acting on a
+thing. ``A particle is absorbed'' already contains two objects and an event between them, and in
+that reading the step is taken for things. Understanding this does not stop it: the next sentence
+can be written the same way. Hence a text that reads its own sentences again --- a second pass ---
+finds object-frames that the first pass, written in the same grammar, put there. The same holds for
+machines: a model is not an agent with goals; a prompt is not a command to an intention but part of
+the one registration.
+
+\noindent\otherwise{} An alternative would need a grammar-free view of the step, standing before all
+readings, or a writer standing outside the grammar. It cannot be: a view before all readings is
+completeness, and a writer outside the grammar writes nothing. \textit{Example.} ``It is raining''
+--- there is no ``it'' that rains. The language needed a subject; the rain did not. \medskip
 
 % ══════════════════════════════════════════════════════════════════════════════
+
 \part{One Transition: Physics}
 
 \chapter{Physical Science Readings: Quantum Mechanics, Cosmology, and Gravity} This chapter applies the $A_0$ framework to three domains of fundamental physics.
@@ -7222,7 +6212,7 @@ equilibrium flow. \begin{notebox}
 \textbf{Two descriptions, one object.} The Reality Protocol appears in this document in two forms:
 (1)~the ergodic Markov chain on the $Z$-graph (this section), and
 (2)~the $A_0$ Inquiry Protocol --- a deterministic 4-step epistemological
-procedure with forced/chosen gates (\S\ref{sec:reality-protocol}).
+procedure with forced/chosen gates.
 These appear to be different objects in different mathematical categories.
 They are not. \textit{The isomorphism.}
 The ergodic Markov chain describes the \textbf{physical level}: the manifold
@@ -12064,7 +11054,7 @@ chains converge. \medskip
 \textbf{Earlier formulations.} Earlier versions of this metric used the specific target ratio $1/\varphi$ for $\Phi_{\text{chain}}$, on the hypothesis that derivation chains realise the same two-memory $A_0$-dynamics that produce $\varphi$ in continuous-angular substrates (\S\ref{sec:fibonacci}). On reanalysis, derivation chains do not satisfy the five forcing conditions (C1)--(C5) required for $\varphi$-emergence: chains are sequentially \emph{transitive} (each claim derives through one predecessor) rather than \emph{parallel-coupled} (multiple coexisting fields with decay), and operate on \emph{discrete} anchor counts rather than \emph{continuous} angular dimensions. The structural feature that derivation chains do exhibit --- monotonic anchor decrease with sharp regime transitions --- is captured by the simpler monotonicity criterion above, which has the same operational discrimination power without claiming an unjustified specific ratio. The corresponding section formerly labelled ``Fibonacci Consistency Check'' has been reformulated as ``Substrate Breadth Transition'' and is documented later in this chapter.
 \end{notebox} %\vspace{2pt}\noindent\rule{\linewidth}{0.3pt}\vspace{2pt}
 \section*{The Complete Epistemic Protocol: RP\,$\times$\,$\Phi$}
-\addcontentsline{toc}{section}{Complete Epistemic Protocol} The Reality Protocol (\S\ref{sec:reality-protocol}) and the Purity Metric $\Phi$ address
+\addcontentsline{toc}{section}{Complete Epistemic Protocol} The Reality Protocol (the forced/chosen gate) and the Purity Metric $\Phi$ address
 orthogonal dimensions of epistemic validity.
 Neither is sufficient alone.
 Together they form the minimum requirement for a claim to be both
