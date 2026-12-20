@@ -551,7 +551,7 @@ R1: Objects as fundamental
 
 R2: BPI outputs as fundamental 
 → Not included: 3D Euclidean space and linear time as ontological primitives
-→ Remains: three = the step's directions, whose transitions are the directions; one time = its one orientation;
+→ Remains: one step — its closure written three ways (σ³ = 1: any two readings give the third) and the way round it goes (σ ≠ σ⁻¹, the non-return); space = the cost of crossing read in that closure, time = the non-return itself (not an axis, not a dimension);
 Euclidean R³ as *container* is a BPI reification artefact
 → Time = the step not returning, read as order (Landauer: what is paid is not refunded)
 
@@ -671,7 +671,7 @@ READINGS OF THE ONE STEP (what is what, not numerical outputs)
 CS = lk = 1/3           closing part = label (charge in thirds, triality)
 characters of ℤ₃        three generations; complex amplitudes
 Koide                   the one step in three characters: one line, one plane (φ(3)/2 = 1); K = 2/3, δ registered, not derived
-Λ²ℝ³ ≅ ℝ³               three directions; vortex stretching
+Λ²ℝ³ ≅ ℝ³               the closure written three ways; vortex stretching
 the step is whole       quantisation (what closes, closes whole: ∮p dq = nh, ℓ, flux quanta; the step is a third of its closure)
 Landauer cost           time, distance, mass, gravity (one cost in two readings)
 Lawvere bound           no completeness; probability
@@ -2587,7 +2587,7 @@ MIXING TOPOLOGY AND MASS SCALES
 
 [N301 / N302 / N303 / N305 / N306 / N307 / N308 / N309] (Mathematics as $A_0$)
 Status: DEMONSTRATED | A=3
-CLAIM: Mathematics is the coordinate expression of $A_0$. Modus ponens = the step that cannot be otherwise from its premises. Probability = how whole registrations fall when what is asked is not among what is registered (Lawvere) — not a fraction of hidden paths against a total ($Z_{total}$ would be completeness). DLA = the step read at $r < r_0$, its stochasticity the step unresolved by the description. $A_0$ is unique by definition (IsArgminZ = IsStep = IsUniqueSolution); convexity, compactness and Banach contraction are descriptions in which uniqueness is written, not its source; the Banach fixed point is the step returning itself ($A_0(A_0)=A_0$), not a ground state reached by iteration from an initial state. Time (1D) is the expression of $I_{Null}$. The closure carrying $\mathrm{CS}=1/3$ with one step and no return is $\mathbb{Z}_3$ (Step 3e).
+CLAIM: Mathematics is the coordinate expression of $A_0$. Modus ponens = the step that cannot be otherwise from its premises. Probability = how whole registrations fall when what is asked is not among what is registered (Lawvere) — not a fraction of hidden paths against a total ($Z_{total}$ would be completeness). DLA = the step read at $r < r_0$, its stochasticity the step unresolved by the description. $A_0$ is unique by definition (IsArgminZ = IsStep = IsUniqueSolution); convexity, compactness and Banach contraction are descriptions in which uniqueness is written, not its source; the Banach fixed point is the step returning itself ($A_0(A_0)=A_0$), not a ground state reached by iteration from an initial state. Time is the non-return itself (not an axis, not a dimension). The closure carrying $\mathrm{CS}=1/3$ with one step and no return is $\mathbb{Z}_3$ (Step 3e).
 NOT: this collapses logic into physics (they share variational structure) $\cdot$ DLA applies to hierarchical super-hubs.
 
 [N310] (Gödel's Theorem as Corollary of the Registration Lemma)
