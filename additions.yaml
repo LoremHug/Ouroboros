@@ -8412,9 +8412,9 @@ edges:
     label: randomness_is_Z_hidden_compression_artifact
     edge_status: D
     justification: |
-      Apparent randomness = the label-free content of the step
-      written in a basis; not a compression of a deterministic but
-      inaccessible K(F) content (there is no complete content).
+      Apparent randomness = how whole registrations fall when what is
+      asked is not among what is registered; not a compression of a
+      deterministic but inaccessible content (there is no complete content).
       N014 is N112 read as "what randomness actually is".
     why_forced: |
       Without N112's containment, randomness lacks structural source;

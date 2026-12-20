@@ -608,7 +608,7 @@ BPI (registration at biological scale; historically "biological perceptual inter
 A registration --- a step; there is nothing for it to cover. Not a conscious agent, not a
 subsystem of a whole, not a map from a full manifold onto an interface (there is none).
 "Resolution" names the scale at which a registration reads; not a ratio K(O)/K(F) (no K(F)).
-small scale: labels do not close (quantum reading); large scale: labels close (classical reading); no complete registration exists
+single registration: what is asked (which path) is not carried — the question names nothing there (quantum reading); many registrations: they carry it together (classical reading); every registration is whole; no complete registration exists
 
 r₀ (decoherence boundary)
 r₀ = √(ℏ²/mk_BT) [thermal de Broglie length]
@@ -1746,7 +1746,7 @@ NOT: isomorphisms are metaphors $\cdot$ QM is fundamental
 
 [N014]
 Status: DEMONSTRATED | A=8 
-CLAIM: Symptom: Attributing ontological randomness to physical events; treating probability as a fundamental property of reality. Reading: probability is the step read where its label does not return (Lawvere: no registration reads itself whole) — not an observer's inability to access a full state; there is no full state.
+CLAIM: Symptom: Attributing ontological randomness to physical events; treating probability as a fundamental property of reality. Reading: probability is how whole registrations fall when what is asked is not among what is registered (Lawvere: no registration reads itself whole) — not an observer's inability to access a full state; there is no full state.
 NOT: see chapter context
 
 [N015]
@@ -2072,7 +2072,7 @@ QUANTUM REGIME, CONTEXTUALITY AND PROBABILITY
 [N061 / N062]
 Status: DEMONSTRATED | A=3 
 CLAIM: The Born rule $P(i) = |\langle i | \psi \rangle|^2$ is not a postulate borrowed from QM. It is derived from the Registration Lemma combined with the complex geometry of the $Z$-gradient field and Gleason’s uniqueness theorem. The density matrix $\rho = |\psi\rangle\langle\psi|$ is the minimal sufficient statistic for an observer with $Z_{hidden} > 0$ predicting transition outcomes — the natural object of an incomplete-access description.
-NOT: the Born rule is a postulate $\cdot$ the phase is a value hidden in a full manifold (it is the direction, registered only in label-independent combinations) $\cdot$ probability is ontic randomness $\cdot$ collapse is a physical event acting on a list of outcomes.
+NOT: the Born rule is a postulate $\cdot$ the phase is a value hidden in a full manifold (it is the direction, registered only in rephasing-invariant combinations) $\cdot$ probability is ontic randomness $\cdot$ collapse is a physical event acting on a list of outcomes.
 
 [N063 / N064 / N065 / N066] (Kochen-Specker Theorem)
 Status: DEMONSTRATED | A=3
@@ -2207,8 +2207,8 @@ TOPOLOGY
 
 [N112] (Registration Lemma — Full Statement)
 Status: DEMONSTRATED | A=5
-CLAIM: Completeness has no reading where there is registration. In the description a step that moves (an endomap with no fixed point) and a point-surjective self-encoding cannot both be written — Lawvere's fixed-point theorem read without an outside position (kernel: self_encoding_bounded with the oriented Z_3 step, which moves every label). Registration is the step that moves; therefore completeness does not exist — not inaccessible, not unreached, held nowhere. $K(\mathcal{O}) < K(\mathcal{F})$ is shorthand for this, not a comparison of two magnitudes: there is no observer inside a whole and no whole. The same input (motion) gives Landauer's many-to-one: completeness having no reading and no return are one fact read as description and as cost. $Z_{hidden} > 0$ is the non-return of registration (paid debt), not concealed content. Consequences:
-(1) Born rule: the label-free content of the step written in a basis (N057, N061);
+CLAIM: Completeness has no reading where there is registration. In the description a step that moves (an endomap with no fixed point) and a point-surjective self-encoding cannot both be written — Lawvere's fixed-point theorem read without an outside position (kernel: self_encoding_bounded with the oriented Z_3 step, which moves every label). Registration is the step that moves; therefore completeness does not exist — not inaccessible, not unreached, held nowhere. There is no observer inside a whole and no whole. The same input (motion) gives Landauer's many-to-one: completeness having no reading and no return are one fact read as description and as cost. $Z_{hidden} > 0$ is the non-return of registration (paid debt), not concealed content. Consequences:
+(1) Born rule: how whole registrations fall when what is asked is not among what is registered; no state exists before the registrations (N057, N061);
 (2) $\mathbb{Z}_3$ eigenspaces: at sub-$r_0$ scale, Z_3 action forces complex phases (N094);
 (3) Quantum formalism: Hilbert space + Born rule are forced by $Z_{hidden} > 0$ (N321).
 NOT: $Z_{hidden} = 0$ is possible with better instruments · this is a subjective limitation · an observer is a sub-system with fewer degrees of freedom than a full manifold whose state it cannot store (container; completeness does not exist) · $K(\mathcal{F})$ is a value held by the manifold.
@@ -2668,7 +2668,7 @@ MIXING TOPOLOGY AND MASS SCALES
 
 [N301 / N302 / N303 / N305 / N306 / N307 / N308 / N309] (Mathematics as $A_0$)
 Status: DEMONSTRATED | A=3
-CLAIM: Mathematics is the coordinate expression of $A_0$. Modus ponens = the step that cannot be otherwise from its premises. Probability = the step read where its label does not return (Lawvere) — not a fraction of hidden paths against a total ($Z_{total}$ would be completeness). DLA = the step read at $r < r_0$, its stochasticity the step unresolved by the description. $A_0$ is unique by definition (IsArgminZ = IsStep = IsUniqueSolution); convexity, compactness and Banach contraction are descriptions in which uniqueness is written, not its source; the Banach fixed point is the step returning itself ($A_0(A_0)=A_0$), not a ground state reached by iteration from an initial state. Time (1D) is the expression of $I_{Null}$. The closure carrying $\mathrm{CS}=1/3$ with one step and no return is $\mathbb{Z}_3$ (Step 3e).
+CLAIM: Mathematics is the coordinate expression of $A_0$. Modus ponens = the step that cannot be otherwise from its premises. Probability = how whole registrations fall when what is asked is not among what is registered (Lawvere) — not a fraction of hidden paths against a total ($Z_{total}$ would be completeness). DLA = the step read at $r < r_0$, its stochasticity the step unresolved by the description. $A_0$ is unique by definition (IsArgminZ = IsStep = IsUniqueSolution); convexity, compactness and Banach contraction are descriptions in which uniqueness is written, not its source; the Banach fixed point is the step returning itself ($A_0(A_0)=A_0$), not a ground state reached by iteration from an initial state. Time (1D) is the expression of $I_{Null}$. The closure carrying $\mathrm{CS}=1/3$ with one step and no return is $\mathbb{Z}_3$ (Step 3e).
 NOT: this collapses logic into physics (they share variational structure) $\cdot$ DLA applies to hierarchical super-hubs.
 
 [N310] (Gödel's Theorem as Corollary of the Registration Lemma)
