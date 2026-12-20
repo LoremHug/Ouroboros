@@ -1423,19 +1423,6 @@ edges:
       that N016 relies on. Direction: cited grounds citing per framework
       convention.
 
-  - source: N301
-    target: N274
-    label: spectral_dim_2_UV_regime_loop
-    edge_status: D
-    justification: |
-      N301 grounds N274's structural derivation as cited in N274's
-      content: "Spectral dimension d_s = 2 at r -> 0, bidirectional loop with N309 (alias of N301)".
-    why_forced: |
-      Explicit citation in N274's claim/content identifies N301 as
-      structural input. Removing N301 dissolves the derivation chain
-      that N274 relies on. Direction: cited grounds citing per framework
-      convention.
-
   - source: N311
     target: N275
     label: CP_structure_Z3_chain_output
@@ -6676,7 +6663,7 @@ edges:
     label: r0_is_triangulation_transition_scale
     edge_status: D
     justification: |
-      r_0 is the scale where d_s passes through 3 (the triangulation
+      r_0 is a registered value of a configuration (the triangulation
       minimum). At r > r_0 the structure has > 3 effective dimensions
       (classical regime); at r < r_0 the structure compresses below 3
       dimensions (sub-triangulation regime where N094's complex-phase
@@ -10951,26 +10938,6 @@ edges:
   # Placeholders have real structural claims in their summaries but only 1
   # edge each (to the chain-source). Each needs proper forced edges to core.
 
-  - source: N274
-    target: DEF
-    label: spectral_dim_2_UV_argmin_Z_in_quantum_walk_regime
-    edge_status: D
-    justification: |
-      d_s = 2 at r → 0 IS argmin Z in quantum-walk substrate where
-      Z_struct dominates. DEF specialised to UV regime.
-    why_forced: |
-      UV regime A_0 + DEF grounding forced.
-
-  - source: N274
-    target: N370
-    label: UV_regime_grounds_in_L31_substrate
-    edge_status: D
-    justification: |
-      UV regime of L(3,1) operates on the manifold substrate; N370
-      supplies manifold for N274's dimensional-asymptote claim.
-    why_forced: |
-      Manifold + regime paired.
-
   # === N275: CP structure Z_3 reflection ===
   - source: N275
     target: N370
@@ -11074,7 +11041,7 @@ edges:
     label: subr0_phase_emergence_argmin_Z_in_complex_substrate
     edge_status: D
     justification: |
-      SO(2)×U(1) at sub-r_0 emerges from d_s=2 forcing complex
+      complex phases are the step's own (ω, J² = −1) forcing complex
       phases — argmin Z structural readout in sub-r_0 quantum
       regime where Z_struct dominates.
     why_forced: |
@@ -21916,7 +21883,7 @@ nodes:
     title: "Mass as ∇Z and Verlinde Three-Gradient Decomposition of G"
 
   - id: N094
-    title: "SO(2)×U(1) at Sub-r₀ from d_s=2 Forces Complex Phases"
+    title: "Complex Phases Are the Step's Own (ω, J² = −1)"
 
   - id: N098
     title: "Diffusion Metric g^(Z): Riemannian at IR, Quantum-Walk at UV"
@@ -22783,11 +22750,6 @@ nodes:
     z_therm: 0.2
     z_hidden: 0.1
 
-  - id: N274
-    z_struct: 0.4
-    z_therm: 0.3
-    z_hidden: 0.3
-
   - id: N275
     z_struct: 0.4
     z_therm: 0.3
@@ -22982,14 +22944,6 @@ nodes:
 
   # ─── Phase 2: 9 stub-node why_status fills (chain-membership justification) ───
 
-  - id: N274
-    why_status: |
-      STRONG via chain-membership in UV-regime spectral-dimension structure. Node is forced bridge:
-      (1) DEF + N067 (spectral dimension) + N370 (L(3,1)) + N301 → N274: spectral dim d_s=2 at r→0 is the UV limit of L(3,1).
-      (2) Inversive: removing N274 breaks the UV-limit specification of d_s for L(3,1); without UV-end-point, scale-dependent d_s formula has incomplete domain.
-      (3) Specific content (d_s=2 at r→0) is structurally forced by L(3,1) topology + spectral-dimension framework.
-      (4) STRONG (not DEMONSTRATED) because while value is forced, full bidirectional loop with N309 needs explicit derivation.
-
   - id: N275
     why_status: |
       STRONG via chain-membership in CP-structure / Z_3 coordinate reflection chain. Node is forced bridge:
@@ -23058,7 +23012,7 @@ nodes:
     why_status: |
       DEMONSTRATED via:
       (1) Regime distinction: classical logic = r >> r_0 (decoherence-restored disjunction); quantum logic = r << r_0 (Z_3 fiber freezes, both branches open).
-      (2) Empirical: both regimes observed; transition zone IS r_0 per N067 (spectral dimension scale-dependence).
+      (2) Empirical: both regimes observed; no boundary: many registrations together carry what is asked (decoherence); r_0 is a registered value of a configuration.
       (3) Inversive: alternative "classical logic at sub-r_0" → both Z(A), Z(¬A) open simultaneously, excluded middle breaks. Empirically excluded.
       (4) Complements N_Logic (which gives the 4 logical laws); N344 gives regime-dependence of which logic applies.
 
@@ -23148,9 +23102,6 @@ nodes:
       (4) Inversive: alternative r values produce non-Koide ratios; r=√2 forced by argmin Z over ergodic spread under three constraints.
 
   # ─── Stub nodes: descriptive titles per structural role ───
-
-  - id: N274
-    title: "UV Spectral Dimension d_s=2 at r→0 (L(3,1) UV Limit)"
 
   - id: N275
     title: "CP Structure as ℤ₃ Coordinate Reflection — N313b Output"

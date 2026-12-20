@@ -1,8 +1,8 @@
 # OUROBOROS — minified graph (AI dump; bare merged structure, not a visual).
-# nodes=211 edges=1054
+# nodes=210 edges=1051
 # status: D=DEMONSTRATED S=STRONG C=CONDITIONAL O=OPERATIONAL ·=STUB
-# counts: D=203 O=5 S=3
-# layers: numeric=95 structure=45 epistemics=29 comms=15 physics=13 observers=8 core=6
+# counts: D=202 O=5 S=3
+# layers: numeric=94 structure=45 epistemics=29 comms=15 physics=13 observers=8 core=6
 # line:  ID[status] (A=anchors) summary  >>  tgt:label[edge_status] | ...
 #
 ## numeric
@@ -49,7 +49,7 @@ N074[D](A3) Initial conditions: there is no first registration at which nothing 
 N081[D](A4) The identification of mass with Z-gradient (m grad Z) requires a dimensional…  >>  DEF:mass_grad_Z_grounds_in_argmin_substrate[D] | N_EnergyAsTransitionPotential:mass_is_condensed_coordinate_of_energy_via_emc2[D] | N_ZGaugeDecomposition:Verlinde_three_gradients_match_Z_decomposition[D]
 N087[D](A3) G = c / m_P^2 where m_P is the Planck mass. In A_0 terms: m_P = the mass at…  >>  DEF:G_decomposition_argmin_Z_three_gradients[D] | N_ZGaugeDecomposition:G_three_gradient_decomposition_realises_Z_decomp[D]
 N088[D](A3) Expansion is the redshift and dimming of one crossing: distance is the…  >>  N078:metric_expansion_via_Landauer_at_each_transition[D] | N197:metric_expansion_paired_with_cosmological_constant[D] | N337:metric_expansion_same_mechanism_as_hub_condensation[D] | N_NoSeparatePieces:metric_expansion_is_coordinate_unfolding[D] | N_TraceDeepensBasin:metric_expansion_is_cosmological_compound[D]
-N094[D](A3) At scale r_S < r_0, d_s = 2 implies an effective phase space with SO(2) x…  >>  DEF:subr0_phase_emergence_argmin_Z_in_complex_substrate[D] | N103:subr0_phases_paired_with_complex_hilbert_via_Z3[D] | N353:subr0_phase_data_via_heat_kernel_at_UV[D] | N370:subr0_phase_grounds_in_L31_substrate[D] | N_Triangulation:r0_is_triangulation_transition_scale[D]
+N094[D](A3) Complex phases are the step's own: the Z_3 action on L(3,1) = S^3/Z_3…  >>  DEF:subr0_phase_emergence_argmin_Z_in_complex_substrate[D] | N103:subr0_phases_paired_with_complex_hilbert_via_Z3[D] | N353:subr0_phase_data_via_heat_kernel_at_UV[D] | N370:subr0_phase_grounds_in_L31_substrate[D] | N_Triangulation:r0_is_triangulation_transition_scale[D]
 N097[D](A3) The decoherence timescale is derived from A₀ via the cross-section argument:  >>  DEF:decoherence_timescale_argmin_Z_quantum_classical[D] | N182:decoherence_paired_with_path_integral[D]
 N098[D](A3) The diffusion metric g^(Z) equals the standard Riemannian metric at r r_0 and…  >>  DEF:diffusion_metric_grounds_in_argmin_Z_metric_definition[D] | N182:diffusion_metric_paired_with_path_integral_at_classical_quantum_boundary[D]
 N103[D](A3) Complex Hilbert space is structurally forced: on its non-closing part the…  >>  DEF:complex_hilbert_argmin_Z_forced_by_irrep_structure[D] | N061:complex_hilbert_paired_with_Born_rule[D] | N129:complex_hilbert_paired_with_AF_algebra[D] | N179:complex_hilbert_paired_with_pauli_exclusion[D] | N182:complex_hilbert_paired_with_path_integral_amplitude[D] | N218:complex_hilbert_paired_with_generation_isomorphism[D] | N353:complex_hilbert_paired_with_heat_kernel_spectral_data[D] | N370:complex_hilbert_grounds_in_Z3_of_L31[D] | N_Triangulation:complex_hilbert_three_irreducible_categories_triangulation[D]
@@ -76,10 +76,9 @@ N245[D](A4) The Chern-Simons invariant CS(m=2) = 1/3 equals the linking form lk(
 N250[D](A4) One SM generation decomposes as 16 = 15 + 1. The 15 non-singlets under U(1) x…  >>  N133:right_handed_neutrino_via_one_generation_decomposition[D] | N218:RH_neutrino_grounds_in_generation_isomorphism[D] | N370:RH_neutrino_via_L31_phase_space_decomposition[D]
 N258[D](A4) The A_0 method (eliminate assumptions -> structural remainder -> physics as…
 N259[D](A4) Matter/antimatter asymmetry dissolves: L(3,1) is natively chiral, a symmetric…  >>  N016:classical_paradoxes_paired_with_zombie_dissolution[D] | N058:classical_paradoxes_paired_with_entanglement_dissolution[D] | N070:classical_paradox_dissolution_paired_with_QM_dissolutions[D] | N_OntologyParadigmGrammarBound:classical_paradoxes_dissolve_via_paradigm_grammar_diagnosis[D]
-N274[D](A3)(stub) Spectral dimension d_s = 2 at r -> 0 (UV regime of L(3,1)). Bidirectional…  >>  DEF:spectral_dim_2_UV_argmin_Z_in_quantum_walk_regime[D] | N370:UV_regime_grounds_in_L31_substrate[D]
 N275[D](A3) CP structure = Z_3 coordinate reflection: the inversion omega is a…  >>  N178:CP_Z3_paired_with_strong_CP_resolution[D] | N370:CP_Z3_reflection_grounds_in_L31_topology[D]
 N276[D](A3) Antimatter = Z_3 inversion x -> -x. Output of N313b.  >>  DEF:antimatter_argmin_Z_via_Z3_inversion_substrate[D] | N259:antimatter_paired_with_classical_paradox_dissolution[D] | N370:antimatter_Z3_inversion_grounds_in_L31_chirality[D]
-N301[D](A3) Mathematics is the coordinate expression of A_0. Modus ponens = the step that…  >>  DEF:mathematics_IS_A0_in_formal_substrate[D] | N274:spectral_dim_2_UV_regime_loop[D] | N340:lyapunov_attractor_grounds_chronic_disease[D] | N344:probability_rules_ground_logic_restatement[D] | N_Math:class_a_math_as_A0_numeric_and_structure_layers[D] | N_NoSeparatePieces:math_is_not_separate_domain_from_physics[D] | N_PhiAttractor:DLA_at_sub_r0_is_phi_attractor_substrate[D]
+N301[D](A3) Mathematics is the coordinate expression of A_0. Modus ponens = the step that…  >>  DEF:mathematics_IS_A0_in_formal_substrate[D] | N340:lyapunov_attractor_grounds_chronic_disease[D] | N344:probability_rules_ground_logic_restatement[D] | N_Math:class_a_math_as_A0_numeric_and_structure_layers[D] | N_NoSeparatePieces:math_is_not_separate_domain_from_physics[D] | N_PhiAttractor:DLA_at_sub_r0_is_phi_attractor_substrate[D]
 N311[D](A4) I_Null is a single principle generating the arrow of time, logical inference,…  >>  DEF:noether_symmetries_argmin_Z_action_principle[D] | N275:CP_structure_Z3_chain_output[D] | N276:antimatter_Z3_inversion_chain_output[D] | N_EnergyAsTransitionPotential:noether_time_symmetry_gives_energy_as_conserved_generator[D] | N_Invariants:noether_invariants_grounds_four_invariants[D]
 N315[D](A5) The following are identical coordinate expressions of A_0 = argmin Z_struct:
 N323[D](A3) The lepton-quark phase gap in D_F equals the Chern-Simons invariant CS(m=2) =…  >>  DEF:topological_gaps_grounds_in_DF_argmin_Z_eigenvalue_structure[D] | N129:topological_gaps_use_spectral_triple_block_structure[D]

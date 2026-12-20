@@ -547,17 +547,17 @@ Before building the theory, four classes of unverified postulates are removed:
 
 R1: Objects as fundamental
 → Not included: no empirical evidence for discrete bounded persistent entities
-→ Remains: Z-gradient topology (continuous field of transition resistance)
+→ Remains: the one transition (no field over points, no container)
 
 R2: BPI outputs as fundamental 
 → Not included: 3D Euclidean space and linear time as ontological primitives
-→ Remains: d_s(r₀) = 3 is a real topological property of L(3,1) at scale r₀;
+→ Remains: three = the step's directions, whose transitions are the directions; one time = its one orientation;
 Euclidean R³ as *container* is a BPI reification artefact
-→ Time = accumulated irreversible Z_therm debt (Landauer, confirmed experimentally)
+→ Time = the step not returning, read as order (Landauer: what is paid is not refunded)
 
 R3: Observer independence + ontological randomness + branching histories
 → Not included: observer cannot stand outside F (Registration Lemma)
-→ Remains: apparent randomness = Z_hidden > 0 from observer’s bounded resolution
+→ Remains: probability = how whole registrations fall when what is asked is not registered; no observer outside
 (reclassification, not elimination — whether Z_hidden itself has structure
 is outside any embedded observer’s accessible domain)
 → Note on R3a: OC Lemma proves epistemic incompleteness, not ontological
@@ -610,21 +610,10 @@ subsystem of a whole, not a map from a full manifold onto an interface (there is
 "Resolution" names the scale at which a registration reads; not a ratio K(O)/K(F) (no K(F)).
 single registration: what is asked (which path) is not carried — the question names nothing there (quantum reading); many registrations: they carry it together (classical reading); every registration is whole; no complete registration exists
 
-r₀ (decoherence boundary)
-r₀ = √(ℏ²/mk_BT) [thermal de Broglie length]
-Three coincident definitions at r₀:
-(1) d_s(r₀) = 3 (spectral dimension = 3)
-(2) Z_struct(r₀) = Z_therm (impedance balance)
-(3) r₀^therm = √(ℏ²/mk_BT) (thermal de Broglie length)
-These are three coordinate expressions of one topological fact.
-
-d_s(r) = 2 + 2r/(r+r₀) [spectral dimension]
-STRONG (functional form) / DEMONSTRATED (three limits)
-d_s → 2 at r→0 (quantum, Z₃ fiber freezes)
-d_s = 3 at r = r₀ (L(3,1) scale, decoherence boundary)
-d_s → 4 at r→∞ (classical, L(3,1)×ℝ)
-Note: functional form is simplest monotone interpolation between demonstrated
-limits, not derived analytically from first principles.
+r₀ = √(ℏ²/mk_BT) [thermal de Broglie length] — a registered value of a configuration (depends on m and T):
+roughly where many registrations together begin to carry what is asked (decoherence). Not a boundary placed
+between two laws, not a structural constant. No spectral dimension: a random walker returning in a container
+under an outer clock has no reading in the step.
 
 # ================================================================================
 THE FOUR INVARIANTS — FOUR READINGS OF THE ONE STEP
@@ -1092,11 +1081,6 @@ N323 ← also: N325, N326
 % ================================================================================
 
 
-[N274] (Stub — Referenced in Edge Lists)
-Status: DEMONSTRATED | A=3
-CLAIM: Spectral dimension $d_s = 2$ at $r \to 0$ (UV regime of $L(3,1)$). Bidirectional loop with N309.
-
-
 [N275] (CP Structure as ℤ₃ Coordinate Reflection)
 Status: DEMONSTRATED | A=3
 CLAIM: CP structure = $\mathbb{Z}_3$ coordinate reflection: the inversion $\omega \mapsto \bar\omega$ is a relabeling, realised on $L(3,1)$ by an orientation-preserving map (conjugation of both coordinates of $S^3 \subset \mathbb{C}^2$) — not a mirror; $L(3,1)$ is chiral. $\bar\theta = 0$ is read in N178: the one non-return is registered as CP violation, a further phase would be a second step or a free number. Output of N313b.
@@ -1307,7 +1291,7 @@ on reality. They are what "the topology has stable paths" means when unpacked.
 Asking "why do these invariants hold?" is asking why a topological space has the
 structure it has — which is asking why it is the space it is.
 
-WHY DEMONSTRATED: the four audits (R1-R4) remove unverified assumptions in sequence — each step is forced. R1 removes "fundamental objects" (no measurement establishes object-independent boundaries). R2 removes "privileged perception geometry" (spectral dimension $d_s(r)$ is scale-dependent — N067; GR: spacetime curvature; QM non-locality — N059). R3 removes "independent observer" (KS theorem: no context-independent value assignment — N063/N064; (the Registration Lemma = definition). R4 removes "separate purposive subject" (BPI = self-referential process = definition). What remains after four forced removals is not a choice — it is the topological structure that survives. The category error of ontology is DEMONSTRATED by the same chain: ontology's primitive ("object") has no topological referent by definition of topological space.
+WHY DEMONSTRATED: the four audits (R1-R4) remove unverified assumptions in sequence — each step is forced. R1 removes "fundamental objects" (no measurement establishes object-independent boundaries). R2 removes "privileged perception geometry" (GR: spacetime curvature; QM non-locality — N059). R3 removes "independent observer" (KS theorem: no context-independent value assignment — N063/N064; (the Registration Lemma = definition). R4 removes "separate purposive subject" (BPI = self-referential process = definition). What remains after four forced removals is not a choice — it is the topological structure that survives. The category error of ontology is DEMONSTRATED by the same chain: ontology's primitive ("object") has no topological referent by definition of topological space.
 WHY NOT A=∞: the claim that every specific pseudo-problem dissolves requires domain-by-domain verification. DEMONSTRATED: hard problem (N187), measurement problem (N112/KS), "why something" (referent absent by definition), free will (same dissolution — R1 boundary postulate removed). Further domains (e.g., personal identity across time) await explicit derivation.
 NOT: when using words "object", "thing", "entity" in responses — this does not mean N_Ontology is violated. Ontological language as shorthand for stable processes is permitted and useful. Only the ontological interpretation of these shorthands as primitives is excluded $\cdot$ this is eliminativist (it does not eliminate processes — it removes the
 category of "object" which was never topologically grounded) $\cdot$ we still
@@ -1846,18 +1830,8 @@ $dN/dt = rN(1 - N/K)$ has $N^* = K$ as a Lyapunov-stable fixed point (Lyapunov
 function $V = (N-K)^2$ decreases along trajectories) — the dynamical discharger,
 not Banach (an ODE relaxation is not a metric contraction map).
 
-N343 — Kleiber’s law $B = B_0 M^{3/4}$ (STRONG):
-West-Brown-Enquist (1997) derive the $3/4$ exponent from minimising transport
-impedance in a space-filling fractal network: $B \propto M^{d/(d+1)}$ where
-$d = 3$ (spatial dimension). Our $d_s(r_0) = 3$ (DEMONSTRATED, N067) coincides
-because space-filling biological transport networks have Hausdorff dimension $= d = 3$,
-which equals $d_s$ at the decoherence boundary. The $3/4$ exponent is the same
-topological reason as $d_s(r_0) = 3$ applied to metabolic scaling.
-STRONG (not DEMONSTRATED): the identification step is that biological capillary
-networks are empirically space-filling in 3D — anatomical fact, not derived from $A_0$.
 NOT: ecological niches are objects (they are regions of $Z$-landscape) ·
-$K$ is a biological free parameter (it is a $Z$-ratio) · Kleiber exponent
-is coincidentally $3/4$ (it follows from $d_s = 3$, same topology).
+$K$ is a biological free parameter (it is a $Z$-ratio).
 
 [N031 / N032 / N034] (Acoustics and Harmony)
 Status: DEMONSTRATED | A=3
@@ -2097,14 +2071,11 @@ it does not derive $G$ from more primitive quantities.
 
 \textbf{Precise gap:} Derive $m_P$ (or equivalently $l_P = \sqrt{\hbar G/c^3}$)
 from $A_0$ principles without using $G$ as input.
-This would require identifying a natural $A_0$ scale (e.g.\ the $d_s = 2$ UV limit
-of the spectral dimension, N067) with the Planck length.
-N067 gives $r_0 \sim 1$--10 nm $\gg l_P = 1.6 \times 10^{-35}$ m — they are
-26 orders of magnitude apart and cannot be identified.
+Units go through anchors: $G$ (and $l_P$) is a comparison with a registration, not a number the structure fixes.
 
 WHY NOT DEMONSTRATED: $G$ is the numerical coupling of the $\nabla Z_{\rm hidden}$
 gradient to the energy-momentum source. Its value sets the Planck mass, which is not
-derived from the topological content of $L(3,1)$ or the spectral dimension formula.
+derived from the topological content of $L(3,1)$.
 This is the same division as for masses (N354): $A_0$ gives the \emph{form},
 not the \emph{scale}.
 
@@ -2173,7 +2144,7 @@ NOT: $Z_{hidden} = 0$ is possible with better instruments · this is a subjectiv
 
 [N094 / N095 / N096]
 Status: DEMONSTRATED | A=3 
-CLAIM: At scale $r_S < r_0$, $d_s = 2$ implies an effective phase space with $SO(2) \times U(1)$ symmetry, natively producing complex phases. The $\mathbb{Z}_3$ action on $L(3,1) = S^3/\mathbb{Z}_3$ decomposes $L^2(L(3,1))$ into eigenspaces with eigenvalues $1, \omega, \omega^2$ where $\omega = e^{2\pi i/3}$. Quantum behaviour is the signal of a BPI observing $L(3,1)$ at resolution $r \approx r_0$, marking the quantum-to-classical transition.
+CLAIM: Complex phases are the step's own: the $\mathbb{Z}_3$ action on $L(3,1) = S^3/\mathbb{Z}_3$ decomposes $L^2(L(3,1))$ into eigenspaces with eigenvalues $1, \omega, \omega^2$ where $\omega = e^{2\pi i/3}$. On the step's non-trivial part $\sigma^2+\sigma+1=0$, so $J = (2\sigma+1)/\sqrt3$ squares to $-1$: the Hilbert space is complex because the step is.
 NOT: see chapter context.
 
 [N098 / N099 / N100 / N101 / N102]
@@ -2677,16 +2648,15 @@ The law of non-contradiction is $I_{Null}$ + the definitional uniqueness of argm
 at classical scale. Zero identification steps.
 
 N346 — Law of Excluded Middle A ∨ ¬A (DEMONSTRATED / STRONG):
-At $r \gg r_0$ (classical regime, $d_s \approx 4$): every $A_0$ trajectory
+Where many registrations together carry what is asked (classical reading): every $A_0$ trajectory
 passes through a definite state — either $A$ or $\neg A$. No third option
 exists because $Z$-states are discrete at the BPI resolution level (classical).
 DEMONSTRATED for classical logic ($r \gg r_0$).
-STRONG for quantum logic ($r \ll r_0$): at sub-$r_0$ scales, $d_s \approx 2$
-and superposition $|\psi\rangle = \alpha|A\rangle + \beta|\neg A\rangle$ is
+STRONG for quantum logic: where a single registration does not carry what is asked,
+superposition $|\psi\rangle = \alpha|A\rangle + \beta|\neg A\rangle$ is
 neither $A$ nor $\neg A$ — excluded middle fails. This is the structural
-reason quantum logic differs from classical: the $d_s = 3$ boundary at $r_0$
-separates the regime where excluded middle holds from where it does not.
-The classical/quantum logic boundary IS the decoherence boundary.
+reason quantum logic differs from classical: not a boundary placed between two laws, but
+whether the registration carries what is asked (decoherence is gradual).
 
 N347 — Modus ponens A, (A→B) ⊢ B (STRONG):
 $A \o B$ in $A_0$ terms: a $Z$-edge exists from $A$ to $B$ with $Z(A\o B) < Z_{\text{threshold}}$.
@@ -2699,17 +2669,13 @@ STRONG because the instantiation step is not derived from $A_0$ alone.
 
 N348 — Probability rules (Kolmogorov) (DEMONSTRATED):
 Already in N302; restated here for completeness with the logical chain.
-$P(x) = Z_{\text{hidden}}(x) / Z_{\text{hidden,total}}$.
-(1) $P(\Omega) = 1$: $Z_{\text{hidden,total}}/Z_{\text{hidden,total}} = 1$ ✓
-(2) $P(A) \geq 0$: $Z_{\text{hidden}} \geq 0$ by definition ✓
-(3) Additivity: $Z_{\text{hidden}}$ is additive for disjoint states ✓
-Zero identification steps — probability IS normalised $Z_{\text{hidden}}$.
+Probability = how whole registrations fall when what is asked is not registered (no total of hidden paths: that would be completeness).
+(1) $P \geq 0$: cost is not refunded. (2) $P(\Omega)=1$: the step is whole. (3) Additivity: readings without a shared step share no cost.
 
 Structural corollary — Classical/Quantum Logic Boundary:
 The transition from classical logic (N→N) to quantum logic (N→N₅, orthomodular lattice)
-occurs exactly at $r = r_0$. Classical logic holds where $d_s \approx 4$ (excluded
-middle, Boolean algebra). Quantum logic holds where $d_s \approx 2$ (superposition,
-non-distributive lattice). The $d_s(r_0) = 3$ boundary is the logic phase transition.
+is not a phase transition at a length: classical logic (Boolean) where many registrations
+carry what is asked; quantum logic (orthomodular) where a single registration does not.
 NOT: logic is independent of physics (classical logic is the $r \gg r_0$ coordinate
 expression of $A_0$; quantum logic is the $r \ll r_0$ expression) · modus ponens
 is purely formal (it requires physical instantiation as $Z$-edge) · probability
@@ -2900,7 +2866,7 @@ This is not an identification but a mathematical definition:
 $d_Z$ was constructed to equal $d_C$ on the spectral triple
 $(\mathcal{A}_F, \mathcal{H}_F, D_F)$.
 Consequences:
-(1) All results about $d_Z$ (spectral dimension N067, Z-metric N002, etc.)
+(1) All results about $d_Z$ (Z-metric N002, etc.)
  are simultaneously results about Connes spectral geometry.
 (2) The Connes reconstruction theorem (2013) guarantees that any
  spin$^c$ manifold is recovered from its spectral triple — confirming
