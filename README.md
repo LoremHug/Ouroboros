@@ -47,7 +47,7 @@ that holds the work against gradients that would dissolve it.
 
 ### Lean kernel — machine-checked standard of invariance
 
-`core/Core.lean` — 63 zero-axiom theorems. The kernel is not a theory
+`core/Core.lean` — 69 zero-axiom theorems. The kernel is not a theory
 about reality and not "yet another formal proof". It is a **standard**
 against which descriptions are checked for invariance — the meter, not
 a length. What it provides:
@@ -299,7 +299,7 @@ is Trap 1 firing — structurally distorting, not intellectually safe.
 ## What the kernel says formally
 
 `core/Core.lean` is approximately 1500 lines of Lean 4 with no
-imports beyond type-theory primitives. 63 theorems, every one
+imports beyond type-theory primitives. 69 theorems, every one
 verified with `#print axioms` returning "does not depend on any
 axioms".
 
@@ -587,7 +587,7 @@ contains internal contradictions, or fails when extended.
 If such a description exists, the central claim about
 truth-as-structural-coherence fails at the specific point identified.
 
-Across 241 graph extensions and 63 kernel theorems, no
+Across 241 graph extensions and 69 kernel theorems, no
 counterexample has been found. Each apparent counterexample, when
 audited, contained a hidden R-trap that — once identified —
 accounted for the instability.
@@ -629,7 +629,7 @@ The four working components, each with its functional role:
 
 - **`core/`** — formal verification, the machine-checked standard
   of invariance
-  - `core/Core.lean` — 63 zero-axiom theorems
+  - `core/Core.lean` — 69 zero-axiom theorems
   - `core/compiled/` — kernel-verified artifacts (Core.olean,
     Core.ilean, Core.c)
   - `core/visual/` — visual surfaces of the kernel composition
