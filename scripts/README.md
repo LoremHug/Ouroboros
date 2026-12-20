@@ -22,9 +22,9 @@ for approval; once approved, these tools become available:
 | `query` | raw Cypher (read-only by convention) |
 | `get_node` | full node details + edges + linked .tex sections in one call |
 | `get_section` | full body of a .tex section by label |
-| `list_stubs` | STUB / placeholder nodes with degree |
+| `list_stubs` | placeholder nodes with degree |
 | `find_jaccard_pairs` | candidate missing edges (high common-neighbour, no direct edge) |
-| `graph_stats` | counts: status, layer, placeholders, unjustified edges |
+| `graph_stats` | counts: layer, placeholders, unjustified edges |
 | `add_or_update_node` | upsert node into additions.yaml + DB |
 | `add_or_update_edge` | upsert edge into additions.yaml + DB |
 
