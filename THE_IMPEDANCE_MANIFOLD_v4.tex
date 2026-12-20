@@ -486,10 +486,14 @@ $\mathrm{IsStep} = \mathrm{IsArgminZ} = \mathrm{IsUniqueSolution}$ by definition
 not three things connected by theorems. It returns itself as non-return, $A_0(A_0) = A_0$. That
 fixed point is not a state at rest: a step in which nothing moves registers nothing.
 
-\textbf{Why ``argmin''.} Read as cost, uniqueness is written $\arg\min$, because a registration
-does not take itself back (Chapter~\ref{ch:non-return}): what is paid is not refunded, and cost is
-non-negative. A ``maximum'' would need a refund; ``another functional'' would be a second cost
-beside the one step's --- two steps.
+\textbf{Why ``argmin''.} ``$\arg\min Z$'' is the name a description gives the step when it writes
+it as cost. In the kernel $Z$ is a seam ($Z\,R\,t\,x := \neg R\,t\,x$) and $\arg\min Z$ is where
+there is none --- where the step closes, uniquely. ``Min'' is not the least of several costs:
+nothing compares candidates, and reality is not economical. Written as a real-valued cost over a
+catalogue, the description renders ``no seam'' as an extremum, and whether it is a minimum or a
+maximum is the sign of its convention. The three of $L(3,1)$ is the same: not the least of several
+orders but the only closure that closes as one step (Chapter~\ref{ch:closure}). $\arg\min$ and three
+are one --- the step closing, read as cost and read as closure.
 
 \textbf{Fixed-point theorems.} Banach (a contraction on a metric space), Knaster--Tarski (a
 monotone map on an order), Lyapunov (descent on a well-founded measure) and Lawvere (a
