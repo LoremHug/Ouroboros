@@ -72,8 +72,8 @@ reports "does not depend on any axioms".
 1. **One shape.** A fixed point (`IsA0`), no seam (`IsArgminZ`), the step
    (`IsStep`), function application, modus ponens and 2 + 2 = 4 are one
    `IsUniqueSolution`: `x` satisfies `P`, and nothing else does. Logic,
-   arithmetic and dynamics are written in one form, and several of these
-   equalities are `Iff.rfl`.
+   arithmetic and dynamics are written in one form; `IsA0`, `IsArgminZ` and
+   `IsStep` are one by definition (`Iff.rfl`).
 2. **What moves is not taken back.** A step that moves and descends a
    well-founded measure is many-to-one and has no left inverse
    (`motion_registers`, `many_to_one_no_left_inverse`). Irreversibility is
@@ -115,9 +115,9 @@ That is `A₀(A₀) = A₀` in type theory: the step returns itself as
 non-return. The whole is zero, the part registers, and together they hold
 only as three.
 
-**What the kernel carries.** The form, without units. Physics is this form
-with units; L(3,1) is its reading in topology; in the kernel the three is
-ℤ₃ on `Sect`. Each theorem compiles from the type theory alone.
+**Where the physics is.** The kernel is the step read without units;
+physics is the same step read with units; L(3,1) is it read in topology,
+and in the kernel the three is ℤ₃ on `Sect`.
 
 Build and check:
 
