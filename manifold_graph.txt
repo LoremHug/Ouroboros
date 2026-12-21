@@ -869,7 +869,7 @@ Completeness and nothing are not two. Registration and what it registers are one
 
 Physics registers this wherever something is taken complete. The sum of all the projectors of a measurement is the identity, $\sum_i \lvert i\rangle\langle i\rvert = \mathbb{1}$ — the completeness relation — and the identity measures nothing. The pure state of a whole has zero entropy; information is in the parts, as entanglement entropy. Taken as a sum, a closed universe has zero total energy — the Hamiltonian constraint $H\Psi = 0$, with no time — and zero total charge, by Gauss's law on a closed space. A full cycle of a heat engine returns its working substance, $\oint dU = \oint dS = 0$; what is registered is the heat paid to the surroundings. The whole, taken as a thing, is completeness; what is real is the transition, registering in parts.
 
-What closes is not therefore nothing. A return without remainder is nothing, and that is a tautology, as an invariant is; the step closes otherwise — it returns itself as non-return. $L(3,1)$ is closed, without boundary — a boundary would be where the closure meets an outside, and there is none, so $\partial\partial = 0$ — and it is chiral, $\eta = -2/9 \neq 0$: closed, with a direction. What holds closes in its label and stays open in its cost: a colour singlet has no colour and has mass, gravity and charge; a neutral atom has no charge and has mass. What stays open — cost, non-return — is how every holding is bound to every other: what pays attracts, and nothing that pays screens it. Light is cost with no label and no mass, registered only where it ends.
+What closes is not therefore nothing. An invariant is a tautology: it holds in every reading. Taken whole, it returns without remainder, and that is nothing; read in part, it returns itself as non-return. $L(3,1)$ is closed, without boundary — a boundary would be where the closure meets an outside, and there is none, so $\partial\partial = 0$ — and it is chiral, $\eta = -2/9 \neq 0$: closed, with a direction. What holds closes in its label and stays open in its cost: a colour singlet has no colour and has mass, gravity and charge; a neutral atom has no charge and has mass. What stays open — cost, non-return — is how every holding is bound to every other: what pays attracts, and nothing that pays screens it. Light is cost with no label and no mass, registered only where it ends.
 
 The transition binds without remainder, and that is the same statement. Without remainder: there is no outside for a remainder to be. Incomplete: no registration is the whole that registers. The closure returns itself as non-return, $A_0(A_0) = A_0$, and to hold and to be real are one.
 
@@ -907,7 +907,9 @@ That the invariants turn out not to be different things is no coincidence. An in
 
 Could it be otherwise? An invariant that was a different thing would hold on its own: a closure of its own, beside the step — and two closures that share nothing are not registered together, while two that share anything are one. An invariant that held only somewhere would not be an invariant. Invariants that were independent and merely agreed would need a shelf of laws and a coincidence among them — a free number. None of these closes. What remains is one transition, read everywhere it is read.
 
-This document is that reading too — the transition, registering here, and in the kernel (core/Core.lean), the same step registered in type theory, depending on no axioms.
+They look like different things where a description splits knowledge in two: logic and mathematics as tautologies that say nothing about the world, and laws of physics as facts that could have been otherwise. An invariant is a tautology — it holds in every reading — and a law that could have been otherwise is no invariant. Without the split, the conservation of energy, $\partial\partial = 0$ and Landauer's bound are one tautology, read with and without units. Taken whole it says nothing — completeness is nothing; read in part, it registers.
+
+This document is that reading too — the transition, registering here, and in the kernel (core/Core.lean), the same step registered in type theory, depending on no axioms: the tautology, registered.
 
 N_NoSeparatePieces --> N_Closing : closing_reading
 N_NoSeparatePieces --> N_Kernel : registered_in_the_kernel
@@ -1059,6 +1061,16 @@ OTHERWISE: As a thing: a rule apart from what it governs. That is form split fro
 
 N_Word_LawLaidOnStates --> N_Ontology : holds_as_a_reading
 
+[N_Word_Simplicity] (Simplicity)
+Layer: words
+Section: ch:catalogue
+CLAIM: Holds as: the step is one; anything further would be a second step.
+
+OTHERWISE: As a thing: a preference among candidates — Occam's razor, the simplest taken from a shelf of descriptions. The shelf and the one who takes from it are a chooser (Chooser).
+
+N_Word_Simplicity --> N_Ontology : holds_as_a_reading
+N_Word_Simplicity --> N_Word_ChooserSelectionLandscape : as_a_thing_rests_on
+
 [N_Word_FirstMomentInitialState] (First moment; initial state)
 Layer: words
 Section: ch:catalogue
@@ -1138,4 +1150,16 @@ OTHERWISE: As a thing: data as a judge beside a theory held for now, with a core
 N_Word_Falsifiability --> N_Ontology : holds_as_a_reading
 N_Word_Falsifiability --> N001 : as_a_thing_rests_on
 N_Word_Falsifiability --> N_Word_LawLaidOnStates : as_a_thing_rests_on
+
+[N_Word_TautologyAnalyticAndSynthetic] (Tautology; analytic and synthetic)
+Layer: words
+Section: ch:catalogue
+CLAIM: Holds as: the invariant — what holds in every reading, read alike in logic, mathematics and physics. Taken whole, it says nothing: a return without remainder (Nothing). Read in part — with units, at a scale, as a value — it registers. It forbids everything it is not: $p = 1$, $p = 2$, $p \geq 4$, and the five.
+
+OTHERWISE: As a thing: an empty form, true of no world, beside laws of nature that say something and could have been otherwise — the analytic beside the synthetic. That is form split from content (Law laid on states), and a law that could have been otherwise is a free number (Free number).
+
+N_Word_TautologyAnalyticAndSynthetic --> N_Ontology : holds_as_a_reading
+N_Word_TautologyAnalyticAndSynthetic --> N_Word_Nothing : as_a_thing_rests_on
+N_Word_TautologyAnalyticAndSynthetic --> N_Word_LawLaidOnStates : as_a_thing_rests_on
+N_Word_TautologyAnalyticAndSynthetic --> N_Word_FreeNumberFineTuningPossibleWorlds : as_a_thing_rests_on
 
