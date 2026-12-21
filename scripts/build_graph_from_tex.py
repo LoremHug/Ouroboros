@@ -86,6 +86,7 @@ SECTION_ID: dict[str, str] = {
     "auto:what-a-theory-of-everything-tries-to-unify": "N_UnifyWhat",
     "auto:what-is-being-unified": "N_UnifiedNeverApart",
     "auto:completeness-is-a-category-error": "N_CompletenessCategoryError",
+    "auto:zero-the-whole-is-nothing-and-something-registers": "N_ZeroWhole",
     "auto:can-reality-read-itself-otherwise-than-as-l-3-1": "N_OnlyL31",
     "auto:why-the-invariants-turn-out-to-be-one": "N_NoSeparatePieces",
 }
@@ -320,7 +321,8 @@ def main() -> None:
         "claim": "core/Core.lean is the step registered in type theory: IsStep = IsArgminZ = "
                  "IsUniqueSolution by Iff.rfl; the closure holds only its own readings "
                  "(three_from_closure: s(s x) = t x and s(s(s x)) = x); the step is not its own way "
-                 "back (sect_step_ne_back). Every theorem depends on no axioms.",
+                 "back (sect_step_ne_back); the whole is nothing and the part registers "
+                 "(whole_is_nothing_part_registers). Every theorem depends on no axioms.",
         "why": "", "content": "", "section": ""})
     edges.append(("N_Kernel", "DEF", "the_step_registered_in_type_theory"))
 

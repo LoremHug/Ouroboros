@@ -939,12 +939,12 @@ Each other form of closure, looked at as a form, does not close as one step (Ste
 \item \emph{$p = 1$}: no step. Nothing registers; this is completeness --- nothing --- which has
   no reading.
 \item \emph{$p = 2$}: $\sigma = \sigma^{-1}$ --- the step and the same step the other way round are
-  one; the step returns, and registers nothing.
+  one; the step returns, and registers nothing (kernel: \texttt{bool\_part\_is\_own\_inverse}).
 \item \emph{$p \geq 4$}: the closure holds elements that are neither the step, nor the step the
   other way round, nor the closing ($\sigma^2, \ldots, \sigma^{p-2}$): something beyond its own
   readings. To read them a description needs a further step not equivalent to the first, a separate
   piece. Such a closure does not close as one step. For even $p$ one of them, $\sigma^{p/2}$, is its own inverse: a step that
-  returns.
+  returns (kernel: \texttt{four\_holds\_a\_return}, \texttt{five\_holds\_more}).
 \item \emph{non-cyclic $\pi_1$}: two generators --- two steps, sharing the closure only by
   composition; again elements beyond the readings of one step.
 \item \emph{orientation} ($\sigma$ or $\sigma^{-1}$; $L(3,2) = -L(3,1)$) is which way round the
@@ -1807,6 +1807,42 @@ that pays screens it. Light is cost with no label and no mass, registered only w
 The transition binds without remainder, and that is the same statement. Without remainder: there is
 no outside for a remainder to be. Incomplete: no registration is the whole that registers. The
 closure returns itself as non-return, $A_0(A_0) = A_0$, and to hold and to be real are one.
+
+\section*{Zero: the Whole Is Nothing, and Something Registers}
+
+Reality taken whole returns without remainder: a remainder would be somewhere, and so outside, and
+there is no outside. Taken whole, as such, reality is completeness --- nothing. And something
+registers. Mathematics shows why these are one, and why it cannot be otherwise.
+
+Zero is the element that returns without remainder: $a + 0 = a$, and $a + (-a) = 0$, the step and
+the step back together. The cube roots of unity close to zero: $1 + \omega + \omega^2 = 0$, with
+$\omega = e^{2\pi i/3}$. Each of the three is something, with a direction, and the whole closure is
+nothing. The same form stands wherever mathematics takes something whole: the roots of unity of any
+order sum to zero; the boundary of a boundary is zero, $\partial\partial = 0$; the integral of an
+exact form over a closed manifold is zero; a character that moves sums to zero over the whole group;
+two successive maps of an exact sequence compose to zero. And everything else is built from zero by
+the step: Peano's numbers are the successor taken again and again from $0$, which is the successor
+of nothing; von Neumann's are $\varnothing$, $\{\varnothing\}$, $\{\varnothing,\{\varnothing\}\}$ --- nothing,
+registered again. The successor has no cycle: no number returns to zero.
+
+So the whole is zero and the parts are something, and these are one step read twice. Taken whole,
+the step is the closing: $\sigma^3 = 1$, the sum $1 + \omega + \omega^2 = 0$. Taken in part, it is
+the non-return: $\omega$ is not $1$ and not its own inverse. That is $A_0(A_0) = A_0$: the step
+returns itself as non-return, the return read whole and the non-return read in part. Physics
+registers the same zero: three colours close to no colour, the charges of a generation sum to zero,
+a pair of a particle and its antiparticle is created from cost with no label and returns to it, and
+a closed universe has zero total energy and charge.
+
+It is no contradiction, and it is inevitable. A whole that was something would have a remainder,
+and so an outside. Parts that were nothing would register nothing, and there would be no step.
+What holds is the one remaining form: a whole that closes to zero, made of parts that do not. With
+two parts the form is $1 + (-1) = 0$, and each part is its own inverse --- the step returns, and
+there is no direction. With three, $1 + \omega + \omega^2 = 0$ and $\omega \neq \omega^{-1}$: the
+closure is nothing and the step has a direction. Something is nothing read in part; nothing is
+everything that registers, read whole. In the kernel this is
+\texttt{whole\_is\_nothing\_part\_registers}: on $\mathbb{Z}_3$ the closure sums to zero, each part
+moves and has a direction, with two the part is its own inverse, and a return without remainder
+registers nothing; and \texttt{succ\_never\_returns}: a number reached by the step never returns.
 
 \section*{Can Reality Read Itself Otherwise Than as $L(3,1)$?}
 

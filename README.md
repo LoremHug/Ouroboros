@@ -1,7 +1,7 @@
 # Ouroboros
 
 <p align="center">
-  <img src="core/visual/kernel.svg" alt="The kernel" width="480">
+  <img src="core/visual/kernel.svg" alt="The three-fold closure" width="480">
 </p>
 
 **One step that cannot be read otherwise.** Logic, mathematics and physics
@@ -63,25 +63,61 @@ pdflatex -interaction=nonstopmode THE_IMPEDANCE_MANIFOLD_v4.tex
 
 ## The kernel
 
-`core/Core.lean` — the step registered in type theory. 69 theorems, Lean 4
+`core/Core.lean` — the step registered in type theory. 84 theorems, Lean 4
 core only (`core/lean-toolchain`). For every theorem `#print axioms`
 reports "does not depend on any axioms".
 
-- `IsA0`, `IsArgminZ`, `IsStep` — one shape, `IsUniqueSolution`, by
-  `Iff.rfl`.
-- `three_from_closure` — a closure that holds the closing, the step and the
-  step the other way round closes in three; `Sect` carries it, and
-  `sect_two_steps_is_back` gives σ² = σ⁻¹. `bool_no_three_period` — the
-  three-fold closure needs three states.
-- `lawvere_fixed_point`, `cantor_diagonal`, `self_encoding_bounded` — a
-  self-encoding onto all of itself and a map with no fixed point exclude
-  each other.
-- `many_to_one_no_left_inverse`, `motion_registers` — what moves registers,
-  and the record is many-to-one.
-- `modus_ponens_is_unique_solution`, `law_of_non_contradiction`,
-  `two_plus_two_is_argminZ` — logic and arithmetic in the one shape.
-- `dischargers_reach_same_A0` — Banach, Lyapunov, Knaster–Tarski, Kleene and
-  Lawvere reach one fixed point.
+**What it proves.**
+
+1. **One shape.** A fixed point (`IsA0`), no seam (`IsArgminZ`), the step
+   (`IsStep`), function application, modus ponens and 2 + 2 = 4 are one
+   `IsUniqueSolution`: `x` satisfies `P`, and nothing else does. Logic,
+   arithmetic and dynamics are written in one form; `IsA0`, `IsArgminZ` and
+   `IsStep` are one by definition (`Iff.rfl`).
+2. **What moves is not taken back.** A step that moves and descends a
+   well-founded measure is many-to-one and has no left inverse
+   (`motion_registers`, `many_to_one_no_left_inverse`). Irreversibility is
+   the conclusion.
+3. **No complete self-description.** A self-encoding onto all of itself and
+   a map with no fixed point exclude each other (`lawvere_fixed_point`,
+   `cantor_diagonal`, `self_encoding_bounded`). Existence of a step is
+   registered case by case: `id` on `Bool` has two fixed points
+   (`a0_existence_not_substrate_internal`).
+4. **The fixed-point theorems are one.** Banach, Lyapunov, Knaster–Tarski,
+   Kleene and Lawvere reach the same fixed point
+   (`dischargers_reach_same_A0`).
+5. **The closure of one step is three.** A closure that holds only the
+   closing, the step and the step back closes in three
+   (`three_from_closure`). Two returns (`bool_part_is_own_inverse`); four
+   holds a return inside (`four_holds_a_return`); five holds a reading beyond
+   the step and the step back (`five_holds_more`). On the three σ² = σ⁻¹
+   (`sect_two_steps_is_back`), it is one orbit (`sect_one_orbit`), and any
+   two give the third (`any_two_give_the_third`).
+6. **The whole is zero, the part registers.** On ℤ₃ the whole closure sums
+   to zero while each part moves and has a direction; a return without
+   remainder registers nothing (`whole_is_nothing_part_registers`). A number
+   reached by the step from zero never returns (`succ_never_returns`).
+7. **Tautology and invariant.** The slots of a tautology constrain nothing;
+   the slots of a transition constrain it (`tautology_unconstrained`). An
+   invariant holds nowhere in part (`in_part_is_no_invariant`); where
+   uniqueness holds, there is no alternative
+   (`A0_excludes_all_alternative_assertions`).
+
+**Read as one.** Two movements hold the whole file. *Returns itself*: the
+fixed point, uniqueness, the closure σ³ = 1. *Does not return*: many-to-one,
+no left inverse, the successor without a cycle, Lawvere. Each alone is no
+step: what only returns is a tautology, a return without remainder that
+registers nothing; what only goes on is ℕ, where nothing holds. The file
+shows where both stand together: the three — a closure (σ³ = 1, the whole
+sums to zero) in which every part moves and has a direction (σ ≠ σ⁻¹).
+The other forms give a return (two) or more than the step (four, five).
+That is `A₀(A₀) = A₀` in type theory: the step returns itself as
+non-return. The whole is zero, the part registers, and together they hold
+only as three.
+
+**Where the physics is.** The kernel is the step read without units;
+physics is the same step read with units; L(3,1) is it read in topology,
+and in the kernel the three is ℤ₃ on `Sect`.
 
 Build and check:
 
@@ -101,7 +137,7 @@ treatise by `scripts/build_graph_from_tex.py`. One node per section and per
 word of the catalogue; the six readings are hubs, `DEF` is the step, and
 the kernel is a node of its own. Each node carries its section's text
 (CLAIM) and its *Could it be otherwise?* line (OTHERWISE). Layers are the
-readings. 82 nodes, 126 edges.
+readings. 83 nodes, 127 edges.
 
 - `manifold_graph.txt` — the generated graph
 - `graph.min.txt` — the whole graph in one pass
