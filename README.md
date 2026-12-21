@@ -63,7 +63,7 @@ pdflatex -interaction=nonstopmode THE_IMPEDANCE_MANIFOLD_v4.tex
 
 ## The kernel
 
-`core/Core.lean` — the step registered in type theory. 69 theorems, Lean 4
+`core/Core.lean` — the step registered in type theory. 78 theorems, Lean 4
 core only (`core/lean-toolchain`). For every theorem `#print axioms`
 reports "does not depend on any axioms".
 
@@ -82,6 +82,9 @@ reports "does not depend on any axioms".
   `two_plus_two_is_argminZ` — logic and arithmetic in the one shape.
 - `dischargers_reach_same_A0` — Banach, Lyapunov, Knaster–Tarski, Kleene and
   Lawvere reach one fixed point.
+- `whole_is_nothing_part_registers`, `succ_never_returns` — the closure sums
+  to zero while each part moves and has a direction; a return without
+  remainder registers nothing; a number reached by the step never returns.
 
 Build and check:
 

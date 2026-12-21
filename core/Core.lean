@@ -612,6 +612,80 @@ theorem triangle_oriented_succession_is_sectCycle {α : Type u}
       ∧ t.get (sectCycle .after) = t.b :=
   ⟨rfl, rfl, rfl⟩
 
+/-! ## The whole is nothing, and the part registers
+
+    Taken whole, the closure sums to zero; taken in part, each element
+    moves and has a direction. With two, the part is its own inverse and
+    the step returns. A return without remainder registers nothing; a
+    number reached by the step from zero never returns. The whole is the
+    closing, the part the non-return: one step read twice. -/
+
+/-- `Sect` written additively as ℤ/3: before = 0, during = 1, after = 2. -/
+def sectAdd : Sect → Sect → Sect
+  | .before, y => y
+  | .during, .before => .during
+  | .during, .during => .after
+  | .during, .after  => .before
+  | .after,  .before => .after
+  | .after,  .during => .before
+  | .after,  .after  => .during
+
+/-- The whole closure sums to zero: `x + σx + σ²x = 0`, the form of
+    `1 + ω + ω² = 0`. -/
+theorem sect_whole_is_zero :
+    ∀ x, sectAdd x (sectAdd (sectCycle x) (sectCycle (sectCycle x))) = .before := by
+  intro x; cases x <;> rfl
+
+/-- Each part moves. -/
+theorem sect_part_moves : ∀ x, sectCycle x ≠ x := by
+  intro x; cases x <;> intro h <;> cases h
+
+/-- The step has a direction: `1 + 1 ≠ 0` in ℤ/3. -/
+theorem sect_part_has_direction : sectAdd .during .during ≠ .before := by
+  intro h; cases h
+
+/-- With two, each part is its own inverse: `b + b = 0` in ℤ/2. -/
+theorem bool_part_is_own_inverse : ∀ b : Bool, xor b b = false := by
+  intro b; cases b <;> rfl
+
+/-- A return without remainder registers nothing: a map that returns every
+    point merges none. -/
+theorem return_registers_nothing {α : Type u} (f : α → α)
+    (h : ∀ x, f x = x) : ¬ ManyToOne f := by
+  intro ⟨a₁, a₂, hne, heq⟩
+  rw [h a₁, h a₂] at heq
+  exact hne heq
+
+/-- The step from `n` never goes below `n`. -/
+theorem iterate_succ_le : ∀ k n, n ≤ iterate Nat.succ k n := by
+  intro k n
+  induction k with
+  | zero => exact Nat.le_refl n
+  | succ k ih => exact Nat.le_succ_of_le ih
+
+/-- A number reached by the step never returns: `succ^(k+1) n ≠ n`. -/
+theorem succ_never_returns : ∀ k n, iterate Nat.succ (k+1) n ≠ n := by
+  intro k n h
+  have h1 : Nat.succ (iterate Nat.succ k n) ≤ n := Nat.le_of_eq h
+  have h2 : n ≤ iterate Nat.succ k n := iterate_succ_le k n
+  exact Nat.not_succ_le_self _ (Nat.le_trans h1 h2)
+
+/-- Zero is the successor of nothing. -/
+theorem zero_is_no_successor : ∀ n : Nat, Nat.succ n ≠ 0 :=
+  fun _ h => Nat.noConfusion h
+
+/-- The whole is nothing and the part registers, as one statement: the
+    closure sums to zero, each part moves and has a direction, with two the
+    part returns, and a return without remainder registers nothing. -/
+theorem whole_is_nothing_part_registers :
+    (∀ x, sectAdd x (sectAdd (sectCycle x) (sectCycle (sectCycle x))) = .before)
+      ∧ (∀ x, sectCycle x ≠ x)
+      ∧ sectAdd .during .during ≠ .before
+      ∧ (∀ b : Bool, xor b b = false)
+      ∧ (∀ (α : Type u) (f : α → α), (∀ x, f x = x) → ¬ ManyToOne f) :=
+  ⟨sect_whole_is_zero, sect_part_moves, sect_part_has_direction,
+    bool_part_is_own_inverse, fun _ f h => return_registers_nothing f h⟩
+
 /-! ## The readings of the step in the kernel
 
     * It is one — `IsUniqueSolution`, `A0_unique`, `no_alternative_within_pattern`.
@@ -622,7 +696,9 @@ theorem triangle_oriented_succession_is_sectCycle {α : Type u}
     * The same wherever read — `invariant_symmetric_witness`,
       `self_similar_at_every_universe`, `iso_preserves_forced_uniqueness`.
     * What closes is bounded — `self_encoding_bounded`,
-      `a0_existence_not_substrate_internal`. -/
+      `a0_existence_not_substrate_internal`.
+    * The whole is nothing, and the part registers —
+      `whole_is_nothing_part_registers`, `succ_never_returns`. -/
 
 /-- No candidate is preferred: two that satisfy `P` are equal; which one
     is the step comes from `P`, not from the candidate. -/
@@ -977,3 +1053,12 @@ end Core
 #print axioms Core.A0_excludes_all_alternative_assertions
 #print axioms Core.truth_criteria_force_isUniqueSolution
 #print axioms Core.no_separate_uniqueness_patterns
+#print axioms Core.sect_whole_is_zero
+#print axioms Core.sect_part_moves
+#print axioms Core.sect_part_has_direction
+#print axioms Core.bool_part_is_own_inverse
+#print axioms Core.return_registers_nothing
+#print axioms Core.iterate_succ_le
+#print axioms Core.succ_never_returns
+#print axioms Core.zero_is_no_successor
+#print axioms Core.whole_is_nothing_part_registers

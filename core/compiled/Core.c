@@ -15,12 +15,14 @@ extern "C" {
 #endif
 LEAN_EXPORT lean_object* l_Core_Two_noConfusion___rarg(uint8_t, uint8_t, lean_object*);
 LEAN_EXPORT lean_object* l_Core_sectCycle___boxed(lean_object*);
+LEAN_EXPORT uint8_t l_Core_sectAdd(uint8_t, uint8_t);
 LEAN_EXPORT lean_object* l_Core_Sect_noConfusion___rarg___lambda__1___boxed(lean_object*);
 LEAN_EXPORT uint8_t l_Core_twoToBool(uint8_t);
 LEAN_EXPORT lean_object* l_Core_Sect_noConfusion(lean_object*);
 LEAN_EXPORT lean_object* l_Core_Sect_toCtorIdx(uint8_t);
 LEAN_EXPORT uint8_t l_Core_sectCycle(uint8_t);
 LEAN_EXPORT lean_object* l_Core_AddCoherence;
+LEAN_EXPORT lean_object* l_Core_sectAdd___boxed(lean_object*, lean_object*);
 LEAN_EXPORT lean_object* l_Core_iterate___rarg___boxed(lean_object*, lean_object*, lean_object*);
 LEAN_EXPORT lean_object* l_Core_Sect_toCtorIdx___boxed(lean_object*);
 LEAN_EXPORT lean_object* l_Core_Two_toCtorIdx(uint8_t);
@@ -368,6 +370,76 @@ lean_dec(x_2);
 x_4 = l_Core_Triangle_get___rarg(x_1, x_3);
 lean_dec(x_1);
 return x_4;
+}
+}
+LEAN_EXPORT uint8_t l_Core_sectAdd(uint8_t x_1, uint8_t x_2) {
+_start:
+{
+switch (x_1) {
+case 0:
+{
+return x_2;
+}
+case 1:
+{
+switch (x_2) {
+case 0:
+{
+uint8_t x_3; 
+x_3 = 1;
+return x_3;
+}
+case 1:
+{
+uint8_t x_4; 
+x_4 = 2;
+return x_4;
+}
+default: 
+{
+uint8_t x_5; 
+x_5 = 0;
+return x_5;
+}
+}
+}
+default: 
+{
+switch (x_2) {
+case 0:
+{
+uint8_t x_6; 
+x_6 = 2;
+return x_6;
+}
+case 1:
+{
+uint8_t x_7; 
+x_7 = 0;
+return x_7;
+}
+default: 
+{
+uint8_t x_8; 
+x_8 = 1;
+return x_8;
+}
+}
+}
+}
+}
+}
+LEAN_EXPORT lean_object* l_Core_sectAdd___boxed(lean_object* x_1, lean_object* x_2) {
+_start:
+{
+uint8_t x_3; uint8_t x_4; uint8_t x_5; lean_object* x_6; 
+x_3 = lean_unbox(x_1);
+lean_dec(x_1);
+x_4 = lean_unbox(x_2);
+lean_dec(x_2);
+x_5 = l_Core_sectAdd(x_3, x_4);
+x_6 = lean_box(x_5);
+return x_6;
 }
 }
 LEAN_EXPORT lean_object* l_Core_Two_toCtorIdx(uint8_t x_1) {

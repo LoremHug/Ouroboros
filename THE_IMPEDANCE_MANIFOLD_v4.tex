@@ -1839,7 +1839,10 @@ What holds is the one remaining form: a whole that closes to zero, made of parts
 two parts the form is $1 + (-1) = 0$, and each part is its own inverse --- the step returns, and
 there is no direction. With three, $1 + \omega + \omega^2 = 0$ and $\omega \neq \omega^{-1}$: the
 closure is nothing and the step has a direction. Something is nothing read in part; nothing is
-everything that registers, read whole.
+everything that registers, read whole. In the kernel this is
+\texttt{whole\_is\_nothing\_part\_registers}: on $\mathbb{Z}_3$ the closure sums to zero, each part
+moves and has a direction, with two the part is its own inverse, and a return without remainder
+registers nothing; and \texttt{succ\_never\_returns}: a number reached by the step never returns.
 
 \section*{Can Reality Read Itself Otherwise Than as $L(3,1)$?}
 
