@@ -14,12 +14,10 @@
 <body>
 <canvas id="c"></canvas>
 <script>
-// The three-fold closure, turning: three equal vectors head to tail,
-// 1 + ω + ω² = 0, each with its direction. The whole figure turns one way by
-// a third of a turn per 12 s; the turn has no seam.
+// The three-fold closure: three equal vectors head to tail,
+// 1 + ω + ω² = 0, each with its direction.
 const cvs = document.getElementById('c');
 const ctx = cvs.getContext('2d');
-const LOOP_MS = 12000;
 let W, H, dpr;
 function resize() {
   dpr = devicePixelRatio || 1;
@@ -28,7 +26,7 @@ function resize() {
   cvs.style.width = W + 'px'; cvs.style.height = H + 'px';
 }
 resize();
-addEventListener('resize', resize);
+addEventListener('resize', () => { resize(); draw(); });
 
 function arrowhead(p, q, head) {
   const mx = (p[0] + q[0]) / 2, my = (p[1] + q[1]) / 2;
@@ -42,14 +40,13 @@ function arrowhead(p, q, head) {
   ctx.stroke();
 }
 
-function draw(now) {
+function draw() {
   const fg = getComputedStyle(document.documentElement).getPropertyValue('--fg');
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   ctx.clearRect(0, 0, W, H);
   const s = Math.min(W, H), R = 0.36 * s, cx = W / 2, cy = H / 2;
-  const phi = (2 * Math.PI / 3) * ((now % LOOP_MS) / LOOP_MS);
   const v = [-90, 30, 150].map(a => {
-    const t = a * Math.PI / 180 + phi;
+    const t = a * Math.PI / 180;
     return [cx + R * Math.cos(t), cy + R * Math.sin(t)];
   });
   ctx.strokeStyle = fg;
@@ -63,9 +60,8 @@ function draw(now) {
   ctx.closePath();
   ctx.stroke();
   for (let i = 0; i < 3; i++) arrowhead(v[i], v[(i + 1) % 3], s * 0.025);
-  requestAnimationFrame(draw);
 }
-requestAnimationFrame(draw);
+draw();
 </script>
 </body>
 </html>

@@ -1,7 +1,7 @@
 # Ouroboros
 
 <p align="center">
-  <img src="core/visual/kernel.svg" alt="The three-fold closure, turning" width="480">
+  <img src="core/visual/kernel.svg" alt="The three-fold closure" width="480">
 </p>
 
 **One step that cannot be read otherwise.** Logic, mathematics and physics
