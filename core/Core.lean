@@ -686,6 +686,90 @@ theorem whole_is_nothing_part_registers :
   ⟨sect_whole_is_zero, sect_part_moves, sect_part_has_direction,
     bool_part_is_own_inverse, fun _ f h => return_registers_nothing f h⟩
 
+/-! ## Elementary readings
+
+    An invariant holds nowhere in part. Four and five hold more than the
+    step and the step back. The three-fold closure is one orbit, and any two
+    of its three give the third. -/
+
+/-- What holds everywhere fails nowhere. -/
+theorem invariant_fails_nowhere {α : Type u} (P : α → Prop)
+    (h : ∀ x, P x) : ¬ ∃ x, ¬ P x :=
+  fun ⟨x, hx⟩ => hx (h x)
+
+/-- What holds here and fails there is no invariant. -/
+theorem in_part_is_no_invariant {α : Type u} (P : α → Prop) (x y : α)
+    (_ : P x) (hy : ¬ P y) : ¬ ∀ z, P z :=
+  fun h => hy (h y)
+
+/-- Four states in a cycle. -/
+inductive Four where
+  | a | b | c | d
+
+/-- The step on four states. -/
+def fourCycle : Four → Four
+  | .a => .b
+  | .b => .c
+  | .c => .d
+  | .d => .a
+
+/-- With four, σ² is none of the closing, the step and the step back, and
+    σ² taken twice is the closing: a return held inside the closure. -/
+theorem four_holds_a_return :
+    fourCycle (fourCycle .a) ≠ .a
+      ∧ fourCycle (fourCycle (fourCycle (fourCycle .a))) = .a
+      ∧ fourCycle (fourCycle .a) ≠ fourCycle .a
+      ∧ fourCycle (fourCycle .a) ≠ fourCycle (fourCycle (fourCycle .a)) := by
+  refine ⟨?_, rfl, ?_, ?_⟩ <;> intro h <;> cases h
+
+/-- Five states in a cycle. -/
+inductive Five where
+  | a | b | c | d | e
+
+/-- The step on five states. -/
+def fiveCycle : Five → Five
+  | .a => .b
+  | .b => .c
+  | .c => .d
+  | .d => .e
+  | .e => .a
+
+/-- With five, σ² is none of the closing, the step and the step back
+    (σ⁴): a reading beyond the step's own. -/
+theorem five_holds_more :
+    fiveCycle (fiveCycle .a) ≠ .a
+      ∧ fiveCycle (fiveCycle .a) ≠ fiveCycle .a
+      ∧ fiveCycle (fiveCycle .a) ≠ fiveCycle (fiveCycle (fiveCycle (fiveCycle .a))) := by
+  refine ⟨?_, ?_, ?_⟩ <;> intro h <;> cases h
+
+/-- The three-fold closure is one orbit: from any state the step reaches
+    any other. -/
+theorem sect_one_orbit : ∀ x y : Sect, ∃ k, iterate sectCycle k x = y := by
+  intro x y
+  cases x <;> cases y
+  all_goals first
+    | exact ⟨0, rfl⟩ | exact ⟨1, rfl⟩ | exact ⟨2, rfl⟩
+
+/-- The third of two sectors. -/
+def sectThird : Sect → Sect → Sect
+  | .before, .during => .after
+  | .during, .before => .after
+  | .before, .after  => .during
+  | .after,  .before => .during
+  | .during, .after  => .before
+  | .after,  .during => .before
+  | x, _ => x
+
+/-- Any two give the third: for two distinct sectors, the third differs
+    from both. -/
+theorem any_two_give_the_third :
+    ∀ x y : Sect, x ≠ y → sectThird x y ≠ x ∧ sectThird x y ≠ y := by
+  intro x y h
+  cases x <;> cases y
+  all_goals first
+    | exact absurd rfl h
+    | exact ⟨fun e => (by cases e), fun e => (by cases e)⟩
+
 /-! ## The readings of the step in the kernel
 
     * It is one — `IsUniqueSolution`, `A0_unique`, `no_alternative_within_pattern`.
@@ -698,7 +782,11 @@ theorem whole_is_nothing_part_registers :
     * What closes is bounded — `self_encoding_bounded`,
       `a0_existence_not_substrate_internal`.
     * The whole is nothing, and the part registers —
-      `whole_is_nothing_part_registers`, `succ_never_returns`. -/
+      `whole_is_nothing_part_registers`, `succ_never_returns`.
+    * An invariant holds nowhere in part — `invariant_fails_nowhere`,
+      `in_part_is_no_invariant`; four and five hold more than the step's
+      readings — `four_holds_a_return`, `five_holds_more`; one orbit, any two
+      give the third — `sect_one_orbit`, `any_two_give_the_third`. -/
 
 /-- No candidate is preferred: two that satisfy `P` are equal; which one
     is the step comes from `P`, not from the candidate. -/
@@ -1062,3 +1150,9 @@ end Core
 #print axioms Core.succ_never_returns
 #print axioms Core.zero_is_no_successor
 #print axioms Core.whole_is_nothing_part_registers
+#print axioms Core.invariant_fails_nowhere
+#print axioms Core.in_part_is_no_invariant
+#print axioms Core.four_holds_a_return
+#print axioms Core.five_holds_more
+#print axioms Core.sect_one_orbit
+#print axioms Core.any_two_give_the_third

@@ -381,7 +381,7 @@ N_Closure --> DEF : reading_of_the_step
 [N370] (Why Three)
 Layer: closure
 Section: sec:l31-minimality
-CLAIM: $L(3,1)$ is the step closing as itself: its closure holds nothing beyond its own readings — the closing, the step, and the same step the other way round, these two distinct. Every other form of closure holds something beyond them and does not close as one step. What Each Other Form Would Hold. Each other form of closure, looked at as a form, does not close as one step (Step (3e) of the theorem “The Step Closes as L(3,1)”): - $p = 1$: no step. Nothing registers; this is completeness — nothing — which has no reading. - $p = 2$: $\sigma = \sigma^{-1}$ — the step and the same step the other way round are one; the step returns, and registers nothing. - $p \geq 4$: the closure holds elements that are neither the step, nor the step the other way round, nor the closing ($\sigma^2, \ldots, \sigma^{p-2}$): something beyond its own readings. To read them a description needs a further step not equivalent to the first, a separate piece. Such a closure does not close as one step.
+CLAIM: $L(3,1)$ is the step closing as itself: its closure holds nothing beyond its own readings — the closing, the step, and the same step the other way round, these two distinct. Every other form of closure holds something beyond them and does not close as one step. What Each Other Form Would Hold. Each other form of closure, looked at as a form, does not close as one step (Step (3e) of the theorem “The Step Closes as L(3,1)”): - $p = 1$: no step. Nothing registers; this is completeness — nothing — which has no reading. - $p = 2$: $\sigma = \sigma^{-1}$ — the step and the same step the other way round are one; the step returns, and registers nothing (kernel: bool_part_is_own_inverse). - $p \geq 4$: the closure holds elements that are neither the step, nor the step the other way round, nor the closing ($\sigma^2, \ldots, \sigma^{p-2}$): something beyond its own readings. To read them a description needs a further step not equivalent to the first, a separate piece.
 
 $L(3,1)$ is the step closing as itself: its closure holds nothing beyond its own readings — the closing, the step, and the same step the other way round, these two distinct. Every other form of closure holds something beyond them and does not close as one step.
 
@@ -391,9 +391,9 @@ Each other form of closure, looked at as a form, does not close as one step (Ste
 
 - $p = 1$: no step. Nothing registers; this is completeness — nothing — which has no reading.
 
-- $p = 2$: $\sigma = \sigma^{-1}$ — the step and the same step the other way round are one; the step returns, and registers nothing.
+- $p = 2$: $\sigma = \sigma^{-1}$ — the step and the same step the other way round are one; the step returns, and registers nothing (kernel: bool_part_is_own_inverse).
 
-- $p \geq 4$: the closure holds elements that are neither the step, nor the step the other way round, nor the closing ($\sigma^2, \ldots, \sigma^{p-2}$): something beyond its own readings. To read them a description needs a further step not equivalent to the first, a separate piece. Such a closure does not close as one step. For even $p$ one of them, $\sigma^{p/2}$, is its own inverse: a step that returns.
+- $p \geq 4$: the closure holds elements that are neither the step, nor the step the other way round, nor the closing ($\sigma^2, \ldots, \sigma^{p-2}$): something beyond its own readings. To read them a description needs a further step not equivalent to the first, a separate piece. Such a closure does not close as one step. For even $p$ one of them, $\sigma^{p/2}$, is its own inverse: a step that returns (kernel: four_holds_a_return, five_holds_more).
 
 - non-cyclic $\pi_1$: two generators — two steps, sharing the closure only by composition; again elements beyond the readings of one step.
 

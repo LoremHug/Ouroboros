@@ -939,12 +939,12 @@ Each other form of closure, looked at as a form, does not close as one step (Ste
 \item \emph{$p = 1$}: no step. Nothing registers; this is completeness --- nothing --- which has
   no reading.
 \item \emph{$p = 2$}: $\sigma = \sigma^{-1}$ --- the step and the same step the other way round are
-  one; the step returns, and registers nothing.
+  one; the step returns, and registers nothing (kernel: \texttt{bool\_part\_is\_own\_inverse}).
 \item \emph{$p \geq 4$}: the closure holds elements that are neither the step, nor the step the
   other way round, nor the closing ($\sigma^2, \ldots, \sigma^{p-2}$): something beyond its own
   readings. To read them a description needs a further step not equivalent to the first, a separate
   piece. Such a closure does not close as one step. For even $p$ one of them, $\sigma^{p/2}$, is its own inverse: a step that
-  returns.
+  returns (kernel: \texttt{four\_holds\_a\_return}, \texttt{five\_holds\_more}).
 \item \emph{non-cyclic $\pi_1$}: two generators --- two steps, sharing the closure only by
   composition; again elements beyond the readings of one step.
 \item \emph{orientation} ($\sigma$ or $\sigma^{-1}$; $L(3,2) = -L(3,1)$) is which way round the

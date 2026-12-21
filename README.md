@@ -63,7 +63,7 @@ pdflatex -interaction=nonstopmode THE_IMPEDANCE_MANIFOLD_v4.tex
 
 ## The kernel
 
-`core/Core.lean` — the step registered in type theory. 78 theorems, Lean 4
+`core/Core.lean` — the step registered in type theory. 84 theorems, Lean 4
 core only (`core/lean-toolchain`). For every theorem `#print axioms`
 reports "does not depend on any axioms".
 
@@ -85,6 +85,10 @@ reports "does not depend on any axioms".
 - `whole_is_nothing_part_registers`, `succ_never_returns` — the closure sums
   to zero while each part moves and has a direction; a return without
   remainder registers nothing; a number reached by the step never returns.
+- `four_holds_a_return`, `five_holds_more`, `sect_one_orbit`,
+  `any_two_give_the_third`, `in_part_is_no_invariant` — four and five hold
+  more than the step's readings; the three-fold closure is one orbit, and
+  any two of its three give the third; what holds in part is no invariant.
 
 Build and check:
 
