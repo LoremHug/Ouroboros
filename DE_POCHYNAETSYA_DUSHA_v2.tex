@@ -1,0 +1,381 @@
+\documentclass[12pt, a4paper, openany]{book}
+
+% ── Encoding & fonts ──────────────────────────────────────────────────────────
+\usepackage[OT1,T1,T2A]{fontenc}  % load all, T2A is default
+\usepackage[utf8]{inputenc}
+\usepackage[english,ukrainian]{babel}
+\usepackage{paratype}  % PT Serif/PT Sans — якісні кириличні шрифти
+\usepackage[expansion=false]{microtype}
+\usepackage{textcomp}
+\usepackage{newunicodechar}
+% Map inline Unicode symbols used in the prose so utf8+T2A can typeset them
+\newunicodechar{₀}{\ensuremath{_0}}
+\newunicodechar{→}{\ensuremath{\rightarrow}}
+\newunicodechar{Λ}{\ensuremath{\Lambda}}
+\newunicodechar{№}{\textnumero}
+\newunicodechar{°}{\textdegree}
+
+% ── Page geometry ─────────────────────────────────────────────────────────────
+\usepackage[top=2.5cm, bottom=2.5cm, left=3cm, right=3cm]{geometry}
+
+% ── Mathematics ───────────────────────────────────────────────────────────────
+\usepackage{amsmath, amssymb}
+
+% ── Graphics & colour ─────────────────────────────────────────────────────────
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{caption}
+\usetikzlibrary{arrows.meta,decorations.pathmorphing,patterns}
+\usepackage[dvipsnames,table]{xcolor}
+\definecolor{colMain}{HTML}{1A5E9E}
+\definecolor{colAccent}{HTML}{1B7F3A}
+\definecolor{colWarn}{HTML}{B25A00}
+\definecolor{colNote}{HTML}{4A4A8A}
+\definecolor{bgAnalogy}{HTML}{EEF6E8}
+\definecolor{bgNote}{HTML}{F0F4FF}
+\definecolor{bgWarn}{HTML}{FFF8E7}
+\definecolor{bgDef}{HTML}{F8F8F0}
+\definecolor{bgStory}{HTML}{FDF3F0}
+\definecolor{colStory}{HTML}{8B2500}
+\definecolor{bgReality}{HTML}{F0F0FA}
+\definecolor{colReality}{HTML}{2D1B6E}
+% Uppercase aliases for tcolorbox compatibility
+\colorlet{COLMAIN}{colMain}
+\colorlet{COLACCENT}{colAccent}
+\colorlet{COLWARN}{colWarn}
+\colorlet{BGANALOGY}{bgAnalogy}
+\colorlet{BGNOTE}{bgNote}
+\colorlet{BGWARN}{bgWarn}
+\colorlet{BGDEF}{bgDef}
+\colorlet{BGSTORY}{bgStory}
+\colorlet{COLSTORY}{colStory}
+\colorlet{BLACK}{black}
+\colorlet{GRAY}{gray}
+
+% ── Boxes ─────────────────────────────────────────────────────────────────────
+\usepackage[most]{tcolorbox}
+\tcbuselibrary{skins, breakable}
+
+\newtcolorbox{analogybox}[1][]{
+  enhanced, breakable,
+  colback=bgAnalogy, colframe=colAccent!60,
+  boxrule=0.5pt, arc=4pt,
+  left=8pt, right=8pt, top=5pt, bottom=5pt,
+  title={\textbf{\small Аналогія}},
+  fonttitle=\small\bfseries,
+  coltitle=colAccent,
+  attach boxed title to top left={yshift=-2mm, xshift=6mm},
+  boxed title style={colback=colAccent!15, colframe=colAccent!50,
+    boxrule=0.4pt, coltitle=colAccent},
+  #1
+}
+
+\newtcolorbox{notebox}{
+  enhanced, breakable,
+  colback=bgNote, colframe=colMain!40,
+  boxrule=0.5pt, arc=3pt,
+  left=7pt, right=7pt, top=4pt, bottom=4pt,
+}
+
+\newtcolorbox{warnbox}{
+  enhanced, breakable,
+  colback=bgWarn, colframe=colWarn!50,
+  boxrule=0.5pt, arc=3pt,
+  left=7pt, right=7pt, top=4pt, bottom=4pt,
+}
+
+\newtcolorbox{defbox}{
+  enhanced,
+  colback=bgDef, colframe=gray!40,
+  boxrule=0.5pt, arc=3pt,
+  left=7pt, right=7pt, top=4pt, bottom=4pt,
+}
+
+\newtcolorbox{storybox}[1][]{%
+  enhanced, breakable,
+  colback=bgStory, colframe=colStory!55,
+  boxrule=0.5pt, arc=4pt,
+  left=10pt, right=10pt, top=6pt, bottom=6pt,
+  title={\small\faFeather\enspace\textit{Із хроніки Бюро Фіксації Невидимого}},
+  fonttitle=\small\itshape,
+  coltitle=colStory!80,
+  attach boxed title to top left={yshift=-2mm, xshift=6mm},
+  boxed title style={colback=bgStory, colframe=colStory!40,
+    boxrule=0.4pt, coltitle=colStory!80},
+  #1
+}
+
+\newtcolorbox{terrybox}[1][]{%
+  enhanced, breakable,
+  colback=bgStory, colframe=colStory!55,
+  boxrule=0.5pt, arc=4pt,
+  left=10pt, right=10pt, top=6pt, bottom=6pt,
+  title={\small\textit{Із хроніки Бюро Фіксації Невидимого}},
+  fonttitle=\small\itshape,
+  coltitle=colStory!80,
+  attach boxed title to top left={yshift=-2mm, xshift=6mm},
+  boxed title style={colback=bgStory, colframe=colStory!40,
+    boxrule=0.4pt, coltitle=colStory!80},
+  #1
+}
+
+\newtcolorbox{realitybox}[1][]{%
+  enhanced, breakable,
+  colback=bgReality, colframe=colReality!55,
+  boxrule=0.5pt, arc=4pt,
+  left=10pt, right=10pt, top=6pt, bottom=6pt,
+  title={\small\textit{Кабінет «Reality Protocol»}},
+  fonttitle=\small\itshape,
+  coltitle=colReality!85,
+  attach boxed title to top left={yshift=-2mm, xshift=6mm},
+  boxed title style={colback=bgReality, colframe=colReality!40,
+    boxrule=0.4pt, coltitle=colReality!85},
+  #1
+}
+
+% ── Tables ────────────────────────────────────────────────────────────────────
+\usepackage{booktabs}
+\usepackage{tabularx}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+% ── Lists ─────────────────────────────────────────────────────────────────────
+\usepackage{enumitem}
+\setlist[itemize]{noitemsep, topsep=4pt}
+
+% ── Page headers (custom, no fancyhdr needed) ─────────────────────────────────
+\setlength{\headheight}{14pt}
+\makeatletter
+\renewcommand{\chaptermark}[1]{\markboth{\thechapter.\ #1}{}}
+\renewcommand{\sectionmark}[1]{\markright{\thesection\ \ #1}}
+\def\ps@headings{%
+  \def\@evenhead{{\small\bfseries\thepage}\enspace\textbar\enspace
+    {\small\bfseries\leftmark}\hfil}%
+  \def\@oddhead{\hfil{\small\bfseries\rightmark}%
+    \enspace\textbar\enspace{\small\bfseries\thepage}}%
+  \let\@evenfoot\@empty
+  \let\@oddfoot\@empty
+}
+\pagestyle{headings}
+\makeatother
+
+% ── Section formatting ────────────────────────────────────────────────────────
+\usepackage{titlesec}
+\titleformat{\part}[display]
+  {\centering\normalfont\large\bfseries}
+  {\centering\normalfont\normalsize\itshape Частина~\thepart}{8pt}{\large\bfseries}
+\titlespacing*{\part}{0pt}{40pt}{20pt}
+\titleformat{\chapter}[block]
+  {\normalfont\large\bfseries}
+  {\thechapter.}{8pt}{\large}
+\titlespacing*{\chapter}{0pt}{24pt}{10pt}
+\titleformat{\section}
+  {\normalfont\normalsize\bfseries}
+  {\thesection}{6pt}{}
+\titlespacing*{\section}{0pt}{14pt}{4pt}
+
+% ── Table of Contents ─────────────────────────────────────────────────────────
+% Note: tocloft is incompatible with paratype+T2A+babel[ukrainian] —
+% causes all TOC pages to render as empty vboxes (OT1 encoding collision).
+% Using standard LaTeX book-class TOC with manual entry-format overrides.
+\renewcommand{\contentsname}{Зміст}
+% Chapter entries: bold, no indent, dotted leaders
+\makeatletter
+\renewcommand{\l@part}[2]{%
+  \addpenalty{-\@highpenalty}%
+  \vskip 10pt \@plus 1pt
+  {\normalsize\bfseries #1 \nobreak\hfil\nobreak #2\par}}
+\renewcommand{\l@chapter}[2]{%
+  \addpenalty{-\@highpenalty}%
+  \vskip 5pt \@plus 1pt
+  {\small\bfseries\setlength{\@tempdima}{2.4em}%
+   \noindent\hbox to\@tempdima{}\ignorespaces #1
+   \nobreak\leaders\hbox{\normalfont\small\hss.\hss}\hfill\nobreak
+   \hbox to 1.8em{\small\bfseries\hfil #2}\par}}
+\renewcommand{\l@section}{%
+  \@dottedtocline{1}{2.4em}{2.5em}}
+\makeatother
+
+% ── Paragraph spacing ─────────────────────────────────────────────────────────
+\usepackage{parskip}
+\setlength{\parskip}{7pt}
+
+% ── Hyperlinks ────────────────────────────────────────────────────────────────
+\usepackage[colorlinks=true,
+            linkcolor=colMain,
+            urlcolor=colMain,
+            citecolor=colMain,
+            pdfborder={0 0 0}]{hyperref}
+
+% ── Force T2A encoding throughout (prevents OT1 fallback in tocloft/titlesec) ─
+\renewcommand{\encodingdefault}{T2A}
+\AtBeginDocument{\renewcommand{\encodingdefault}{T2A}\normalfont}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\begin{document}
+
+% ── Cover page (full-bleed image) ─────────────────────────────────────────────
+\thispagestyle{empty}
+\newgeometry{top=0cm, bottom=0cm, left=0cm, right=0cm}
+\IfFileExists{Book_cover.png}{%
+  \noindent\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio=false]{Book_cover.png}}{%
+  % Fallback typeset cover when no Book_cover.png is present
+  \begin{tikzpicture}[remember picture, overlay]
+    \fill[colReality] (current page.south west) rectangle (current page.north east);
+    \node[text=white!94, align=center, text width=0.84\paperwidth, font=\bfseries]
+      at ([yshift=1.4cm]current page.center)
+      {\fontsize{42}{50}\selectfont Де починається\\[2pt] душа};
+    \draw[white!55, line width=0.6pt]
+      ([xshift=-3.2cm,yshift=-1.7cm]current page.center) --
+      ([xshift=3.2cm,yshift=-1.7cm]current page.center);
+    \node[text=white!70, font=\itshape\large]
+      at ([yshift=-2.6cm]current page.center)
+      {структурний погляд на те, що здавалося очевидним};
+  \end{tikzpicture}}
+\restoregeometry
+\clearpage
+
+\pagestyle{headings}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\chapter{Що тримається}
+
+Подивись на щось поруч. Хай це буде чашка.
+
+Вона стоїть на столі й здається найпростішою річчю на світі: ось вона, тверда, одна, на своєму місці. Подивись уважніше. Чай у ній холоне, і тепло виходить у кімнату. Світло, яке від неї доходить до тебе, щомиті інше. Кожен дотик лишає на ній слід, кожен день трохи її стирає. Чашка, яку ти бачиш, весь час відбувається і весь час лишається собою. Вона тримається.
+
+Річка показує те саме, тільки виразніше. За тиждень у ній інша вода, береги зсуваються, дно переміщується. Річка --- це те, як вода тече саме тут. Поки вона так тече, річка є.
+
+Полум'я свічки щомиті горить новим воском і новим повітрям, і це те саме полум'я.
+
+Ти теж. Значна частина речовини твого тіла за кілька років змінюється: вода, білки, клітини шкіри й крові. Тобою лишається те, як усе це триває разом.
+
+Мова підказує інакше. У реченні «чашка стоїть на столі» є річ, є місце і є стан. Граматика ставить предмет першим, а його стояння --- як щось, що з ним відбувається. Але стояння і є чашкою. Забери тримання, і не лишиться нічого, що могло б стояти.
+
+\begin{terrybox}
+\textit{У славетному місті-державі Великий Кут працювала надзвичайно шанована установа~--- Бюро Фіксації Невидимого. Її співробітники щиро вірили, що якщо в мові є слово (наприклад, «вітер», «паніка» або «справедливість»), значить десь у світі існує відповідний шматок матерії, який можна запакувати в ящик і поставити на баланс.\footnote{Головним тріумфом Бюро досі вважався день, коли вони зловили «Поганий Настрій». Згодом виявилося, що це був просто дуже злий борсук, але папери вже були підписані.}}
+
+\medskip
+Одного прохолодного вівторка Старший Інспектор Сліптон отримав нагальний наказ: спіймати Протяг, який тероризував кабінет Бургомістра, і покарати його за злісне хуліганство.
+
+Сліптон підійшов до справи з усією академічною строгістю. Він приніс у кабінет велику, важку дубову скриню з латунними замками. Став посеред кімнати, дочекався, поки Протяг почне ворушити штори, різко розчахнув скриню, зачерпнув повітря і з переможним криком закрив кришку.
+
+\medskip
+--- Попався!~--- гордо заявив він.
+
+\medskip
+Але коли Бургомістр обережно відчинив скриню, щоб подивитися на полоненого, всередині нічого не було. Тільки трохи спертого повітря і забутий кимось льодяник. Протяг, будучи дієсловом, категорично відмовився перетворюватися на іменник. У закритій скрині повітрю не було куди текти, і протяг просто перестав бути.
+
+Сліптон, однак, не здався. Якщо Протяг не можна посадити в ящик, значить, він чинить опір.
+
+\medskip
+--- Він робить це навмисно, пане Бургомістре,~--- серйозно сказав Інспектор, роблячи нотатки в блокноті.~--- Цей Протяг має дуже кепський характер. Він зловмисно уникає правосуддя і саботує нашу роботу!
+
+\medskip
+Після цього Сліптон вирішив поглянути на проблему з висоти пташиного польоту, щоб бути абсолютно об'єктивним. Він розклав на столі детальний план кабінету, намалював червоний хрестик між дверима і вікном і обвів його жирним колом.
+
+\medskip
+--- Ось він!~--- урочисто проголосив Сліптон, тицяючи пальцем у папір.~--- Ми локалізували його на карті! Теоретично, Протяг тепер заблокований у межах цього червоного кола.
+
+\medskip
+Бургомістр хотів було поплескати Інспектора по плечу, але в цей момент знову чхнув, бо Протягу було абсолютно начхати на червоні кола. Протяг не вмів читати карти.
+
+І саме в цей момент до кабінету зайшла прибиральниця пані Ґріббл. Вона не мала докторського ступеня з онтології, зате мала здоровий глузд. Вона подивилася на відчинене вікно, потім на щілину під дверима, мовчки підійшла до вікна і щільно його зачинила.
+
+Штори перестали ворушитися. Папери на столі вгамувалися.
+
+Сліптон завмер з відкритим ротом. Він витратив три дні, намагаючись зловити Протяг, звинуватити його в опорі системі і намалювати його на карті. Пані Ґріббл не ловила нічого. Вона знала, що протяг~--- це повітря, яке тече, коли йому є куди текти, і прибрала шлях, яким воно текло.
+
+Інспектор Сліптон подивився на свою дубову скриню, потім на червоне коло на карті, і раптом зрозумів, що всі ці три дні сам стояв у протязі.
+
+\medskip
+--- Ну,~--- сказав він, відкашлявшись,~--- принаймні, тепер ми можемо використати скриню, щоб зловити «Затишок».
+\end{terrybox}
+
+\section{Крок не забирає себе назад}
+
+Що ж тоді тримається, якщо не речі?
+
+Почни з найпростішого. Кухоль падає зі столу й розбивається. Чорнило розходиться у воді. Сказане слово сказане. Жоден із цих кроків не повертається туди, звідки почався. Кухоль можна склеїти, але це буде новий крок, і на кухлі лишиться шов. За слово можна вибачитись, але вибачення не робить його несказаним.
+
+Перевір це просто зараз. Ти щойно прочитав попереднє речення. Спробуй прочитати його назад так, щоб воно лишилося непрочитаним. Прочитане вже стало частиною того, як ти читаєш далі.
+
+Кожне місце, де щось сталося так, що вже не відстанеться, назвемо \emph{реєстрацією}. Слід на снігу, тріщина в склі, спогад, показ приладу, прочитане речення --- усе це реєстрації. Реєстрація не забирає себе назад. Це і є час. Його не треба уявляти стрічкою, на якій розставлено події: час --- це те, що жоден крок не повертається.
+
+Кожен такий крок за себе платить. Розбитий кухоль розсіює тепло, яке вже не збереш докупи. Навіть стерти один біт пам'яті в комп'ютері коштує щонайменше крихту тепла; фізики знають це з 1961 року, відколи Рольф Ландауер це показав. Логіки знайшли те саме у своїй мові, математики --- у своїй. До того, що це одне й те саме, ми ще повернемося.
+
+\section{Крок повертає себе}
+
+Якщо кожен крок лише йде далі, звідки береться те, що тримається? Річка ж не розтікається в ніщо. Вона лишається річкою.
+
+Подивись, як ти ходиш. Ти переносиш вагу, трохи падаєш уперед і ловиш себе другою ногою. Цей крок новий: ти вже в іншому місці, і в ту саму мить не повернешся. І водночас це той самий крок --- ходьба. Ходьба --- це крок, який повертає себе як наступний крок. Він приходить знову собою, тільки вже далі.
+
+Серце б'ється так само. Кожен удар новий, і кожен --- той самий ритм. Полум'я так само. Річка так само.
+
+Так тримається будь-що: крок повертає себе, але не назад. Він повертає себе як неповернення. У математиці для цього є короткий запис:
+\[ A_0(A_0) = A_0. \]
+$A_0$ --- це крок. Застосуй крок до самого кроку, і вийде той самий крок. Нуля не вийде, повернення на початок теж, і другого кроку поруч не з'явиться. Вийде той самий крок, що йде далі.
+
+Так тримаються чашка, річка, ти і це речення. Тому ця книга говорить про один крок.
+
+\section{Чому інакше не тримається}
+
+Чи може щось триматися інакше? Спробуй придумати такий спосіб і подивись, що для нього доведеться взяти.
+
+\emph{Річ, яка просто є}, без жодного кроку: ні змін, ні сліду, ні ціни. Щоб про неї знати, вона мала б щось зачепити --- світло, прилад, тебе. Це вже крок. Річ, яка нічого не зачіпає, ні для чого не існує, навіть для себе.
+
+\emph{Крок, що повертається без залишку}, туди, де був, ніби нічого не сталося. «Ніби нічого не сталося» і є нічого. Повернення без сліду нічого не зареєструвало.
+
+\emph{Два кроки, кожен сам по собі}: два світи, кожен зі своїми законами. Якщо вони нічого не ділять, жоден не може зареєструвати іншого, і для кожного другого немає. Якщо вони хоч щось ділять, вони один крок.
+
+\emph{Місце збоку}, звідки видно всі кроки разом, а саме воно стоїть. Стояти --- теж тримання, а тримання --- це крок. Місце, яке не є кроком, нічого не бачить.
+
+Усе це зводиться до двох: або поруч із кроком є ще один крок, або кроку немає зовсім. Перше не реєструється разом із тим, що є. Друге не реєструє нічого. Лишається один крок.
+
+\begin{terrybox}
+Головний Ревізор Тара з Департаменту Онтологічних Закупівель мав проблему. Бюджет на підтримку Світобудови скорочувався, склади ломилися від зайвих концепцій, тому мерія оголосила відкритий тендер на «Постачання Мінімального Опису Реальності (Базова комплектація, без метафізики)».
+
+До вівторка на стіл Ревізора лягли три заявки.
+
+Першу надіслала Гільдія Абсолютних Містиків. Це був розкішний конверт, у якому лежав абсолютно чистий, білосніжний аркуш пергаменту. До нього додавалася записка: «Усе є Порожнеча. Немає нічого. Тому описувати нічого».
+
+Тара пожував губу, взяв червоне чорнило і написав поверх: «Відхилено». Якщо немає нічого, то хто тоді оплатив кур'єрську доставку цього конверта? І як він має виписати Порожнечі квитанцію про сплату податку на участь у тендері?
+
+Другу заявку подав Університет Високих Матерій. Вона виглядала дуже перспективно: всього одне слово «ЄДНІСТЬ», вигравіюване на маленькій латунній табличці. Тара вже майже зрадів, що знайшов ідеальний мінімум. Але тут у двері постукали, і вантажники почали заносити сорок два томи коментарів та глосаріїв. З'ясувалося, що для того, аби «Єдність» могла пояснити хоча б те, чому кава холоне, їй потрібні були «Наміри», «Еманації», «Світовий Дух» і ще купа дуже дорогих слів з великої літери. Усе, чого нібито позбулися в назві, просто перелізло через паркан і сховалося в додатках дрібним шрифтом.
+
+Тара зітхнув і відхилив заявку.
+
+Третя заявка навіть не була в конверті. Її хтось просто підсунув під двері кабінету.
+
+Це був зім'ятий, трохи заплямований пивом рахунок з таверни. На звороті хтось намалював вуглинкою дуже просту схему: кухоль, що падає зі столу. Там не було жодних «Причин» чи «Наслідків», жодної «Гравітації» як невидимого монстра. Була лише коротка лінія між «кухоль на столі» та «калюжа на підлозі», і цю лінію не можна було прокрутити у зворотному напрямку.
+
+Тара дивився на брудний папірець, і по його щоці скотилася єдина, ідеально об'єктивна сльоза. Це було воно. Жодних зайвих сутностей, жодних прихованих намірів. Тільки те, що кухоль падає, пиво розливається, і назад це не відбувається. Нічого не можна було додати, і~--- що найголовніше~--- звідси вже неможливо було нічого викинути.
+
+Пальці Ревізора тремтіли, коли він потягнувся за печаткою «ЗАТВЕРДЖЕНО ТА ПРИЙНЯТО ДО ВИКОНАННЯ».
+
+Його рука зависла в повітрі. Він перевернув папірець. Там була лише траєкторія падіння. І жодного підпису. Жодного ідентифікаційного номера підрядника. Жодних банківських реквізитів, куди слід перераховувати кошти за експлуатацію цієї реальності.
+
+Реальність не мала власника, який стояв би осторонь. Це було просто те, що відбувається.
+
+--- Я не можу з цим працювати, --- прошепотів Тара у відчаї. --- Як я поставлю це на баланс? Хто нестиме матеріальну відповідальність у разі, якщо Всесвіт розіб'ється остаточно?
+
+Він з важким серцем відклав печатку «ЗАТВЕРДЖЕНО», взяв ту, що з чорним чорнилом, і з гуркотом опустив її на геніальний, але абсолютно неприйнятний аркуш.
+
+\medskip
+\begin{center}\textbf{ВІДХИЛЕНО. НЕМАЄ ПЕЧАТКИ ОРГАНІЗАЦІЇ.}\end{center}
+
+\medskip
+Після чого Ревізор Тара склав усі три заявки в архів і пішов обідати, дозволивши надмірно ускладненому Всесвіту проіснувати принаймні ще один фінансовий квартал.
+\end{terrybox}
+
+Решта книги --- той самий крок, прочитаний у різних місцях.
+
+\section*{Запитання}
+
+\begin{itemize}[topsep=6pt, itemsep=6pt]
+\item Де закінчується чашка і починається тепло, яке з неї йде?
+\item Звідки ти зараз дивишся на цю сторінку? Те місце стоїть чи теж триває?
+\item Що мало б статися, щоб прочитане речення стало непрочитаним?
+\item Якщо щось нічого не зачіпає --- для кого воно є?
+\end{itemize}
+
+\end{document}
