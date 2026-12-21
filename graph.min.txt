@@ -1,5 +1,5 @@
 # OUROBOROS — minified graph (AI dump; bare merged structure, not a visual).
-# nodes=83 edges=127
+# nodes=83 edges=129
 # layers: words=24 same=10 whole=10 closure=10 non_return=9 closing=7 one=6 step=3 bounded=3 key=1
 # layers are the readings of the step; line: ID summary  >>  tgt:label | ...
 #
@@ -57,7 +57,7 @@ N_ZGaugeDecomposition The three gauge interactions are the one closure read thre
 ## same
 N038b A measure that no unit can rescale is p(x) dx dx/x: it is the only measure…  >>  N_Same:the_step_is_the_same_wherever_read
 N051 No reading is privileged: label independence, the same law in every inertial…  >>  N_Same:the_step_is_the_same_wherever_read
-N078 The boundary of a boundary is zero: in the geometric reading, the contracted…  >>  N_Same:the_step_is_the_same_wherever_read
+N078 The boundary of a boundary is zero: in the geometric reading, the contracted…  >>  N011:read_with | N_Same:the_step_is_the_same_wherever_read
 N087 Gravity is the step read in cost: a registration comparing what has been paid…  >>  N_Same:the_step_is_the_same_wherever_read
 N088 Expansion. What is registered is the redshift–distance relation: the redshift…  >>  N078:read_with | N_Same:the_step_is_the_same_wherever_read
 N197 Light is the phase reading of the step: it couples only where there is a…  >>  N_Same:the_step_is_the_same_wherever_read
@@ -69,7 +69,7 @@ N_Same The step is the same wherever it is read. Each section of this chapter re
 ## bounded
 N011 What closes is bounded, and no registration contains itself. Each section of…  >>  DEF:reading_of_the_step | N_Invariants:one_of_six_readings
 N112 What closes, closes as a finite loop, and no registration contains itself…  >>  N011:what_closes_is_bounded | N_NonReturn:read_with
-N_Horizons The Bekenstein bound — the entropy within a region is bounded by its boundary…  >>  N011:what_closes_is_bounded
+N_Horizons The Bekenstein bound — the entropy within a region is bounded by its boundary…  >>  N011:what_closes_is_bounded | N078:read_with
 
 ## words
 N001 Holds as: a registration — the step itself.  >>  N_Ontology:holds_as_a_reading
