@@ -101,7 +101,7 @@ treatise by `scripts/build_graph_from_tex.py`. One node per section and per
 word of the catalogue; the six readings are hubs, `DEF` is the step, and
 the kernel is a node of its own. Each node carries its section's text
 (CLAIM) and its *Could it be otherwise?* line (OTHERWISE). Layers are the
-readings. 82 nodes, 126 edges.
+readings. 83 nodes, 127 edges.
 
 - `manifold_graph.txt` — the generated graph
 - `graph.min.txt` — the whole graph in one pass

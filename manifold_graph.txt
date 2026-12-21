@@ -869,6 +869,21 @@ The transition binds without remainder, and that is the same statement. Without 
 
 N_CompletenessCategoryError --> N_Closing : closing_reading
 
+[N_ZeroWhole] (Zero: the Whole Is Nothing, and Something Registers)
+Layer: closing
+Section: auto:zero-the-whole-is-nothing-and-something-registers
+CLAIM: Reality taken whole returns without remainder: a remainder would be somewhere, and so outside, and there is no outside. Taken whole, as such, reality is completeness — nothing. And something registers. Mathematics shows why these are one, and why it cannot be otherwise. Zero is the element that returns without remainder: $a + 0 = a$, and $a + (-a) = 0$, the step and the step back together. The cube roots of unity close to zero: $1 + \omega + \omega^2 = 0$, with $\omega = e^{2\pi i/3}$. Each of the three is something, with a direction, and the whole closure is nothing. The same form stands wherever mathematics takes something whole: the roots of unity of any order sum to zero; the boundary of a boundary is zero, $\partial\partial = 0$; the integral of an exact form over a closed manifold is zero; a character that moves sums to zero over the whole group; two successive maps of an exact sequence compose to zero. And everything else is built from zero by the step:
+
+Reality taken whole returns without remainder: a remainder would be somewhere, and so outside, and there is no outside. Taken whole, as such, reality is completeness — nothing. And something registers. Mathematics shows why these are one, and why it cannot be otherwise.
+
+Zero is the element that returns without remainder: $a + 0 = a$, and $a + (-a) = 0$, the step and the step back together. The cube roots of unity close to zero: $1 + \omega + \omega^2 = 0$, with $\omega = e^{2\pi i/3}$. Each of the three is something, with a direction, and the whole closure is nothing. The same form stands wherever mathematics takes something whole: the roots of unity of any order sum to zero; the boundary of a boundary is zero, $\partial\partial = 0$; the integral of an exact form over a closed manifold is zero; a character that moves sums to zero over the whole group; two successive maps of an exact sequence compose to zero. And everything else is built from zero by the step: Peano's numbers are the successor taken again and again from $0$, which is the successor of nothing; von Neumann's are $\varnothing$, $\{\varnothing\}$, $\{\varnothing,\{\varnothing\}\}$ — nothing, registered again. The successor has no cycle: no number returns to zero.
+
+So the whole is zero and the parts are something, and these are one step read twice. Taken whole, the step is the closing: $\sigma^3 = 1$, the sum $1 + \omega + \omega^2 = 0$. Taken in part, it is the non-return: $\omega$ is not $1$ and not its own inverse. That is $A_0(A_0) = A_0$: the step returns itself as non-return, the return read whole and the non-return read in part. Physics registers the same zero: three colours close to no colour, the charges of a generation sum to zero, a pair of a particle and its antiparticle is created from cost with no label and returns to it, and a closed universe has zero total energy and charge.
+
+It is no contradiction, and it is inevitable. A whole that was something would have a remainder, and so an outside. Parts that were nothing would register nothing, and there would be no step. What holds is the one remaining form: a whole that closes to zero, made of parts that do not. With two parts the form is $1 + (-1) = 0$, and each part is its own inverse — the step returns, and there is no direction. With three, $1 + \omega + \omega^2 = 0$ and $\omega \neq \omega^{-1}$: the closure is nothing and the step has a direction. Something is nothing read in part; nothing is everything that registers, read whole.
+
+N_ZeroWhole --> N_Closing : closing_reading
+
 [N_OnlyL31] (Can Reality Read Itself Otherwise Than as L(3,1)?)
 Layer: closing
 Section: auto:can-reality-read-itself-otherwise-than-as-l-3-1
