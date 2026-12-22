@@ -339,7 +339,9 @@ would need one of five things, and none of them holds:
 \end{itemize}
 The five are the step not being one: a second step beside it --- a position outside, a separate
 piece, a free number --- or no step --- a return, completeness. In Step~(3e) it is the same:
-$p = 1$ and $p = 2$ give no step, $p \geq 4$ gives more than the step.
+$p = 1$ and $p = 2$ give no step, $p \geq 4$ gives more than the step. Whatever the form, the
+step is no step, or its closure holds something beyond its readings, or it is the three (kernel:
+\texttt{no\_step\_second\_step\_or\_three}).
 ``North of the North Pole'' names nothing: the sphere closes at the pole. ``From outside'' is the same: the closure returns
 itself without remainder, so there is no remainder for an outside to be.
 
@@ -944,9 +946,11 @@ Each other form of closure does not close as one step (Step~(3e) of Theorem~\ref
   other way round, nor the closing ($\sigma^2, \ldots, \sigma^{p-2}$): something beyond its own
   readings. To read them a description needs a further step not equivalent to the first, a separate
   piece. Such a closure does not close as one step. For even $p$ one of them, $\sigma^{p/2}$, is its own inverse: a step that
-  returns (kernel: \texttt{four\_holds\_a\_return}, \texttt{five\_holds\_more}).
+  returns (kernel: \texttt{four\_holds\_a\_return}, \texttt{five\_holds\_more}; for every order,
+  \texttt{closure\_order\_three}).
 \item \emph{non-cyclic $\pi_1$}: two generators --- two steps, sharing the closure only by
-  composition; again elements beyond the readings of one step.
+  composition; again elements beyond the readings of one step (kernel:
+  \texttt{two\_generators\_two\_steps}).
 \end{itemize}
 The step closing as itself is $p = 3$, where $\sigma^2 = \sigma^{-1}$: the step taken on is the same step the
 other way round, and nothing else is in the closure. ``Three'' is the structure of the step:
@@ -981,7 +985,7 @@ step is its own inverse and returns; for $p \geq 4$ the closure holds elements t
 the step nor its other way round --- something beyond its own readings, whose reading needs a step
 not equivalent to the first (a separate piece); a non-cyclic closure has two generators, two
 steps. No registered input (baryon number, a spectral scale) is used, and no catalogue: each other
-form does not close as one step. In the kernel (\texttt{core/Core.lean}) this is \texttt{three\_from\_closure}, with \texttt{sect\_two\_steps\_is\_back} ($\sigma^2 = \sigma^{-1}$); both depend on no axioms.
+form does not close as one step. In the kernel (\texttt{core/Core.lean}) this is \texttt{three\_from\_closure}, with \texttt{sect\_two\_steps\_is\_back} ($\sigma^2 = \sigma^{-1}$), and for a step that first closes at any order $p$, \texttt{closure\_order\_three}: the step taken twice is the step back and the step moves exactly when $p = 3$; all depend on no axioms.
 
 \textit{$S^3$ and $L(3,1)$.} The same three read as a continuous closure is $S^3 = SU(2)$, whose
 readings close as $[J_i, J_j] = \varepsilon_{ijk}J_k$ (\textit{One three} below); $SO(3)$, with
@@ -1006,7 +1010,8 @@ record of the step not being its own inverse --- in the kernel, \texttt{sect\_st
 
 \textit{One three.} The same condition, written for a continuous closure, gives the same three.
 If the closure is written as $n$ readings, any two of which together give a reading, the pairings
-must give nothing beyond the readings: $n(n-1)/2 = n$, so $n = 3$, $[J_i, J_j] =
+must give nothing beyond the readings: $n(n-1)/2 = n$, so $n = 3$ (kernel:
+\texttt{planes\_are\_directions\_iff\_three}), $[J_i, J_j] =
 \varepsilon_{ijk}J_k$ --- any two give the third and nothing fourth appears. $\varepsilon_{ijk}$ is
 invariant exactly under the cyclic $\mathbb{Z}_3 = A_3$: the cyclic permutation of the three
 readings is the step $\sigma$. It changes sign under reversal: which way round the closure goes

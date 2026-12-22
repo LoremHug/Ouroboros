@@ -759,6 +759,95 @@ theorem five_holds_more :
       ∧ fiveCycle (fiveCycle .a) ≠ fiveCycle (fiveCycle (fiveCycle (fiveCycle .a))) := by
   refine ⟨?_, ?_, ?_⟩ <;> intro h <;> cases h
 
+/-- Only three, at every order. Let the step first close at `p` steps.
+    The step taken twice is the step back and the step moves exactly when
+    `p = 3`: at one the step does not move, at two it is its own way back,
+    and beyond three it would close before its order. -/
+theorem closure_order_three {α : Type u} (s t : α → α) (x : α)
+    (left : ∀ z, t (s z) = z) (right : ∀ z, s (t z) = z)
+    (p : Nat) (hp : iterate s p x = x) (hpos : 0 < p)
+    (hmin : ∀ k, 0 < k → k < p → iterate s k x ≠ x) :
+    (s (s x) = t x ∧ s x ≠ x ∧ s x ≠ t x) ↔ p = 3 := by
+  constructor
+  · intro ⟨h2, hm, _⟩
+    have h3 : s (s (s x)) = x := by rw [h2]; exact right x
+    rcases p with _ | _ | _ | _ | n
+    · exact absurd hpos (Nat.lt_irrefl 0)
+    · exact absurd hp hm
+    · have hss : s (s x) = x := hp
+      have htx : t x = x := h2.symm.trans hss
+      exact absurd ((congrArg s htx).symm.trans (right x)) hm
+    · rfl
+    · exact absurd h3 (hmin 3 (by decide)
+        (Nat.lt_of_lt_of_le (by decide : 3 < 4) (Nat.le_add_left 4 n)))
+  · intro h
+    subst h
+    have hp3 : s (s (s x)) = x := hp
+    have h2 : s (s x) = t x := (left _).symm.trans (congrArg t hp3)
+    have hm : s x ≠ x := hmin 1 (by decide) (by decide)
+    refine ⟨h2, hm, ?_⟩
+    intro hst
+    have e1 : s (s x) = s x := h2.trans hst.symm
+    have e2 : t (s (s x)) = t (s x) := congrArg t e1
+    rw [left (s x), left x] at e2
+    exact hm e2
+
+/-- Read continuously: `n` directions give `n(n-1)/2` planes of turning,
+    and the turnings are the directions themselves exactly at three. -/
+theorem planes_are_directions_iff_three (n : Nat) (hn : 0 < n) :
+    n * (n - 1) = 2 * n ↔ n = 3 := by
+  cases n with
+  | zero => exact absurd hn (Nat.lt_irrefl 0)
+  | succ m =>
+    refine ⟨fun h => ?_, fun h => ?_⟩
+    · have h' : (m + 1) * m = (m + 1) * 2 := h.trans (Nat.mul_comm 2 (m + 1))
+      have hm : m = 2 := Nat.eq_of_mul_eq_mul_left (Nat.succ_pos m) h'
+      exact congrArg Nat.succ hm
+    · have hm : m = 2 := Nat.succ.inj h
+      subst hm
+      rfl
+
+/-- The step on the first of two threes leaves the second where it is. -/
+theorem first_step_keeps_second (k : Nat) (q : Sect × Sect) :
+    (iterate (fun r : Sect × Sect => (sectCycle r.1, r.2)) k q).2 = q.2 := by
+  induction k with
+  | zero => rfl
+  | succ k ih => exact ih
+
+/-- Two generators are two steps: the second is not among the readings of
+    the first, however many times the first is taken. -/
+theorem two_generators_two_steps : ∀ k,
+    iterate (fun r : Sect × Sect => (sectCycle r.1, r.2)) k (.before, .before)
+      ≠ (Sect.before, sectCycle .before) := by
+  intro k h
+  have e := congrArg Prod.snd h
+  rw [first_step_keeps_second] at e
+  cases e
+
+/-- The five imports are two. Whatever the form, the step either is no
+    step (it does not move, or it is its own way back: a return), or its
+    closure holds something beyond its own readings (a second step: a
+    position outside, a separate piece, a free number), or it is the three. -/
+theorem no_step_second_step_or_three {α : Type u} [DecidableEq α]
+    (s t : α → α) (x : α)
+    (left : ∀ z, t (s z) = z) (right : ∀ z, s (t z) = z) :
+    (s x = x ∨ s x = t x)
+      ∨ (s (s x) ≠ x ∧ s (s x) ≠ s x ∧ s (s x) ≠ t x)
+      ∨ (s (s x) = t x ∧ s (s (s x)) = x) := by
+  by_cases h1 : s x = x
+  · exact Or.inl (Or.inl h1)
+  by_cases h2 : s x = t x
+  · exact Or.inl (Or.inr h2)
+  by_cases c1 : s (s x) = x
+  · exact Or.inr (Or.inr (three_from_closure s t x left right (Or.inl c1) h1 h2))
+  by_cases c2 : s (s x) = s x
+  · exact Or.inr (Or.inr
+      (three_from_closure s t x left right (Or.inr (Or.inl c2)) h1 h2))
+  by_cases c3 : s (s x) = t x
+  · exact Or.inr (Or.inr
+      (three_from_closure s t x left right (Or.inr (Or.inr c3)) h1 h2))
+  exact Or.inr (Or.inl ⟨c1, c2, c3⟩)
+
 /-- A moving three-fold closure has three distinct states in each orbit. -/
 theorem three_period_orbit_distinct {α : Type u} (tp : ThreePeriod α)
     {x : α} (hx : tp.cycle x ≠ x) :
@@ -1060,6 +1149,11 @@ end Core
 #print axioms Core.bool_part_is_own_inverse
 #print axioms Core.four_holds_a_return
 #print axioms Core.five_holds_more
+#print axioms Core.closure_order_three
+#print axioms Core.planes_are_directions_iff_three
+#print axioms Core.first_step_keeps_second
+#print axioms Core.two_generators_two_steps
+#print axioms Core.no_step_second_step_or_three
 #print axioms Core.three_period_orbit_distinct
 #print axioms Core.orbitMap_intertwines_sectCycle
 #print axioms Core.orbitMap_injective

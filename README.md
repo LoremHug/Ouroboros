@@ -63,7 +63,7 @@ pdflatex -interaction=nonstopmode THE_IMPEDANCE_MANIFOLD_v4.tex
 
 ## The kernel
 
-`core/Core.lean` — the step registered in type theory. 87 theorems, Lean 4
+`core/Core.lean` — the step registered in type theory. 92 theorems, Lean 4
 core only (`core/lean-toolchain`). For every theorem `#print axioms`
 reports "does not depend on any axioms". A theorem here is the step
 returning itself, not a description of it: a proof is a term inhabiting
@@ -103,7 +103,13 @@ the three sectors `Sect`.
    step and the step back, these two distinct, exactly when σ² = σ⁻¹ and
    σ³ = 1 (`closure_iff_three`). Two returns (`bool_part_is_own_inverse`);
    four holds a return inside (`four_holds_a_return`); five holds a reading
-   beyond the step and the step back (`five_holds_more`). Every three-fold
+   beyond the step and the step back (`five_holds_more`); for every order,
+   a step that first closes at p is the three exactly when p = 3
+   (`closure_order_three`), and read continuously n(n−1)/2 = n only at
+   n = 3 (`planes_are_directions_iff_three`). Two generators are two steps
+   (`two_generators_two_steps`). Whatever the form, the step is no step,
+   or a second step, or the three (`no_step_second_step_or_three`): the
+   five imports are two. Every three-fold
    closure is this one (`orbitMap_intertwines_sectCycle`). What the step
    keeps holds at every part or at none (`step_invariant_everywhere`).
 5. **The whole is nothing, the part registers.** The closure sums to zero
