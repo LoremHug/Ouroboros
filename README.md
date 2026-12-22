@@ -63,7 +63,7 @@ pdflatex -interaction=nonstopmode THE_IMPEDANCE_MANIFOLD_v4.tex
 
 ## The kernel
 
-`core/Core.lean` — the step registered in type theory. 90 theorems, Lean 4
+`core/Core.lean` — the step registered in type theory. 97 theorems, Lean 4
 core only (`core/lean-toolchain`). For every theorem `#print axioms`
 reports "does not depend on any axioms". A theorem here is the step
 returning itself, not a description of it: a proof is a term inhabiting
@@ -115,8 +115,11 @@ the three sectors `Sect`.
    keeps holds at every part or at none (`step_invariant_everywhere`).
 5. **The whole is nothing, the part registers.** The closure sums to zero
    while each part moves and has a direction; a return without remainder
-   registers nothing (`whole_is_nothing_part_registers`). A count reached by
-   the step never returns (`succ_never_returns`).
+   registers nothing (`whole_is_nothing_part_registers`). Completeness and
+   return are one: the whole of a closure of order p is something exactly
+   when the closure holds a part that is its own way back
+   (`whole_is_something_iff_return`). A count reached by the step never
+   returns (`succ_never_returns`).
 6. **Returns itself as non-return.** A count of steps read in the closure
    takes a step there exactly when it takes a step in the count
    (`count_step_is_closure_step`); every three steps the closure returns

@@ -964,6 +964,107 @@ theorem sect_whole_is_zero :
 theorem sect_part_has_direction : sectAdd .during .during ≠ .before := by
   intro h; cases h
 
+/-- The whole of a closure of order `p`, counted: `0 + 1 + ⋯ + (p - 1)`.
+    It is nothing in the closure when it is a multiple of `p`. -/
+def wholeSum : Nat → Nat
+  | 0 => 0
+  | n + 1 => wholeSum n + n
+
+/-- Counting on by two steps. -/
+theorem whole_sum_step_identity (a m : Nat) :
+    a + (m + m + 1) + (m + m + 1 + 1) = a + m + m + (m + m + 1 + 1 + 1) := by
+  repeat (first | rw [Nat.add_succ] | rw [Nat.succ_add])
+  rw [Nat.add_assoc a m m, Nat.add_assoc a (m + m) (m + m)]
+
+/-- At odd order the whole is nothing: a multiple of the order. -/
+theorem whole_sum_odd : ∀ m, wholeSum (m + m + 1) = (m + m + 1) * m := by
+  intro m
+  induction m with
+  | zero => rfl
+  | succ m ih =>
+    have e : m + 1 + (m + 1) + 1 = m + m + 1 + 1 + 1 := by
+      rw [Nat.add_succ (m + 1) m, Nat.succ_add m m]
+    rw [e]
+    show wholeSum (m + m + 1) + (m + m + 1) + (m + m + 1 + 1) = (m + m + 1 + 1 + 1) * (m + 1)
+    rw [ih, Nat.mul_succ (m + m + 1 + 1 + 1) m, Nat.succ_mul (m + m + 1 + 1) m,
+      Nat.succ_mul (m + m + 1) m]
+    exact whole_sum_step_identity ((m + m + 1) * m) m
+
+/-- At even order `p = 2(m+1)` the whole is `m + 1` past a multiple of `p`:
+    the part that is its own way back. -/
+theorem whole_sum_even (m : Nat) :
+    wholeSum (m + 1 + (m + 1)) = (m + 1 + (m + 1)) * m + (m + 1) := by
+  have e : m + 1 + (m + 1) = m + m + 1 + 1 := by rw [Nat.add_succ (m + 1) m, Nat.succ_add m m]
+  rw [e]
+  show wholeSum (m + m + 1) + (m + m + 1) = (m + m + 1 + 1) * m + (m + 1)
+  rw [whole_sum_odd, Nat.succ_mul (m + m + 1) m, Nat.add_assoc ((m + m + 1) * m) m (m + 1)]
+  have f : m + m + 1 = m + (m + 1) := Nat.add_assoc m m 1
+  rw [f]
+
+/-- At odd order no part is its own way back: `k + k` is never odd. -/
+theorem no_return_in_odd : ∀ k m : Nat, k + k ≠ m + m + 1 := by
+  intro k
+  induction k with
+  | zero => intro m h; exact Nat.noConfusion h
+  | succ k ih =>
+    intro m h
+    cases m with
+    | zero =>
+      rw [Nat.add_succ, Nat.succ_add] at h
+      exact Nat.noConfusion (Nat.succ.inj h)
+    | succ m =>
+      rw [Nat.add_succ, Nat.succ_add, Nat.add_succ (m + 1) m, Nat.succ_add m m] at h
+      exact ih m (Nat.succ.inj (Nat.succ.inj h))
+
+/-- Strictly between two multiples of `p` there is no multiple of `p`. -/
+theorem not_multiple_between (p a q r : Nat) (hr : 0 < r) (hrp : r < p) :
+    p * q ≠ p * a + r := by
+  intro h
+  cases Nat.lt_or_ge q (a + 1) with
+  | inl hq =>
+    have h1 : p * q ≤ p * a := Nat.mul_le_mul_left p (Nat.le_of_lt_succ hq)
+    have h2 : p * a < p * a + r := Nat.lt_add_of_pos_right hr
+    rw [← h] at h2
+    exact Nat.lt_irrefl _ (Nat.lt_of_lt_of_le h2 h1)
+  | inr hq =>
+    have h1 : p * (a + 1) ≤ p * q := Nat.mul_le_mul_left p hq
+    rw [Nat.mul_succ] at h1
+    have h2 : p * a + r < p * a + p := Nat.add_lt_add_left hrp (p * a)
+    rw [← h] at h2
+    exact Nat.lt_irrefl _ (Nat.lt_of_lt_of_le h2 h1)
+
+/-- Every order is odd or even. -/
+theorem odd_or_even : ∀ p : Nat, ∃ m, p = m + m + 1 ∨ p = m + m := by
+  intro p
+  induction p with
+  | zero => exact ⟨0, Or.inr rfl⟩
+  | succ p ih =>
+    obtain ⟨m, h⟩ := ih
+    cases h with
+    | inl h => exact ⟨m + 1, Or.inr (by rw [h, Nat.add_succ (m + 1) m, Nat.succ_add m m])⟩
+    | inr h => exact ⟨m, Or.inl (by rw [h])⟩
+
+/-- Completeness and return are one. The whole of a closure of order `p`
+    is something --- not nothing, not a multiple of `p` --- exactly when
+    the closure holds a return: a part `k` that is its own way back
+    (`k + k = p`). -/
+theorem whole_is_something_iff_return (p : Nat) (hp : 0 < p) :
+    (¬ ∃ q, wholeSum p = p * q) ↔ ∃ k, k + k = p := by
+  obtain ⟨m, h⟩ := odd_or_even p
+  cases h with
+  | inl h =>
+    subst h
+    refine ⟨fun hn => absurd ⟨m, whole_sum_odd m⟩ hn, fun ⟨k, hk⟩ => absurd hk (no_return_in_odd k m)⟩
+  | inr h =>
+    subst h
+    cases m with
+    | zero => exact absurd hp (Nat.lt_irrefl 0)
+    | succ m =>
+      refine ⟨fun _ => ⟨m + 1, rfl⟩, fun _ ⟨q, hq⟩ => ?_⟩
+      rw [whole_sum_even] at hq
+      exact not_multiple_between _ m q (m + 1) (Nat.succ_pos m)
+        (Nat.lt_add_of_pos_right (Nat.succ_pos m)) hq.symm
+
 /-- A return without remainder registers nothing: a map that returns every
     point merges none. -/
 theorem return_registers_nothing {α : Type u} (f : α → α)
@@ -1163,6 +1264,13 @@ end Core
 #print axioms Core.step_invariant_everywhere
 #print axioms Core.sect_whole_is_zero
 #print axioms Core.sect_part_has_direction
+#print axioms Core.whole_sum_step_identity
+#print axioms Core.whole_sum_odd
+#print axioms Core.whole_sum_even
+#print axioms Core.no_return_in_odd
+#print axioms Core.not_multiple_between
+#print axioms Core.odd_or_even
+#print axioms Core.whole_is_something_iff_return
 #print axioms Core.return_registers_nothing
 #print axioms Core.iterate_succ_le
 #print axioms Core.succ_never_returns
