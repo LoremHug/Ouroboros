@@ -1,32 +1,37 @@
 /-!
 # Core: the step registered in type theory
 
-One step, read. Every reading below stands on the same step `sectCycle`,
-and `the_step_as_one` reads them together.
+One step, read. Every reading below is the one step: on `Sect` it is
+`sectCycle`; stated for any type, it is the same step read in that type.
+`the_step_as_one` reads them together on `Sect`.
 
-1. **The step on the three.** `sectCycle` on `Sect`: every part moves, the
+1. **The step on the three.** `sectCycle` on `Sect`: no part is fixed, the
    step is not its own way back, three steps close. Taken whole, the step
    returns without remainder only nothing and the whole — one form; every
-   other part moves.
+   other part is not left as it is.
 2. **Only this way.** The step is the unique solution: a fixed point, no
    seam, the step — one shape (`IsUniqueSolution`), read as fixedness, as
    coherence, as function application, modus ponens and `2 + 2 = 4`. The
    fixed-point theorems reach the same step. On the three: into each place
    the step comes from one place, the way back; "and" gives one place,
    "or" of the step and the step back gives two — the direction.
-3. **A registration does not take itself back.** Where the step moves
-   everything, a registration of the readings of a system in the system is
+3. **A registration does not take itself back.** Where the step leaves
+   nothing fixed, a registration of the readings of a system in the system is
    not taken back (`registration_not_taken_back`): Lawvere and Landauer in
-   one statement. A merge has no left inverse; what moves and descends
-   merges.
+   one statement. A merge has no left inverse; what is not fixed and
+   pays merges.
 4. **The closure holds only its own readings.** It holds the closing, the
    step and the step back, these two distinct, exactly when the step taken
-   twice is the step back and three steps close (`closure_iff_three`).
-   Two returns; four and five hold more. Every three-fold closure is this
-   one.
+   twice is the step back and three steps close (`closure_iff_three`). At
+   every order the step closes so only at three (`closure_order_three`):
+   at one it fixes, at two it returns, beyond three it holds more.
+   Whatever the closure holds, the step is no step, a second step, or the
+   three. Every three-fold closure is this one.
 5. **The whole is nothing, and the part registers.** The closure sums to
-   zero; each part moves and has a direction; a return without remainder
-   registers nothing; a count never returns.
+   zero; no part is fixed and each has a direction; the whole of a closure is
+   something exactly when it holds a return — completeness and return are
+   one; a return without remainder registers nothing; a count never
+   returns.
 6. **It returns itself as non-return.** A count of steps read in the
    closure: a step in the count is a step in the closure, it returns every
    three steps, the count does not return, and the return keeps no way
@@ -55,7 +60,7 @@ universe u v
 
 /-- The three sectors. before → during → after → before is the non-return
     read as a cyclic order: it closes, so it is not an axis. Read in
-    topology the same closure is L(3,1); here it is read discretely. An
+    topology the same closure is L(3,1); here it is read in count. An
     inductive with no proof field, so its matcher needs no axiom (`Fin 3`
     would). -/
 inductive Sect where
@@ -81,8 +86,8 @@ theorem sect_back_cycle : ∀ k, sectBack (sectCycle k) = k := by
 theorem sect_cycle_back : ∀ k, sectCycle (sectBack k) = k := by
   intro k; cases k <;> rfl
 
-/-- Every part moves. -/
-theorem sect_part_moves : ∀ x, sectCycle x ≠ x := by
+/-- No part is fixed: none is left as it is. -/
+theorem sect_no_part_fixed : ∀ x, sectCycle x ≠ x := by
   intro x; cases x <;> intro h <;> cases h
 
 /-- The step is not its own way back, at every part: it has a direction. -/
@@ -139,7 +144,7 @@ def carry (S : Sect → Bool) : Sect → Bool := fun x => S (sectBack x)
 
 /-- The step returns a part without remainder exactly when it is nothing
     or the whole — one form, the return without remainder. Every other
-    part moves. -/
+    part is not left as it is. -/
 theorem returns_without_remainder_iff (S : Sect → Bool) :
     (∀ x, carry S x = S x) ↔ ((∀ x, S x = false) ∨ (∀ x, S x = true)) := by
   constructor
@@ -177,13 +182,13 @@ def slots {α : Type u} (a b c : α) : Triangle α
 
 /-! ## 2. Only this way -/
 
-/-- The next transition from the present one. -/
+/-- A self-map: the step read in a type. -/
 def Self (α : Type u) : Type u := α → α
 
 /-- `x` is fixed under `f` when one application returns `x`. -/
 def IsFixed {α : Type u} (f : Self α) (x : α) : Prop := f x = x
 
-/-- `a` is the step of `f`: fixed, and the only fixed point. -/
+/-- `a` is the step read in `f`: fixed, and the only fixed point. -/
 def IsA0 {α : Type u} (f : Self α) (a : α) : Prop :=
   IsFixed f a ∧ ∀ y, IsFixed f y → y = a
 
@@ -215,12 +220,12 @@ theorem unique_solution_unique {α : Type u} {P : α → Prop} {x y : α}
 theorem isA0_is_unique_solution {α : Type u} (f : Self α) (a : α) :
     IsA0 f a ↔ IsUniqueSolution (IsFixed f) a := Iff.rfl
 
-/-- No candidate is preferred: two that satisfy `P` are equal. -/
+/-- Nothing is preferred: two that satisfy `P` are one. -/
 theorem invariant_symmetric_witness {α : Type u} {P : α → Prop} {x : α}
     (hx : IsUniqueSolution P x) (y z : α) (hy : P y) (hz : P z) : y = z :=
   (hx.2 y hy).trans (hx.2 z hz).symm
 
-/-- Where the step holds, no other candidate satisfies its predicate. -/
+/-- Where the step holds, nothing else satisfies its predicate. -/
 theorem A0_excludes_all_alternative_assertions
     {α : Type u} {P : α → Prop} {x : α}
     (hx : IsUniqueSolution P x) :
@@ -242,14 +247,14 @@ theorem one_shape_under_every_name {α : Type u}
   · intro ⟨hp, hu⟩
     exact h_backward P x hp hu
 
-/-- When a candidate `x` closes with the three slots of `t`. -/
+/-- When `x` closes with the three slots of `t`. -/
 abbrev Coherence (α : Type u) := Triangle α → α → Prop
 
 /-- The seam: `x` does not close with `R t`. -/
 def Z {α : Type u} (R : Coherence α) (t : Triangle α) (x : α) : Prop :=
   ¬ R t x
 
-/-- No seam: `x` is the only candidate that closes with `R t`. -/
+/-- No seam: `x` closes with `R t`, and nothing else does. -/
 def IsArgminZ {α : Type u} (R : Coherence α) (t : Triangle α) (x : α) : Prop :=
   IsUniqueSolution (R t) x
 
@@ -291,7 +296,7 @@ theorem modus_ponens_is_unique_solution {α β : Type u}
     IsUniqueSolution (fun conclusion : β => conclusion = rule premise) (rule premise) :=
   ⟨rfl, fun _ h => h⟩
 
-/-- Non-contradiction: no candidate closes with a predicate and its
+/-- Non-contradiction: nothing closes with a predicate and its
     negation at once. The kernel is constructive and does not state
     excluded middle. -/
 theorem law_of_non_contradiction (P : Prop) : ¬ (P ∧ ¬ P) :=
@@ -305,27 +310,28 @@ def AddCoherence : Coherence Nat := fun t x => t .before + t .during = x ∧ x =
 theorem two_plus_two_is_argminZ : IsArgminZ AddCoherence (slots 2 2 4) 4 :=
   ⟨⟨rfl, rfl⟩, fun _ h => h.2⟩
 
-/-- Changing the slot at before leaves no candidate. -/
+/-- Changing the slot at before: nothing closes. -/
 theorem perturb_before_destabilizes : ¬ ∃ x, AddCoherence (slots 3 2 4) x :=
   fun ⟨_, h1, h2⟩ => absurd (h1.trans h2) (by decide)
 
-/-- Changing the slot at during leaves no candidate. -/
+/-- Changing the slot at during: nothing closes. -/
 theorem perturb_during_destabilizes : ¬ ∃ x, AddCoherence (slots 2 3 4) x :=
   fun ⟨_, h1, h2⟩ => absurd (h1.trans h2) (by decide)
 
-/-- Changing the slot at after leaves no candidate. -/
+/-- Changing the slot at after: nothing closes. -/
 theorem perturb_after_destabilizes : ¬ ∃ x, AddCoherence (slots 2 2 5) x :=
   fun ⟨_, h1, h2⟩ => absurd (h1.trans h2) (by decide)
 
 /-- `x` closes when it equals the slot at after; the others are unused. -/
 def TautCoherence : Coherence Nat := fun t x => x = t .after
 
-/-- `4 = 4`: fixed, and not a transition. -/
+/-- `4 = 4`: the step taken whole, a return without remainder. -/
 theorem four_eq_four_tautological : IsArgminZ TautCoherence (slots 4 4 4) 4 :=
   ⟨rfl, fun _ h => h⟩
 
-/-- In a tautology the slots constrain nothing: a return without remainder.
-    A transition is where the slots constrain what comes out. -/
+/-- Taken whole the slots constrain nothing: the return without remainder
+    registers nothing. Read in part, where the slots constrain what comes
+    out, the same step is the transition. -/
 theorem tautology_unconstrained :
     ∀ b p : Nat, IsArgminZ TautCoherence (slots b p 4) 4 :=
   fun _ _ => ⟨rfl, fun _ h => h⟩
@@ -445,8 +451,7 @@ theorem lawvere_is_discharger {A B : Type u}
   ⟨lawvere_fixed_point φ surj f, uniq⟩
 
 /-- Knaster–Tarski: the least pre-fixed point of a monotone map is fixed.
-    "Least" is the order's name for that point, not a minimum among
-    candidates. -/
+    "Least" is the order's name for that one point. -/
 theorem knaster_tarski_least_prefixed_is_fixed
     {α : Type u} (le : α → α → Prop)
     (antisymm : ∀ a b, le a b → le b a → a = b)
@@ -458,8 +463,9 @@ theorem knaster_tarski_least_prefixed_is_fixed
   have h2 : le m (f m) := hleast (f m) h1
   exact antisymm _ _ hpre h2
 
-/-- Lyapunov: if `f` either fixes its argument or descends a well-founded
-    measure, iteration from any start reaches a fixed point. -/
+/-- Lyapunov: if `f` either fixes its argument or pays — `V` is what is
+    paid, and it is not refunded below its floor — iteration from any start
+    reaches a fixed point. -/
 theorem lyapunov_existence
     {α : Type u} {β : Type v}
     (V : α → β) (lt : β → β → Prop)
@@ -488,36 +494,25 @@ theorem lyapunov_is_discharger
     DischargesA0 f :=
   ⟨lyapunov_existence V lt wf f descent_or_fixed x₀, uniq⟩
 
-/-- At a fixed point, iteration stays. -/
-theorem iterate_at_fixed {α : Type u} (f : α → α) (x : α)
-    (hfix : f x = x) :
-    ∀ n, iterate f n x = x := by
-  intro n
-  induction n with
-  | zero => rfl
-  | succ k ih =>
-    show f (iterate f k x) = x
-    rw [ih, hfix]
-
 /-! ## 3. A registration does not take itself back -/
 
-/-- Lawvere and Landauer, one statement. Where a step moves everything, a
+/-- Lawvere and Landauer, one statement. Where a step leaves nothing fixed, a
     registration `r` of the readings of `A` in `A` itself has no left
     inverse: it is not taken back. Taking it back would make every reading
     reachable, and at the diagonal, where a registration reads itself, the
     step would have a fixed point — a return. -/
 theorem registration_not_taken_back {A : Type u} {B : Type v}
-    (f : B → B) (moves : ∀ b, f b ≠ b) (r : (A → B) → A) :
+    (f : B → B) (no_fixed : ∀ b, f b ≠ b) (r : (A → B) → A) :
     ¬ ∃ g : A → (A → B), ∀ h, g (r h) = h := by
   rintro ⟨g, hg⟩
   obtain ⟨b, hb⟩ := lawvere_fixed_point g (fun h => ⟨r h, hg h⟩) f
-  exact moves b hb
+  exact no_fixed b hb
 
-/-- On the three, where the step moves every part and does not return,
+/-- On the three, where the step leaves no part fixed and does not return,
     no registration of readings in the system is taken back. -/
 theorem three_registration_not_taken_back {A : Type u} (r : (A → Sect) → A) :
     ¬ ∃ g : A → (A → Sect), ∀ h, g (r h) = h :=
-  registration_not_taken_back sectCycle sect_part_moves r
+  registration_not_taken_back sectCycle sect_no_part_fixed r
 
 /-- Where a map with no fixed point exists, no encoding is onto all of
     itself: no registration contains its own completeness. Gödel's
@@ -583,8 +578,9 @@ theorem merge_is_not_undone
   show g (f a₁) = g (f a₂)
   rw [heq]
 
-/-- What moves registers. A step that moves and descends a well-founded
-    measure is many-to-one: irreversibility is the conclusion. -/
+/-- What is not fixed registers. A step that leaves something not fixed
+    and pays (`V`, not refunded
+    below its floor) is many-to-one: irreversibility is the conclusion. -/
 theorem motion_registers
     {α : Type u} {β : Type v}
     (V : α → β) (lt : β → β → Prop)
@@ -618,7 +614,8 @@ theorem motion_registers
 
 /-! ## 4. The closure holds only its own readings -/
 
-/-- An endomap whose third power is the identity and which moves something. -/
+/-- An endomap whose third power is the identity and which fixes not
+    everything. -/
 structure ThreePeriod (α : Type u) where
   cycle : α → α
   period : ∀ x, cycle (cycle (cycle x)) = x
@@ -628,7 +625,7 @@ structure ThreePeriod (α : Type u) where
 instance threePeriodSect : ThreePeriod Sect where
   cycle := sectCycle
   period := sect_closes
-  nontrivial := ⟨.before, sect_part_moves .before⟩
+  nontrivial := ⟨.before, sect_no_part_fixed .before⟩
 
 /-- The closure holds only the closing (`x`), the step (`s x`) and the step
     the other way round (`t x`), these two distinct. Then the step taken
@@ -636,7 +633,7 @@ instance threePeriodSect : ThreePeriod Sect where
 theorem three_from_closure {α : Type u} (s t : α → α) (x : α)
     (left : ∀ z, t (s z) = z) (right : ∀ z, s (t z) = z)
     (closure : s (s x) = x ∨ s (s x) = s x ∨ s (s x) = t x)
-    (moves : s x ≠ x) (not_own_inverse : s x ≠ t x) :
+    (not_fixed : s x ≠ x) (not_own_inverse : s x ≠ t x) :
     s (s x) = t x ∧ s (s (s x)) = x := by
   cases closure with
   | inl h2 =>
@@ -648,7 +645,7 @@ theorem three_from_closure {α : Type u} (s t : α → α) (x : α)
     | inl h1 =>
       have e : t (s (s x)) = t (s x) := congrArg t h1
       rw [left (s x), left x] at e
-      exact absurd e moves
+      exact absurd e not_fixed
     | inr h3 =>
       refine ⟨h3, ?_⟩
       have e : s (s (s x)) = s (t x) := congrArg s h3
@@ -657,7 +654,7 @@ theorem three_from_closure {α : Type u} (s t : α → α) (x : α)
 
 /-- One statement, both ways: the closure holds only its own readings and
     the step has a direction exactly when the step taken twice is the step
-    back, three steps close, and the step moves. -/
+    back, three steps close, and `x` is not fixed. -/
 theorem closure_iff_three {α : Type u} (s t : α → α) (x : α)
     (left : ∀ z, t (s z) = z) (right : ∀ z, s (t z) = z) :
     ((s (s x) = x ∨ s (s x) = s x ∨ s (s x) = t x) ∧ s x ≠ x ∧ s x ≠ t x)
@@ -680,7 +677,7 @@ theorem sect_closure_holds_only_its_readings :
       ∧ sectCycle (sectCycle (sectCycle .before)) = .before :=
   three_from_closure sectCycle sectBack .before sect_back_cycle sect_cycle_back
     (Or.inr (Or.inr (sect_two_steps_is_back .before)))
-    (sect_part_moves .before) sect_step_ne_back
+    (sect_no_part_fixed .before) sect_step_ne_back
 
 /-- Two states cannot carry the closure: an endomap of `Bool` either fixes
     both or does not close in three. -/
@@ -759,6 +756,97 @@ theorem five_holds_more :
       ∧ fiveCycle (fiveCycle .a) ≠ fiveCycle (fiveCycle (fiveCycle (fiveCycle .a))) := by
   refine ⟨?_, ?_, ?_⟩ <;> intro h <;> cases h
 
+/-- Only three, at every order. Let the step first close at `p` steps.
+    The step taken twice is the step back and `x` is not fixed exactly when
+    `p = 3`: at one `x` is fixed, at two the step is its own way back,
+    and beyond three it would close before its order. -/
+theorem closure_order_three {α : Type u} (s t : α → α) (x : α)
+    (left : ∀ z, t (s z) = z) (right : ∀ z, s (t z) = z)
+    (p : Nat) (hp : iterate s p x = x) (hpos : 0 < p)
+    (hmin : ∀ k, 0 < k → k < p → iterate s k x ≠ x) :
+    (s (s x) = t x ∧ s x ≠ x ∧ s x ≠ t x) ↔ p = 3 := by
+  constructor
+  · intro ⟨h2, hm, _⟩
+    have h3 : s (s (s x)) = x := by rw [h2]; exact right x
+    rcases p with _ | _ | _ | _ | n
+    · exact absurd hpos (Nat.lt_irrefl 0)
+    · exact absurd hp hm
+    · have hss : s (s x) = x := hp
+      have htx : t x = x := h2.symm.trans hss
+      exact absurd ((congrArg s htx).symm.trans (right x)) hm
+    · rfl
+    · exact absurd h3 (hmin 3 (by decide)
+        (Nat.lt_of_lt_of_le (by decide : 3 < 4) (Nat.le_add_left 4 n)))
+  · intro h
+    subst h
+    have hp3 : s (s (s x)) = x := hp
+    have h2 : s (s x) = t x := (left _).symm.trans (congrArg t hp3)
+    have hm : s x ≠ x := hmin 1 (by decide) (by decide)
+    refine ⟨h2, hm, ?_⟩
+    intro hst
+    have e1 : s (s x) = s x := h2.trans hst.symm
+    have e2 : t (s (s x)) = t (s x) := congrArg t e1
+    rw [left (s x), left x] at e2
+    exact hm e2
+
+/-- Read in topology: `n` readings, any two of which give a reading. The
+    pairs give nothing beyond the readings exactly at three. -/
+theorem pairs_give_only_readings_iff_three (n : Nat) (hn : 0 < n) :
+    n * (n - 1) = 2 * n ↔ n = 3 := by
+  cases n with
+  | zero => exact absurd hn (Nat.lt_irrefl 0)
+  | succ m =>
+    refine ⟨fun h => ?_, fun h => ?_⟩
+    · have h' : (m + 1) * m = (m + 1) * 2 := h.trans (Nat.mul_comm 2 (m + 1))
+      have hm : m = 2 := Nat.eq_of_mul_eq_mul_left (Nat.succ_pos m) h'
+      exact congrArg Nat.succ hm
+    · have hm : m = 2 := Nat.succ.inj h
+      subst hm
+      rfl
+
+/-- The five imports are two. Take any `y` the closure holds. The step is
+    no step (it fixes `x`, or it is its own way back: a return), or the
+    closure holds something beyond the step's readings (a second step: a
+    position outside, a separate piece, a free number --- beyond within the
+    step's own orbit, or a second generator), or the step is the three and
+    `y` is one of its readings. -/
+theorem no_step_second_step_or_three {α : Type u} [DecidableEq α]
+    (s t : α → α) (x : α)
+    (left : ∀ z, t (s z) = z) (right : ∀ z, s (t z) = z) (y : α) :
+    (s x = x ∨ s x = t x)
+      ∨ (∃ z, z ≠ x ∧ z ≠ s x ∧ z ≠ t x)
+      ∨ (s (s x) = t x ∧ s (s (s x)) = x ∧ (y = x ∨ y = s x ∨ y = t x)) := by
+  by_cases h1 : s x = x
+  · exact Or.inl (Or.inl h1)
+  by_cases h2 : s x = t x
+  · exact Or.inl (Or.inr h2)
+  have three : (s (s x) = x ∨ s (s x) = s x ∨ s (s x) = t x) →
+      s (s x) = t x ∧ s (s (s x)) = x :=
+    fun hc => three_from_closure s t x left right hc h1 h2
+  have reading : (y = x ∨ y = s x ∨ y = t x) ∨ (y ≠ x ∧ y ≠ s x ∧ y ≠ t x) := by
+    by_cases a : y = x
+    · exact Or.inl (Or.inl a)
+    by_cases b : y = s x
+    · exact Or.inl (Or.inr (Or.inl b))
+    by_cases c : y = t x
+    · exact Or.inl (Or.inr (Or.inr c))
+    exact Or.inr ⟨a, b, c⟩
+  by_cases c1 : s (s x) = x
+  · cases reading with
+    | inl r => exact Or.inr (Or.inr ⟨(three (Or.inl c1)).1, (three (Or.inl c1)).2, r⟩)
+    | inr r => exact Or.inr (Or.inl ⟨y, r⟩)
+  by_cases c2 : s (s x) = s x
+  · cases reading with
+    | inl r => exact Or.inr (Or.inr
+        ⟨(three (Or.inr (Or.inl c2))).1, (three (Or.inr (Or.inl c2))).2, r⟩)
+    | inr r => exact Or.inr (Or.inl ⟨y, r⟩)
+  by_cases c3 : s (s x) = t x
+  · cases reading with
+    | inl r => exact Or.inr (Or.inr
+        ⟨(three (Or.inr (Or.inr c3))).1, (three (Or.inr (Or.inr c3))).2, r⟩)
+    | inr r => exact Or.inr (Or.inl ⟨y, r⟩)
+  exact Or.inr (Or.inl ⟨s (s x), c1, c2, c3⟩)
+
 /-- A moving three-fold closure has three distinct states in each orbit. -/
 theorem three_period_orbit_distinct {α : Type u} (tp : ThreePeriod α)
     {x : α} (hx : tp.cycle x ≠ x) :
@@ -832,16 +920,6 @@ theorem iso_preserves_forced_uniqueness
         _ = g (f x) := congrArg g hfy
         _ = x := h_left x
 
-/-- What holds everywhere fails nowhere. -/
-theorem invariant_fails_nowhere {α : Type u} (P : α → Prop)
-    (h : ∀ x, P x) : ¬ ∃ x, ¬ P x :=
-  fun ⟨x, hx⟩ => hx (h x)
-
-/-- What holds here and fails there is no invariant. -/
-theorem in_part_is_no_invariant {α : Type u} (P : α → Prop) (x y : α)
-    (_ : P x) (hy : ¬ P y) : ¬ ∀ z, P z :=
-  fun h => hy (h y)
-
 /-- On the three, what the step keeps holds at every part or at none: an
     invariant of the step does not hold in part, and no part is privileged. -/
 theorem step_invariant_everywhere (P : Sect → Prop)
@@ -873,6 +951,107 @@ theorem sect_whole_is_zero :
 theorem sect_part_has_direction : sectAdd .during .during ≠ .before := by
   intro h; cases h
 
+/-- The whole of a closure of order `p`, counted: `0 + 1 + ⋯ + (p - 1)`.
+    It is nothing in the closure when it is a multiple of `p`. -/
+def wholeSum : Nat → Nat
+  | 0 => 0
+  | n + 1 => wholeSum n + n
+
+/-- An identity of the count, used below. -/
+theorem whole_sum_step_identity (a m : Nat) :
+    a + (m + m + 1) + (m + m + 1 + 1) = a + m + m + (m + m + 1 + 1 + 1) := by
+  repeat (first | rw [Nat.add_succ] | rw [Nat.succ_add])
+  rw [Nat.add_assoc a m m, Nat.add_assoc a (m + m) (m + m)]
+
+/-- At odd order the whole is nothing: a multiple of the order. -/
+theorem whole_sum_odd : ∀ m, wholeSum (m + m + 1) = (m + m + 1) * m := by
+  intro m
+  induction m with
+  | zero => rfl
+  | succ m ih =>
+    have e : m + 1 + (m + 1) + 1 = m + m + 1 + 1 + 1 := by
+      rw [Nat.add_succ (m + 1) m, Nat.succ_add m m]
+    rw [e]
+    show wholeSum (m + m + 1) + (m + m + 1) + (m + m + 1 + 1) = (m + m + 1 + 1 + 1) * (m + 1)
+    rw [ih, Nat.mul_succ (m + m + 1 + 1 + 1) m, Nat.succ_mul (m + m + 1 + 1) m,
+      Nat.succ_mul (m + m + 1) m]
+    exact whole_sum_step_identity ((m + m + 1) * m) m
+
+/-- At even order `p = 2(m+1)` the whole is `m + 1` past a multiple of `p`:
+    the part that is its own way back. -/
+theorem whole_sum_even (m : Nat) :
+    wholeSum (m + 1 + (m + 1)) = (m + 1 + (m + 1)) * m + (m + 1) := by
+  have e : m + 1 + (m + 1) = m + m + 1 + 1 := by rw [Nat.add_succ (m + 1) m, Nat.succ_add m m]
+  rw [e]
+  show wholeSum (m + m + 1) + (m + m + 1) = (m + m + 1 + 1) * m + (m + 1)
+  rw [whole_sum_odd, Nat.succ_mul (m + m + 1) m, Nat.add_assoc ((m + m + 1) * m) m (m + 1)]
+  have f : m + m + 1 = m + (m + 1) := Nat.add_assoc m m 1
+  rw [f]
+
+/-- At odd order no part is its own way back: `k + k` is never odd. -/
+theorem no_return_in_odd : ∀ k m : Nat, k + k ≠ m + m + 1 := by
+  intro k
+  induction k with
+  | zero => intro m h; exact Nat.noConfusion h
+  | succ k ih =>
+    intro m h
+    cases m with
+    | zero =>
+      rw [Nat.add_succ, Nat.succ_add] at h
+      exact Nat.noConfusion (Nat.succ.inj h)
+    | succ m =>
+      rw [Nat.add_succ, Nat.succ_add, Nat.add_succ (m + 1) m, Nat.succ_add m m] at h
+      exact ih m (Nat.succ.inj (Nat.succ.inj h))
+
+/-- Strictly between two multiples of `p` there is no multiple of `p`. -/
+theorem not_multiple_between (p a q r : Nat) (hr : 0 < r) (hrp : r < p) :
+    p * q ≠ p * a + r := by
+  intro h
+  cases Nat.lt_or_ge q (a + 1) with
+  | inl hq =>
+    have h1 : p * q ≤ p * a := Nat.mul_le_mul_left p (Nat.le_of_lt_succ hq)
+    have h2 : p * a < p * a + r := Nat.lt_add_of_pos_right hr
+    rw [← h] at h2
+    exact Nat.lt_irrefl _ (Nat.lt_of_lt_of_le h2 h1)
+  | inr hq =>
+    have h1 : p * (a + 1) ≤ p * q := Nat.mul_le_mul_left p hq
+    rw [Nat.mul_succ] at h1
+    have h2 : p * a + r < p * a + p := Nat.add_lt_add_left hrp (p * a)
+    rw [← h] at h2
+    exact Nat.lt_irrefl _ (Nat.lt_of_lt_of_le h2 h1)
+
+/-- Every order is odd or even. -/
+theorem odd_or_even : ∀ p : Nat, ∃ m, p = m + m + 1 ∨ p = m + m := by
+  intro p
+  induction p with
+  | zero => exact ⟨0, Or.inr rfl⟩
+  | succ p ih =>
+    obtain ⟨m, h⟩ := ih
+    cases h with
+    | inl h => exact ⟨m + 1, Or.inr (by rw [h, Nat.add_succ (m + 1) m, Nat.succ_add m m])⟩
+    | inr h => exact ⟨m, Or.inl (by rw [h])⟩
+
+/-- Completeness and return are one. The whole of a closure of order `p`
+    is something --- not nothing, not a multiple of `p` --- exactly when
+    the closure holds a return: a part `k` that is its own way back
+    (`k + k = p`). -/
+theorem whole_is_something_iff_return (p : Nat) (hp : 0 < p) :
+    (¬ ∃ q, wholeSum p = p * q) ↔ ∃ k, k + k = p := by
+  obtain ⟨m, h⟩ := odd_or_even p
+  cases h with
+  | inl h =>
+    subst h
+    refine ⟨fun hn => absurd ⟨m, whole_sum_odd m⟩ hn, fun ⟨k, hk⟩ => absurd hk (no_return_in_odd k m)⟩
+  | inr h =>
+    subst h
+    cases m with
+    | zero => exact absurd hp (Nat.lt_irrefl 0)
+    | succ m =>
+      refine ⟨fun _ => ⟨m + 1, rfl⟩, fun _ ⟨q, hq⟩ => ?_⟩
+      rw [whole_sum_even] at hq
+      exact not_multiple_between _ m q (m + 1) (Nat.succ_pos m)
+        (Nat.lt_add_of_pos_right (Nat.succ_pos m)) hq.symm
+
 /-- A return without remainder registers nothing: a map that returns every
     point merges none. -/
 theorem return_registers_nothing {α : Type u} (f : α → α)
@@ -899,15 +1078,8 @@ theorem succ_never_returns : ∀ k n, iterate Nat.succ (k+1) n ≠ n := by
 theorem zero_is_no_successor : ∀ n : Nat, Nat.succ n ≠ 0 :=
   fun _ h => Nat.noConfusion h
 
-/-- Out of nothing every map is the same: it maps nothing. -/
-theorem empty_initial {α : Type u} (f g : Empty → α) (e : Empty) : f e = g e :=
-  Empty.elim e
-
-/-- Into one every map is the same: it registers nothing. -/
-theorem unit_terminal {α : Type u} (f g : α → Unit) (a : α) : f a = g a := rfl
-
 /-- The whole is nothing and the part registers: the closure sums to zero,
-    each part moves and has a direction, with two the part returns, and a
+    no part is fixed and each has a direction, with two the part returns, and a
     return without remainder registers nothing. -/
 theorem whole_is_nothing_part_registers :
     (∀ x, sectAdd x (sectAdd (sectCycle x) (sectCycle (sectCycle x))) = .before)
@@ -915,7 +1087,7 @@ theorem whole_is_nothing_part_registers :
       ∧ sectAdd .during .during ≠ .before
       ∧ (∀ b : Bool, xor b b = false)
       ∧ (∀ (α : Type u) (f : α → α), (∀ x, f x = x) → ¬ ManyToOne f) :=
-  ⟨sect_whole_is_zero, sect_part_moves, sect_part_has_direction,
+  ⟨sect_whole_is_zero, sect_no_part_fixed, sect_part_has_direction,
     bool_part_is_own_inverse, fun _ f h => return_registers_nothing f h⟩
 
 /-! ## 6. It returns itself as non-return -/
@@ -958,8 +1130,8 @@ theorem returns_itself_as_non_return :
 /-! ## 7. The step, as one -/
 
 /-- The readings of the one step `sectCycle`. Taken whole it returns
-    without remainder only nothing and the whole, one form; every part
-    moves and has a direction; the whole sums to zero; no registration of
+    without remainder only nothing and the whole, one form; no part is
+    fixed and each has a direction; the whole sums to zero; no registration of
     readings in the system is taken back; counted, it returns itself every
     three steps while the count never returns, and the return keeps no way
     back; the way back is two steps forward, and three close; into each
@@ -984,7 +1156,7 @@ theorem the_step_as_one :
           (sectBack x))
       ∧ (∀ x, ¬ ∃ z, IsUniqueSolution (fun y => y = sectCycle x ∨ y = sectBack x) z)
       ∧ (∀ P : Sect → Prop, (∀ x, P x → P (sectCycle x)) → ∀ a, P a → ∀ x, P x) :=
-  ⟨returns_without_remainder_iff, sect_part_moves, sect_direction,
+  ⟨returns_without_remainder_iff, sect_no_part_fixed, sect_direction,
     sect_whole_is_zero, fun _ r => three_registration_not_taken_back r,
     count_step_is_closure_step, closure_returns_itself, succ_never_returns 2,
     return_keeps_no_way_back, sect_two_steps_is_back, sect_closes,
@@ -997,7 +1169,7 @@ end Core
 
 #print axioms Core.sect_back_cycle
 #print axioms Core.sect_cycle_back
-#print axioms Core.sect_part_moves
+#print axioms Core.sect_no_part_fixed
 #print axioms Core.sect_direction
 #print axioms Core.sect_step_ne_back
 #print axioms Core.sect_two_steps_is_back
@@ -1043,7 +1215,6 @@ end Core
 #print axioms Core.knaster_tarski_least_prefixed_is_fixed
 #print axioms Core.lyapunov_existence
 #print axioms Core.lyapunov_is_discharger
-#print axioms Core.iterate_at_fixed
 #print axioms Core.registration_not_taken_back
 #print axioms Core.three_registration_not_taken_back
 #print axioms Core.self_encoding_bounded
@@ -1060,21 +1231,27 @@ end Core
 #print axioms Core.bool_part_is_own_inverse
 #print axioms Core.four_holds_a_return
 #print axioms Core.five_holds_more
+#print axioms Core.closure_order_three
+#print axioms Core.pairs_give_only_readings_iff_three
+#print axioms Core.no_step_second_step_or_three
 #print axioms Core.three_period_orbit_distinct
 #print axioms Core.orbitMap_intertwines_sectCycle
 #print axioms Core.orbitMap_injective
 #print axioms Core.iso_preserves_forced_uniqueness
-#print axioms Core.invariant_fails_nowhere
-#print axioms Core.in_part_is_no_invariant
 #print axioms Core.step_invariant_everywhere
 #print axioms Core.sect_whole_is_zero
 #print axioms Core.sect_part_has_direction
+#print axioms Core.whole_sum_step_identity
+#print axioms Core.whole_sum_odd
+#print axioms Core.whole_sum_even
+#print axioms Core.no_return_in_odd
+#print axioms Core.not_multiple_between
+#print axioms Core.odd_or_even
+#print axioms Core.whole_is_something_iff_return
 #print axioms Core.return_registers_nothing
 #print axioms Core.iterate_succ_le
 #print axioms Core.succ_never_returns
 #print axioms Core.zero_is_no_successor
-#print axioms Core.empty_initial
-#print axioms Core.unit_terminal
 #print axioms Core.whole_is_nothing_part_registers
 #print axioms Core.count_step_is_closure_step
 #print axioms Core.closure_returns_itself

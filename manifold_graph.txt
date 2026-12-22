@@ -42,7 +42,7 @@ From this follows why “from outside” names nothing. An alternative to a read
 
 - Completeness. A map of England drawn perfectly, inside England, would have to contain itself, and the map within the map, without end (Royce). A description that contains itself has no reading (Lawvere). Completeness and nothing are one form: a return without remainder. It registers nothing, and so it does not hold.
 
-The five are the step not being one: a second step beside it — a position outside, a separate piece, a free number — or no step — a return, completeness. In Step (3e) it is the same: $p = 1$ and $p = 2$ give no step, $p \geq 4$ gives more than the step. “North of the North Pole” names nothing: the sphere closes at the pole. “From outside” is the same: the closure returns itself without remainder, so there is no remainder for an outside to be.
+The five are the step not being one: a second step beside it — a position outside, a separate piece, a free number — or no step — a return, completeness. In Step (3e) it is the same: $p = 1$ and $p = 2$ give no step, $p \geq 4$ gives more than the step. Whatever the closure holds, the step is no step, or the closure holds something beyond the step's readings — within its orbit or a second generator — or it is the three and what is held is one of its readings (kernel: no_step_second_step_or_three). And the two of no step are one: the whole of a closure of order $p$ is something, not nothing, exactly when the closure holds a return, a part that is its own way back (kernel: whole_is_something_iff_return). “North of the North Pole” names nothing: the sphere closes at the pole. “From outside” is the same: the closure returns itself without remainder, so there is no remainder for an outside to be.
 
 A description is a registration. Every framework that holds reads this one step; a framework standing beside it would need one of the five. And one check reads the step in logic, in mathematics and in physics: every registration is a check of every reading, because every registration is the step.
 
@@ -143,11 +143,11 @@ N_NonReturn --> DEF : reading_of_the_step
 [N310] (Lawvere, Gödel, Landauer: One Statement)
 Layer: non_return
 Section: sec:registration-back
-CLAIM: Lawvere. A step that moves — a map with no fixed point — and a self-encoding onto all of itself cannot both be written (Lawvere 1969; kernel: self_encoding_bounded, with the oriented three-fold step sectCycle, which moves every label). Registration is the step that moves, and a step that moves does not contain itself: registration and incompleteness are one. Completeness has no reading, and what registration does not take back has no whole to be part of. Gödel is the same diagonal read in arithmetic: a theory that encodes its own sentences leaves a sentence it does not take. A theory that does not encode its own sentences can be complete in the logician's sense (Presburger arithmetic, real closed fields): it decides every sentence it states because none of them describes the theory; it registers nothing of its own whole. Landauer is the same statement read in physics.
+CLAIM: Lawvere. A step that leaves nothing fixed — a map with no fixed point — and a self-encoding onto all of itself cannot both be written (Lawvere 1969; kernel: self_encoding_bounded, with the oriented three-fold step sectCycle, which leaves no label fixed). Registration is the step that leaves nothing fixed, and such a step does not contain itself: registration and incompleteness are one. Completeness has no reading, and what registration does not take back has no whole to be part of. Gödel is the same diagonal read in arithmetic: a theory that encodes its own sentences leaves a sentence it does not take. A theory that does not encode its own sentences can be complete in the logician's sense (Presburger arithmetic, real closed fields): it decides every sentence it states because none of them describes the theory; it registers nothing of its own whole. Landauer is the same statement read in physics.
 
-OTHERWISE: It cannot be otherwise: a step that moves cannot also encode all of itself, and what moves is many-to-one. The alternative — a registration that takes itself back without remainder — does not hold: it would be a step that moved and came back, which registered nothing; or a complete self-description, which has no reading.
+OTHERWISE: It cannot be otherwise: a step that leaves nothing fixed cannot also encode all of itself, and what moves is many-to-one. The alternative — a registration that takes itself back without remainder — does not hold: it would be a step that took itself back, which registers nothing; or a complete self-description, which has no reading.
 
-Lawvere. A step that moves — a map with no fixed point — and a self-encoding onto all of itself cannot both be written (Lawvere 1969; kernel: self_encoding_bounded, with the oriented three-fold step sectCycle, which moves every label). Registration is the step that moves, and a step that moves does not contain itself: registration and incompleteness are one. Completeness has no reading, and what registration does not take back has no whole to be part of.
+Lawvere. A step that leaves nothing fixed — a map with no fixed point — and a self-encoding onto all of itself cannot both be written (Lawvere 1969; kernel: self_encoding_bounded, with the oriented three-fold step sectCycle, which leaves no label fixed). Registration is the step that leaves nothing fixed, and such a step does not contain itself: registration and incompleteness are one. Completeness has no reading, and what registration does not take back has no whole to be part of.
 
 Gödel is the same diagonal read in arithmetic: a theory that encodes its own sentences leaves a sentence it does not take. A theory that does not encode its own sentences can be complete in the logician's sense (Presburger arithmetic, real closed fields): it decides every sentence it states because none of them describes the theory; it registers nothing of its own whole.
 
@@ -233,9 +233,9 @@ N029 --> N_NonReturn : a_registration_does_not_take_itself_back
 [N074] (In Physics: No First Registration)
 Layer: non_return
 Section: sec:initial-conditions
-CLAIM: The classical puzzle asks why the universe began in a state of very low entropy. It presupposes a beginning as an event on an outer time axis, and a set of possible initial states from which this one was drawn. What is registered is the direction: read backwards, less has been paid — the early universe is smoother (CMB anisotropies of $10^{-5}$). A registration at which nothing had been paid would be a step that does not move. “Zero” is a limit of the backward reading. Global equilibrium — nothing left to pay anywhere — would be completeness.
+CLAIM: The classical puzzle asks why the universe began in a state of very low entropy. It presupposes a beginning as an event on an outer time axis, and a set of possible initial states from which this one was drawn. What is registered is the direction: read backwards, less has been paid — the early universe is smoother (CMB anisotropies of $10^{-5}$). A registration at which nothing had been paid would be no step — a return. “Zero” is a limit of the backward reading. Global equilibrium — nothing left to pay anywhere — would be completeness.
 
-OTHERWISE: It cannot be otherwise: every registration is a step that does not take itself back. The alternative — a first registration that paid nothing, or a last state with nothing to pay — does not hold: either would be a step without motion.
+OTHERWISE: It cannot be otherwise: every registration is a step that does not take itself back. The alternative — a first registration that paid nothing, or a last state with nothing to pay — does not hold: either would be no step — a return.
 
 Example. “What was before the earliest moment?” is like asking for the smallest positive number: the backward reading comes ever nearer to zero and has no first term.
 
@@ -393,13 +393,13 @@ Each other form of closure does not close as one step (Step (3e) of the theorem 
 
 - $p = 2$: $\sigma = \sigma^{-1}$ — the step and the same step the other way round are one; the step returns, and registers nothing (kernel: bool_part_is_own_inverse).
 
-- $p \geq 4$: the closure holds elements that are neither the step, nor the step the other way round, nor the closing ($\sigma^2, \ldots, \sigma^{p-2}$): something beyond its own readings. To read them a description needs a further step not equivalent to the first, a separate piece. Such a closure does not close as one step. For even $p$ one of them, $\sigma^{p/2}$, is its own inverse: a step that returns (kernel: four_holds_a_return, five_holds_more).
+- $p \geq 4$: the closure holds elements that are neither the step, nor the step the other way round, nor the closing ($\sigma^2, \ldots, \sigma^{p-2}$): something beyond its own readings. To read them a description needs a further step not equivalent to the first, a separate piece. Such a closure does not close as one step. For even $p$ one of them, $\sigma^{p/2}$, is its own inverse: a step that returns (kernel: four_holds_a_return, five_holds_more; for every order, closure_order_three).
 
-- non-cyclic $\pi_1$: two generators — two steps, sharing the closure only by composition; again elements beyond the readings of one step.
+- non-cyclic $\pi_1$: two generators — two steps, sharing the closure only by composition; again elements beyond the readings of one step (kernel: no_step_second_step_or_three).
 
 The step closing as itself is $p = 3$, where $\sigma^2 = \sigma^{-1}$: the step taken on is the same step the other way round, and nothing else is in the closure. “Three” is the structure of the step: $\sigma^3 = 1$ is an identity — closing, step, step the other way. Orientation ($\sigma$ or $\sigma^{-1}$; $L(3,2) = -L(3,1)$) is which way round this one closure goes — the non-return itself ($\eta = -2/9$).
 
-Structural chain. \[ \underbrace{nothing beyond its own readings}_{\substack{discretely \mathbb{Z}_3: p-1=2 continuously S^3: n(n-1)/2=n}} \;\;\overset{read in topology}{=}\;\; \underbrace{L(3,1)}_{orientation = \eta} \;\;:\;\; \underbrace{\eta, \mathrm{CS}, \pi_1}_{its readings} \]
+Structural chain. \[ \underbrace{nothing beyond its own readings}_{\substack{in count \mathbb{Z}_3: p-1=2 in topology S^3: n(n-1)/2=n}} \;\;\overset{read in topology}{=}\;\; \underbrace{L(3,1)}_{orientation = \eta} \;\;:\;\; \underbrace{\eta, \mathrm{CS}, \pi_1}_{its readings} \]
 
 N370 --> N_Closure : the_closure_holds_only_its_own_readings
 
@@ -412,13 +412,13 @@ OTHERWISE: It cannot be otherwise: a closure that holds only its own readings is
 
 Theorem — the step closes as $L(3,1)$.
 
-(3e) The closure holds only its own readings. The step closes as itself: what is in its closure is the closing ($1$), the step ($\sigma$) and the same step the other way round ($\sigma^{-1}$), and these two are distinct — otherwise the step would return. A cyclic closure of order $p$ holds $p - 1$ elements besides the closing; that they are exactly $\sigma$ and $\sigma^{-1}$, distinct, is $p - 1 = 2$: $p = 3$, where $\sigma^2 = \sigma^{-1}$. For $p = 2$ the step is its own inverse and returns; for $p \geq 4$ the closure holds elements that are neither the step nor its other way round — something beyond its own readings, whose reading needs a step not equivalent to the first (a separate piece); a non-cyclic closure has two generators, two steps. No registered input (baryon number, a spectral scale) is used, and no catalogue: each other form does not close as one step. In the kernel (core/Core.lean) this is three_from_closure, with sect_two_steps_is_back ($\sigma^2 = \sigma^{-1}$); both depend on no axioms.
+(3e) The closure holds only its own readings. The step closes as itself: what is in its closure is the closing ($1$), the step ($\sigma$) and the same step the other way round ($\sigma^{-1}$), and these two are distinct — otherwise the step would return. A cyclic closure of order $p$ holds $p - 1$ elements besides the closing; that they are exactly $\sigma$ and $\sigma^{-1}$, distinct, is $p - 1 = 2$: $p = 3$, where $\sigma^2 = \sigma^{-1}$. For $p = 2$ the step is its own inverse and returns; for $p \geq 4$ the closure holds elements that are neither the step nor its other way round — something beyond its own readings, whose reading needs a step not equivalent to the first (a separate piece); a non-cyclic closure has two generators, two steps. No registered input (baryon number, a spectral scale) is used, and no catalogue: each other form does not close as one step. In the kernel (core/Core.lean) this is three_from_closure, with sect_two_steps_is_back ($\sigma^2 = \sigma^{-1}$), and for a step that first closes at any order $p$, closure_order_three: the step taken twice is the step back and nothing is fixed exactly when $p = 3$; all depend on no axioms.
 
-$S^3$ and $L(3,1)$. The same three read as a continuous closure is $S^3 = SU(2)$, whose readings close as $[J_i, J_j] = \varepsilon_{ijk}J_k$ (One three below); $SO(3)$, with the same brackets, is excluded: its $\pi_1 = \mathbb{Z}_2$ is a return. The discrete closure $\mathbb{Z}_3$ acts on $S^3$ freely: it is the element of order three $q = -\tfrac12 - \tfrac{\sqrt3}{2}\hat n$, $\hat n = (i+j+k)/\sqrt3$, which by conjugation sends $i \to j \to k \to i$ — $\sigma$ on the readings — and by left multiplication acts freely, so $S^3/\langle q\rangle = L(3,1)$. They are the one three read continuously and discretely. A free cyclic action on $S^3$ is conjugate to a linear one (elliptisation, Perelman 2003), so $M = S^3/\mathbb{Z}_3 = L(3,q)$; and $L(3,q) \cong L(3,q')$ iff $q' \equiv \pm q \pmod 3$, so there is one homeomorphism class: $L(3,1)$.
+$S^3$ and $L(3,1)$. The same three read in topology is $S^3 = SU(2)$, whose readings close as $[J_i, J_j] = \varepsilon_{ijk}J_k$ (One three below); $SO(3)$, with the same brackets, is excluded: its $\pi_1 = \mathbb{Z}_2$ is a return. The closure in count, $\mathbb{Z}_3$, acts on $S^3$ freely: it is the element of order three $q = -\tfrac12 - \tfrac{\sqrt3}{2}\hat n$, $\hat n = (i+j+k)/\sqrt3$, which by conjugation sends $i \to j \to k \to i$ — $\sigma$ on the readings — and by left multiplication acts freely, so $S^3/\langle q\rangle = L(3,1)$. They are the one three read in topology and in count. A free cyclic action on $S^3$ is conjugate to a linear one (elliptisation, Perelman 2003), so $M = S^3/\mathbb{Z}_3 = L(3,q)$; and $L(3,q) \cong L(3,q')$ iff $q' \equiv \pm q \pmod 3$, so there is one homeomorphism class: $L(3,1)$.
 
 Orientation. The homeomorphism $L(3,1) \cong L(3,2)$ is between unoriented manifolds: $L(3,2) = L(3,-1) = -L(3,1)$ is the mirror image of $L(3,1)$. As an oriented manifold $L(3,1)$ is chiral: $L(p,q)$ admits an orientation-reversing self-homeomorphism iff $q^2 \equiv -1 \pmod p$, and $1 \not\equiv -1 \pmod 3$. Equivalently, $\eta(L(3,1)) = -2/9 \neq 0$, while $\eta$ is odd under orientation reversal and the spin structure is unique. For $L(p,1)$ the condition reads $1 \equiv -1 \pmod p$: the generator equals its own inverse — true for $p = 2$ (an involution; $L(2,1)$ is amphichiral) and false for $p = 3$. The chirality of $L(3,1)$ is the record of the step not being its own inverse — in the kernel, sect_step_ne_back ($\sigma \neq \sigma^{-1}$): registration closes from one side.
 
-One three. The same condition, written for a continuous closure, gives the same three. If the closure is written as $n$ readings, any two of which together give a reading, the pairings must give nothing beyond the readings: $n(n-1)/2 = n$, so $n = 3$, $[J_i, J_j] = \varepsilon_{ijk}J_k$ — any two give the third and nothing fourth appears. $\varepsilon_{ijk}$ is invariant exactly under the cyclic $\mathbb{Z}_3 = A_3$: the cyclic permutation of the three readings is the step $\sigma$. It changes sign under reversal: which way round the closure goes ($\sigma \neq \sigma^{-1}$) is the non-return. They are one closure read discretely ($\sigma^3 = 1$) and continuously ($[J,J] = \varepsilon J$) — the closure returning itself. The handedness of space (the sign of $\varepsilon$) is the chirality of $L(3,1)$ — the same non-return.
+One three. The same condition, read in topology, gives the same three. If the closure is written as $n$ readings, any two of which together give a reading, the pairings must give nothing beyond the readings: $n(n-1)/2 = n$, so $n = 3$ (kernel: pairs_give_only_readings_iff_three), $[J_i, J_j] = \varepsilon_{ijk}J_k$ — any two give the third and nothing fourth appears. $\varepsilon_{ijk}$ is invariant exactly under the cyclic $\mathbb{Z}_3 = A_3$: the cyclic permutation of the three readings is the step $\sigma$. It changes sign under reversal: which way round the closure goes ($\sigma \neq \sigma^{-1}$) is the non-return. They are one closure read in count ($\sigma^3 = 1$) and in topology ($[J,J] = \varepsilon J$) — the closure returning itself. The handedness of space (the sign of $\varepsilon$) is the chirality of $L(3,1)$ — the same non-return.
 
 Example. Walk round a triangle: its three corners are one circuit written three ways, and which way round you go cannot be separated from the circuit; going back is another circuit. In the familiar description this is why a rotation in three dimensions is fixed by an axis (angular momentum and the magnetic field are arrows), while four would need six planes.
 
@@ -573,9 +573,9 @@ N364 --> N123 : read_with
 [N179] (In Physics: Fermionic Statistics)
 Layer: closure
 Section: sec:fermion-statistics
-CLAIM: In the continuous closure $S^3 = SU(2)$ a full turn gives $-1$ and two turns give $+1$: the continuous closure closes at two turns. Exchanging two identical registrations twice is a full turn, so for half-integer spin a single exchange gives a sign — anticommutation, the exclusion principle (the spin–statistics theorem).
+CLAIM: In the closure read in topology, $S^3 = SU(2)$, a full turn gives $-1$ and two turns give $+1$: the closure so read closes at two turns. Exchanging two identical registrations twice is a full turn, so for half-integer spin a single exchange gives a sign — anticommutation, the exclusion principle (the spin–statistics theorem).
 
-OTHERWISE: It cannot be otherwise: the continuous closure closes at two turns, and two exchanges are one turn. The alternative — half-integer spin with a symmetric exchange — does not hold: it contradicts the spin–statistics theorem and the registered exclusion.
+OTHERWISE: It cannot be otherwise: the closure read in topology closes at two turns, and two exchanges are one turn. The alternative — half-integer spin with a symmetric exchange — does not hold: it contradicts the spin–statistics theorem and the registered exclusion.
 
 Example. No two electrons in an atom share all their quantum numbers — which is why atoms have shells and chemistry exists, and why white dwarfs do not collapse under their own gravity.
 
@@ -583,7 +583,7 @@ The Standard Model as Readings of the Step.
 
 Standard Model | Reading of the transition
 
-The closure ($L(3,1)$) | the step closing as itself: its closure holds only its own readings ($p - 1 = 2$); read continuously, $S^3 = SU(2)$ with $[J_i,J_j] = \varepsilon_{ijk}J_k$ — one three
+The closure ($L(3,1)$) | the step closing as itself: its closure holds only its own readings ($p - 1 = 2$); read in topology, $S^3 = SU(2)$ with $[J_i,J_j] = \varepsilon_{ijk}J_k$ — one three
 
 Three generations | the closure written three ways, read through cost: rows of the mixing give one another by $\varepsilon$; one oriented triangle
 
@@ -605,7 +605,7 @@ CKM mixing, CP | no independent cycle: $V \neq \mathbf{1}$; direction $\eta \neq
 
 $\bar\theta$ | no part of its own: only a phase that needs the closure of three reads the direction; what registers in $\bar\theta$ is what the Kobayashi–Maskawa phase induces, and a $\bar\theta$ of its own would be a second step
 
-Fermi statistics | the continuous closure closes at two turns; two exchanges are one turn, “In Physics: Fermionic Statistics”
+Fermi statistics | the closure read in topology closes at two turns; two exchanges are one turn, “In Physics: Fermionic Statistics”
 
 Gravity | the step's non-return read in cost: comparisons of paid steps do not close (curvature as holonomy); what is paid attracts; no mediator
 
@@ -761,7 +761,7 @@ Layer: bounded
 Section: sec:bounded
 CLAIM: What closes, closes as a finite loop, and no registration contains itself whole (kernel: self_encoding_bounded; “A Registration Does Not Take Itself Back”). The boundary is the closure itself; a loop has no outside. Read in information: Kolmogorov complexity is not computable (Kolmogorov, Chaitin) — no description computes its own completeness, by the same diagonal. Read in arithmetic: Gödel. Read in a description of maps: a perfect map of a country drawn inside it would contain itself without end.
 
-OTHERWISE: It cannot be otherwise: a registration is the step that moves, and a step that moves does not contain itself. The alternative — a registration that contains itself whole, or a closure that never closes — does not hold: the first has no reading (Lawvere), and the second registers nothing.
+OTHERWISE: It cannot be otherwise: a registration is the step that leaves nothing fixed, and such a step does not contain itself. The alternative — a registration that contains itself whole, or a closure that never closes — does not hold: the first has no reading (Lawvere), and the second registers nothing.
 
 Example. No program computes, for every string, the length of its shortest description; any program that claimed to would itself be such a description, shorter than the strings it names.
 
@@ -1074,7 +1074,7 @@ Layer: words
 Section: ch:catalogue
 CLAIM: Holds as: read backwards, less has been paid (“A Registration Does Not Take Itself Back”).
 
-OTHERWISE: As a thing: an event at the start of an axis, drawn from possible initial states. A registration that paid nothing is a step without motion, which registers nothing; possible initial states beside the step share nothing with it.
+OTHERWISE: As a thing: an event at the start of an axis, drawn from possible initial states. A registration that paid nothing is no step — a return, which registers nothing; possible initial states beside the step share nothing with it.
 
 N_Word_FirstMomentInitialState --> N_Ontology : holds_as_a_reading
 N_Word_FirstMomentInitialState --> N_NonReturn : read_with
