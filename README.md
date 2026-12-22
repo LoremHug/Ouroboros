@@ -1,5 +1,8 @@
 # Ouroboros
 
+Ouroboros: the structural transition. What binds and what is bound are one;
+it returns itself as non-return, and never holds itself whole.
+
 <p align="center">
   <img src="core/visual/kernel.svg" alt="The three-fold closure" width="480">
 </p>
