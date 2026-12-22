@@ -792,9 +792,9 @@ theorem closure_order_three {α : Type u} (s t : α → α) (x : α)
     rw [left (s x), left x] at e2
     exact hm e2
 
-/-- Read continuously: `n` directions give `n(n-1)/2` planes of turning,
-    and the turnings are the directions themselves exactly at three. -/
-theorem planes_are_directions_iff_three (n : Nat) (hn : 0 < n) :
+/-- Read continuously: `n` readings, any two of which give a reading. The
+    pairs give nothing beyond the readings exactly at three. -/
+theorem pairs_give_only_readings_iff_three (n : Nat) (hn : 0 < n) :
     n * (n - 1) = 2 * n ↔ n = 3 := by
   cases n with
   | zero => exact absurd hn (Nat.lt_irrefl 0)
@@ -807,46 +807,48 @@ theorem planes_are_directions_iff_three (n : Nat) (hn : 0 < n) :
       subst hm
       rfl
 
-/-- The step on the first of two threes leaves the second where it is. -/
-theorem first_step_keeps_second (k : Nat) (q : Sect × Sect) :
-    (iterate (fun r : Sect × Sect => (sectCycle r.1, r.2)) k q).2 = q.2 := by
-  induction k with
-  | zero => rfl
-  | succ k ih => exact ih
-
-/-- Two generators are two steps: the second is not among the readings of
-    the first, however many times the first is taken. -/
-theorem two_generators_two_steps : ∀ k,
-    iterate (fun r : Sect × Sect => (sectCycle r.1, r.2)) k (.before, .before)
-      ≠ (Sect.before, sectCycle .before) := by
-  intro k h
-  have e := congrArg Prod.snd h
-  rw [first_step_keeps_second] at e
-  cases e
-
-/-- The five imports are two. Whatever the form, the step either is no
-    step (it does not move, or it is its own way back: a return), or its
-    closure holds something beyond its own readings (a second step: a
-    position outside, a separate piece, a free number), or it is the three. -/
+/-- The five imports are two. Take any `y` the closure holds. The step is
+    no step (it does not move, or it is its own way back: a return), or the
+    closure holds something beyond the step's readings (a second step: a
+    position outside, a separate piece, a free number --- beyond within the
+    step's own orbit, or a second generator), or the step is the three and
+    `y` is one of its readings. -/
 theorem no_step_second_step_or_three {α : Type u} [DecidableEq α]
     (s t : α → α) (x : α)
-    (left : ∀ z, t (s z) = z) (right : ∀ z, s (t z) = z) :
+    (left : ∀ z, t (s z) = z) (right : ∀ z, s (t z) = z) (y : α) :
     (s x = x ∨ s x = t x)
-      ∨ (s (s x) ≠ x ∧ s (s x) ≠ s x ∧ s (s x) ≠ t x)
-      ∨ (s (s x) = t x ∧ s (s (s x)) = x) := by
+      ∨ (∃ z, z ≠ x ∧ z ≠ s x ∧ z ≠ t x)
+      ∨ (s (s x) = t x ∧ s (s (s x)) = x ∧ (y = x ∨ y = s x ∨ y = t x)) := by
   by_cases h1 : s x = x
   · exact Or.inl (Or.inl h1)
   by_cases h2 : s x = t x
   · exact Or.inl (Or.inr h2)
+  have three : (s (s x) = x ∨ s (s x) = s x ∨ s (s x) = t x) →
+      s (s x) = t x ∧ s (s (s x)) = x :=
+    fun hc => three_from_closure s t x left right hc h1 h2
+  have reading : (y = x ∨ y = s x ∨ y = t x) ∨ (y ≠ x ∧ y ≠ s x ∧ y ≠ t x) := by
+    by_cases a : y = x
+    · exact Or.inl (Or.inl a)
+    by_cases b : y = s x
+    · exact Or.inl (Or.inr (Or.inl b))
+    by_cases c : y = t x
+    · exact Or.inl (Or.inr (Or.inr c))
+    exact Or.inr ⟨a, b, c⟩
   by_cases c1 : s (s x) = x
-  · exact Or.inr (Or.inr (three_from_closure s t x left right (Or.inl c1) h1 h2))
+  · cases reading with
+    | inl r => exact Or.inr (Or.inr ⟨(three (Or.inl c1)).1, (three (Or.inl c1)).2, r⟩)
+    | inr r => exact Or.inr (Or.inl ⟨y, r⟩)
   by_cases c2 : s (s x) = s x
-  · exact Or.inr (Or.inr
-      (three_from_closure s t x left right (Or.inr (Or.inl c2)) h1 h2))
+  · cases reading with
+    | inl r => exact Or.inr (Or.inr
+        ⟨(three (Or.inr (Or.inl c2))).1, (three (Or.inr (Or.inl c2))).2, r⟩)
+    | inr r => exact Or.inr (Or.inl ⟨y, r⟩)
   by_cases c3 : s (s x) = t x
-  · exact Or.inr (Or.inr
-      (three_from_closure s t x left right (Or.inr (Or.inr c3)) h1 h2))
-  exact Or.inr (Or.inl ⟨c1, c2, c3⟩)
+  · cases reading with
+    | inl r => exact Or.inr (Or.inr
+        ⟨(three (Or.inr (Or.inr c3))).1, (three (Or.inr (Or.inr c3))).2, r⟩)
+    | inr r => exact Or.inr (Or.inl ⟨y, r⟩)
+  exact Or.inr (Or.inl ⟨s (s x), c1, c2, c3⟩)
 
 /-- A moving three-fold closure has three distinct states in each orbit. -/
 theorem three_period_orbit_distinct {α : Type u} (tp : ThreePeriod α)
@@ -1150,9 +1152,7 @@ end Core
 #print axioms Core.four_holds_a_return
 #print axioms Core.five_holds_more
 #print axioms Core.closure_order_three
-#print axioms Core.planes_are_directions_iff_three
-#print axioms Core.first_step_keeps_second
-#print axioms Core.two_generators_two_steps
+#print axioms Core.pairs_give_only_readings_iff_three
 #print axioms Core.no_step_second_step_or_three
 #print axioms Core.three_period_orbit_distinct
 #print axioms Core.orbitMap_intertwines_sectCycle

@@ -339,9 +339,10 @@ would need one of five things, and none of them holds:
 \end{itemize}
 The five are the step not being one: a second step beside it --- a position outside, a separate
 piece, a free number --- or no step --- a return, completeness. In Step~(3e) it is the same:
-$p = 1$ and $p = 2$ give no step, $p \geq 4$ gives more than the step. Whatever the form, the
-step is no step, or its closure holds something beyond its readings, or it is the three (kernel:
-\texttt{no\_step\_second\_step\_or\_three}).
+$p = 1$ and $p = 2$ give no step, $p \geq 4$ gives more than the step. Whatever the closure
+holds, the step is no step, or the closure holds something beyond the step's readings --- within
+its orbit or a second generator --- or it is the three and what is held is one of its readings
+(kernel: \texttt{no\_step\_second\_step\_or\_three}).
 ``North of the North Pole'' names nothing: the sphere closes at the pole. ``From outside'' is the same: the closure returns
 itself without remainder, so there is no remainder for an outside to be.
 
@@ -950,7 +951,7 @@ Each other form of closure does not close as one step (Step~(3e) of Theorem~\ref
   \texttt{closure\_order\_three}).
 \item \emph{non-cyclic $\pi_1$}: two generators --- two steps, sharing the closure only by
   composition; again elements beyond the readings of one step (kernel:
-  \texttt{two\_generators\_two\_steps}).
+  \texttt{no\_step\_second\_step\_or\_three}).
 \end{itemize}
 The step closing as itself is $p = 3$, where $\sigma^2 = \sigma^{-1}$: the step taken on is the same step the
 other way round, and nothing else is in the closure. ``Three'' is the structure of the step:
@@ -1011,7 +1012,7 @@ record of the step not being its own inverse --- in the kernel, \texttt{sect\_st
 \textit{One three.} The same condition, written for a continuous closure, gives the same three.
 If the closure is written as $n$ readings, any two of which together give a reading, the pairings
 must give nothing beyond the readings: $n(n-1)/2 = n$, so $n = 3$ (kernel:
-\texttt{planes\_are\_directions\_iff\_three}), $[J_i, J_j] =
+\texttt{pairs\_give\_only\_readings\_iff\_three}), $[J_i, J_j] =
 \varepsilon_{ijk}J_k$ --- any two give the third and nothing fourth appears. $\varepsilon_{ijk}$ is
 invariant exactly under the cyclic $\mathbb{Z}_3 = A_3$: the cyclic permutation of the three
 readings is the step $\sigma$. It changes sign under reversal: which way round the closure goes
