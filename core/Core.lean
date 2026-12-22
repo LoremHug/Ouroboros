@@ -1,8 +1,9 @@
 /-!
 # Core: the step registered in type theory
 
-One step, read. Every reading below stands on the same step `sectCycle`,
-and `the_step_as_one` reads them together.
+One step, read. Every reading below is the one step: on `Sect` it is
+`sectCycle`; stated for any type, it is the same step read in that type.
+`the_step_as_one` reads them together on `Sect`.
 
 1. **The step on the three.** `sectCycle` on `Sect`: every part moves, the
    step is not its own way back, three steps close. Taken whole, the step
@@ -17,16 +18,20 @@ and `the_step_as_one` reads them together.
 3. **A registration does not take itself back.** Where the step moves
    everything, a registration of the readings of a system in the system is
    not taken back (`registration_not_taken_back`): Lawvere and Landauer in
-   one statement. A merge has no left inverse; what moves and descends
+   one statement. A merge has no left inverse; what moves and pays
    merges.
 4. **The closure holds only its own readings.** It holds the closing, the
    step and the step back, these two distinct, exactly when the step taken
-   twice is the step back and three steps close (`closure_iff_three`).
-   Two returns; four and five hold more. Every three-fold closure is this
-   one.
+   twice is the step back and three steps close (`closure_iff_three`). At
+   every order the step closes so only at three (`closure_order_three`):
+   at one it does not move, at two it returns, beyond three it holds more.
+   Whatever the closure holds, the step is no step, a second step, or the
+   three. Every three-fold closure is this one.
 5. **The whole is nothing, and the part registers.** The closure sums to
-   zero; each part moves and has a direction; a return without remainder
-   registers nothing; a count never returns.
+   zero; each part moves and has a direction; the whole of a closure is
+   something exactly when it holds a return — completeness and return are
+   one; a return without remainder registers nothing; a count never
+   returns.
 6. **It returns itself as non-return.** A count of steps read in the
    closure: a step in the count is a step in the closure, it returns every
    three steps, the count does not return, and the return keeps no way
@@ -177,13 +182,13 @@ def slots {α : Type u} (a b c : α) : Triangle α
 
 /-! ## 2. Only this way -/
 
-/-- The next transition from the present one. -/
+/-- A self-map: the step read in a type. -/
 def Self (α : Type u) : Type u := α → α
 
 /-- `x` is fixed under `f` when one application returns `x`. -/
 def IsFixed {α : Type u} (f : Self α) (x : α) : Prop := f x = x
 
-/-- `a` is the step of `f`: fixed, and the only fixed point. -/
+/-- `a` is the step read in `f`: fixed, and the only fixed point. -/
 def IsA0 {α : Type u} (f : Self α) (a : α) : Prop :=
   IsFixed f a ∧ ∀ y, IsFixed f y → y = a
 
@@ -215,12 +220,12 @@ theorem unique_solution_unique {α : Type u} {P : α → Prop} {x y : α}
 theorem isA0_is_unique_solution {α : Type u} (f : Self α) (a : α) :
     IsA0 f a ↔ IsUniqueSolution (IsFixed f) a := Iff.rfl
 
-/-- No candidate is preferred: two that satisfy `P` are equal. -/
+/-- Nothing is preferred: two that satisfy `P` are one. -/
 theorem invariant_symmetric_witness {α : Type u} {P : α → Prop} {x : α}
     (hx : IsUniqueSolution P x) (y z : α) (hy : P y) (hz : P z) : y = z :=
   (hx.2 y hy).trans (hx.2 z hz).symm
 
-/-- Where the step holds, no other candidate satisfies its predicate. -/
+/-- Where the step holds, nothing else satisfies its predicate. -/
 theorem A0_excludes_all_alternative_assertions
     {α : Type u} {P : α → Prop} {x : α}
     (hx : IsUniqueSolution P x) :
@@ -242,14 +247,14 @@ theorem one_shape_under_every_name {α : Type u}
   · intro ⟨hp, hu⟩
     exact h_backward P x hp hu
 
-/-- When a candidate `x` closes with the three slots of `t`. -/
+/-- When `x` closes with the three slots of `t`. -/
 abbrev Coherence (α : Type u) := Triangle α → α → Prop
 
 /-- The seam: `x` does not close with `R t`. -/
 def Z {α : Type u} (R : Coherence α) (t : Triangle α) (x : α) : Prop :=
   ¬ R t x
 
-/-- No seam: `x` is the only candidate that closes with `R t`. -/
+/-- No seam: `x` closes with `R t`, and nothing else does. -/
 def IsArgminZ {α : Type u} (R : Coherence α) (t : Triangle α) (x : α) : Prop :=
   IsUniqueSolution (R t) x
 
@@ -291,7 +296,7 @@ theorem modus_ponens_is_unique_solution {α β : Type u}
     IsUniqueSolution (fun conclusion : β => conclusion = rule premise) (rule premise) :=
   ⟨rfl, fun _ h => h⟩
 
-/-- Non-contradiction: no candidate closes with a predicate and its
+/-- Non-contradiction: nothing closes with a predicate and its
     negation at once. The kernel is constructive and does not state
     excluded middle. -/
 theorem law_of_non_contradiction (P : Prop) : ¬ (P ∧ ¬ P) :=
@@ -305,27 +310,28 @@ def AddCoherence : Coherence Nat := fun t x => t .before + t .during = x ∧ x =
 theorem two_plus_two_is_argminZ : IsArgminZ AddCoherence (slots 2 2 4) 4 :=
   ⟨⟨rfl, rfl⟩, fun _ h => h.2⟩
 
-/-- Changing the slot at before leaves no candidate. -/
+/-- Changing the slot at before: nothing closes. -/
 theorem perturb_before_destabilizes : ¬ ∃ x, AddCoherence (slots 3 2 4) x :=
   fun ⟨_, h1, h2⟩ => absurd (h1.trans h2) (by decide)
 
-/-- Changing the slot at during leaves no candidate. -/
+/-- Changing the slot at during: nothing closes. -/
 theorem perturb_during_destabilizes : ¬ ∃ x, AddCoherence (slots 2 3 4) x :=
   fun ⟨_, h1, h2⟩ => absurd (h1.trans h2) (by decide)
 
-/-- Changing the slot at after leaves no candidate. -/
+/-- Changing the slot at after: nothing closes. -/
 theorem perturb_after_destabilizes : ¬ ∃ x, AddCoherence (slots 2 2 5) x :=
   fun ⟨_, h1, h2⟩ => absurd (h1.trans h2) (by decide)
 
 /-- `x` closes when it equals the slot at after; the others are unused. -/
 def TautCoherence : Coherence Nat := fun t x => x = t .after
 
-/-- `4 = 4`: fixed, and not a transition. -/
+/-- `4 = 4`: the step taken whole, a return without remainder. -/
 theorem four_eq_four_tautological : IsArgminZ TautCoherence (slots 4 4 4) 4 :=
   ⟨rfl, fun _ h => h⟩
 
-/-- In a tautology the slots constrain nothing: a return without remainder.
-    A transition is where the slots constrain what comes out. -/
+/-- Taken whole the slots constrain nothing: the return without remainder
+    registers nothing. Read in part, where the slots constrain what comes
+    out, the same step is the transition. -/
 theorem tautology_unconstrained :
     ∀ b p : Nat, IsArgminZ TautCoherence (slots b p 4) 4 :=
   fun _ _ => ⟨rfl, fun _ h => h⟩
@@ -445,8 +451,7 @@ theorem lawvere_is_discharger {A B : Type u}
   ⟨lawvere_fixed_point φ surj f, uniq⟩
 
 /-- Knaster–Tarski: the least pre-fixed point of a monotone map is fixed.
-    "Least" is the order's name for that point, not a minimum among
-    candidates. -/
+    "Least" is the order's name for that one point. -/
 theorem knaster_tarski_least_prefixed_is_fixed
     {α : Type u} (le : α → α → Prop)
     (antisymm : ∀ a b, le a b → le b a → a = b)
@@ -458,8 +463,9 @@ theorem knaster_tarski_least_prefixed_is_fixed
   have h2 : le m (f m) := hleast (f m) h1
   exact antisymm _ _ hpre h2
 
-/-- Lyapunov: if `f` either fixes its argument or descends a well-founded
-    measure, iteration from any start reaches a fixed point. -/
+/-- Lyapunov: if `f` either fixes its argument or pays — `V` is what is
+    paid, and it is not refunded below its floor — iteration from any start
+    reaches a fixed point. -/
 theorem lyapunov_existence
     {α : Type u} {β : Type v}
     (V : α → β) (lt : β → β → Prop)
@@ -487,17 +493,6 @@ theorem lyapunov_is_discharger
     (uniq : ∀ y z, f y = y → f z = z → y = z) :
     DischargesA0 f :=
   ⟨lyapunov_existence V lt wf f descent_or_fixed x₀, uniq⟩
-
-/-- At a fixed point, iteration stays. -/
-theorem iterate_at_fixed {α : Type u} (f : α → α) (x : α)
-    (hfix : f x = x) :
-    ∀ n, iterate f n x = x := by
-  intro n
-  induction n with
-  | zero => rfl
-  | succ k ih =>
-    show f (iterate f k x) = x
-    rw [ih, hfix]
 
 /-! ## 3. A registration does not take itself back -/
 
@@ -583,8 +578,8 @@ theorem merge_is_not_undone
   show g (f a₁) = g (f a₂)
   rw [heq]
 
-/-- What moves registers. A step that moves and descends a well-founded
-    measure is many-to-one: irreversibility is the conclusion. -/
+/-- What moves registers. A step that moves and pays (`V`, not refunded
+    below its floor) is many-to-one: irreversibility is the conclusion. -/
 theorem motion_registers
     {α : Type u} {β : Type v}
     (V : α → β) (lt : β → β → Prop)
@@ -923,16 +918,6 @@ theorem iso_preserves_forced_uniqueness
         _ = g (f x) := congrArg g hfy
         _ = x := h_left x
 
-/-- What holds everywhere fails nowhere. -/
-theorem invariant_fails_nowhere {α : Type u} (P : α → Prop)
-    (h : ∀ x, P x) : ¬ ∃ x, ¬ P x :=
-  fun ⟨x, hx⟩ => hx (h x)
-
-/-- What holds here and fails there is no invariant. -/
-theorem in_part_is_no_invariant {α : Type u} (P : α → Prop) (x y : α)
-    (_ : P x) (hy : ¬ P y) : ¬ ∀ z, P z :=
-  fun h => hy (h y)
-
 /-- On the three, what the step keeps holds at every part or at none: an
     invariant of the step does not hold in part, and no part is privileged. -/
 theorem step_invariant_everywhere (P : Sect → Prop)
@@ -970,7 +955,7 @@ def wholeSum : Nat → Nat
   | 0 => 0
   | n + 1 => wholeSum n + n
 
-/-- Counting on by two steps. -/
+/-- An identity of the count, used below. -/
 theorem whole_sum_step_identity (a m : Nat) :
     a + (m + m + 1) + (m + m + 1 + 1) = a + m + m + (m + m + 1 + 1 + 1) := by
   repeat (first | rw [Nat.add_succ] | rw [Nat.succ_add])
@@ -1090,13 +1075,6 @@ theorem succ_never_returns : ∀ k n, iterate Nat.succ (k+1) n ≠ n := by
 /-- Zero is the successor of no number: no step is taken to reach it. -/
 theorem zero_is_no_successor : ∀ n : Nat, Nat.succ n ≠ 0 :=
   fun _ h => Nat.noConfusion h
-
-/-- Out of nothing every map is the same: it maps nothing. -/
-theorem empty_initial {α : Type u} (f g : Empty → α) (e : Empty) : f e = g e :=
-  Empty.elim e
-
-/-- Into one every map is the same: it registers nothing. -/
-theorem unit_terminal {α : Type u} (f g : α → Unit) (a : α) : f a = g a := rfl
 
 /-- The whole is nothing and the part registers: the closure sums to zero,
     each part moves and has a direction, with two the part returns, and a
@@ -1235,7 +1213,6 @@ end Core
 #print axioms Core.knaster_tarski_least_prefixed_is_fixed
 #print axioms Core.lyapunov_existence
 #print axioms Core.lyapunov_is_discharger
-#print axioms Core.iterate_at_fixed
 #print axioms Core.registration_not_taken_back
 #print axioms Core.three_registration_not_taken_back
 #print axioms Core.self_encoding_bounded
@@ -1259,8 +1236,6 @@ end Core
 #print axioms Core.orbitMap_intertwines_sectCycle
 #print axioms Core.orbitMap_injective
 #print axioms Core.iso_preserves_forced_uniqueness
-#print axioms Core.invariant_fails_nowhere
-#print axioms Core.in_part_is_no_invariant
 #print axioms Core.step_invariant_everywhere
 #print axioms Core.sect_whole_is_zero
 #print axioms Core.sect_part_has_direction
@@ -1275,8 +1250,6 @@ end Core
 #print axioms Core.iterate_succ_le
 #print axioms Core.succ_never_returns
 #print axioms Core.zero_is_no_successor
-#print axioms Core.empty_initial
-#print axioms Core.unit_terminal
 #print axioms Core.whole_is_nothing_part_registers
 #print axioms Core.count_step_is_closure_step
 #print axioms Core.closure_returns_itself

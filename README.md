@@ -63,7 +63,7 @@ pdflatex -interaction=nonstopmode THE_IMPEDANCE_MANIFOLD_v4.tex
 
 ## The kernel
 
-`core/Core.lean` — the step registered in type theory. 97 theorems, Lean 4
+`core/Core.lean` — the step registered in type theory. 92 theorems, Lean 4
 core only (`core/lean-toolchain`). For every theorem `#print axioms`
 reports "does not depend on any axioms". A theorem here is the step
 returning itself, not a description of it: a proof is a term inhabiting
