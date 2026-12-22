@@ -30,6 +30,7 @@ LEAN_EXPORT lean_object* l_Core_Five_noConfusion___rarg(uint8_t, uint8_t, lean_o
 LEAN_EXPORT lean_object* l_Core_Sect_toCtorIdx___boxed(lean_object*);
 LEAN_EXPORT lean_object* l_Core_Two_toCtorIdx(uint8_t);
 LEAN_EXPORT lean_object* l_Core_Four_toCtorIdx___boxed(lean_object*);
+LEAN_EXPORT lean_object* l_Core_sectOfCount___boxed(lean_object*);
 static lean_object* l_Core_threePeriodSect___closed__1;
 LEAN_EXPORT lean_object* l_Core_iterate___rarg(lean_object*, lean_object*, lean_object*);
 LEAN_EXPORT uint8_t l_Core_fourCycle(uint8_t);
@@ -37,6 +38,7 @@ LEAN_EXPORT lean_object* l_Core_Triangle_get(lean_object*);
 LEAN_EXPORT lean_object* l_Core_Sect_noConfusion___rarg(uint8_t, uint8_t, lean_object*);
 LEAN_EXPORT uint8_t l_Core_sectThird(uint8_t, uint8_t);
 static lean_object* l_Core_Sect_noConfusion___rarg___closed__1;
+LEAN_EXPORT uint8_t l_Core_sectOfCount(lean_object*);
 LEAN_EXPORT lean_object* l_Core_threePeriodSect;
 LEAN_EXPORT lean_object* l_Core_Four_noConfusion___rarg(uint8_t, uint8_t, lean_object*);
 LEAN_EXPORT lean_object* l_Core_Triangle_get___rarg(lean_object*, uint8_t);
@@ -456,6 +458,40 @@ lean_dec(x_2);
 x_5 = l_Core_sectAdd(x_3, x_4);
 x_6 = lean_box(x_5);
 return x_6;
+}
+}
+LEAN_EXPORT uint8_t l_Core_sectOfCount(lean_object* x_1) {
+_start:
+{
+lean_object* x_2; uint8_t x_3; 
+x_2 = lean_unsigned_to_nat(0u);
+x_3 = lean_nat_dec_eq(x_1, x_2);
+if (x_3 == 0)
+{
+lean_object* x_4; lean_object* x_5; uint8_t x_6; uint8_t x_7; 
+x_4 = lean_unsigned_to_nat(1u);
+x_5 = lean_nat_sub(x_1, x_4);
+x_6 = l_Core_sectOfCount(x_5);
+lean_dec(x_5);
+x_7 = l_Core_sectCycle(x_6);
+return x_7;
+}
+else
+{
+uint8_t x_8; 
+x_8 = 0;
+return x_8;
+}
+}
+}
+LEAN_EXPORT lean_object* l_Core_sectOfCount___boxed(lean_object* x_1) {
+_start:
+{
+uint8_t x_2; lean_object* x_3; 
+x_2 = l_Core_sectOfCount(x_1);
+lean_dec(x_1);
+x_3 = lean_box(x_2);
+return x_3;
 }
 }
 LEAN_EXPORT lean_object* l_Core_Four_toCtorIdx(uint8_t x_1) {

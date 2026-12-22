@@ -322,7 +322,8 @@ def main() -> None:
                  "IsUniqueSolution by Iff.rfl; the closure holds only its own readings "
                  "(three_from_closure: s(s x) = t x and s(s(s x)) = x); the step is not its own way "
                  "back (sect_step_ne_back); the whole is nothing and the part registers "
-                 "(whole_is_nothing_part_registers). Every theorem depends on no axioms.",
+                 "(whole_is_nothing_part_registers); the cycle and the record are one step, returning itself "
+                 "as non-return (returns_itself_as_non_return). Every theorem depends on no axioms.",
         "why": "", "content": "", "section": ""})
     edges.append(("N_Kernel", "DEF", "the_step_registered_in_type_theory"))
 

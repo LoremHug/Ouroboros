@@ -63,7 +63,7 @@ pdflatex -interaction=nonstopmode THE_IMPEDANCE_MANIFOLD_v4.tex
 
 ## The kernel
 
-`core/Core.lean` — the step registered in type theory. 84 theorems, Lean 4
+`core/Core.lean` — the step registered in type theory. 89 theorems, Lean 4
 core only (`core/lean-toolchain`). For every theorem `#print axioms`
 reports "does not depend on any axioms".
 
@@ -97,7 +97,15 @@ reports "does not depend on any axioms".
    to zero while each part moves and has a direction; a return without
    remainder registers nothing (`whole_is_nothing_part_registers`). A number
    reached by the step from zero never returns (`succ_never_returns`).
-7. **Tautology and invariant.** The slots of a tautology constrain nothing;
+7. **Returns itself as non-return.** The cycle on the three and the
+   many-to-one record are one step. A count of steps read in the closure
+   takes a step there exactly when it takes a step in the count
+   (`count_step_is_closure_step`); every three steps the closure returns
+   itself (`closure_returns_itself`); the count never returns; and the
+   return keeps no way back, since many counts land on one place
+   (`return_has_no_left_inverse`). The way back on the closure is two steps
+   forward. Together: `returns_itself_as_non_return`.
+8. **Tautology and invariant.** The slots of a tautology constrain nothing;
    the slots of a transition constrain it (`tautology_unconstrained`). An
    invariant holds nowhere in part (`in_part_is_no_invariant`); where
    uniqueness holds, there is no alternative
@@ -111,7 +119,8 @@ registers nothing; what only goes on is ℕ, where nothing holds. The file
 shows where both stand together: the three — a closure (σ³ = 1, the whole
 sums to zero) in which every part moves and has a direction (σ ≠ σ⁻¹).
 The other forms give a return (two) or more than the step (four, five).
-That is `A₀(A₀) = A₀` in type theory: the step returns itself as
+That is `A₀(A₀) = A₀` in type theory, proved as one statement
+(`returns_itself_as_non_return`): the step returns itself as
 non-return. The whole is zero, the part registers, and together they hold
 only as three.
 

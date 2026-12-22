@@ -435,7 +435,8 @@ structure ThreePeriod (α : Type u) where
   nontrivial : ∃ x, cycle x ≠ x
 
 /-- The three sectors. before → during → after → before is the non-return
-    read as a cyclic order: it closes, so it is not an axis. An inductive
+    read as a cyclic order: it closes, so it is not an axis
+    (`returns_itself_as_non_return`). An inductive
     with no proof field, so its matcher needs no axiom (`Fin 3` would). -/
 inductive Sect where
   | before
@@ -686,6 +687,54 @@ theorem whole_is_nothing_part_registers :
   ⟨sect_whole_is_zero, sect_part_moves, sect_part_has_direction,
     bool_part_is_own_inverse, fun _ f h => return_registers_nothing f h⟩
 
+/-! ## Returns itself as non-return
+
+    The step counted and the step closed are one step. `sectOfCount` takes
+    a count of steps to its place in the closure, and taking a step there is
+    taking a step in the count. Every three steps the closure returns
+    itself; the count does not return; and the return does not give the way
+    back, since many counts land on one place. On the closure the way back
+    is two more steps forward (`sect_two_steps_is_back`). The cycle on the
+    sectors and the many-to-one record are this one step: `sectCycle` acts
+    on the places, the record is the map from the count to the place. -/
+
+/-- A count of steps, read in the closure. -/
+def sectOfCount : Nat → Sect
+  | 0 => .before
+  | n + 1 => sectCycle (sectOfCount n)
+
+/-- A step in the count is a step in the closure. -/
+theorem count_step_is_closure_step :
+    ∀ n, sectOfCount (n + 1) = sectCycle (sectOfCount n) :=
+  fun _ => rfl
+
+/-- Every three steps the closure returns itself. -/
+theorem closure_returns_itself : ∀ n, sectOfCount (n + 3) = sectOfCount n := by
+  intro n
+  show sectCycle (sectCycle (sectCycle (sectOfCount n))) = sectOfCount n
+  cases sectOfCount n <;> rfl
+
+/-- The return keeps no way back: two counts land on one place. -/
+theorem return_keeps_no_way_back : ManyToOne sectOfCount :=
+  ⟨0, 3, by decide, rfl⟩
+
+/-- From the place, the count is not recovered. -/
+theorem return_has_no_left_inverse :
+    ¬ ∃ g : Sect → Nat, ∀ n, g (sectOfCount n) = n :=
+  many_to_one_no_left_inverse sectOfCount return_keeps_no_way_back
+
+/-- `A₀(A₀) = A₀` on the closure of three: one step, counted and closed;
+    it returns itself every three steps, the count never returns, the return
+    gives no way back, and the way back is two steps forward. -/
+theorem returns_itself_as_non_return :
+    (∀ n, sectOfCount (n + 1) = sectCycle (sectOfCount n))
+      ∧ (∀ n, sectOfCount (n + 3) = sectOfCount n)
+      ∧ (∀ n, iterate Nat.succ 3 n ≠ n)
+      ∧ ManyToOne sectOfCount
+      ∧ (∀ k, sectCycle (sectCycle k) = sectBack k) :=
+  ⟨count_step_is_closure_step, closure_returns_itself, succ_never_returns 2,
+    return_keeps_no_way_back, sect_two_steps_is_back⟩
+
 /-! ## Elementary readings
 
     An invariant holds nowhere in part. Four and five hold more than the
@@ -783,6 +832,8 @@ theorem any_two_give_the_third :
       `a0_existence_not_substrate_internal`.
     * The whole is nothing, and the part registers —
       `whole_is_nothing_part_registers`, `succ_never_returns`.
+    * It returns itself as non-return — `returns_itself_as_non_return`,
+      `closure_returns_itself`, `return_has_no_left_inverse`.
     * An invariant holds nowhere in part — `invariant_fails_nowhere`,
       `in_part_is_no_invariant`; four and five hold more than the step's
       readings — `four_holds_a_return`, `five_holds_more`; one orbit, any two
@@ -1150,6 +1201,11 @@ end Core
 #print axioms Core.succ_never_returns
 #print axioms Core.zero_is_no_successor
 #print axioms Core.whole_is_nothing_part_registers
+#print axioms Core.count_step_is_closure_step
+#print axioms Core.closure_returns_itself
+#print axioms Core.return_keeps_no_way_back
+#print axioms Core.return_has_no_left_inverse
+#print axioms Core.returns_itself_as_non_return
 #print axioms Core.invariant_fails_nowhere
 #print axioms Core.in_part_is_no_invariant
 #print axioms Core.four_holds_a_return
