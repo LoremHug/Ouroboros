@@ -67,8 +67,8 @@ N_Math Mathematics is the step read without cost in physical units; physics read
 N_Same The step is the same wherever it is read. Each section of this chapter reads…  >>  DEF:reading_of_the_step | N_Invariants:one_of_six_readings
 
 ## bounded
-N011 What closes is bounded, and no registration contains itself. Each section of…  >>  DEF:reading_of_the_step | N_Invariants:one_of_six_readings
-N112 What closes, closes as a finite loop, and no registration contains itself…  >>  N011:what_closes_is_bounded | N_NonReturn:read_with
+N011 What closes is bounded, and completeness has no reading. Each section of this…  >>  DEF:reading_of_the_step | N_Invariants:one_of_six_readings
+N112 What closes, closes as a finite loop; completeness has no reading, and what…  >>  N011:what_closes_is_bounded | N_NonReturn:read_with
 N_Horizons The Bekenstein bound — the entropy within a region is bounded by its boundary…  >>  N011:what_closes_is_bounded | N078:read_with
 
 ## words
@@ -78,7 +78,7 @@ N_Ontology The classical frame is the same transition registering, and its words
 N_Word_AFrameworkOneTheoryAmongOthers Holds as: a description — the step, registering.  >>  N001:as_a_thing_rests_on | N_Ontology:holds_as_a_reading | N_Word_ChooserSelectionLandscape:as_a_thing_rests_on
 N_Word_BranchingWorlds Holds as: one transition registering.  >>  N_Ontology:holds_as_a_reading
 N_Word_ChooserSelectionLandscape Holds as: the step is unique; is “no seam” (“The Step Is One”).  >>  N_Ontology:holds_as_a_reading | N_StepIsOne:read_with
-N_Word_CompletenessATheoryOfEverything Holds as: no registration contains itself (“What Closes Is Bounded”).  >>  N011:read_with | N_Ontology:holds_as_a_reading
+N_Word_CompletenessATheoryOfEverything Holds as: nothing — completeness has no reading, and what registers is the…  >>  N011:read_with | N_Ontology:holds_as_a_reading
 N_Word_Falsifiability Holds as: every registration is a check, and logic, mathematics and physics…  >>  N001:as_a_thing_rests_on | N_Ontology:holds_as_a_reading | N_Word_LawLaidOnStates:as_a_thing_rests_on
 N_Word_FieldOverAContainer Holds as: the step read as phase or as cost.  >>  N_Ontology:holds_as_a_reading | N_Word_Space:as_a_thing_rests_on
 N_Word_FirstMomentInitialState Holds as: read backwards, less has been paid (“A Registration Does Not Take…  >>  N_NonReturn:read_with | N_Ontology:holds_as_a_reading

@@ -139,8 +139,8 @@ HUB = {
                    "close as one step."),
     "ch:same": ("The step is the same wherever it is read." + _EACH,
                 "It cannot be otherwise: a step that differs somewhere is two steps."),
-    "ch:bounded": ("What closes is bounded, and no registration contains itself." + _EACH,
-                   "It cannot be otherwise: a registration that contains itself has no reading."),
+    "ch:bounded": ("What closes is bounded, and completeness has no reading." + _EACH,
+                   "It cannot be otherwise: a complete registration has no reading."),
     "ch:closing": ("The step read once more: what a theory of everything tries to unify, "
                    "completeness, L(3,1), and why the invariants turn out to be one.", ""),
 }

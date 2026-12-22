@@ -514,8 +514,8 @@ theorem three_registration_not_taken_back {A : Type u} (r : (A → Sect) → A) 
     ¬ ∃ g : A → (A → Sect), ∀ h, g (r h) = h :=
   registration_not_taken_back sectCycle sect_no_part_fixed r
 
-/-- Where a map with no fixed point exists, no encoding is onto all of
-    itself: no registration contains its own completeness. Gödel's
+/-- Where a map with no fixed point exists, no encoding reaches every
+    reading of itself: completeness has no reading. Gödel's
     sentence is the fixed point `not_provable` would need. -/
 theorem self_encoding_bounded {A : Type u} {B : Type v}
     (f : B → B) (no_fix : ¬ ∃ b, f b = b) :

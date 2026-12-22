@@ -1,7 +1,7 @@
 # Ouroboros
 
 Ouroboros: the structural transition. What binds and what is bound are one;
-it returns itself as non-return, and never holds itself whole.
+it returns itself as non-return, without remainder.
 
 <p align="center">
   <img src="core/visual/kernel.svg" alt="The three-fold closure" width="480">
@@ -99,8 +99,9 @@ the three sectors `Sect`.
    `three_registration_not_taken_back`). Taking it back would put a fixed
    point at the diagonal, where the registration reads itself — a return.
    A merge has no left inverse (`many_to_one_no_left_inverse`); what is not
-   fixed and pays merges (`motion_registers`); no encoding is onto all of
-   itself (`self_encoding_bounded`, `cantor_diagonal`). Existence is
+   fixed and pays merges (`motion_registers`); no encoding reaches every
+   reading of itself, completeness has no reading (`self_encoding_bounded`,
+   `cantor_diagonal`). Existence is
    registered case by case (`existence_registered_case_by_case`).
 4. **The closure holds only its own readings.** It holds the closing, the
    step and the step back, these two distinct, exactly when σ² = σ⁻¹ and
