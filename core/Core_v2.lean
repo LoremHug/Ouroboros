@@ -1,7 +1,8 @@
 /-!
 # Core: the step registered in type theory
 
-One step, read in order. Each reading follows from the one before it.
+One step, read. Every reading below stands on the same step `sectCycle`,
+and `the_step_as_one` reads them together.
 
 1. **The step on the three.** `sectCycle` on `Sect`: every part moves, the
    step is not its own way back, three steps close. Taken whole, the step
@@ -10,7 +11,9 @@ One step, read in order. Each reading follows from the one before it.
 2. **Only this way.** The step is the unique solution: a fixed point, no
    seam, the step — one shape (`IsUniqueSolution`), read as fixedness, as
    coherence, as function application, modus ponens and `2 + 2 = 4`. The
-   fixed-point theorems reach the same step.
+   fixed-point theorems reach the same step. On the three: into each place
+   the step comes from one place, the way back; "and" gives one place,
+   "or" of the step and the step back gives two — the direction.
 3. **A registration does not take itself back.** Where the step moves
    everything, a registration of the readings of a system in the system is
    not taken back (`registration_not_taken_back`): Lawvere and Landauer in
@@ -31,6 +34,11 @@ One step, read in order. Each reading follows from the one before it.
 7. **The step, as one** (`the_step_as_one`): these are readings of the one
    step `sectCycle`.
 
+A proposition is its type and a proof is a term inhabiting it: a theorem
+here is the step returning itself, not a description of it, and checking
+it is this check. Form and content are one structure, read as shape and
+read as more structure.
+
 `Z R t x := ¬ R t x` is the seam, the cost written as a proposition;
 `argmin Z` is the step with no seam. Time is the non-return
 (`succ_never_returns`, `motion_registers`). No `import`, no
@@ -46,8 +54,10 @@ universe u v
 /-! ## 1. The step on the three -/
 
 /-- The three sectors. before → during → after → before is the non-return
-    read as a cyclic order: it closes, so it is not an axis. An inductive
-    with no proof field, so its matcher needs no axiom (`Fin 3` would). -/
+    read as a cyclic order: it closes, so it is not an axis. Read in
+    topology the same closure is L(3,1); here it is read discretely. An
+    inductive with no proof field, so its matcher needs no axiom (`Fin 3`
+    would). -/
 inductive Sect where
   | before
   | during
@@ -355,6 +365,41 @@ theorem strengthening_preserves_forced_uniqueness
     (hPQ : ∀ y, P y → Q y) :
     IsUniqueSolution P x :=
   ⟨hP, fun y hy => hQ.2 y (hPQ y hy)⟩
+
+/-- Uniqueness on the three: into each place the step comes from one
+    place, the way back. -/
+theorem sect_way_back_is_unique :
+    ∀ x, IsUniqueSolution (fun y => sectCycle y = x) (sectBack x) := by
+  intro x
+  refine ⟨by cases x <;> rfl, fun y hy => ?_⟩
+  cases x <;> cases y <;> first | rfl | cases hy
+
+/-- "And" on the three: the way back read as "steps into `x`" and as "two
+    steps forward from `x`" is one place. -/
+theorem sect_and_is_one : ∀ x,
+    IsUniqueSolution (fun y => sectCycle y = x ∧ y = sectCycle (sectCycle x))
+      (sectBack x) := by
+  intro x
+  refine ⟨⟨by cases x <;> rfl, by cases x <;> rfl⟩, fun y hy => ?_⟩
+  cases x <;> cases y <;> first | rfl | cases hy.1
+
+/-- "Or" on the three: the step or the step back has two answers, because
+    the step has a direction. -/
+theorem sect_or_is_two : ∀ x,
+    ¬ ∃ z, IsUniqueSolution (fun y => y = sectCycle x ∨ y = sectBack x) z := by
+  intro x ⟨z, _, huniq⟩
+  exact sect_direction x ((huniq _ (Or.inl rfl)).trans (huniq _ (Or.inr rfl)).symm)
+
+/-- With two, the step is its own way back, and "or" of the step and the
+    step back has one answer: the return. -/
+theorem bool_or_is_one (b : Bool) :
+    Bool.not (Bool.not b) = b
+      ∧ IsUniqueSolution (fun y => y = Bool.not b ∨ y = Bool.not b) (Bool.not b) := by
+  refine ⟨by cases b <;> rfl, Or.inl rfl, ?_⟩
+  intro y h
+  cases h with
+  | inl h1 => exact h1
+  | inr h2 => exact h2
 
 /-- Lawvere (1969): if `φ : A → (A → B)` is point-surjective, every
     endomap of `B` has a fixed point — at the diagonal, where `φ a` reads
@@ -787,29 +832,6 @@ theorem iso_preserves_forced_uniqueness
         _ = g (f x) := congrArg g hfy
         _ = x := h_left x
 
-/-- A two-element inductive. -/
-inductive Two : Type where
-  | zero : Two
-  | one : Two
-
-def boolToTwo : Bool → Two
-  | false => Two.zero
-  | true => Two.one
-
-def twoToBool : Two → Bool
-  | Two.zero => false
-  | Two.one => true
-
-/-- `Bool → Two → Bool` is the identity. -/
-theorem boolTwo_left_inv : ∀ b : Bool, twoToBool (boolToTwo b) = b
-  | false => rfl
-  | true => rfl
-
-/-- `Two → Bool → Two` is the identity: two types of the same shape are one. -/
-theorem boolTwo_right_inv : ∀ t : Two, boolToTwo (twoToBool t) = t
-  | Two.zero => rfl
-  | Two.one => rfl
-
 /-- What holds everywhere fails nowhere. -/
 theorem invariant_fails_nowhere {α : Type u} (P : α → Prop)
     (h : ∀ x, P x) : ¬ ∃ x, ¬ P x :=
@@ -819,6 +841,15 @@ theorem invariant_fails_nowhere {α : Type u} (P : α → Prop)
 theorem in_part_is_no_invariant {α : Type u} (P : α → Prop) (x y : α)
     (_ : P x) (hy : ¬ P y) : ¬ ∀ z, P z :=
   fun h => hy (h y)
+
+/-- On the three, what the step keeps holds at every part or at none: an
+    invariant of the step does not hold in part, and no part is privileged. -/
+theorem step_invariant_everywhere (P : Sect → Prop)
+    (keep : ∀ x, P x → P (sectCycle x)) : ∀ a, P a → ∀ x, P x := by
+  intro a ha x
+  have h1 := keep a ha
+  have h2 := keep _ h1
+  cases a <;> cases x <;> assumption
 
 /-! ## 5. The whole is nothing, and the part registers -/
 
@@ -931,7 +962,10 @@ theorem returns_itself_as_non_return :
     moves and has a direction; the whole sums to zero; no registration of
     readings in the system is taken back; counted, it returns itself every
     three steps while the count never returns, and the return keeps no way
-    back; the way back is two steps forward, and three close. -/
+    back; the way back is two steps forward, and three close; into each
+    place the step comes from one place, "and" gives one place, "or" of the
+    step and the step back gives two; what the step keeps holds at every
+    part. -/
 theorem the_step_as_one :
     (∀ S : Sect → Bool,
         (∀ x, carry S x = S x) ↔ ((∀ x, S x = false) ∨ (∀ x, S x = true)))
@@ -944,11 +978,18 @@ theorem the_step_as_one :
       ∧ (∀ n, iterate Nat.succ 3 n ≠ n)
       ∧ ManyToOne sectOfCount
       ∧ (∀ k, sectCycle (sectCycle k) = sectBack k)
-      ∧ (∀ k, sectCycle (sectCycle (sectCycle k)) = k) :=
+      ∧ (∀ k, sectCycle (sectCycle (sectCycle k)) = k)
+      ∧ (∀ x, IsUniqueSolution (fun y => sectCycle y = x) (sectBack x))
+      ∧ (∀ x, IsUniqueSolution (fun y => sectCycle y = x ∧ y = sectCycle (sectCycle x))
+          (sectBack x))
+      ∧ (∀ x, ¬ ∃ z, IsUniqueSolution (fun y => y = sectCycle x ∨ y = sectBack x) z)
+      ∧ (∀ P : Sect → Prop, (∀ x, P x → P (sectCycle x)) → ∀ a, P a → ∀ x, P x) :=
   ⟨returns_without_remainder_iff, sect_part_moves, sect_direction,
     sect_whole_is_zero, fun _ r => three_registration_not_taken_back r,
     count_step_is_closure_step, closure_returns_itself, succ_never_returns 2,
-    return_keeps_no_way_back, sect_two_steps_is_back, sect_closes⟩
+    return_keeps_no_way_back, sect_two_steps_is_back, sect_closes,
+    sect_way_back_is_unique, sect_and_is_one, sect_or_is_two,
+    step_invariant_everywhere⟩
 
 end Core
 
@@ -990,6 +1031,10 @@ end Core
 #print axioms Core.conjunction_preserves_forced_uniqueness
 #print axioms Core.disjunction_breaks_forced_uniqueness
 #print axioms Core.strengthening_preserves_forced_uniqueness
+#print axioms Core.sect_way_back_is_unique
+#print axioms Core.sect_and_is_one
+#print axioms Core.sect_or_is_two
+#print axioms Core.bool_or_is_one
 #print axioms Core.lawvere_fixed_point
 #print axioms Core.lawvere_gives_A0
 #print axioms Core.discharger_gives_A0
@@ -1019,10 +1064,9 @@ end Core
 #print axioms Core.orbitMap_intertwines_sectCycle
 #print axioms Core.orbitMap_injective
 #print axioms Core.iso_preserves_forced_uniqueness
-#print axioms Core.boolTwo_left_inv
-#print axioms Core.boolTwo_right_inv
 #print axioms Core.invariant_fails_nowhere
 #print axioms Core.in_part_is_no_invariant
+#print axioms Core.step_invariant_everywhere
 #print axioms Core.sect_whole_is_zero
 #print axioms Core.sect_part_has_direction
 #print axioms Core.return_registers_nothing
