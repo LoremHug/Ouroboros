@@ -593,10 +593,10 @@ coiled telephone cord straight and its twist jumps into loops --- the linking do
 \section{Lawvere, G\"odel, Landauer: One Statement}
 \label{sec:registration-back}\label{sec:reduction3}
 \headbadge{\badgeInvariant{}}
-\textbf{Lawvere.} A step that moves --- a map with no fixed point --- and a self-encoding onto all
+\textbf{Lawvere.} A step that leaves nothing fixed --- a map with no fixed point --- and a self-encoding onto all
 of itself cannot both be written (Lawvere 1969; kernel: \texttt{self\_encoding\_bounded}, with the
-oriented three-fold step \texttt{sectCycle}, which moves every label). Registration is the step
-that moves, and a step that moves does not contain itself: registration and incompleteness are
+oriented three-fold step \texttt{sectCycle}, which leaves no label fixed). Registration is the step
+that leaves nothing fixed, and such a step does not contain itself: registration and incompleteness are
 one. Completeness has no reading, and what registration does not take back has no whole to be
 part of.
 
@@ -613,9 +613,9 @@ $\exists x,\, f x \neq x$, with descent on a well-founded measure --- makes the 
 registered and reproduced (B\'erut et al.\ 2012). A reversible computation that leaves no record
 (Bennett) registers nothing; a record is many-to-one, and that is what pays.
 
-\noindent\otherwise{} It cannot be otherwise: a step that moves cannot also encode all of itself,
+\noindent\otherwise{} It cannot be otherwise: a step that leaves nothing fixed cannot also encode all of itself,
 and what moves is many-to-one. The alternative --- a registration that takes itself back without
-remainder --- does not hold: it would be a step that moved and came back, which registered nothing;
+remainder --- does not hold: it would be a step that took itself back, which registers nothing;
 or a complete self-description, which has no reading. \textit{Example.} Erase a bit of memory and
 the heat is measured (B\'erut 2012); resetting a memory that holds a result pays it. \medskip
 
@@ -733,12 +733,12 @@ The classical puzzle asks why the universe began in a state of very low entropy.
 beginning as an event on an outer time axis, and a set of possible initial states from which this
 one was drawn. What is registered is the direction: read backwards, less has been paid --- the early
 universe is smoother (CMB anisotropies of $10^{-5}$). A registration at which nothing had been paid
-would be a step that does not move. ``Zero'' is a limit of the backward reading. Global
+would be no step --- a return. ``Zero'' is a limit of the backward reading. Global
 equilibrium --- nothing left to pay anywhere --- would be completeness.
 
 \noindent\otherwise{} It cannot be otherwise: every registration is a step that does not take
 itself back. The alternative --- a first registration that paid nothing, or a last state with
-nothing to pay --- does not hold: either would be a step without motion. \textit{Example.} ``What was
+nothing to pay --- does not hold: either would be no step --- a return. \textit{Example.} ``What was
 before the earliest moment?'' is like asking for the smallest positive number: the backward
 reading comes ever nearer to zero and has no first term.
 \medskip
@@ -965,7 +965,7 @@ $\sigma^{-1}$; $L(3,2) = -L(3,1)$) is which way round this one closure goes --- 
 boxrule=0.6pt, arc=3pt, left=8pt, right=8pt, top=6pt, bottom=6pt]
 \textbf{Structural chain.}
 \[
-\underbrace{\text{nothing beyond its own readings}}_{\substack{\text{discretely } \mathbb{Z}_3:\ p-1=2\\ \text{continuously } S^3:\ n(n-1)/2=n}}
+\underbrace{\text{nothing beyond its own readings}}_{\substack{\text{in count } \mathbb{Z}_3:\ p-1=2\\ \text{in topology } S^3:\ n(n-1)/2=n}}
 \;\;\overset{\text{read in topology}}{=}\;\;
 \underbrace{L(3,1)}_{\text{orientation} = \eta}
 \;\;:\;\;
@@ -988,15 +988,15 @@ step is its own inverse and returns; for $p \geq 4$ the closure holds elements t
 the step nor its other way round --- something beyond its own readings, whose reading needs a step
 not equivalent to the first (a separate piece); a non-cyclic closure has two generators, two
 steps. No registered input (baryon number, a spectral scale) is used, and no catalogue: each other
-form does not close as one step. In the kernel (\texttt{core/Core.lean}) this is \texttt{three\_from\_closure}, with \texttt{sect\_two\_steps\_is\_back} ($\sigma^2 = \sigma^{-1}$), and for a step that first closes at any order $p$, \texttt{closure\_order\_three}: the step taken twice is the step back and the step moves exactly when $p = 3$; all depend on no axioms.
+form does not close as one step. In the kernel (\texttt{core/Core.lean}) this is \texttt{three\_from\_closure}, with \texttt{sect\_two\_steps\_is\_back} ($\sigma^2 = \sigma^{-1}$), and for a step that first closes at any order $p$, \texttt{closure\_order\_three}: the step taken twice is the step back and nothing is fixed exactly when $p = 3$; all depend on no axioms.
 
-\textit{$S^3$ and $L(3,1)$.} The same three read as a continuous closure is $S^3 = SU(2)$, whose
+\textit{$S^3$ and $L(3,1)$.} The same three read in topology is $S^3 = SU(2)$, whose
 readings close as $[J_i, J_j] = \varepsilon_{ijk}J_k$ (\textit{One three} below); $SO(3)$, with
-the same brackets, is excluded: its $\pi_1 = \mathbb{Z}_2$ is a return. The discrete closure
-$\mathbb{Z}_3$ acts on $S^3$ freely: it is the element of order three
+the same brackets, is excluded: its $\pi_1 = \mathbb{Z}_2$ is a return. The closure in count,
+$\mathbb{Z}_3$, acts on $S^3$ freely: it is the element of order three
 $q = -\tfrac12 - \tfrac{\sqrt3}{2}\hat n$, $\hat n = (i+j+k)/\sqrt3$, which by conjugation sends
 $i \to j \to k \to i$ --- $\sigma$ on the readings --- and by left multiplication acts freely, so
-$S^3/\langle q\rangle = L(3,1)$. They are the one three read continuously and discretely. A free
+$S^3/\langle q\rangle = L(3,1)$. They are the one three read in topology and in count. A free
 cyclic action on $S^3$ is conjugate to a linear one (elliptisation, Perelman 2003), so
 $M = S^3/\mathbb{Z}_3 = L(3,q)$; and $L(3,q) \cong L(3,q')$ iff $q' \equiv \pm q \pmod 3$, so
 there is one homeomorphism class: $L(3,1)$.
@@ -1011,15 +1011,15 @@ the condition reads $1 \equiv -1 \pmod p$: the generator equals its own inverse 
 record of the step not being its own inverse --- in the kernel, \texttt{sect\_step\_ne\_back}
 ($\sigma \neq \sigma^{-1}$): registration closes from one side.
 
-\textit{One three.} The same condition, written for a continuous closure, gives the same three.
+\textit{One three.} The same condition, read in topology, gives the same three.
 If the closure is written as $n$ readings, any two of which together give a reading, the pairings
 must give nothing beyond the readings: $n(n-1)/2 = n$, so $n = 3$ (kernel:
 \texttt{pairs\_give\_only\_readings\_iff\_three}), $[J_i, J_j] =
 \varepsilon_{ijk}J_k$ --- any two give the third and nothing fourth appears. $\varepsilon_{ijk}$ is
 invariant exactly under the cyclic $\mathbb{Z}_3 = A_3$: the cyclic permutation of the three
 readings is the step $\sigma$. It changes sign under reversal: which way round the closure goes
-($\sigma \neq \sigma^{-1}$) is the non-return. They are one closure read discretely
-($\sigma^3 = 1$) and continuously ($[J,J] = \varepsilon J$) --- the closure returning itself. The
+($\sigma \neq \sigma^{-1}$) is the non-return. They are one closure read in count
+($\sigma^3 = 1$) and in topology ($[J,J] = \varepsilon J$) --- the closure returning itself. The
 handedness of space (the sign of $\varepsilon$) is the chirality of $L(3,1)$ --- the same
 non-return.
 
@@ -1316,12 +1316,12 @@ no decay is registered below $2.4\times10^{34}$ years.
 \section{In Physics: Fermionic Statistics}
 \label{sec:fermion-statistics}
 \headbadge{\badgeInvariant{}}
-In the continuous closure $S^3 = SU(2)$ a full turn gives $-1$ and two turns give $+1$: the
-continuous closure closes at two turns. Exchanging two identical registrations twice is a full turn,
+In the closure read in topology, $S^3 = SU(2)$, a full turn gives $-1$ and two turns give $+1$: the
+closure so read closes at two turns. Exchanging two identical registrations twice is a full turn,
 so for half-integer spin a single exchange gives a sign --- anticommutation, the exclusion principle
 (the spin--statistics theorem).
 
-\noindent\otherwise{} It cannot be otherwise: the continuous closure closes at two turns, and two
+\noindent\otherwise{} It cannot be otherwise: the closure read in topology closes at two turns, and two
 exchanges are one turn. The alternative --- half-integer spin with a symmetric exchange --- does not
 hold: it contradicts the spin--statistics theorem and the registered exclusion. \textit{Example.} No
 two electrons in an atom share all their quantum numbers --- which is why atoms have shells and
@@ -1336,7 +1336,7 @@ chemistry exists, and why white dwarfs do not collapse under their own gravity.
 \toprule
 \textbf{Standard Model} & \textbf{Reading of the transition} \\
 \midrule
-The closure ($L(3,1)$) & the step closing as itself: its closure holds only its own readings ($p - 1 = 2$); read continuously, $S^3 = SU(2)$ with $[J_i,J_j] = \varepsilon_{ijk}J_k$ --- one three \\
+The closure ($L(3,1)$) & the step closing as itself: its closure holds only its own readings ($p - 1 = 2$); read in topology, $S^3 = SU(2)$ with $[J_i,J_j] = \varepsilon_{ijk}J_k$ --- one three \\
 Three generations & the closure written three ways, read through cost: rows of the mixing give one another by $\varepsilon$; one oriented triangle \\
 Colour $SU(3)$, confinement & three is the structure of the step: only closed loops register at finite cost \\
 Colour and generations & one $\varepsilon$: colour is the closure read as label, generations the closure read through cost with its direction (\S\ref{sec:two-z3}) \\
@@ -1347,7 +1347,7 @@ $\alpha$ & the strength of the holonomy coupling: dimensionless, not free; scale
 Masses & the $L \leftrightarrow R$ transition; the cost read in the three generations; values registered; MeV through the anchor $v$ \\
 CKM mixing, CP & no independent cycle: $V \neq \mathbf{1}$; direction $\eta \neq 0$ \\
 $\bar\theta$ & no part of its own: only a phase that needs the closure of three reads the direction; what registers in $\bar\theta$ is what the Kobayashi--Maskawa phase induces, and a $\bar\theta$ of its own would be a second step \\
-Fermi statistics & the continuous closure closes at two turns; two exchanges are one turn, \S\ref{sec:fermion-statistics} \\
+Fermi statistics & the closure read in topology closes at two turns; two exchanges are one turn, \S\ref{sec:fermion-statistics} \\
 Gravity & the step's non-return read in cost: comparisons of paid steps do not close (curvature as holonomy); what is paid attracts; no mediator \\
 Dark matter & cost registered without a phase registration \\
 Quantisation & the step is whole: half a step would be a partial return; what closes, closes whole (whole turns of phase: $\oint p\,dq = nh$, angular momentum, flux quanta); the step is a third of its own closure, $\sigma^3 = 1$ (charge in thirds, the holonomy row) \\
@@ -1576,8 +1576,8 @@ information: Kolmogorov complexity is not computable (Kolmogorov, Chaitin) --- n
 computes its own completeness, by the same diagonal. Read in arithmetic: G\"odel. Read in a
 description of maps: a perfect map of a country drawn inside it would contain itself without end.
 
-\noindent\otherwise{} It cannot be otherwise: a registration is the step that moves, and a step
-that moves does not contain itself. The alternative --- a registration that contains itself whole,
+\noindent\otherwise{} It cannot be otherwise: a registration is the step that leaves nothing
+fixed, and such a step does not contain itself. The alternative --- a registration that contains itself whole,
 or a closure that never closes --- does not hold: the first has no reading (Lawvere), and the second
 registers nothing. \textit{Example.} No program computes, for every string, the length of its
 shortest description; any program that claimed to would itself be such a description, shorter
@@ -1715,7 +1715,7 @@ Possible worlds, fine-tuning & one closure & a reality with other values that he
 \begin{description}[leftmargin=1em, itemsep=4pt]
 \item[First moment; initial state.] \emph{Holds as:} read backwards, less has been paid
   (Chapter~\ref{ch:non-return}). \emph{As a thing:} an event at the start of an axis, drawn from
-  possible initial states. A registration that paid nothing is a step without motion, which
+  possible initial states. A registration that paid nothing is no step --- a return, which
   registers nothing; possible initial states beside the step share nothing with it.
 \item[Prior symmetric state.] \emph{Holds as:} one direction, read as CP violation, as the second law
   and as the excess of matter (Chapter~\ref{ch:closure}). \emph{As a thing:} a symmetric universe from

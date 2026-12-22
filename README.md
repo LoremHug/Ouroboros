@@ -72,12 +72,12 @@ its type, and checking it is this check.
 **What it proves.** Every reading stands on the same step, `sectCycle` on
 the three sectors `Sect`.
 
-1. **The step on the three.** Every part moves; the step is not its own way
+1. **The step on the three.** No part is fixed; the step is not its own way
    back (`sect_direction`); the step taken twice is the step back,
    σ² = σ⁻¹ (`sect_two_steps_is_back`); three steps close, σ³ = 1
    (`sect_closes`). It is one orbit, and any two give the third. Taken
    whole, the step returns a part without remainder only if the part is
-   nothing or the whole, one form; every other part moves
+   nothing or the whole, one form; every other part is not left as it is
    (`returns_without_remainder_iff`).
 2. **Only this way.** A fixed point (`IsA0`), no seam (`IsArgminZ`), the step
    (`IsStep`), function application, modus ponens and 2 + 2 = 4 are one
@@ -90,13 +90,13 @@ the three sectors `Sect`.
    gives two, the direction (`sect_or_is_two`), while with two it gives one,
    the return (`bool_or_is_one`).
 3. **A registration does not take itself back.** Lawvere and Landauer in one
-   statement: where the step moves everything, a registration of a system's
+   statement: where the step leaves nothing fixed, a registration of a system's
    readings in the system has no left inverse
    (`registration_not_taken_back`; on the three,
    `three_registration_not_taken_back`). Taking it back would put a fixed
    point at the diagonal, where the registration reads itself — a return.
-   A merge has no left inverse (`many_to_one_no_left_inverse`); what moves
-   and descends merges (`motion_registers`); no encoding is onto all of
+   A merge has no left inverse (`many_to_one_no_left_inverse`); what is not
+   fixed and pays merges (`motion_registers`); no encoding is onto all of
    itself (`self_encoding_bounded`, `cantor_diagonal`). Existence is
    registered case by case (`existence_registered_case_by_case`).
 4. **The closure holds only its own readings.** It holds the closing, the
@@ -105,7 +105,7 @@ the three sectors `Sect`.
    four holds a return inside (`four_holds_a_return`); five holds a reading
    beyond the step and the step back (`five_holds_more`); for every order,
    a step that first closes at p is the three exactly when p = 3
-   (`closure_order_three`), and read continuously, n readings any two of which give a reading
+   (`closure_order_three`), and read in topology, n readings any two of which give a reading
    close only at n = 3 (`pairs_give_only_readings_iff_three`). Whatever
    the closure holds, the step is no step, or the closure holds something
    beyond its readings (a second step, within its orbit or a second
@@ -114,7 +114,7 @@ the three sectors `Sect`.
    closure is this one (`orbitMap_intertwines_sectCycle`). What the step
    keeps holds at every part or at none (`step_invariant_everywhere`).
 5. **The whole is nothing, the part registers.** The closure sums to zero
-   while each part moves and has a direction; a return without remainder
+   while no part is fixed and each has a direction; a return without remainder
    registers nothing (`whole_is_nothing_part_registers`). Completeness and
    return are one: the whole of a closure of order p is something exactly
    when the closure holds a part that is its own way back
@@ -128,8 +128,8 @@ the three sectors `Sect`.
    (`return_has_no_left_inverse`). Together:
    `returns_itself_as_non_return`.
 7. **The step, as one.** `the_step_as_one` reads all of this on the one
-   step: only nothing and the whole return without remainder; every part
-   moves and has a direction; the whole sums to zero; no registration of
+   step: only nothing and the whole return without remainder; no part is
+   fixed and each has a direction; the whole sums to zero; no registration of
    readings is taken back; counted, it returns every three steps while the
    count never returns; the way back is unique and two steps forward;
    "and" gives one place, "or" gives two; what the step keeps holds

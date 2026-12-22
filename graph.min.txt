@@ -23,7 +23,7 @@ N_StepIsOne The step is one. Each section of this chapter reads it at once in in
 N006 Time is the non-return — the way round the step's closure goes (sigma, not…  >>  N_NonReturn:a_registration_does_not_take_itself_back
 N029 Every holding pays, in the one sense: it does not take itself back. A crystal…  >>  N_NonReturn:a_registration_does_not_take_itself_back
 N074 The classical puzzle asks why the universe began in a state of very low…  >>  N_NonReturn:a_registration_does_not_take_itself_back
-N310 Lawvere. A step that moves — a map with no fixed point — and a self-encoding…  >>  N_NonReturn:a_registration_does_not_take_itself_back
+N310 Lawvere. A step that leaves nothing fixed — a map with no fixed point — and a…  >>  N_NonReturn:a_registration_does_not_take_itself_back
 N344 Inference runs one way: a conclusion is a further step from its premise.…  >>  N_NonReturn:a_registration_does_not_take_itself_back
 N361 Jarzynski's equality < e^-W/k_BT> = e^-Delta F/k_BT gives, by Jensen's…  >>  N_NonReturn:a_registration_does_not_take_itself_back
 N362 A thermal state in quantum field theory satisfies the KMS condition, and by…  >>  N_NonReturn:a_registration_does_not_take_itself_back
@@ -47,7 +47,7 @@ N110 Theorem — the step closes as L(3,1). (3e) The closure holds only its own�
 N123 Three Generations. The generations are the closure written three ways and…  >>  N_Closure:the_closure_holds_only_its_own_readings
 N175 CP violation in the Standard Model needs a complex phase in the quark mixing…  >>  N123:read_with | N178:read_with | N_Closure:the_closure_holds_only_its_own_readings
 N178 Quantum chromodynamics admits a term theta G G, and the angle that enters…  >>  N_Closure:the_closure_holds_only_its_own_readings
-N179 In the continuous closure S^3 = SU(2) a full turn gives -1 and two turns give…  >>  N364:read_with | N_Closure:the_closure_holds_only_its_own_readings
+N179 In the closure read in topology, S^3 = SU(2), a full turn gives -1 and two…  >>  N364:read_with | N_Closure:the_closure_holds_only_its_own_readings
 N364 Registration and the transition are one process: the step registers by paying…  >>  N123:read_with | N_Closure:the_closure_holds_only_its_own_readings
 N370 L(3,1) is the step closing as itself: its closure holds nothing beyond its…  >>  N_Closure:the_closure_holds_only_its_own_readings
 N_Alpha alpha = e^2/4pi (in units = c = 1) is the strength with which the phase…  >>  N_Closure:the_closure_holds_only_its_own_readings
