@@ -63,57 +63,74 @@ pdflatex -interaction=nonstopmode THE_IMPEDANCE_MANIFOLD_v4.tex
 
 ## The kernel
 
-`core/Core.lean` — the step registered in type theory. 84 theorems, Lean 4
+`core/Core.lean` — the step registered in type theory. 87 theorems, Lean 4
 core only (`core/lean-toolchain`). For every theorem `#print axioms`
-reports "does not depend on any axioms".
+reports "does not depend on any axioms". A theorem here is the step
+returning itself, not a description of it: a proof is a term inhabiting
+its type, and checking it is this check.
 
-**What it proves.**
+**What it proves.** Every reading stands on the same step, `sectCycle` on
+the three sectors `Sect`.
 
-1. **One shape.** A fixed point (`IsA0`), no seam (`IsArgminZ`), the step
+1. **The step on the three.** Every part moves; the step is not its own way
+   back (`sect_direction`); the step taken twice is the step back,
+   σ² = σ⁻¹ (`sect_two_steps_is_back`); three steps close, σ³ = 1
+   (`sect_closes`). It is one orbit, and any two give the third. Taken
+   whole, the step returns a part without remainder only if the part is
+   nothing or the whole, one form; every other part moves
+   (`returns_without_remainder_iff`).
+2. **Only this way.** A fixed point (`IsA0`), no seam (`IsArgminZ`), the step
    (`IsStep`), function application, modus ponens and 2 + 2 = 4 are one
-   `IsUniqueSolution`: `x` satisfies `P`, and nothing else does. Logic,
-   arithmetic and dynamics are written in one form; `IsA0`, `IsArgminZ` and
-   `IsStep` are one by definition (`Iff.rfl`).
-2. **What moves is not taken back.** A step that moves and descends a
-   well-founded measure is many-to-one and has no left inverse
-   (`motion_registers`, `many_to_one_no_left_inverse`). Irreversibility is
-   the conclusion.
-3. **No complete self-description.** A self-encoding onto all of itself and
-   a map with no fixed point exclude each other (`lawvere_fixed_point`,
-   `cantor_diagonal`, `self_encoding_bounded`). Existence of a step is
-   registered case by case: `id` on `Bool` has two fixed points
-   (`a0_existence_not_substrate_internal`).
-4. **The fixed-point theorems are one.** Banach, Lyapunov, Knaster–Tarski,
-   Kleene and Lawvere reach the same fixed point
-   (`dischargers_reach_same_A0`).
-5. **The closure of one step is three.** A closure that holds only the
-   closing, the step and the step back closes in three
-   (`three_from_closure`). Two returns (`bool_part_is_own_inverse`); four
-   holds a return inside (`four_holds_a_return`); five holds a reading beyond
-   the step and the step back (`five_holds_more`). On the three σ² = σ⁻¹
-   (`sect_two_steps_is_back`), it is one orbit (`sect_one_orbit`), and any
-   two give the third (`any_two_give_the_third`).
-6. **The whole is zero, the part registers.** On ℤ₃ the whole closure sums
-   to zero while each part moves and has a direction; a return without
-   remainder registers nothing (`whole_is_nothing_part_registers`). A number
-   reached by the step from zero never returns (`succ_never_returns`).
-7. **Tautology and invariant.** The slots of a tautology constrain nothing;
-   the slots of a transition constrain it (`tautology_unconstrained`). An
-   invariant holds nowhere in part (`in_part_is_no_invariant`); where
-   uniqueness holds, there is no alternative
-   (`A0_excludes_all_alternative_assertions`).
+   `IsUniqueSolution`: `x` satisfies `P`, and nothing else does; `IsA0`,
+   `IsArgminZ` and `IsStep` are one by definition (`Iff.rfl`). Banach,
+   Lyapunov, Knaster–Tarski, Kleene and Lawvere reach the same fixed point
+   (`dischargers_reach_same_A0`). On the three: into each place the step
+   comes from one place, the way back (`sect_way_back_is_unique`); "and"
+   gives one place (`sect_and_is_one`); "or" of the step and the step back
+   gives two, the direction (`sect_or_is_two`), while with two it gives one,
+   the return (`bool_or_is_one`).
+3. **A registration does not take itself back.** Lawvere and Landauer in one
+   statement: where the step moves everything, a registration of a system's
+   readings in the system has no left inverse
+   (`registration_not_taken_back`; on the three,
+   `three_registration_not_taken_back`). Taking it back would put a fixed
+   point at the diagonal, where the registration reads itself — a return.
+   A merge has no left inverse (`many_to_one_no_left_inverse`); what moves
+   and descends merges (`motion_registers`); no encoding is onto all of
+   itself (`self_encoding_bounded`, `cantor_diagonal`). Existence is
+   registered case by case (`existence_registered_case_by_case`).
+4. **The closure holds only its own readings.** It holds the closing, the
+   step and the step back, these two distinct, exactly when σ² = σ⁻¹ and
+   σ³ = 1 (`closure_iff_three`). Two returns (`bool_part_is_own_inverse`);
+   four holds a return inside (`four_holds_a_return`); five holds a reading
+   beyond the step and the step back (`five_holds_more`). Every three-fold
+   closure is this one (`orbitMap_intertwines_sectCycle`). What the step
+   keeps holds at every part or at none (`step_invariant_everywhere`).
+5. **The whole is nothing, the part registers.** The closure sums to zero
+   while each part moves and has a direction; a return without remainder
+   registers nothing (`whole_is_nothing_part_registers`). A count reached by
+   the step never returns (`succ_never_returns`).
+6. **Returns itself as non-return.** A count of steps read in the closure
+   takes a step there exactly when it takes a step in the count
+   (`count_step_is_closure_step`); every three steps the closure returns
+   itself (`closure_returns_itself`); the count never returns; and the
+   return keeps no way back, since many counts land on one place
+   (`return_has_no_left_inverse`). Together:
+   `returns_itself_as_non_return`.
+7. **The step, as one.** `the_step_as_one` reads all of this on the one
+   step: only nothing and the whole return without remainder; every part
+   moves and has a direction; the whole sums to zero; no registration of
+   readings is taken back; counted, it returns every three steps while the
+   count never returns; the way back is unique and two steps forward;
+   "and" gives one place, "or" gives two; what the step keeps holds
+   everywhere.
 
-**Read as one.** Two movements hold the whole file. *Returns itself*: the
-fixed point, uniqueness, the closure σ³ = 1. *Does not return*: many-to-one,
-no left inverse, the successor without a cycle, Lawvere. Each alone is no
-step: what only returns is a tautology, a return without remainder that
-registers nothing; what only goes on is ℕ, where nothing holds. The file
-shows where both stand together: the three — a closure (σ³ = 1, the whole
-sums to zero) in which every part moves and has a direction (σ ≠ σ⁻¹).
-The other forms give a return (two) or more than the step (four, five).
-That is `A₀(A₀) = A₀` in type theory: the step returns itself as
-non-return. The whole is zero, the part registers, and together they hold
-only as three.
+**Read as one.** On the closure the way back is unique and nothing is
+lost; the count that returns there merges, and the record is not taken
+back. Each alone is no step: what only returns is a tautology, a return
+without remainder that registers nothing; what only goes on is ℕ, where
+nothing holds. Together they hold only as three. That is `A₀(A₀) = A₀` in
+type theory: the step returns itself as non-return.
 
 **Where the physics is.** The kernel is the step read without units;
 physics is the same step read with units; L(3,1) is it read in topology,
