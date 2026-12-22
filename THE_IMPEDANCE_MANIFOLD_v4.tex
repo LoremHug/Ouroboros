@@ -295,9 +295,8 @@ type theory, depending on no axioms.
 \label{ch:reading-key}
 \markboth{Reading Key}{Reading Key}
 
-This document is a registration: it is written, and it does not take itself back, like everything
-it reads. Its chapters do not stand outside the transition and describe it from there; each is the
-transition registering in some description --- logic, mathematics, information, physics. This
+This document is a registration: it is written, and it does not take itself back. Each
+of its chapters is the transition registering in some description --- logic, mathematics, information, physics. This
 chapter gathers the one ground and the words the other chapters use. Wherever a chapter writes
 \textit{Could it be otherwise?}, the heading leads back here.
 
@@ -315,8 +314,8 @@ not hold.
 \item \emph{A registration does not take itself back.} Lawvere, G\"odel and Landauer are this one
   statement, read in category theory, in arithmetic and in physics (Part~I).
 \item \emph{A datum} is where the transition, in a given configuration, could not fall otherwise;
-  reproducing it is the same closure registered again. ``Configuration'' is the whole of what
-  registers, not parameters set from outside: a ferromagnet at one temperature magnetises up in
+  reproducing it is the same closure registered again. ``Configuration'' is what registers
+  together, with no parameter set apart: a ferromagnet at one temperature magnetises up in
   one domain and down in another, and each domain fell where it could not fall otherwise. A
   registration that does not close with a reading shows where the reading brought something in.
 \end{itemize}
@@ -324,7 +323,7 @@ not hold.
 From this follows why ``from outside'' names nothing. An alternative to a reading, taken as a form,
 would need one of five things, and none of them holds:
 \begin{itemize}[itemsep=3pt]
-\item \emph{A position outside.} Whatever registers is a step. To see a star is for the star's
+\item \emph{A position outside.} Whatever registers is the step. To see a star is for the star's
   light to end in an eye: the seeing is that ending. A watcher who
   registers anything is already the step; a watcher who registers nothing watches nothing.
 \item \emph{A separate piece.} Two closures that share nothing are not registered together; if they
@@ -463,7 +462,7 @@ a second step. \medskip
 \section{One, and Returning Itself}
 \label{sec:a0-uniqueness}
 \headbadge{\badgeInvariant{}}
-The step is unique by what it is, not by an optimisation: in the kernel,
+The step is unique by what it is, and argmin names the same uniqueness: in the kernel,
 $\mathrm{IsStep} = \mathrm{IsArgminZ} = \mathrm{IsUniqueSolution}$ by definition (\texttt{Iff.rfl}). It
 returns itself as non-return, $A_0(A_0) = A_0$: the fixed point is the step returning itself as it
 moves.
@@ -496,8 +495,8 @@ does not fix its own return, and a step that does not fix its own return is not 
 \label{sec:a0-logic}\label{sec:logic-a0}
 \headbadge{\badgeInvariant{}}
 A proposition is its type and a proof is a
-term inhabiting it (Curry--Howard); a step is valid because it returns its own fixed point, and
-invalid where there is a seam. The laws of logic are this closure read as inference:
+term inhabiting it (Curry--Howard); an inference is valid where the step returns its own fixed
+point, and invalid where there is a seam. The laws of logic are this closure read as inference:
 \begin{itemize}[noitemsep, topsep=2pt]
 \item \emph{Identity} ($a = a$) is the closure itself (\texttt{rfl} in the kernel).
 \item \emph{Modus ponens}: from $A$ and $A \to B$, the conclusion is the one term that closes
@@ -505,7 +504,7 @@ invalid where there is a seam. The laws of logic are this closure read as infere
   \texttt{function\_application\_is\_unique\_solution}).
 \item \emph{Non-contradiction}: $P \wedge \neg P$ has no inhabitant (kernel:
   \texttt{law\_of\_non\_contradiction}).
-\item \emph{Excluded middle}: a registration is a step; an undecided registration is no
+\item \emph{Excluded middle}: a registration is the step; an undecided registration is no
   registration. Intuitionistic logic, which does not assume excluded middle, has no
   third value either: an undecided proposition is one for which there is no construction. The
   kernel is constructive and does not state excluded middle.
@@ -513,7 +512,7 @@ invalid where there is a seam. The laws of logic are this closure read as infere
 Intelligence is this: a reading that closes ---
 the step returning itself in a reading.
 
-\noindent\otherwise{} It cannot be otherwise: a valid step is a term that inhabits its type, and
+\noindent\otherwise{} It cannot be otherwise: a valid inference is a term that inhabits its type, and
 the conclusion of modus ponens is the one term that does. The alternative --- a conclusion that
 does not follow and still holds, or a contradiction that holds --- does not hold: a conclusion that
 is not forced is a term that does not inhabit the type, and $P \wedge \neg P$ has no inhabitant.
@@ -598,16 +597,16 @@ part of.
 
 \textbf{G\"odel} is the same diagonal read in arithmetic: a theory that encodes its own sentences
 leaves a sentence it does not take. A theory that does not encode its own sentences can be
-complete (Presburger arithmetic, real closed fields): its completeness contains no description of
-itself.
+complete in the logician's sense (Presburger arithmetic, real closed fields): it decides every
+sentence it states because none of them describes the theory; it registers nothing of its own
+whole.
 
 \textbf{Landauer} is the same statement read in physics. The same input --- motion,
 $\exists x,\, f x \neq x$, with descent on a well-founded measure --- makes the step many-to-one
 (kernel: \texttt{motion\_registers}), and a many-to-one record has no left inverse (kernel:
 \texttt{many\_to\_one\_no\_left\_inverse}). In thermal units: at least $k_BT\ln 2$ per erased bit,
 registered and reproduced (B\'erut et al.\ 2012). A reversible computation that leaves no record
-(Bennett) registers nothing; a record that remains to be compared is many-to-one, and that is what
-pays.
+(Bennett) registers nothing; a record is many-to-one, and that is what pays.
 
 \noindent\otherwise{} It cannot be otherwise: a step that moves cannot also encode all of itself,
 and what moves is many-to-one. The alternative --- a registration that takes itself back without
@@ -632,16 +631,14 @@ Time is the non-return --- the way round the step's closure goes ($\sigma$, not 
 $t$ of a description
 is the non-return written as a parameter, and duration is a registration comparing one non-return
 with another. The time symmetry of the Schr\"odinger equation is invariance under complex
-conjugation, which on $L(3,1)$ is a relabelling realised preserving orientation; a relabelling does
+conjugation, which, read in the closure, is a relabelling that preserves orientation; a relabelling does
 not remove a direction. The second law is the same statement read in thermodynamics: what is paid
-is not refunded. Single paths along which work falls below $\Delta F$ (Crooks; registered in RNA
-pulling) are work written along one path; their registration does not take itself back.
+is not refunded.
 
 Time and holding are one, and so time and mass are one: the phase of a particle at rest is
 $e^{-imc^2\tau/\hbar}$, so its rest mass is the rate of its proper time, $\omega = mc^2/\hbar$. The
-debt not paid, read as inertia, is the same debt read as a clock. What is already closed and
-carries no label --- light --- has no proper time: its interval is null. Where nothing is left
-unpaid, there is no time. Read for the whole, the same holds: the Wheeler--DeWitt equation
+debt not paid, read as inertia, is the same debt read as a clock. Light carries no rest
+label: its interval is null, and its time is read only in the registrations it closes between. Read for the whole, the same holds: the Wheeler--DeWitt equation
 $H\Psi = 0$ has no time parameter, and time appears as correlation between registrations
 (Page--Wootters). The ``problem of time'' in quantum gravity is what looking for an external time
 meets.
@@ -661,7 +658,7 @@ The first law --- energy is neither made nor lost, $\nabla_\mu T^{\mu\nu} = 0$ -
 returning itself, read as cost: what closes returns itself. The second law --- what is paid is not
 refunded --- is the same step read as not returning. They are label and direction of one step: the
 step returns itself as non-return ($A_0(A_0) = A_0$). That energy is conserved while entropy grows
-is the step read twice. Noether's theorem ties the first law to the step being the same along its
+is the step read twice. Noether's theorem reads the first law as the step being the same along its
 non-return (Chapter~\ref{ch:same}).
 
 \noindent\otherwise{} It cannot be otherwise: the step returns itself, and it does not return.
@@ -683,7 +680,7 @@ is work written along one path, and its own registration does not take itself ba
 registrations this is $\langle W\rangle \geq \Delta F$. The alternative --- $\langle W\rangle <
 \Delta F$ --- does not hold: it would be a mean in which registrations are taken back, a step that
 returns. \textit{Example.} Unzipping one RNA hairpin with optical tweezers sometimes costs less
-work than the free-energy difference; averaged over many pulls, never.
+work than the free-energy difference; in the mean over many pulls, never.
 \medskip
 
 \section{In Physics: Time Read From a State}
@@ -737,7 +734,8 @@ equilibrium --- nothing left to pay anywhere --- would be completeness.
 \noindent\otherwise{} It cannot be otherwise: every registration is a step that does not take
 itself back. The alternative --- a first registration that paid nothing, or a last state with
 nothing to pay --- does not hold: either would be a step without motion. \textit{Example.} ``What was
-before the earliest moment?'' is like ``what is north of the North Pole?'': there is no such place.
+before the earliest moment?'' is like asking for the smallest positive number: the backward
+reading comes ever nearer to zero and has no first term.
 \medskip
 
 % ─────────────────────────────────────────────────────────────────────────────
@@ -780,7 +778,8 @@ carries (which path, which value). Kolmogorov's axioms read the same:
 \item \textbf{K3} (additivity for exclusive outcomes): a whole registration falls as exactly one
   of exclusive outcomes; their frequencies add.
 \end{itemize}
-Frequentist, Bayesian and quantum probability are coordinate systems for this one reading.
+Frequentist, Bayesian and quantum probability write this one reading three ways; in the quantum
+writing the three hold within each context of outcomes registered together.
 
 \noindent\otherwise{} It cannot be otherwise: every registration is whole and falls as one outcome.
 The alternative --- a negative frequency, a remainder outside the outcomes, or a registration split
@@ -841,7 +840,8 @@ registrations, two patterns.
 The state $|\psi\rangle = \sum_i c_i|i\rangle$ is how a description writes the pattern of whole
 registrations. Gleason's theorem: in a Hilbert space of dimension $\geq 3$, the only assignment of
 frequencies to outcomes that is non-negative, normalised and additive over orthogonal outcomes is
-$P = \mathrm{Tr}(\rho\,P_i)$, so $P(i) = |c_i|^2$. These are the three readings of
+$P = \mathrm{Tr}(\rho\,P_i)$; for the pattern written as $|\psi\rangle$, $\rho = |\psi\rangle\langle\psi|$
+and $P(i) = |c_i|^2$. These are the three readings of
 Chapter~\ref{ch:whole}: no negative registration, every registration falls whole, a whole
 registration falls as one outcome. Gleason's theorem is how the Hilbert-space description writes
 these three readings.
@@ -878,7 +878,7 @@ $[x, p] = i\hbar$: position and momentum are not carried together by one registr
 conjugate coordinates the step is split, and the split does not close. Pairs that commute (such as
 $x$ and $p_y$) are carried together. $\hbar$ is a unit, an anchor; the relation is structural.
 
-\noindent\otherwise{} It cannot be otherwise: a registration is whole and carries what it
+\noindent\otherwise{} It cannot be otherwise: a registration is whole and is what it
 registers. The alternative --- one registration carrying exact
 values of both conjugates --- does not hold: it would be a complete value behind the registration.
 \textit{Example.} Light through a narrower slit spreads wider on the screen; narrowing ``where''
@@ -912,7 +912,7 @@ registered at macroscopic extent where temperature is low or coupling weak: supe
 Bose--Einstein condensates, the quantum noise of the LIGO mirrors.
 
 \noindent\otherwise{} It cannot be otherwise: the quantum and the classical are one transition
-written at two scales. The alternative --- two theories with a boundary between them, or a split by
+written two ways: by what a single registration carries and by what many carry together. The alternative --- two theories with a boundary between them, or a split by
 length alone --- does not hold: the registrations just named are quantum at sizes a length-split
 would call classical. \textit{Example.} A superconducting magnet a metre across carries one quantum
 state of its electrons.
@@ -934,7 +934,7 @@ closure holds something beyond them and does not close as one step.}
 
 \subsection*{What Each Other Form Would Hold}
 
-Each other form of closure, looked at as a form, does not close as one step (Step~(3e) of Theorem~\ref{thm:L31-inevitable}):
+Each other form of closure does not close as one step (Step~(3e) of Theorem~\ref{thm:L31-inevitable}):
 \begin{itemize}
 \item \emph{$p = 1$}: no step. Nothing registers; this is completeness --- nothing --- which has
   no reading.
@@ -947,12 +947,12 @@ Each other form of closure, looked at as a form, does not close as one step (Ste
   returns (kernel: \texttt{four\_holds\_a\_return}, \texttt{five\_holds\_more}).
 \item \emph{non-cyclic $\pi_1$}: two generators --- two steps, sharing the closure only by
   composition; again elements beyond the readings of one step.
-\item \emph{orientation} ($\sigma$ or $\sigma^{-1}$; $L(3,2) = -L(3,1)$) is which way round the
-  closure goes --- the non-return itself ($\eta = -2/9$).
 \end{itemize}
-What remains is $p = 3$, where $\sigma^2 = \sigma^{-1}$: the step taken on is the same step the
+The step closing as itself is $p = 3$, where $\sigma^2 = \sigma^{-1}$: the step taken on is the same step the
 other way round, and nothing else is in the closure. ``Three'' is the structure of the step:
-$\sigma^3 = 1$ is an identity --- closing, step, step the other way.
+$\sigma^3 = 1$ is an identity --- closing, step, step the other way. Orientation ($\sigma$ or
+$\sigma^{-1}$; $L(3,2) = -L(3,1)$) is which way round this one closure goes --- the non-return itself
+($\eta = -2/9$).
 
 \begin{tcolorbox}[breakable, colback=bgAxiom, colframe=colorInvariant!60,
 boxrule=0.6pt, arc=3pt, left=8pt, right=8pt, top=6pt, bottom=6pt]
@@ -981,7 +981,7 @@ step is its own inverse and returns; for $p \geq 4$ the closure holds elements t
 the step nor its other way round --- something beyond its own readings, whose reading needs a step
 not equivalent to the first (a separate piece); a non-cyclic closure has two generators, two
 steps. No registered input (baryon number, a spectral scale) is used, and no catalogue: each other
-form is seen not to close as one step. In the kernel (\texttt{core/Core.lean}) this is \texttt{three\_from\_closure}, with \texttt{sect\_two\_steps\_is\_back} ($\sigma^2 = \sigma^{-1}$); both depend on no axioms.
+form does not close as one step. In the kernel (\texttt{core/Core.lean}) this is \texttt{three\_from\_closure}, with \texttt{sect\_two\_steps\_is\_back} ($\sigma^2 = \sigma^{-1}$); both depend on no axioms.
 
 \textit{$S^3$ and $L(3,1)$.} The same three read as a continuous closure is $S^3 = SU(2)$, whose
 readings close as $[J_i, J_j] = \varepsilon_{ijk}J_k$ (\textit{One three} below); $SO(3)$, with
@@ -1031,14 +1031,14 @@ momentum and the magnetic field are arrows), while four would need six planes.
 \addcontentsline{toc}{subsection}{The Label}
 \label{sec:z3-minimality}
 
-The label reaches the same order: 
+The label is the closing of the step, so its order is the step's order:
 
 \begin{notebox}[title={\badgeInvariant{}\enspace The label closes as $\mathbb{Z}_3$}]
 The label closes as $\mathrm{CS}=1/3$ (the linking form of $L(3,1)$, $\mathrm{lk}=1/3$), which needs
 $3 \mid n$. $\mathbb{Z}_2$ gives only $\mathrm{CS}\in\{0,\tfrac{1}{2}\}$ --- and in $\mathbb{Z}_2$ the
 step is its own inverse. $\mathbb{Z}_6$, $\mathbb{Z}_9$, \dots\ also carry $\mathrm{CS}=1/3$, but their
 closures hold elements that are neither the step nor its other way round (in $\mathbb{Z}_6$ one of
-them returns). The label and the step reach the one order, $3$. \medskip
+them returns). Its order is the step's, $3$. \medskip
 \noindent\otherwise{} It cannot be otherwise: the label is the closing of the step, and the step
 closes as itself only at $3$. An alternative would need another closure carrying the label as one
 step; $\mathbb{Z}_2$ does not carry $1/3$, and larger $n$ with $3 \mid n$ hold more than the step.
@@ -1093,12 +1093,12 @@ Baryons ($1+1+1 \equiv 0$) and mesons ($k + (3-k) \equiv 0$) are the closures.
 A \emph{quark} is the step's label written on its own (triality $1$); what is called a lepton is a registration in which the label
 is already closed (triality $0$). Quarks and
 leptons differ by triality. \textbf{What this means for ``quark mass.''}
-The quantity called ``quark mass'' in the Standard Model is the energy cost
-of a transition in the $\rho_1$ sector at a given renormalisation scale $\mu$.
-It is a coordinate-dependent label. Different
+The quantity called ``quark mass'' in the Standard Model is the cost
+of a transition read at a given renormalisation scale $\mu$.
+It is a reading in a scheme coordinate. Different
 schemes (MS-bar, pole mass, constituent mass) and different scales give
 different numbers, precisely because the number
-measures a transition cost in a specific scheme coordinate. \textbf{What is fixed without computing masses.}
+measures a transition cost in a specific scheme coordinate. \textbf{What holds whatever the registered masses.}
 The following facts about quarks are readings of the step, with no free parameters: \begin{itemize}[noitemsep] 
 \item \textbf{Three generations.} The closure written three ways and read through cost: the mixing, whose rows give one another by $\varepsilon$, with one oriented triangle (above). 
 \item \textbf{Three colours.} The same $\varepsilon$: a baryon is $\varepsilon_{abc}\,q^aq^bq^c$; two quarks together read as an antiquark ($3\otimes 3 \to \bar 3$, i.e.\ $\sigma^2 = \sigma^{-1}$); the only closures are $\sigma\sigma\sigma$ (baryon) and $\sigma\sigma^{-1}$ (meson). 
@@ -1302,7 +1302,7 @@ conservation is an accidental symmetry of the renormalisable Lagrangian --- a de
 not return. The alternative --- an absolutely stable proton --- does not hold: it would need an
 invariant separating its closure from the leptonic one, and there is none ($3 \equiv 0$).
 \textit{Example.} Super-Kamiokande watches fifty thousand tonnes of water for one proton to decay;
-the bound it registers is a cost, not an infinity.
+no decay is registered below $2.4\times10^{34}$ years.
 
 
 \section{In Physics: Fermionic Statistics}
@@ -1320,7 +1320,7 @@ two electrons in an atom share all their quantum numbers --- which is why atoms 
 chemistry exists, and why white dwarfs do not collapse under their own gravity.
 \medskip
 
-\subsection*{SM $\leftrightarrow$ $L(3,1)$ Translation Table}
+\subsection*{The Standard Model as Readings of the Step}
 \label{sec:sm-translator}
 \begin{center}
 \small
@@ -1328,7 +1328,7 @@ chemistry exists, and why white dwarfs do not collapse under their own gravity.
 \toprule
 \textbf{Standard Model} & \textbf{Reading of the transition} \\
 \midrule
-$L(3,1)$ itself & the step closing as itself: its closure holds only its own readings ($p - 1 = 2$); read continuously, $S^3 = SU(2)$ with $[J_i,J_j] = \varepsilon_{ijk}J_k$ --- one three \\
+The closure ($L(3,1)$) & the step closing as itself: its closure holds only its own readings ($p - 1 = 2$); read continuously, $S^3 = SU(2)$ with $[J_i,J_j] = \varepsilon_{ijk}J_k$ --- one three \\
 Three generations & the closure written three ways, read through cost: rows of the mixing give one another by $\varepsilon$; one oriented triangle \\
 Colour $SU(3)$, confinement & three is the structure of the step: only closed loops register at finite cost \\
 Colour and generations & one $\varepsilon$: colour is the closure read as label, generations the closure read through cost with its direction (\S\ref{sec:two-z3}) \\
@@ -1479,8 +1479,8 @@ further field beside the metric adds a second reading of cost that the step does
 crossing, and gravity reads every cost, so the cost of crossing itself is read in the comparison: this
 is $\Lambda$, on the left-hand side as geometry, on the right as cost; the equation is one closure, and
 $\Lambda$ is the same on either side. It is constant: the boundary of a boundary is zero and cost
-neither appears nor vanishes, so $\partial\Lambda = 0$. It belongs to no registration, so it has no
-frame: $T \propto g$, $w = -1$. It is positive: $\Lambda = 0$ would be a distance that costs nothing, a
+neither appears nor vanishes, so $\partial\Lambda = 0$. It belongs to no one registration, so it has
+no frame: $T \propto g$, $w = -1$. It is positive: $\Lambda = 0$ would be a distance that costs nothing, a
 container, and $\Lambda < 0$ a negative cost, which also needs data given at a boundary at infinity.
 With $\Lambda > 0$ crossing costs without bound at $\sqrt{3/\Lambda}$: a horizon, what closes being
 bounded read in crossing; its entropy is $3\pi/(\Lambda\,l_P^2)$ (Gibbons--Hawking). The size,
@@ -1536,7 +1536,7 @@ is how a description parametrizes them: read in the $w_0w_a$ parametrization, th
 release combined with the CMB and supernovae departs from $w = -1$ at $2.8$--$4.2\sigma$, depending on
 the supernova sample. A component that varies would be paid cost: with $-1 < w < -1/3$ it would repel as
 what is paid, with $w < -1$ it would be a negative cost (\S\ref{sec:gravity}); distances that close
-only with one would break the step. \textbf{Inflation} answers the horizon problem --- regions that
+only with one, with nothing brought in by the reading, would be a closing that holds otherwise. \textbf{Inflation} answers the horizon problem --- regions that
 shared nothing registering one temperature --- and the flatness problem --- a value set finely. The
 first presupposes separate pieces, the second a free number. An inflaton would be paid cost that
 repels. $A_s$ and $n_s \approx 0.965$ are registered values; the registered tensor-to-scalar ratio is
@@ -1580,8 +1580,8 @@ than the strings it names. \medskip
 \label{sec:black-holes}
 \headbadge{\badgeInvariant{}}
 The Bekenstein bound --- the entropy within a region is bounded by its boundary area in Planck units
---- is what closes being bounded, read at a boundary. A horizon is where, in one reading, the
-registered comparison of cost goes to zero. Registered: horizon-scale shadows (EHT, M87* and
+--- is what closes being bounded, read at a boundary. A horizon is where the comparison of cost
+reaches no value: zero read from one side, without bound read from the other. Registered: horizon-scale shadows (EHT, M87* and
 Sgr~A*), merger ringdowns, and the area increase on GW150914 (Isi et al.\ 2021). Holographic
 descriptions (AdS/CFT, Ryu--Takayanagi) write the interior from a boundary, and removing the
 entanglement between two regions disconnects them (Van Raamsdonk 2010). The boundary these descriptions
@@ -1639,8 +1639,8 @@ Possible worlds, fine-tuning & one closure & a reality with other values that he
 \item[Space.] \emph{Holds as:} the cost of crossing, read in the step's threefold closure
   (Chapter~\ref{ch:closure}). \emph{As a thing:} a container with points, in which things sit near or
   far. A container is a piece beside what it contains, and two pieces do not close as one step;
-  where the cost of crossing is zero, nothing is far, whatever coordinates are written ---
-  entanglement is registered across $1200$\,km (Chapter~\ref{ch:whole}).
+  an entangled pair registered $1200$\,km apart is one whole registration, in which no crossing is
+  read, whatever coordinates are written (Chapter~\ref{ch:whole}).
 \item[Time.] \emph{Holds as:} the non-return, the way round the closure goes
   (Chapter~\ref{ch:non-return}). \emph{As a thing:} an axis on which events are placed, or a clock
   running beside them. An axis beside the steps is a second non-return --- a second step; a clock is
@@ -1737,9 +1737,14 @@ Possible worlds, fine-tuning & one closure & a reality with other values that he
   number, a return, completeness.
 \item[Falsifiability.] \emph{Holds as:} every registration is a check, and logic, mathematics and
   physics are one check: an alternative form that does not close in inference is a registration
-  that does not occur. An invariant does not hold in part, so a registration that does not close
-  with a reading either names what that reading brought in --- one of the five --- or breaks the
-  step. A theory that drops or adds a piece
+  that does not occur. An invariant does not hold in part. The step is checked as a theorem is:
+  refuting it is proving the other way round --- showing how else it closes and holds, or an error
+  in its proof. What uses the step does not refute it, as denying non-contradiction uses it; the
+  one who checks can first see whether there is anywhere to stand outside the step, and whether the
+  check is itself the step --- a registration, not taken back, closing as premise, inference and
+  conclusion. Its readings are checked by registrations: one that does not close with a reading
+  names what that reading brought in --- one of the five --- or is a closing that holds otherwise,
+  which, shown, would mean the step is not forced. A theory that drops or adds a piece
   to absorb a registration has brought in a separate piece. \emph{As a thing:} data as a judge
   beside a theory held for now, with a core kept out of the check. The judge is a position outside
   (\emph{Observer}), and a core kept out of the check is form split from content (\emph{Law laid on
@@ -1834,7 +1839,7 @@ completeness relation --- and the identity measures nothing. The pure state of a
 entropy; information is in the parts, as entanglement entropy. Taken as a sum, a closed universe has
 zero total energy --- the Hamiltonian constraint $H\Psi = 0$, with no time --- and zero total charge,
 by Gauss's law on a closed space. A full cycle of a heat engine returns its working substance,
-$\oint dU = \oint dS = 0$; what is registered is the heat paid to the surroundings. The whole, taken
+$\oint dU = \oint dS = 0$; what is registered is the heat paid, the non-return of the cycle. The whole, taken
 as a thing, is completeness; what is real is the transition, registering in parts.
 
 What closes is not therefore nothing. An invariant is a tautology: it holds in every reading.
@@ -1863,9 +1868,9 @@ $\omega = e^{2\pi i/3}$. Each of the three is something, with a direction, and t
 nothing. The same form stands wherever mathematics takes something whole: the roots of unity of any
 order sum to zero; the boundary of a boundary is zero, $\partial\partial = 0$; the integral of an
 exact form over a closed manifold is zero; a character that moves sums to zero over the whole group;
-two successive maps of an exact sequence compose to zero. And everything else is built from zero by
-the step: Peano's numbers are the successor taken again and again from $0$, which is the successor
-of nothing; von Neumann's are $\varnothing$, $\{\varnothing\}$, $\{\varnothing,\{\varnothing\}\}$ --- nothing,
+two successive maps of an exact sequence compose to zero. And the step reads on from zero:
+Peano's numbers are the successor taken again and again from $0$, which is the successor of no
+number --- no step taken; von Neumann's are $\varnothing$, $\{\varnothing\}$, $\{\varnothing,\{\varnothing\}\}$ --- nothing,
 registered again. The successor has no cycle: no number returns to zero.
 
 So the whole is zero and the parts are something, and these are one step read twice. Taken whole,

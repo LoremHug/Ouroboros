@@ -12,7 +12,7 @@ N_Kernel core/Core.lean is the step registered in type theory: IsStep = IsArgmin
 N_ForcedId Every “it cannot be otherwise” in the document comes back to one thing: the…  >>  DEF:what_cannot_not_hold | N_Kernel:registered_in_the_kernel
 
 ## one
-N005 The step is unique by what it is, not by an optimisation: in the kernel,…  >>  N_Closure:read_with | N_StepIsOne:the_step_is_one
+N005 The step is unique by what it is, and argmin names the same uniqueness: in…  >>  N_Closure:read_with | N_StepIsOne:the_step_is_one
 N150 Jaynes's maximum-entropy principle writes, as a maximum over a catalogue of…  >>  N_StepIsOne:the_step_is_one
 N315 Where many registrations together carry the path, the step reads as a…  >>  N_StepIsOne:the_step_is_one
 N365 Dirac. A first-order equation whose square is the Klein–Gordon operator for a…  >>  N_StepIsOne:the_step_is_one

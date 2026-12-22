@@ -895,7 +895,7 @@ theorem succ_never_returns : ∀ k n, iterate Nat.succ (k+1) n ≠ n := by
   have h2 : n ≤ iterate Nat.succ k n := iterate_succ_le k n
   exact Nat.not_succ_le_self _ (Nat.le_trans h1 h2)
 
-/-- Zero is the successor of nothing: no first registration is reached. -/
+/-- Zero is the successor of no number: no step is taken to reach it. -/
 theorem zero_is_no_successor : ∀ n : Nat, Nat.succ n ≠ 0 :=
   fun _ h => Nat.noConfusion h
 
