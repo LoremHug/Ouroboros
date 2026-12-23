@@ -1,5 +1,5 @@
 # OUROBOROS — minified graph (AI dump; bare merged structure, not a visual).
-# nodes=83 edges=132
+# nodes=83 edges=133
 # layers: words=26 same=10 whole=10 closure=10 non_return=8 one=6 closing=6 step=3 bounded=3 key=1
 # layers are the readings of the step; line: ID summary  >>  tgt:label | ...
 #
@@ -104,4 +104,4 @@ N_NoSeparatePieces That the invariants turn out not to be different things is no
 N_OnlyL31 Every reading is a registration, and every registration is the step. The…  >>  N_Closing:closing_reading | N_Closure:read_with
 N_UnifiedNeverApart In the transition there is nothing to join. The three interactions are the…  >>  N_Closing:closing_reading | N_NonReturn:read_with | N_Same:read_with | N_Whole:read_with | N_ZGaugeDecomposition:read_with
 N_UnifyWhat A theory of everything sets out to join what physics holds apart: - four…  >>  N_Closing:closing_reading
-N_ZeroWhole Completeness and nothing are not two. Registration and what it registers are…  >>  N_Closing:closing_reading
+N_ZeroWhole Completeness and nothing are not two. Registration and what it registers are…  >>  N078:read_with | N_Closing:closing_reading
