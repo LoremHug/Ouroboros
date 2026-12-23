@@ -1,0 +1,97 @@
+\documentclass[12pt, a4paper, openany]{book}
+
+% ── Encoding & fonts ──────────────────────────────────────────────────────────
+\usepackage[OT1,T1,T2A]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english,ukrainian]{babel}
+\usepackage{paratype}
+\usepackage[expansion=false]{microtype}
+\usepackage{textcomp}
+
+% ── Page geometry ─────────────────────────────────────────────────────────────
+\usepackage[top=2.5cm, bottom=2.5cm, left=3cm, right=3cm]{geometry}
+
+% ── Colours ───────────────────────────────────────────────────────────────────
+\usepackage[dvipsnames]{xcolor}
+\definecolor{colMain}{HTML}{2B4C7E}
+
+% ── Page headers ──────────────────────────────────────────────────────────────
+\setlength{\headheight}{14pt}
+\makeatletter
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+\def\ps@headings{%
+  \def\@evenhead{{\small\bfseries\thepage}\enspace\textbar\enspace
+    {\small\bfseries\leftmark}\hfil}%
+  \def\@oddhead{\hfil{\small\bfseries\leftmark}%
+    \enspace\textbar\enspace{\small\bfseries\thepage}}%
+  \let\@evenfoot\@empty
+  \let\@oddfoot\@empty
+}
+\pagestyle{headings}
+\makeatother
+
+% ── Section formatting ────────────────────────────────────────────────────────
+\usepackage{titlesec}
+\titleformat{\chapter}[block]
+  {\normalfont\large\bfseries}
+  {\thechapter.}{8pt}{\large}
+\titlespacing*{\chapter}{0pt}{24pt}{10pt}
+\renewcommand{\contentsname}{Зміст}
+
+% ── Paragraph spacing ─────────────────────────────────────────────────────────
+\usepackage{parskip}
+\setlength{\parskip}{7pt}
+
+% ── Hyperlinks ────────────────────────────────────────────────────────────────
+\usepackage[colorlinks=true, linkcolor=colMain, urlcolor=colMain,
+            pdfborder={0 0 0}]{hyperref}
+
+\renewcommand{\encodingdefault}{T2A}
+\AtBeginDocument{\renewcommand{\encodingdefault}{T2A}\normalfont}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\begin{document}
+
+% ── Title ─────────────────────────────────────────────────────────────────────
+\thispagestyle{empty}
+\vspace*{\fill}
+\begin{center}
+  {\fontsize{36}{44}\selectfont\bfseries Де починається\\[4pt] душа}
+\end{center}
+\vspace*{\fill}
+\clearpage
+
+% ── Передмова ─────────────────────────────────────────────────────────────────
+\chapter*{Передмова}
+\addcontentsline{toc}{chapter}{Передмова}
+\markboth{Передмова}{}
+\thispagestyle{plain}
+
+Людство здавна цікавлять питання:
+
+\begin{quote}
+Чому світ такий неправильний?
+
+В чому сенс життя?
+
+Хто ми в цьому світі і яка наша роль?
+
+Чи є альтернативні світи, в яких усе інакше і закони фізики працюють у інший бік?
+
+Яка думка Бога, і чи є в нього щодо нас якийсь хитрий задум?
+
+Чи розумний ШІ, і чи є в нього душа?
+
+Що таке душа, і чи є щось після смерті?
+
+Як об'єднати науку в одне рівняння і вирахувати Всесвіт у його повноті?
+\end{quote}
+
+Чи є в цих запитаннях щось спільне?
+
+Ця книга~--- про це спільне.
+
+\clearpage
+\tableofcontents
+
+\end{document}
