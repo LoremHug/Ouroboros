@@ -37,7 +37,6 @@ SECTION_ID: dict[str, str] = {
     "sec:registration-back": "N310",
     "auto:in-inference-direction": "N344",
     "sec:arrow-of-time": "N006",
-    "sec:first-second-law": "N_EnergyAsTransitionPotential",
     "sec:jarzynski": "N361",
     "sec:kms": "N362",
     "sec:dissipative": "N029",
@@ -85,8 +84,7 @@ SECTION_ID: dict[str, str] = {
     "ch:closing": "N_Closing",
     "auto:what-a-theory-of-everything-tries-to-unify": "N_UnifyWhat",
     "auto:what-is-being-unified": "N_UnifiedNeverApart",
-    "auto:completeness-is-a-category-error": "N_CompletenessCategoryError",
-    "auto:zero-the-whole-is-nothing-and-something-registers": "N_ZeroWhole",
+    "auto:zero-completeness-is-nothing-and-something-registers": "N_ZeroWhole",
     "auto:can-reality-read-itself-otherwise-than-as-l-3-1": "N_OnlyL31",
     "auto:why-the-invariants-turn-out-to-be-one": "N_NoSeparatePieces",
 }
@@ -139,8 +137,8 @@ HUB = {
                    "close as one step."),
     "ch:same": ("The step is the same wherever it is read." + _EACH,
                 "It cannot be otherwise: a step that differs somewhere is two steps."),
-    "ch:bounded": ("What closes is bounded, and no registration contains itself." + _EACH,
-                   "It cannot be otherwise: a registration that contains itself has no reading."),
+    "ch:bounded": ("What closes is bounded, and completeness has no reading." + _EACH,
+                   "It cannot be otherwise: a complete registration has no reading."),
     "ch:closing": ("The step read once more: what a theory of everything tries to unify, "
                    "completeness, L(3,1), and why the invariants turn out to be one.", ""),
 }

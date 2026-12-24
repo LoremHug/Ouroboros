@@ -1,6 +1,6 @@
 # OUROBOROS — minified graph (AI dump; bare merged structure, not a visual).
-# nodes=85 edges=135
-# layers: words=26 same=10 whole=10 closure=10 non_return=9 closing=7 one=6 step=3 bounded=3 key=1
+# nodes=83 edges=133
+# layers: words=26 same=10 whole=10 closure=10 non_return=8 one=6 closing=6 step=3 bounded=3 key=1
 # layers are the readings of the step; line: ID summary  >>  tgt:label | ...
 #
 ## step
@@ -20,14 +20,13 @@ N_Logic A proposition is its type and a proof is a term inhabiting it (Curry–H
 N_StepIsOne The step is one. Each section of this chapter reads it at once in inference,…  >>  DEF:reading_of_the_step | N_Invariants:one_of_six_readings
 
 ## non_return
-N006 Time is the non-return — the way round the step's closure goes (sigma, not…  >>  N_NonReturn:a_registration_does_not_take_itself_back
+N006 Time is the non-return — the way round the step's closure goes (sigma, not…  >>  N_NonReturn:a_registration_does_not_take_itself_back | N_Same:read_with
 N029 Every holding pays, in the one sense: it does not take itself back. A crystal…  >>  N_NonReturn:a_registration_does_not_take_itself_back
 N074 The classical puzzle asks why the universe began in a state of very low…  >>  N_NonReturn:a_registration_does_not_take_itself_back
 N310 Lawvere. A step that leaves nothing fixed — a map with no fixed point — and a…  >>  N_NonReturn:a_registration_does_not_take_itself_back
 N344 Inference runs one way: a conclusion is a further step from its premise.…  >>  N_NonReturn:a_registration_does_not_take_itself_back
 N361 Jarzynski's equality < e^-W/k_BT> = e^-Delta F/k_BT gives, by Jensen's…  >>  N_NonReturn:a_registration_does_not_take_itself_back
 N362 A thermal state in quantum field theory satisfies the KMS condition, and by…  >>  N_NonReturn:a_registration_does_not_take_itself_back
-N_EnergyAsTransitionPotential The first law — energy is neither made nor lost, _mu T^munu = 0 — is the step…  >>  N_NonReturn:a_registration_does_not_take_itself_back | N_Same:read_with
 N_NonReturn A registration does not take itself back; Lawvere, Gödel and Landauer are…  >>  DEF:reading_of_the_step | N_Invariants:one_of_six_readings
 
 ## whole
@@ -36,7 +35,7 @@ N061 The state |psi> = _i c_i|i> is how a description writes the pattern of whol
 N063 A value is a registration, and a registration is made with its context.…  >>  N_Whole:the_step_is_whole
 N070 There is no half-finished transition: each registration is a whole step — one…  >>  N_Whole:the_step_is_whole
 N_ProbabilityAsGodelGap Probability is how whole registrations fall where a description names what no…  >>  N_Whole:the_step_is_whole
-N_Quanta What closes, closes whole: p dq in whole multiples of h in the old quantum…  >>  N_Whole:the_step_is_whole
+N_Quanta What closes, closes whole: the phase of p dq in whole turns ((n + mu/4)h, the…  >>  N_Whole:the_step_is_whole
 N_QuantumClassical Where a single registration does not carry what is asked (which path), the…  >>  N_Whole:the_step_is_whole
 N_Shannon Wheeler's “it from bit” is read directly: “it” and “bit” are one. A bit is…  >>  N_NonReturn:read_with | N_Whole:the_step_is_whole
 N_Uncertainty [x, p] = i: position and momentum are not carried together by one…  >>  N_Whole:the_step_is_whole
@@ -61,15 +60,15 @@ N078 The boundary of a boundary is zero: in the geometric reading, the contracte
 N087 Gravity is the step read in cost: a registration comparing what has been paid…  >>  N_Same:the_step_is_the_same_wherever_read
 N088 Expansion. What is registered is the redshift–distance relation: the redshift…  >>  N078:read_with | N087:read_with | N_Same:the_step_is_the_same_wherever_read
 N197 Light is the phase reading of the step: it couples only where there is a…  >>  N_Same:the_step_is_the_same_wherever_read
-N311 Noether's theorem pairs each continuous symmetry of the action with a…  >>  N_EnergyAsTransitionPotential:read_with | N_Same:the_step_is_the_same_wherever_read
+N311 Noether's theorem pairs each continuous symmetry of the action with a…  >>  N_Same:the_step_is_the_same_wherever_read
 N_LorentzInvarianceForced Distance is the cost of crossing and time is the non-return; the light cone…  >>  N_Same:the_step_is_the_same_wherever_read
 N_Math Mathematics is the step read without cost in physical units; physics reads…  >>  N_Same:the_step_is_the_same_wherever_read
 N_Same The step is the same wherever it is read. Each section of this chapter reads…  >>  DEF:reading_of_the_step | N_Invariants:one_of_six_readings
 
 ## bounded
-N011 What closes is bounded, and no registration contains itself. Each section of…  >>  DEF:reading_of_the_step | N_Invariants:one_of_six_readings
-N112 What closes, closes as a finite loop, and no registration contains itself…  >>  N011:what_closes_is_bounded | N_NonReturn:read_with
-N_Horizons The Bekenstein bound — the entropy within a region is bounded by its boundary…  >>  N011:what_closes_is_bounded | N078:read_with
+N011 What closes is bounded, and completeness has no reading. Each section of this…  >>  DEF:reading_of_the_step | N_Invariants:one_of_six_readings
+N112 What closes, closes as a finite loop; completeness has no reading, and what…  >>  N011:what_closes_is_bounded | N_NonReturn:read_with
+N_Horizons The holographic bound — the entropy within a region is bounded by its…  >>  N011:what_closes_is_bounded | N078:read_with
 
 ## words
 N001 Holds as: a registration — the step itself.  >>  N_Ontology:holds_as_a_reading
@@ -78,7 +77,7 @@ N_Ontology The classical frame is the same transition registering, and its words
 N_Word_AFrameworkOneTheoryAmongOthers Holds as: a description — the step, registering.  >>  N001:as_a_thing_rests_on | N_Ontology:holds_as_a_reading | N_Word_ChooserSelectionLandscape:as_a_thing_rests_on
 N_Word_BranchingWorlds Holds as: one transition registering.  >>  N_Ontology:holds_as_a_reading
 N_Word_ChooserSelectionLandscape Holds as: the step is unique; is “no seam” (“The Step Is One”).  >>  N_Ontology:holds_as_a_reading | N_StepIsOne:read_with
-N_Word_CompletenessATheoryOfEverything Holds as: no registration contains itself (“What Closes Is Bounded”).  >>  N011:read_with | N_Ontology:holds_as_a_reading
+N_Word_CompletenessATheoryOfEverything Holds as: nothing — completeness has no reading, and what registers is the…  >>  N011:read_with | N_Ontology:holds_as_a_reading
 N_Word_Falsifiability Holds as: every registration is a check, and logic, mathematics and physics…  >>  N001:as_a_thing_rests_on | N_Ontology:holds_as_a_reading | N_Word_LawLaidOnStates:as_a_thing_rests_on
 N_Word_FieldOverAContainer Holds as: the step read as phase or as cost.  >>  N_Ontology:holds_as_a_reading | N_Word_Space:as_a_thing_rests_on
 N_Word_FirstMomentInitialState Holds as: read backwards, less has been paid (“A Registration Does Not Take…  >>  N_NonReturn:read_with | N_Ontology:holds_as_a_reading
@@ -101,9 +100,8 @@ N_Word_Vacuum Holds as: the zero from which a description counts registrations �
 
 ## closing
 N_Closing The step read once more: what a theory of everything tries to unify,…  >>  DEF:the_step_read_once_more
-N_CompletenessCategoryError Completeness and nothing are not two. Registration and what it registers are…  >>  N_Closing:closing_reading
 N_NoSeparatePieces That the invariants turn out not to be different things is no coincidence. An…  >>  N_Closing:closing_reading | N_Kernel:registered_in_the_kernel
 N_OnlyL31 Every reading is a registration, and every registration is the step. The…  >>  N_Closing:closing_reading | N_Closure:read_with
 N_UnifiedNeverApart In the transition there is nothing to join. The three interactions are the…  >>  N_Closing:closing_reading | N_NonReturn:read_with | N_Same:read_with | N_Whole:read_with | N_ZGaugeDecomposition:read_with
 N_UnifyWhat A theory of everything sets out to join what physics holds apart: - four…  >>  N_Closing:closing_reading
-N_ZeroWhole Reality taken whole returns without remainder: a remainder would be…  >>  N_Closing:closing_reading
+N_ZeroWhole Completeness and nothing are not two. Registration and what it registers are…  >>  N078:read_with | N_Closing:closing_reading
