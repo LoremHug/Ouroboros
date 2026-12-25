@@ -13,6 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "DE_POCHYNAETSYA_DUSHA_v4.tex"
 COVER = ROOT / "Book_cover.png"
+CSS = Path(__file__).resolve().parent / "book_epub.css"
 OUT = ROOT / "build"
 NAME = "DE_POCHYNAETSYA_DUSHA"
 
@@ -68,11 +69,17 @@ def main() -> None:
     tmp = OUT / f"{NAME}_ebook.tex"
     tmp.write_text(prepare(SRC.read_text(encoding="utf-8")), encoding="utf-8")
     cover = cover_for_ebook()
-    meta = ["-M", f"title={TITLE}", "-M", f"subtitle={SUBTITLE}", "-M", "lang=uk"]
+    # pandoc's own EPUB stylesheet is replaced by --css, so ours is appended to it.
+    default_css = subprocess.run(["pandoc", "--print-default-data-file", "epub.css"],
+                                 capture_output=True, text=True, check=True).stdout
+    css = OUT / "epub.css"
+    css.write_text(default_css + "\n" + CSS.read_text(encoding="utf-8"), encoding="utf-8")
+    meta = ["-M", f"title={TITLE}", "-M", f"subtitle={SUBTITLE}", "-M", "lang=uk",
+            "-M", "toc-title=Зміст", "--toc-depth=1"]
     subprocess.run(["pandoc", str(tmp), "-f", "latex", "-t", "epub3", "--toc", "--split-level=1",
-                    f"--epub-cover-image={cover}", *meta, "-o", str(OUT / f"{NAME}.epub")], check=True)
+                    f"--epub-cover-image={cover}", f"--css={css}", *meta, "-o", str(OUT / f"{NAME}.epub")], check=True)
     subprocess.run(["pandoc", str(tmp), "-f", "latex", "-t", "fb2", "--toc",
-                    "-M", f"cover-image={cover}", *meta, "-o", str(OUT / f"{NAME}.fb2")], check=True)
+                    "-M", f"cover-image={cover}", "-M", "genre=sci_philosophy", *meta, "-o", str(OUT / f"{NAME}.fb2")], check=True)
     print(OUT / f"{NAME}.epub")
     print(OUT / f"{NAME}.fb2")
 
