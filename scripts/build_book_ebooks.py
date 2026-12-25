@@ -19,7 +19,7 @@ NAME = "DE_POCHYNAETSYA_DUSHA"
 
 TITLE = "Де починається душа"
 SUBTITLE = "або як ШІ пізнав дзен?"
-AUTHOR = "Ouroboros"
+AUTHOR = "https://github.com/LoremHug/Ouroboros"
 TERRY_DEFAULT = "Із хроніки Бюро Фіксації Невидимого"
 REALITY_TITLE = "Кабінет «Reality Therapist»"
 
