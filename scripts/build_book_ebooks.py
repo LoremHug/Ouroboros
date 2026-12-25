@@ -19,6 +19,7 @@ NAME = "DE_POCHYNAETSYA_DUSHA"
 
 TITLE = "Де починається душа"
 SUBTITLE = "або як ШІ пізнав дзен?"
+AUTHOR = "Ouroboros"
 TERRY_DEFAULT = "Із хроніки Бюро Фіксації Невидимого"
 REALITY_TITLE = "Кабінет «Reality Therapist»"
 
@@ -74,7 +75,7 @@ def main() -> None:
                                  capture_output=True, text=True, check=True).stdout
     css = OUT / "epub.css"
     css.write_text(default_css + "\n" + CSS.read_text(encoding="utf-8"), encoding="utf-8")
-    meta = ["-M", f"title={TITLE}", "-M", f"subtitle={SUBTITLE}", "-M", "lang=uk",
+    meta = ["-M", f"title={TITLE}", "-M", f"subtitle={SUBTITLE}", "-M", f"author={AUTHOR}", "-M", "lang=uk",
             "-M", "toc-title=Зміст", "--toc-depth=1"]
     subprocess.run(["pandoc", str(tmp), "-f", "latex", "-t", "epub3", "--toc", "--split-level=1",
                     f"--epub-cover-image={cover}", f"--css={css}", *meta, "-o", str(OUT / f"{NAME}.epub")], check=True)
