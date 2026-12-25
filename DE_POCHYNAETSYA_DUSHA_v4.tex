@@ -16,6 +16,7 @@
 \definecolor{colMain}{HTML}{2B4C7E}
 \definecolor{bgStory}{HTML}{FDF3F0}
 \definecolor{colStory}{HTML}{8B2500}
+\usepackage{graphicx}
 \usepackage[most]{tcolorbox}
 \tcbuselibrary{skins, breakable}
 \newtcolorbox{terrybox}[1][Із хроніки Бюро Фіксації Невидимого]{%
@@ -84,6 +85,14 @@
 % ══════════════════════════════════════════════════════════════════════════════
 \setlength{\emergencystretch}{1.5em}
 \begin{document}
+
+% ── Cover (full-bleed image) ──────────────────────────────────────────────────
+\thispagestyle{empty}
+\IfFileExists{Book_cover.png}{%
+\begin{tikzpicture}[remember picture, overlay]
+  \node at (current page.center)
+    {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio=false]{Book_cover.png}};
+\end{tikzpicture}\null\clearpage}{}
 
 % ── Title ─────────────────────────────────────────────────────────────────────
 \thispagestyle{empty}
