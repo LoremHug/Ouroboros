@@ -1,8 +1,8 @@
 """Build EPUB and FB2 editions of «Де починається душа» from the LaTeX source.
 
-    python3 -m scripts.build_book_ebooks
+    python3 book/build_ebooks.py
 
-Writes build/DE_POCHYNAETSYA_DUSHA.epub and build/DE_POCHYNAETSYA_DUSHA.fb2.
+Writes book/build/DE_POCHYNAETSYA_DUSHA.epub and book/build/DE_POCHYNAETSYA_DUSHA.fb2.
 Needs pandoc; uses Pillow, if present, to shrink the cover for e-readers.
 """
 
@@ -10,10 +10,10 @@ import re
 import subprocess
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent
 SRC = ROOT / "DE_POCHYNAETSYA_DUSHA_v4.tex"
 COVER = ROOT / "Book_cover.png"
-CSS = Path(__file__).resolve().parent / "book_epub.css"
+CSS = ROOT / "epub.css"
 OUT = ROOT / "build"
 NAME = "DE_POCHYNAETSYA_DUSHA"
 

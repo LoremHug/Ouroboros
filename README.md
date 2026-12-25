@@ -221,6 +221,8 @@ closes where the answers close.
 - `TRACK_ARCHITECT_SPEC.md`, `TRACK_SPEC_NEON_BOUNDARY.md`,
   `TRACK_SPEC_RETURNING_THROUGH_LIGHT.md` — track specifications and the
   Track Architect application.
-- `DE_POCHYNAETSYA_DUSHA_v1.tex` — a book in dialogues.
+- `book/` — «Де починається душа», the philosophical book: the current
+  edition (v4), the first edition in dialogues (v1), the parable reserve,
+  the cover, and the EPUB/FB2 build.
 - `docs/` — papers (Cipriani–Sauvageot, HKT 2013).
-- `Book_cover.png`, `LICENSE` (MIT).
+- `LICENSE` (MIT).
