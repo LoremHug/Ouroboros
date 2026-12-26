@@ -88,10 +88,10 @@
 
 % ── Cover (full-bleed image) ──────────────────────────────────────────────────
 \thispagestyle{empty}
-\IfFileExists{Book_cover.png}{%
+\IfFileExists{Book_cover.jpg}{%
 \begin{tikzpicture}[remember picture, overlay]
   \node at (current page.center)
-    {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio=false]{Book_cover.png}};
+    {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio=false]{Book_cover.jpg}};
 \end{tikzpicture}\null\clearpage}{}
 
 % ── Title ─────────────────────────────────────────────────────────────────────

@@ -8,7 +8,7 @@ parable.
 - `DE_POCHYNAETSYA_DUSHA_v1.tex` — the first edition, in dialogues.
 - `DE_POCHYNAETSYA_DUSHA_parables_reserve.tex` — parables and a chapter
   kept out of the book, with notes on why.
-- `Book_cover.png` — the cover.
+- `Book_cover.jpg` — the cover.
 - `build_ebooks.py`, `epub.css` — the EPUB and FB2 build.
 
 ## Building

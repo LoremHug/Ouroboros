@@ -12,7 +12,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SRC = ROOT / "DE_POCHYNAETSYA_DUSHA_v4.tex"
-COVER = ROOT / "Book_cover.png"
+COVER = ROOT / "Book_cover.jpg"
 CSS = ROOT / "epub.css"
 OUT = ROOT / "build"
 NAME = "DE_POCHYNAETSYA_DUSHA"
