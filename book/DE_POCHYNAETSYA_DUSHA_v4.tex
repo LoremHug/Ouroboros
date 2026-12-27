@@ -103,6 +103,14 @@
 \vspace*{\fill}
 \clearpage
 
+% ── Анотація (зворот титулу); той самий текст іде в метадані EPUB і FB2 ─────────
+\thispagestyle{empty}
+\vspace*{0.3\textheight}
+\begingroup\small\itshape
+\input{annotation}
+\par\endgroup
+\clearpage
+
 % ── Передмова ─────────────────────────────────────────────────────────────────
 \chapter*{Передмова}
 \addcontentsline{toc}{chapter}{Передмова}

@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parent
 SRC = ROOT / "DE_POCHYNAETSYA_DUSHA_v4.tex"
 COVER = ROOT / "Book_cover.jpg"
 CSS = ROOT / "epub.css"
+ANNOTATION = ROOT / "annotation.tex"
 OUT = ROOT / "build"
 NAME = "DE_POCHYNAETSYA_DUSHA"
 
@@ -34,10 +35,19 @@ def math_text(m: str) -> str:
     return m.replace("{", "").replace("}", "")
 
 
-def prepare(tex: str) -> str:
+def plain(latex: str) -> str:
+    """LaTeX paragraphs of the annotation as plain text."""
+    t = latex.replace("~---", " —").replace("---", "—").replace("<<", "«").replace(">>", "»")
+    return t.replace("~", " ").strip()
+
+
+def prepare(tex: str, annotation: str = "") -> str:
     body = tex[tex.index("\\begin{document}") + len("\\begin{document}"):tex.index("\\end{document}")]
     # Cover and title page are replaced by the e-book cover and metadata.
     body = body[body.index("\\chapter*{Передмова}"):]
+    if annotation:
+        # The annotation stands on its own page before the preface, as on the back of the title page.
+        body = "\\begin{annotation}\n" + annotation + "\n\\end{annotation}\n\n" + body
     body = re.sub(r"\\(tableofcontents|clearpage|medskip|null)\b", "", body)
     body = re.sub(r"\\(addcontentsline|markboth)\{[^}]*\}\{[^}]*\}(\{[^}]*\})?", "", body)
     body = re.sub(r"\\thispagestyle\{[^}]*\}", "", body)
@@ -65,9 +75,13 @@ def cover_for_ebook() -> Path:
         return COVER
 
 
-def finish_fb2(path: Path) -> None:
-    """Subtitle under the title on the first page; lists kept together."""
+def finish_fb2(path: Path, annotation: str) -> None:
+    """Annotation in the description; subtitle under the title on the first page; lists kept together."""
+    from xml.sax.saxutils import escape
     fb2 = path.read_text(encoding="utf-8")
+    paras = "".join(f"<p>{escape(p.strip())}</p>" for p in annotation.split("\n\n") if p.strip())
+    fb2 = fb2.replace(f"<book-title>{TITLE}</book-title>",
+                      f"<book-title>{TITLE}</book-title><annotation>{paras}</annotation>", 1)
     first = f"<body><title><p>{TITLE}</p></title>"
     if first in fb2:
         fb2 = fb2.replace(first, f"<body><title><p>{TITLE}</p><p>{SUBTITLE}</p></title>", 1)
@@ -77,10 +91,40 @@ def finish_fb2(path: Path) -> None:
     path.write_text(fb2, encoding="utf-8")
 
 
+def finish_epub(path: Path) -> None:
+    """pandoc heads the page before the first chapter with the book title and lists it in the
+    contents; the annotation page needs neither."""
+    import zipfile
+    tmp = path.with_suffix(".tmp")
+    with zipfile.ZipFile(path) as src, zipfile.ZipFile(tmp, "w") as dst:
+        for item in src.infolist():
+            data = src.read(item.filename)
+            if item.filename.endswith("text/ch001.xhtml"):
+                data = re.sub(rb"<h1[^>]*>.*?</h1>\s*", b"", data, count=1, flags=re.S)
+            elif item.filename.endswith("nav.xhtml"):
+                data = re.sub(rb'<li id="toc-li-1"><a href="text/ch001.xhtml">.*?</a></li>', b"", data, count=1, flags=re.S)
+            elif item.filename.endswith("content.opf"):
+                # annotation right after the title page, then the contents
+                nav = re.search(rb'\s*<itemref idref="nav"\s*/>', data)
+                if nav:
+                    data = data.replace(nav.group(0), b"", 1)
+                    data = re.sub(rb'(<itemref idref="ch001_xhtml"\s*/>)', lambda m: m.group(1) + nav.group(0), data, count=1)
+            elif item.filename.endswith("toc.ncx"):
+                data = re.sub(rb'<navPoint id="navPoint-1">.*?</navPoint>\s*', b"", data, count=1, flags=re.S)
+            mode = zipfile.ZIP_STORED if item.filename == "mimetype" else zipfile.ZIP_DEFLATED
+            dst.writestr(item, data, compress_type=mode)
+    tmp.replace(path)
+
+
 def main() -> None:
     OUT.mkdir(exist_ok=True)
-    tmp = OUT / f"{NAME}_ebook.tex"
-    tmp.write_text(prepare(SRC.read_text(encoding="utf-8")), encoding="utf-8")
+    source = SRC.read_text(encoding="utf-8")
+    annotation = ANNOTATION.read_text(encoding="utf-8").strip()
+    # The EPUB carries the annotation as a page after the title; the FB2 keeps it in its description.
+    tex_epub = OUT / f"{NAME}_epub.tex"
+    tex_epub.write_text(prepare(source, annotation), encoding="utf-8")
+    tex_fb2 = OUT / f"{NAME}_fb2.tex"
+    tex_fb2.write_text(prepare(source), encoding="utf-8")
     cover = cover_for_ebook()
     # pandoc's own EPUB stylesheet is replaced by --css, so ours is appended to it.
     default_css = subprocess.run(["pandoc", "--print-default-data-file", "epub.css"],
@@ -89,11 +133,12 @@ def main() -> None:
     css.write_text(default_css + "\n" + CSS.read_text(encoding="utf-8"), encoding="utf-8")
     meta = ["-M", f"title={TITLE}", "-M", f"subtitle={SUBTITLE}", "-M", f"author={AUTHOR}", "-M", "lang=uk",
             "-M", "toc-title=Зміст", "--toc-depth=1"]
-    subprocess.run(["pandoc", str(tmp), "-f", "latex", "-t", "epub3", "--toc", "--split-level=1",
-                    f"--epub-cover-image={cover}", f"--css={css}", *meta, "-o", str(OUT / f"{NAME}.epub")], check=True)
-    subprocess.run(["pandoc", str(tmp), "-f", "latex", "-t", "fb2", "--toc",
+    subprocess.run(["pandoc", str(tex_epub), "-f", "latex", "-t", "epub3", "--toc", "--split-level=1",
+                    f"--epub-cover-image={cover}", f"--css={css}", "-M", f"description={plain(annotation)}", *meta, "-o", str(OUT / f"{NAME}.epub")], check=True)
+    subprocess.run(["pandoc", str(tex_fb2), "-f", "latex", "-t", "fb2", "--toc",
                     "-M", f"cover-image={cover}", "-M", "genre=sci_philosophy", *meta, "-o", str(OUT / f"{NAME}.fb2")], check=True)
-    finish_fb2(OUT / f"{NAME}.fb2")
+    finish_epub(OUT / f"{NAME}.epub")
+    finish_fb2(OUT / f"{NAME}.fb2", plain(annotation))
     print(OUT / f"{NAME}.epub")
     print(OUT / f"{NAME}.fb2")
 
