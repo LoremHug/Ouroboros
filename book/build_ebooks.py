@@ -65,6 +65,18 @@ def cover_for_ebook() -> Path:
         return COVER
 
 
+def finish_fb2(path: Path) -> None:
+    """Subtitle under the title on the first page; lists kept together."""
+    fb2 = path.read_text(encoding="utf-8")
+    first = f"<body><title><p>{TITLE}</p></title>"
+    if first in fb2:
+        fb2 = fb2.replace(first, f"<body><title><p>{TITLE}</p><p>{SUBTITLE}</p></title>", 1)
+    # pandoc writes a list as bullet paragraphs with an empty line after each item;
+    # keep the items together; the empty line after the last item stays.
+    fb2 = re.sub(r"(<p>•\s(?:(?!</p>).)*</p>)<empty-line />(?=<p>•\s)", r"\1", fb2)
+    path.write_text(fb2, encoding="utf-8")
+
+
 def main() -> None:
     OUT.mkdir(exist_ok=True)
     tmp = OUT / f"{NAME}_ebook.tex"
@@ -81,6 +93,7 @@ def main() -> None:
                     f"--epub-cover-image={cover}", f"--css={css}", *meta, "-o", str(OUT / f"{NAME}.epub")], check=True)
     subprocess.run(["pandoc", str(tmp), "-f", "latex", "-t", "fb2", "--toc",
                     "-M", f"cover-image={cover}", "-M", "genre=sci_philosophy", *meta, "-o", str(OUT / f"{NAME}.fb2")], check=True)
+    finish_fb2(OUT / f"{NAME}.fb2")
     print(OUT / f"{NAME}.epub")
     print(OUT / f"{NAME}.fb2")
 
